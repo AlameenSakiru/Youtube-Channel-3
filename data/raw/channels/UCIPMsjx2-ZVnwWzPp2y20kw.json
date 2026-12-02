@@ -1,0 +1,51 @@
+{
+"channel_id": "UCIPMsjx2-ZVnwWzPp2y20kw",
+"fetched_utc": "2026-12-02T20:30:00.953333+00:00",
+"name": "Map Explained ",
+"handle": "@MapExplained-u4u",
+"subs_text": null,
+"videos_text": "2 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "0sljeAqOHoI",
+"title": "Why Canada's Border Is a Perfect Straight Line",
+"views_text": "9",
+"views": 9,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "9:55",
+"length_sec": 595
+},
+{
+"video_id": "esWQEEtq6YQ",
+"title": "Why There Are TWO Koreas",
+"views_text": "9",
+"views": 9,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "10:16",
+"length_sec": 616
+}
+],
+"vanity_url": "http://www.youtube.com/@MapExplained-u4u",
+"joined_text": "Joined Nov 10, 2026",
+"joined_date": "2026-11-10",
+"total_views_text": "18 views",
+"total_views": 18,
+"about_subs_text": null,
+"about_videos_text": "2 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@MapExplained-u4u",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

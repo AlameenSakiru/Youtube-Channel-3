@@ -1,0 +1,106 @@
+{
+"channel_id": "UC15GBxGufNn3FWgD3a81mvQ",
+"fetched_utc": "2026-12-02T20:33:04.417060+00:00",
+"name": "HistoryX USA",
+"handle": "@HistoryX_USA",
+"subs_text": "12 ",
+"videos_text": "18 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "92yk7VkWY9M",
+"title": "What If Humans Had to Live on Mars or the Moon Instead of Earth?",
+"views_text": "42",
+"views": 42,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "10:22",
+"length_sec": 622
+},
+{
+"video_id": "IF_HLFGFhuw",
+"title": "What If Every Human Vanished for 30 Days? (Hour by Hour, Day by Day)",
+"views_text": "13",
+"views": 13,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "14:51",
+"length_sec": 891
+},
+{
+"video_id": "yFnYCBOw4UU",
+"title": "He Forgot His Mic Was On: The Robert Durst Story",
+"views_text": "15",
+"views": 15,
+"published_text": "4w ago",
+"age_days_lower": 28,
+"age_days_mid": 31.5,
+"length_text": "14:55",
+"length_sec": 895
+},
+{
+"video_id": "F3sWSdAp76A",
+"title": "The History Of Oil: How One Liquid Changed The World Forever",
+"views_text": "25",
+"views": 25,
+"published_text": "4w ago",
+"age_days_lower": 28,
+"age_days_mid": 31.5,
+"length_text": "9:52",
+"length_sec": 592
+},
+{
+"video_id": "zNNGdUxFe0k",
+"title": "How Did Ancient Humans Wake Up Without Alarm Clocks? ",
+"views_text": "35",
+"views": 35,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "10:26",
+"length_sec": 626
+},
+{
+"video_id": "7USKN3D8JtU",
+"title": "The Congo Is Hiding Something Worse Than the Amazon! \ud83d\udc0a",
+"views_text": "189",
+"views": 189,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "10:27",
+"length_sec": 627
+},
+{
+"video_id": "GAUleViM-h8",
+"title": "423 Years of American History Explained \ud83c\uddfa\ud83c\uddf8",
+"views_text": "25",
+"views": 25,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "9:16",
+"length_sec": 556
+}
+],
+"vanity_url": "http://www.youtube.com/@HistoryX_USA",
+"joined_text": "Joined Nov 1, 2026",
+"joined_date": "2026-11-01",
+"total_views_text": "17,468 views",
+"total_views": 17468,
+"about_subs_text": "12 subscribers",
+"about_videos_text": "18 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@HistoryX_USA",
+"niches": [
+"us_places"
+],
+"sources": [
+"us_places:rel",
+"extra"
+]
+}

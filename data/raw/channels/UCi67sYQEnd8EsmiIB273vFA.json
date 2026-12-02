@@ -1,0 +1,73 @@
+{
+"channel_id": "UCi67sYQEnd8EsmiIB273vFA",
+"fetched_utc": "2026-12-02T20:36:10.834607+00:00",
+"name": "Quiet Giants",
+"handle": "@QuietGiantsChannel",
+"subs_text": "7 ",
+"videos_text": "4 ",
+"description": "Quiet Giants tells the full stories behind the great works of engineering: the bridges, canals, dams and tunnels that changed the world, and the people who built them. Every episode is a calm, carefully researched documentary of about an hour, made to keep you company while you work, drive or wind down. Sources are listed under every video. A new build every week.",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "lB-Qy7hqEmo",
+"title": "The Transcontinental Railroad: A Race Paid by the Mile | Full Documentary",
+"views_text": "783",
+"views": 783,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:09:49",
+"length_sec": 4189
+},
+{
+"video_id": "UnuBFbVY8Rk",
+"title": "Hoover Dam: How to Cool a Mountain of Concrete | Full Documentary",
+"views_text": "462",
+"views": 462,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "1:04:43",
+"length_sec": 3883
+},
+{
+"video_id": "9BN_DIUpsFw",
+"title": "The Panama Canal: France Failed First | Full Documentary",
+"views_text": "270",
+"views": 270,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "59:04",
+"length_sec": 3544
+},
+{
+"video_id": "zWN7sF89ZT0",
+"title": "The Brooklyn Bridge: The Family Who Built It | Full Documentary",
+"views_text": "202",
+"views": 202,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "47:11",
+"length_sec": 2831
+}
+],
+"vanity_url": "http://www.youtube.com/@QuietGiantsChannel",
+"joined_text": "Joined Nov 4, 2026",
+"joined_date": "2026-11-04",
+"total_views_text": "1,676 views",
+"total_views": 1676,
+"about_subs_text": "7 subscribers",
+"about_videos_text": "4 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@QuietGiantsChannel",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:rel",
+"extra"
+]
+}

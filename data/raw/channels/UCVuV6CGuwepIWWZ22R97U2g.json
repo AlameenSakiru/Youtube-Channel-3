@@ -1,0 +1,40 @@
+{
+"channel_id": "UCVuV6CGuwepIWWZ22R97U2g",
+"fetched_utc": "2026-12-02T20:38:06.614497+00:00",
+"name": "Lost Rooms",
+"handle": "@lostroomshistory",
+"subs_text": "42 ",
+"videos_text": "18 ",
+"description": "History, one room at a time.\n\nLost Rooms rebuilds the places history left behind (sunken ocean liners, abandoned skyscrapers, haunted hotels, wartime tunnels) as detailed miniature cutaways, then takes you inside them.\n\nWhat did this room look like the day it opened? Who passed through it? And what happened to it after everyone was gone?\n\nEvery room is researched from real deck plans, blueprints and historical records, so what you see is as close to the real thing as we can get it.\n\nPull up a chair. The lights are still on... for now.\n",
+"family_safe": true,
+"keywords": "\"Lost Rooms\" \"Lost Rooms History\" \"history documentaries\" \"historical documentaries\" \"maritime history\" shipwrecks \"shipwreck documentaries\" \"ship history\" \"historical reconstruction\" \"3D history\" \"3D reconstruction\" \"Blender animation\" \"historical animation\" \"ship interiors\" \"sunken ships\" \"underwater exploration\" \"abandoned places\" \"forgotten history\" \"historical mysteries\" \"virtual history tours\" \"naval history\"",
+"videos": [
+{
+"video_id": "r1_C5jGdQ4Q",
+"title": "Inside the Edmund Fitzgerald's Final 24 Hours",
+"views_text": "253",
+"views": 253,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "9:02",
+"length_sec": 542
+}
+],
+"vanity_url": "http://www.youtube.com/@lostroomshistory",
+"joined_text": "Joined Nov 15, 2026",
+"joined_date": "2026-11-15",
+"total_views_text": "21,161 views",
+"total_views": 21161,
+"about_subs_text": "42 subscribers",
+"about_videos_text": "18 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@lostroomshistory",
+"niches": [
+"great_lakes"
+],
+"sources": [
+"great_lakes:rel",
+"extra"
+]
+}

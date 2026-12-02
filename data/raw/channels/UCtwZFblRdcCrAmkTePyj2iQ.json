@@ -1,0 +1,84 @@
+{
+"channel_id": "UCtwZFblRdcCrAmkTePyj2iQ",
+"fetched_utc": "2026-12-02T20:42:34.341815+00:00",
+"name": "Mysterypool",
+"handle": "@MysteryPool",
+"subs_text": "17 ",
+"videos_text": "71 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "8vYNRJL2ZlQ",
+"title": "7 Chilling Historical Disappearances Science Still Cannot Explain (Full Documentary)",
+"views_text": "65",
+"views": 65,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "9:40",
+"length_sec": 580
+},
+{
+"video_id": "XuRiHc_hNOY",
+"title": "7 Bizarre Forensic Enigmas Modern Science Cannot Solve (Full Documentary)",
+"views_text": "6",
+"views": 6,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "8:40",
+"length_sec": 520
+},
+{
+"video_id": "QwJo5ej24-c",
+"title": "7 Eerie Historical Enigmas Investigators Cannot Explain (Full Documentary)",
+"views_text": "7",
+"views": 7,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "8:45",
+"length_sec": 525
+},
+{
+"video_id": "UXx3NOF7CgQ",
+"title": "7 Abandoned Ghost Ships Found Drifting Without A Crew (Full Documentary)",
+"views_text": "36",
+"views": 36,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "8:39",
+"length_sec": 519
+},
+{
+"video_id": "Lubp796n7_w",
+"title": "7 Vanished Expeditions History Still Cannot Explain (Full Documentary)",
+"views_text": "103",
+"views": 103,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:42",
+"length_sec": 522
+}
+],
+"vanity_url": "http://www.youtube.com/@MysteryPool",
+"joined_text": "Joined Sep 18, 2026",
+"joined_date": "2026-09-18",
+"total_views_text": "10,820 views",
+"total_views": 10820,
+"about_subs_text": "17 subscribers",
+"about_videos_text": "71 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@MysteryPool",
+"niches": [
+"maritime_ships"
+],
+"sources": [
+"maritime_ships:rel",
+"extra"
+]
+}

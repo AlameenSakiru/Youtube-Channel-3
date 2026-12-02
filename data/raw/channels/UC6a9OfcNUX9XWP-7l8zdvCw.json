@@ -1,0 +1,62 @@
+{
+"channel_id": "UC6a9OfcNUX9XWP-7l8zdvCw",
+"fetched_utc": "2026-12-02T20:20:35.863279+00:00",
+"name": "Daily Why",
+"handle": "@ShortsDailyWhy",
+"subs_text": "16 ",
+"videos_text": "30 ",
+"description": "",
+"family_safe": true,
+"keywords": "why \"why questions\" \"science facts\" \"engineering explained\" \"did you know\" \"everyday science\" \"fun facts\" explained",
+"videos": [
+{
+"video_id": "y2yMugYzgBU",
+"title": "15 Strange Things on Every Plane, Explained",
+"views_text": "0",
+"views": 0,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "8:42",
+"length_sec": 522
+},
+{
+"video_id": "ajUTQl6_PGU",
+"title": "7 Plane Accidents That Changed How We Fly",
+"views_text": "3",
+"views": 3,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "9:03",
+"length_sec": 543
+},
+{
+"video_id": "E0avF_p6xEU",
+"title": "7 Engineering Disasters That Changed the World",
+"views_text": "54",
+"views": 54,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:03",
+"length_sec": 483
+}
+],
+"vanity_url": "http://www.youtube.com/@ShortsDailyWhy",
+"joined_text": "Joined Sep 11, 2022",
+"joined_date": "2022-09-11",
+"total_views_text": "16,438 views",
+"total_views": 16438,
+"about_subs_text": "16 subscribers",
+"about_videos_text": "30 videos",
+"country": "Cambodia",
+"canonical_url": "http://www.youtube.com/@ShortsDailyWhy",
+"niches": [
+"disasters"
+],
+"sources": [
+"disasters:rel",
+"extra"
+]
+}

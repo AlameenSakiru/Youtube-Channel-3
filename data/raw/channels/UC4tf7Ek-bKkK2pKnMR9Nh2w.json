@@ -1,0 +1,117 @@
+{
+"channel_id": "UC4tf7Ek-bKkK2pKnMR9Nh2w",
+"fetched_utc": "2026-12-02T20:51:26.158305+00:00",
+"name": "The Sleepy Engineer ",
+"handle": "@TheRealSleepyEngineer",
+"subs_text": "4 ",
+"videos_text": "8 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "ekaWKk7_AHU",
+"title": "How NASA Actually Got to the Moon | Engineering for Sleep",
+"views_text": "106",
+"views": 106,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "2:26:22",
+"length_sec": 8782
+},
+{
+"video_id": "VSUBBOKv0Cg",
+"title": "From Galileo to the James Webb Telescope | Calm Engineering to Fall Asleep To",
+"views_text": "11",
+"views": 11,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "2:09:18",
+"length_sec": 7758
+},
+{
+"video_id": "wtJEANkoFks",
+"title": "The Biggest Machines Ever Built | Calm Engineering to Fall Asleep To",
+"views_text": "17",
+"views": 17,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "1:53:34",
+"length_sec": 6814
+},
+{
+"video_id": "hWhzgPWFAMw",
+"title": "How the World's Deepest Tunnels Were Built | Calm Engineering to Fall Asleep To",
+"views_text": "39",
+"views": 39,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "1:56:19",
+"length_sec": 6979
+},
+{
+"video_id": "-V7-eEe3kBM",
+"title": "How the World's Great Dams Were Built | Calm Engineering to Fall Asleep To",
+"views_text": "49",
+"views": 49,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "2:05:20",
+"length_sec": 7520
+},
+{
+"video_id": "hST2VvYLueY",
+"title": "How The Great Canals Were Built To Fall Asleep To",
+"views_text": "17",
+"views": 17,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "2:20:43",
+"length_sec": 8443
+},
+{
+"video_id": "MGy-zDa_3eI",
+"title": "How the Great Bridges Were Built to Fall Asleep To",
+"views_text": "47",
+"views": 47,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:53:23",
+"length_sec": 6803
+},
+{
+"video_id": "KESP2UpXr1s",
+"title": "Level 1 to 100 Engineering Concepts to Fall Asleep To",
+"views_text": "132",
+"views": 132,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "2:01:59",
+"length_sec": 7319
+}
+],
+"vanity_url": "http://www.youtube.com/@TheRealSleepyEngineer",
+"joined_text": "Joined Nov 17, 2026",
+"joined_date": "2026-11-17",
+"total_views_text": "418 views",
+"total_views": 418,
+"about_subs_text": "4 subscribers",
+"about_videos_text": "8 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@TheRealSleepyEngineer",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:rel",
+"extra"
+]
+}

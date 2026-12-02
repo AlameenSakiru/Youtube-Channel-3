@@ -1,0 +1,15 @@
+lane,channels,new_channels,new_with_hit_30k,new_struggling,new_hit_share,new_struggling_share,new_30d_plus,new30_hit_share,new30_struggling_share,small_lt20k,small_with_50k_video,small_50k_share,examples_new_hits
+'We drained' / fabricated discovery,4,4,2,2,0.5,0.5,2,1.0,0.0,4,2,0.5,"The Concourse (947,621); Lie of the Land (366,899)"
+Geology / 'geologists found',2,2,2,0,1.0,0.0,2,1.0,0.0,2,2,1.0,"The Geological Files (580,000); Borderless (184,000)"
+[Place] is hiding / nobody talks about,11,8,6,2,0.75,0.25,5,0.8,0.2,11,8,0.7272727272727273,"The Geological Files (580,000); Borderless (184,000); Kenya Unmapped (109,103); The Hidden Outpost (60,546); End of the Road Canada (59,131)"
+Naval / warships,15,6,4,2,0.6666666666666666,0.3333333333333333,4,0.75,0.25,10,7,0.7,"NAVY CENTRAL (518,000); Logistics of Victory (203,794); Vietnam Fine Print (88,000); WW2 War Machine Archives (37,000)"
+Abandoned / ghost towns / forgotten,45,11,5,6,0.45454545454545453,0.5454545454545454,6,0.6666666666666666,0.3333333333333333,18,8,0.4444444444444444,"Punchmade (12,884,256); Abandoned Places (256,000); The Last Restoration (179,000); Inside Recycling (99,000); After The Mill (56,000)"
+4K place/nature documentary,57,18,12,5,0.6666666666666666,0.2777777777777778,11,0.5454545454545454,0.45454545454545453,40,24,0.6,"Ultima Terra (1,340,908); Untamed Planet (597,000); Sans Boussole (406,000); Homeward Atlas (355,684); BBC Earth Oceans (242,000)"
+Great Lakes,7,5,2,3,0.4,0.6,2,0.5,0.5,6,3,0.5,"Great Lakes Files (279,444); The Keeper's Logbook (85,053)"
+Old machines / factories / how it was made,19,8,3,4,0.375,0.5,7,0.42857142857142855,0.42857142857142855,12,7,0.5833333333333334,"Mastodonte (596,675); The Last Restoration (179,000); Inside Recycling (99,000)"
+Ships / shipwrecks / ocean liners,21,11,4,7,0.36363636363636365,0.6363636363636364,5,0.4,0.6,18,8,0.4444444444444444,"Sirji Documentary (602,339); THE AFTERMATH (460,856); Great Lakes Files (279,444); The Keeper's Logbook (85,053)"
+Living in [place] / how people live,21,8,3,5,0.375,0.625,6,0.3333333333333333,0.6666666666666666,18,9,0.5,"Untamed Planet (597,000); Homeward Atlas (355,684); Life on Earth (45,386)"
+Sleep history,62,31,3,28,0.0967741935483871,0.9032258064516129,15,0.13333333333333333,0.8666666666666667,50,9,0.18,"The Night Caravan (159,000); Sleepy Lost World (117,000); Sleepy Quiet Historian (77,000)"
+Railroads / locomotives,26,6,1,4,0.16666666666666666,0.6666666666666666,3,0.0,0.6666666666666666,18,9,0.5,"The American Sidefile  (63,094)"
+Megaprojects / engineering,12,6,1,5,0.16666666666666666,0.8333333333333334,1,0.0,1.0,10,3,0.3,"Earth Beyond Limits (168,002)"
+City/state 'Why X is…' explainers,2,1,0,1,0.0,1.0,0,,,1,0,0.0,

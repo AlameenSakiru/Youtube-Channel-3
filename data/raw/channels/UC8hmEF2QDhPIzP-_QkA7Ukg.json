@@ -1,0 +1,51 @@
+{
+"channel_id": "UC8hmEF2QDhPIzP-_QkA7Ukg",
+"fetched_utc": "2026-12-02T20:19:12.397299+00:00",
+"name": "Sealed Cities ",
+"handle": "@SealedCities",
+"subs_text": null,
+"videos_text": "2 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "5WwE1zpVdAg",
+"title": "Pripyat: The City Emptied in Hours After Chernobyl",
+"views_text": "19",
+"views": 19,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "9:05",
+"length_sec": 545
+},
+{
+"video_id": "zfumP86LRTM",
+"title": "The Abandoned City That Was the Most Crowded Place on Earth",
+"views_text": "15",
+"views": 15,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "10:28",
+"length_sec": 628
+}
+],
+"vanity_url": "http://www.youtube.com/@SealedCities",
+"joined_text": "Joined Nov 30, 2026",
+"joined_date": "2026-11-30",
+"total_views_text": "33 views",
+"total_views": 33,
+"about_subs_text": null,
+"about_videos_text": "2 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@SealedCities",
+"niches": [
+"ghost_towns_abandoned"
+],
+"sources": [
+"ghost_towns_abandoned:rel",
+"extra"
+]
+}

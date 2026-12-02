@@ -1,0 +1,95 @@
+{
+"channel_id": "UCgoXp3QEMCJo_y6_JA0qzyg",
+"fetched_utc": "2026-12-02T20:41:49.169026+00:00",
+"name": "The Wolf's Mark",
+"handle": "@wolfsmark",
+"subs_text": "3 ",
+"videos_text": "28 ",
+"description": "The Wolf's Mark creates immersive, story-driven documentaries exploring history, nature, geography, and engineering.\n\nFrom Canada's remote wilderness to remarkable places, forgotten stories, and extraordinary human achievements, every film takes you beyond the surface to uncover the details, evidence, and stories that bring our world to life.\n\nExplore. Discover. Uncover.\n\n**Production Note:** Our documentaries feature AI-assisted scripts and synthetic narration. Sources, image credits, and music licences are provided in each film's description.\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "0a6LlBHb7y8",
+"title": "75 Million Years Lost in Time: The Dinosaur Badlands of Alberta",
+"views_text": "1",
+"views": 1,
+"published_text": "3h ago",
+"age_days_lower": 0.125,
+"age_days_mid": 0.125,
+"length_text": "52:31",
+"length_sec": 3151
+},
+{
+"video_id": "nEqkgl4kh5Y",
+"title": "Three Ghost Ships. Three Disappearances. One Unanswered Question.",
+"views_text": "20",
+"views": 20,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "42:22",
+"length_sec": 2542
+},
+{
+"video_id": "Iab8K4hogDY",
+"title": "115 People Vanished. One Word Was Left Behind.",
+"views_text": "9",
+"views": 9,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "8:56",
+"length_sec": 536
+},
+{
+"video_id": "8wLfUASdZvs",
+"title": "Why Did Britain Doubt the Inuit Account of Franklin's Lost Men?",
+"views_text": "253",
+"views": 253,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "32:06",
+"length_sec": 1926
+},
+{
+"video_id": "os2OYNoOPY8",
+"title": "Churchill Has No Road. The Hudson Bay Railway Keeps It Alive",
+"views_text": "157",
+"views": 157,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "37:33",
+"length_sec": 2253
+},
+{
+"video_id": "lVlkdIF87wY",
+"title": "The Alaska Highway: How the Army Built It in 1942",
+"views_text": "92",
+"views": 92,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "50:40",
+"length_sec": 3040
+}
+],
+"vanity_url": "http://www.youtube.com/@wolfsmark",
+"joined_text": "Joined Nov 24, 2026",
+"joined_date": "2026-11-24",
+"total_views_text": "2,110 views",
+"total_views": 2110,
+"about_subs_text": "3 subscribers",
+"about_videos_text": "28 videos",
+"country": "Canada",
+"canonical_url": "http://www.youtube.com/@wolfsmark",
+"niches": [
+"canada_places"
+],
+"sources": [
+"canada_places:rel",
+"extra"
+]
+}

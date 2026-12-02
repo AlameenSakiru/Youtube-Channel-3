@@ -1,0 +1,106 @@
+{
+"channel_id": "UCMb7Uh_h-uzcPtYtPdNdPug",
+"fetched_utc": "2026-12-02T20:26:18.560311+00:00",
+"name": "Risma Engineer",
+"handle": "@rismaengineer",
+"subs_text": "10.5 thousand",
+"videos_text": "40 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "T0jo2lTBGNA",
+"title": "How Do Engineers Build a Tunnel Under the Sea? | Immersed Tunnel Explained",
+"views_text": "29",
+"views": 29,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "8:26",
+"length_sec": 506
+},
+{
+"video_id": "ZNIHOVOL6q4",
+"title": "What If a Ship\u2019s Engine Failed in the Middle of the Ocean?",
+"views_text": "775",
+"views": 775,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "5:17",
+"length_sec": 317
+},
+{
+"video_id": "Q-RnDIfEXFQ",
+"title": "Beneath the City: How Subways Are Built",
+"views_text": "167",
+"views": 167,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "6:01",
+"length_sec": 361
+},
+{
+"video_id": "O_x4fBmyPxc",
+"title": "How Does a Ship Engine the Size of a Building Actually Work?",
+"views_text": "380",
+"views": 380,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "7:33",
+"length_sec": 453
+},
+{
+"video_id": "oFIF7cpStVI",
+"title": "How Can Engineers Move an Entire Building Without Destroying It?",
+"views_text": "742",
+"views": 742,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:36",
+"length_sec": 516
+},
+{
+"video_id": "Dw5BwNySYz0",
+"title": "What Really Happens Inside a Jet Engine During Flight?",
+"views_text": "463",
+"views": 463,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "6:14",
+"length_sec": 374
+},
+{
+"video_id": "2xQhrAJJg50",
+"title": "How Do Submarines Survive the Crushing Pressure of the Deep Ocean?",
+"views_text": "453",
+"views": 453,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "14:50",
+"length_sec": 890
+}
+],
+"vanity_url": "http://www.youtube.com/@rismaengineer",
+"joined_text": "Joined Sep 14, 2026",
+"joined_date": "2026-09-14",
+"total_views_text": "4,913,084 views",
+"total_views": 4913084,
+"about_subs_text": "10.5K subscribers",
+"about_videos_text": "40 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@rismaengineer",
+"niches": [
+"engineering"
+],
+"sources": [
+"engineering:rel",
+"extra"
+]
+}

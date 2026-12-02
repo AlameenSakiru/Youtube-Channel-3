@@ -1,0 +1,83 @@
+{
+"channel_id": "UCceHy8IYPVk7o1oX09x6IAQ",
+"fetched_utc": "2026-12-02T19:43:27.737177+00:00",
+"name": "Fathom & Stone",
+"handle": "@FathomAndStone",
+"subs_text": "2 ",
+"videos_text": "5 ",
+"description": "Calm ocean and Earth science documentaries to help you fall asleep. Slow, gentle stories about the deep sea, ancient floods, mountains, glaciers and the forces that shaped our planet.\n\nEach video is a long, quiet journey of one to three hours: no sudden sounds, no cliffhangers, just a steady voice, soft music and slow visuals of seas, cliffs and deep time. We follow one place or one event at a time \u2014 how the Mediterranean refilled, how ice carved the Great Lakes, how a single drop of seawater travels the deep ocean for a thousand years.\n\nPut it on at bedtime, let your mind drift, and learn a little about the planet as you fall asleep. It works just as well for reading, studying or a quiet evening.\n\nNarration and visuals are produced with AI tools; the science is based on open, published sources.\n",
+"family_safe": true,
+"keywords": "\"sleep documentary\" \"documentary for sleep\" \"science for sleep\" \"ocean documentary\" \"earth science\" \"geology documentary\" \"deep sea\" \"fall asleep\" \"sleepy science\" \"bedtime documentary\" \"relaxing documentary\" \"deep time\" \"ice age\" \"natural history\" \"calm narration\"",
+"videos": [
+{
+"video_id": "VesFYQqACF0",
+"title": "The Giant Floods No One Believed Had Happened | Documentary for Sleep",
+"views_text": "271",
+"views": 271,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "44:14",
+"length_sec": 2654
+},
+{
+"video_id": "oyHOfbEMYbc",
+"title": "The 1,000-Year Journey of a Single Drop of Seawater | Documentary for Sleep",
+"views_text": "67",
+"views": 67,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "43:25",
+"length_sec": 2605
+},
+{
+"video_id": "Qk9DiTxVbkQ",
+"title": "How a Mile of Ice Carved the Great Lakes | Documentary for Sleep",
+"views_text": "3",
+"views": 3,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "45:59",
+"length_sec": 2759
+},
+{
+"video_id": "iazZ7FlBw1Y",
+"title": "The Appalachians Once Rivaled the Himalayas | Documentary for Sleep",
+"views_text": "5",
+"views": 5,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "48:47",
+"length_sec": 2927
+},
+{
+"video_id": "-3bCwkvRdNM",
+"title": "When the Atlantic Refilled a Dry Mediterranean | Documentary for Sleep",
+"views_text": "4",
+"views": 4,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "1:00:48",
+"length_sec": 3648
+}
+],
+"vanity_url": "http://www.youtube.com/@FathomAndStone",
+"joined_text": "Joined Oct 29, 2026",
+"joined_date": "2026-10-29",
+"total_views_text": "347 views",
+"total_views": 347,
+"about_subs_text": "2 subscribers",
+"about_videos_text": "5 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@FathomAndStone",
+"niches": [
+"great_lakes"
+],
+"sources": [
+"great_lakes:rel"
+]
+}

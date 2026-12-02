@@ -1,0 +1,50 @@
+/home/user/Youtube-Channel-3/scripts/search_scrape.py:53: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "fetched_utc": datetime.datetime.utcnow().isoformat(), "results": rows}, open(fn, "w"), indent=0)
+/home/user/Youtube-Channel-3/scripts/search_scrape.py:55: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  open(LOG, "a").write(f"{datetime.datetime.utcnow().isoformat()} ok {niche} | {kw} | {vn} | {len(rows)} results\n")
+10 / 450
+20 / 450
+30 / 450
+40 / 450
+50 / 450
+60 / 450
+70 / 450
+80 / 450
+90 / 450
+100 / 450
+110 / 450
+120 / 450
+130 / 450
+140 / 450
+150 / 450
+160 / 450
+170 / 450
+180 / 450
+190 / 450
+200 / 450
+210 / 450
+220 / 450
+230 / 450
+240 / 450
+250 / 450
+260 / 450
+270 / 450
+280 / 450
+290 / 450
+300 / 450
+310 / 450
+320 / 450
+330 / 450
+340 / 450
+350 / 450
+360 / 450
+370 / 450
+380 / 450
+390 / 450
+400 / 450
+410 / 450
+420 / 450
+430 / 450
+440 / 450
+450 / 450
+search pages done: 450

@@ -1,0 +1,106 @@
+{
+"channel_id": "UCL2TXyQjo5hegSGfvQoAWkQ",
+"fetched_utc": "2026-12-02T20:29:51.437799+00:00",
+"name": "BeyondTheMap",
+"handle": "@BeyondTheMap30",
+"subs_text": "20 ",
+"videos_text": "25 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "tVJiTPy4Bo8",
+"title": "Why Does Tennessee Look Like That? (It Was a Mistake)",
+"views_text": "3",
+"views": 3,
+"published_text": "6h ago",
+"age_days_lower": 0.25,
+"age_days_mid": 0.25,
+"length_text": "5:58",
+"length_sec": 358
+},
+{
+"video_id": "6PYzBtAJvkI",
+"title": "Why Singapore is so rich",
+"views_text": "141",
+"views": 141,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "9:58",
+"length_sec": 598
+},
+{
+"video_id": "4BW5lpHrjdI",
+"title": "You\u2019re are wrong about Africa ",
+"views_text": "14",
+"views": 14,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "9:55",
+"length_sec": 595
+},
+{
+"video_id": "v-UL7X5bEfA",
+"title": "The strait of Hormuz Explained",
+"views_text": "21",
+"views": 21,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "10:01",
+"length_sec": 601
+},
+{
+"video_id": "o4rDjT3K9do",
+"title": "Why Maine\u2019s border is so jagged\ud83e\udd2f",
+"views_text": "5",
+"views": 5,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "10:35",
+"length_sec": 635
+},
+{
+"video_id": "xBCyU-gW-vY",
+"title": "The weird Map of New York",
+"views_text": "129",
+"views": 129,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "10:30",
+"length_sec": 630
+},
+{
+"video_id": "xT4NhoAXfC8",
+"title": "The Massachusetts Map is weird.",
+"views_text": "28",
+"views": 28,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "10:38",
+"length_sec": 638
+}
+],
+"vanity_url": "http://www.youtube.com/@BeyondTheMap30",
+"joined_text": "Joined Nov 13, 2026",
+"joined_date": "2026-11-13",
+"total_views_text": "20,306 views",
+"total_views": 20306,
+"about_subs_text": "20 subscribers",
+"about_videos_text": "25 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@BeyondTheMap30",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

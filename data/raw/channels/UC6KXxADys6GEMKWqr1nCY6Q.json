@@ -1,0 +1,205 @@
+{
+"channel_id": "UC6KXxADys6GEMKWqr1nCY6Q",
+"fetched_utc": "2026-12-02T20:26:27.260893+00:00",
+"name": "Inferon",
+"handle": "@AkbarSheikhx",
+"subs_text": "585 ",
+"videos_text": "16 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "RzcmoWRIWDY",
+"title": "FlashAttention 1, 2, 3 & 4 Explained: The Math, GPU Tiles, and What Changed",
+"views_text": "150",
+"views": 150,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "3:09:14",
+"length_sec": 11354
+},
+{
+"video_id": "ydI88s6qJQ4",
+"title": "DeepSeek Harness Super Agent (Part 2) | Autonomous Agents, Routing, Orchestration & Architecture",
+"views_text": "199",
+"views": 199,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:50:10",
+"length_sec": 6610
+},
+{
+"video_id": "HoFecHt3KOQ",
+"title": "DeepSeek Harness: Building Super Agents (Part 1) | Architecture, Tools, Memory & Multi-Agent Systems",
+"views_text": "912",
+"views": 912,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:54:07",
+"length_sec": 6847
+},
+{
+"video_id": "F-3fAC6ILWQ",
+"title": "Lecture 6: Mamba Architecture Explained |Selective State Space Models, Parallel Scan & GPU Inference",
+"views_text": "255",
+"views": 255,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:37:11",
+"length_sec": 5831
+},
+{
+"video_id": "4LCaJWoePu4",
+"title": "Harness Engineering Explained: Build Your Own AI Coding Agent From Scratch",
+"views_text": "1.5K",
+"views": 1500,
+"published_text": "4w ago",
+"age_days_lower": 28,
+"age_days_mid": 31.5,
+"length_text": "1:52:19",
+"length_sec": 6739
+},
+{
+"video_id": "8p051VqJTaw",
+"title": "Lecture 5 Inference Engineering : Beyond Quadratic Attention | Sliding Window, FFT, SSM,  & Mamba",
+"views_text": "474",
+"views": 474,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "4:29:56",
+"length_sec": 16196
+},
+{
+"video_id": "jZByGL0DLRI",
+"title": "CUDA Lecture 2: Your First CUDA Program | Threads, Blocks & GPU Parallelism",
+"views_text": "1.1K",
+"views": 1100,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "1:45:19",
+"length_sec": 6319
+},
+{
+"video_id": "sm888jAHlS8",
+"title": "Lecture 1: Introduction to LLM Kernel Programming | CUDA, GPU Parallelism & Performance",
+"views_text": "1.5K",
+"views": 1500,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "1:45:13",
+"length_sec": 6313
+},
+{
+"video_id": "OwR6aueHUSs",
+"title": "Inference Engineering Lecture 4: The Evolution of Attention Variants in LLMs",
+"views_text": "333",
+"views": 333,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "2:10:19",
+"length_sec": 7819
+},
+{
+"video_id": "IFY-x6SDTyQ",
+"title": "Inference Engineering Lecture 3: KV Cache, Prefill & Decode, GPU Architecture and TurboQuant",
+"views_text": "765",
+"views": 765,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "2:02:42",
+"length_sec": 7362
+},
+{
+"video_id": "YjIoKTNznSs",
+"title": "Inference Engineering Lecture 2: The 7 Numbers You Will Live By | Metrics & Roofline",
+"views_text": "302",
+"views": 302,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "2:06:59",
+"length_sec": 7619
+},
+{
+"video_id": "0ybvMOfqm-k",
+"title": "Introduction to Inference Engineering | Lecture 1",
+"views_text": "1K",
+"views": 1000,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "1:10:29",
+"length_sec": 4229
+},
+{
+"video_id": "0JH-K3e0JcY",
+"title": "Lecture 4: What Are Transformers?",
+"views_text": "131",
+"views": 131,
+"published_text": "8mo ago",
+"age_days_lower": 243.52,
+"age_days_mid": 258.74,
+"length_text": "17:38",
+"length_sec": 1058
+},
+{
+"video_id": "raH27J0an7g",
+"title": "Lecture 3: The Two Pillars of LLMs: Pretraining and Finetuning",
+"views_text": "95",
+"views": 95,
+"published_text": "1y ago",
+"age_days_lower": 365.25,
+"age_days_mid": 547.875,
+"length_text": "17:01",
+"length_sec": 1021
+},
+{
+"video_id": "I9IZE5aJPk4",
+"title": "Lecture 2: What are LLMS",
+"views_text": "150",
+"views": 150,
+"published_text": "1y ago",
+"age_days_lower": 365.25,
+"age_days_mid": 547.875,
+"length_text": "19:55",
+"length_sec": 1195
+},
+{
+"video_id": "a4uzVI8EHAI",
+"title": "lecture 1 : Build Large Language Model : Course Intro",
+"views_text": "458",
+"views": 458,
+"published_text": "1y ago",
+"age_days_lower": 365.25,
+"age_days_mid": 547.875,
+"length_text": "10:49",
+"length_sec": 649
+}
+],
+"vanity_url": "http://www.youtube.com/@AkbarSheikhx",
+"joined_text": "Joined Nov 6, 2025",
+"joined_date": "2025-11-06",
+"total_views_text": "9,443 views",
+"total_views": 9443,
+"about_subs_text": "585 subscribers",
+"about_videos_text": "16 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@AkbarSheikhx",
+"niches": [
+"engineering"
+],
+"sources": [
+"engineering:rel",
+"extra"
+]
+}

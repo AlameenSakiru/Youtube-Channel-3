@@ -1,0 +1,62 @@
+{
+"channel_id": "UC7uJY69ycYDwr5Vs02Dlm1g",
+"fetched_utc": "2026-12-02T20:36:25.434783+00:00",
+"name": "Cameras at the Front",
+"handle": "@CamerasAtTheFront",
+"subs_text": null,
+"videos_text": "3 ",
+"description": "WW2 documentaries made from real U.S. Army combat footage: Battle of the Bulge, Remagen, H\u00fcrtgen Forest and more, as the men who were there filmed it.\n\nCameras at the Front tells the great battles of WW2 through the raw, unedited film shot by U.S. Army Signal Corps combat cameramen, held today by the U.S. National Archives. Every clip is captioned with where and when it was filmed. Every video is a full-length, carefully researched documentary with original maps and calm narration, made for watching on the big screen.\n\nNew documentary every Saturday.\n\nFootage: U.S. Army Signal Corps / National Archives (public domain). Narration uses a synthetic voice. Scripts, maps and music are original.\n",
+"family_safe": true,
+"keywords": "\"ww2 documentary\" \"real ww2 footage\" \"world war 2 documentary\" \"ww2 army footage\" \"signww2 documentary\" \"al corps footage\" \"national archives footage\" \"real ww2 footage\" \"world war 2 documentary\" \"ww2 army footage\" \"signal corps footage\" \"national archives footage\"",
+"videos": [
+{
+"video_id": "FWTcxl3HsKY",
+"title": "H\u00fcrtgen Forest 1944 Documentary: The Battle America Tried to Forget",
+"views_text": "8",
+"views": 8,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "27:27",
+"length_sec": 1647
+},
+{
+"video_id": "n6SR_YVThNI",
+"title": "Remagen 1945 Documentary: The Bridge Hitler Couldn't Destroy",
+"views_text": "20",
+"views": 20,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "32:02",
+"length_sec": 1922
+},
+{
+"video_id": "EjnYRWRM5Qw",
+"title": "Battle of the Bulge Documentary: Hitler's Last Gamble in Real Footage",
+"views_text": "160",
+"views": 160,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "26:06",
+"length_sec": 1566
+}
+],
+"vanity_url": "http://www.youtube.com/@CamerasAtTheFront",
+"joined_text": "Joined Nov 28, 2026",
+"joined_date": "2026-11-28",
+"total_views_text": "185 views",
+"total_views": 185,
+"about_subs_text": null,
+"about_videos_text": "3 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@CamerasAtTheFront",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:rel",
+"extra"
+]
+}

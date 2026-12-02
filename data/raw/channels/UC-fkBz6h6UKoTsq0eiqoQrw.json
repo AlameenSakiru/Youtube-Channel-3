@@ -1,0 +1,40 @@
+{
+"channel_id": "UC-fkBz6h6UKoTsq0eiqoQrw",
+"fetched_utc": "2026-12-02T20:50:52.404553+00:00",
+"name": "1900 in Color",
+"handle": "@1900inColor",
+"subs_text": null,
+"videos_text": "6 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "d4KYEKStHpU",
+"title": "The World Around 1900, in Photochrom Color (Not AI)",
+"views_text": "6",
+"views": 6,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:44",
+"length_sec": 524
+}
+],
+"vanity_url": "http://www.youtube.com/@1900inColor",
+"joined_text": "Joined Nov 6, 2026",
+"joined_date": "2026-11-06",
+"total_views_text": "1,900 views",
+"total_views": 1900,
+"about_subs_text": null,
+"about_videos_text": "6 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@1900inColor",
+"niches": [
+"old_trades_machines"
+],
+"sources": [
+"old_trades_machines:rel",
+"extra"
+]
+}

@@ -1,0 +1,106 @@
+{
+"channel_id": "UCTnDG0v1iiaEBNrWL67Xj-g",
+"fetched_utc": "2026-12-02T20:42:53.568846+00:00",
+"name": "Sleep History",
+"handle": "@SleepHistoryShow",
+"subs_text": "2 ",
+"videos_text": "7 ",
+"description": "Welcome to Sleep History \u2014 calming history stories to fall asleep to. Every night, slow and soothing tales from the past: ancient empires, forgotten kings, quiet villages and gentle journeys through history, told in a calm, soft voice with no sudden sounds. Perfect bedtime listening for adults who love history and want deep, restful sleep. New sleep stories every week. \ud83c\udf19 Fall asleep fast, sleep deeply, and wake up knowing more than yesterday.",
+"family_safe": true,
+"keywords": "\"sleep history\" \"boring history for sleep\" \"sleep stories\" \"sleep stories for adults\" \"history for sleep\" \"calm narration\" \"sleep documentary\" \"fall asleep fast\" \"sleepy history\" \"bedtime stories for adults\"",
+"videos": [
+{
+"video_id": "Nj4Cni8IKKY",
+"title": "Fall Asleep as a Medieval Miller in England | The Quiet History of Windmills and Watermills",
+"views_text": "8",
+"views": 8,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "1:00:38",
+"length_sec": 3638
+},
+{
+"video_id": "yrcDW-xmQzE",
+"title": "Fall Asleep as a Medieval Stonemason in England | The Quiet History of Cathedrals",
+"views_text": "143",
+"views": 143,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "1:05:57",
+"length_sec": 3957
+},
+{
+"video_id": "FmMbxztPAYY",
+"title": "Fall Asleep as a Medieval Blacksmith in England | The Quiet History of Iron and Fire",
+"views_text": "67",
+"views": 67,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "1:00:26",
+"length_sec": 3626
+},
+{
+"video_id": "vlMWxuqvjHs",
+"title": "Fall Asleep as a Medieval Baker in Paris | The Quiet History of Bread",
+"views_text": "30",
+"views": 30,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:01:25",
+"length_sec": 3685
+},
+{
+"video_id": "Vq1Y4q8oIw0",
+"title": "The Lighthouse Keepers | The Quiet History of the Lights That Guarded the Sea",
+"views_text": "26",
+"views": 26,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:00:21",
+"length_sec": 3621
+},
+{
+"video_id": "aMkrcHC09ms",
+"title": "The Night Watch | How the Sleeping World Was Guarded Through History",
+"views_text": "13",
+"views": 13,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "34:49",
+"length_sec": 2089
+},
+{
+"video_id": "QF2UIj7UnGo",
+"title": "How People Slept in the Past | The Forgotten History of Sleep and the Two Sleeps",
+"views_text": "28",
+"views": 28,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "34:36",
+"length_sec": 2076
+}
+],
+"vanity_url": "http://www.youtube.com/@SleepHistoryShow",
+"joined_text": "Joined Nov 9, 2026",
+"joined_date": "2026-11-09",
+"total_views_text": "315 views",
+"total_views": 315,
+"about_subs_text": "2 subscribers",
+"about_videos_text": "7 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@SleepHistoryShow",
+"niches": [
+"maritime_ships"
+],
+"sources": [
+"maritime_ships:rel",
+"extra"
+]
+}

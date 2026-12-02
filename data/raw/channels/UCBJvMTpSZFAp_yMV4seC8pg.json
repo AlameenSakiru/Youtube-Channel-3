@@ -1,0 +1,105 @@
+{
+"channel_id": "UCBJvMTpSZFAp_yMV4seC8pg",
+"fetched_utc": "2026-12-02T20:20:38.939467+00:00",
+"name": "Space Documentary Nights",
+"handle": "@SpaceDocumentaryNights",
+"subs_text": "4 ",
+"videos_text": "7 ",
+"description": "Long, calm space documentaries for your quiet hours. Journeys through the Milky Way, black holes, strange planets and the biggest questions in the universe, narrated slowly with no sudden sounds. Watch until the end, or fall asleep along the way.\n\nEvery documentary runs 45 to 60 minutes and is built on real science: space missions, the James Webb Space Telescope, and the questions astronomers are still trying to answer.\n\nNew documentaries every Monday, Wednesday and Friday.\nThe universe, after dark.\n",
+"family_safe": true,
+"keywords": "\"space documentary\" \"documentary for sleep\" \"sleep documentary\" \"space documentary for sleep\" \"relaxing space documentary\" \"universe documentary\" \"astronomy documentary\" \"black holes\" \"milky way\" \"james webb\" \"calm narration\" \"fall asleep\"",
+"videos": [
+{
+"video_id": "s6HlzILGHxk",
+"title": "Fall Asleep to a 2-Hour Journey Across the Milky Way",
+"views_text": "5",
+"views": 5,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "2:01:51",
+"length_sec": 7311
+},
+{
+"video_id": "gKxcg1pO0Gs",
+"title": "Ten Things in Space That Still Puzzle Us | Space Documentary",
+"views_text": "17",
+"views": 17,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "55:24",
+"length_sec": 3324
+},
+{
+"video_id": "gaNxJGdc9CQ",
+"title": "Strange Worlds Hiding Near Our Sun | Space Documentary",
+"views_text": "7",
+"views": 7,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "52:35",
+"length_sec": 3155
+},
+{
+"video_id": "uj6vvWpReWI",
+"title": "One Night Aboard a 400-Year Starship | Space Documentary",
+"views_text": "6",
+"views": 6,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "55:14",
+"length_sec": 3314
+},
+{
+"video_id": "URRaKXZ6414",
+"title": "The Black Hole We Are All Orbiting | Space Documentary",
+"views_text": "168",
+"views": 168,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "59:41",
+"length_sec": 3581
+},
+{
+"video_id": "DDWNphPL6vw",
+"title": "Why the Universe Is So Quiet | Space Documentary",
+"views_text": "340",
+"views": 340,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "54:13",
+"length_sec": 3253
+},
+{
+"video_id": "DLp9hYc5egs",
+"title": "Crossing Our Galaxy at the Speed of Light | Space Documentary",
+"views_text": "140",
+"views": 140,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "46:35",
+"length_sec": 2795
+}
+],
+"vanity_url": "http://www.youtube.com/@SpaceDocumentaryNights",
+"joined_text": "Joined Nov 10, 2026",
+"joined_date": "2026-11-10",
+"total_views_text": "682 views",
+"total_views": 682,
+"about_subs_text": "4 subscribers",
+"about_videos_text": "7 videos",
+"country": "Brazil",
+"canonical_url": "http://www.youtube.com/@SpaceDocumentaryNights",
+"niches": [
+"space"
+],
+"sources": [
+"space:rel"
+]
+}

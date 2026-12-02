@@ -1,0 +1,40 @@
+{
+"channel_id": "UC3u780bsVqT-Fp22fD2qdbA",
+"fetched_utc": "2026-12-02T20:39:37.606713+00:00",
+"name": "Terra Riddle",
+"handle": "@TerraR1ddle",
+"subs_text": "9 ",
+"videos_text": "1 ",
+"description": "The world has secrets.\n\nTerraRiddle explores the fascinating geography, hidden borders, extraordinary infrastructure, and unexpected stories that shape our planet.\n\nFrom isolated towns and unusual borders to ambitious engineering projects, we uncover the reasons why the world is the way it is.\n\nSee the world differently.\n\nSubscribe and explore beyond the obvious.",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "ZDdJB4QcxKs",
+"title": "This American Town Is Trapped Behind Canada's Border",
+"views_text": "20",
+"views": 20,
+"published_text": "4h ago",
+"age_days_lower": 0.167,
+"age_days_mid": 0.167,
+"length_text": "8:01",
+"length_sec": 481
+}
+],
+"vanity_url": "http://www.youtube.com/@TerraR1ddle",
+"joined_text": "Joined Nov 29, 2026",
+"joined_date": "2026-11-29",
+"total_views_text": null,
+"total_views": null,
+"about_subs_text": "9 subscribers",
+"about_videos_text": "1 video",
+"country": "Ukraine",
+"canonical_url": "http://www.youtube.com/@TerraR1ddle",
+"niches": [
+"canada_places"
+],
+"sources": [
+"canada_places:rel",
+"extra"
+]
+}

@@ -1,0 +1,106 @@
+{
+"channel_id": "UCNpP8m_Uq7t8pfHeh-I-zYg",
+"fetched_utc": "2026-12-02T20:35:18.378103+00:00",
+"name": "History Start to Finish",
+"handle": "@HistoryStartToFinish",
+"subs_text": "5 ",
+"videos_text": "7 ",
+"description": "The whole story in one episode. History Start to Finish makes short documentaries about the institutions, empires, and inventions that shaped the world. Follow the story through archival photography, maps, and declassified records, from the people who started it to the consequences we still live with.",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "6yTIGgkN2Og",
+"title": "Inside Mossad: How Israel Built the World's Most Audacious Spy Agency",
+"views_text": "8",
+"views": 8,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "14:32",
+"length_sec": 872
+},
+{
+"video_id": "p6VnRDE0KWE",
+"title": "Inside the KGB: How the Soviet Union Built Its Most Feared Spy Machine",
+"views_text": "73",
+"views": 73,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "15:18",
+"length_sec": 918
+},
+{
+"video_id": "0-Nkx_FZl_s",
+"title": "How Money Conquered the World: 5,000 Years in 40 Minutes",
+"views_text": "34",
+"views": 34,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "40:29",
+"length_sec": 2429
+},
+{
+"video_id": "vk1WC83i0wM",
+"title": "The Entire History of the Panama Canal in 14 Minutes",
+"views_text": "15",
+"views": 15,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "13:49",
+"length_sec": 829
+},
+{
+"video_id": "xCAxd_Asjis",
+"title": "The Entire History of the Suez Canal in 13 Minutes",
+"views_text": "91",
+"views": 91,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "13:14",
+"length_sec": 794
+},
+{
+"video_id": "3YBq3AslX2c",
+"title": "The Entire History of the East India Company in 14 Minutes",
+"views_text": "128",
+"views": 128,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "13:40",
+"length_sec": 820
+},
+{
+"video_id": "an-v-BzNHOc",
+"title": "The Entire History of the CIA in 12 Minutes",
+"views_text": "108",
+"views": 108,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "12:04",
+"length_sec": 724
+}
+],
+"vanity_url": "http://www.youtube.com/@HistoryStartToFinish",
+"joined_text": "Joined Nov 16, 2026",
+"joined_date": "2026-11-16",
+"total_views_text": "447 views",
+"total_views": 447,
+"about_subs_text": "5 subscribers",
+"about_videos_text": "7 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@HistoryStartToFinish",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:rel",
+"extra"
+]
+}

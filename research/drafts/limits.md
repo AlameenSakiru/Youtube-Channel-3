@@ -1,0 +1,31 @@
+## What this research cannot tell you
+
+- **Sampling bias.**
+  - Search and topic pages show channels YouTube is already promoting. Even the relevance-sorted pages favor active, relevant uploaders.
+  - So every success rate here is **higher than the true rate for all new channels**. Treat "1 in 4" as "at most 1 in 4".
+  - The 15 deep lanes got up to 30 extra relevance-page channels each. Other niches only got the standard sample, so cross-niche comparisons rely on Step 3A, where every niche had the same sampling rule.
+- **Views are not watch time.**
+  - YouTube doesn't publish watch hours or average view duration.
+  - Every watch-hour figure here is an **estimate**: views × an assumed 30% of length, capped at 15 minutes.
+  - Real retention could be half or double that.
+- **Ages are estimates.**
+  - YouTube shows "3mo ago" (which means 3.0–3.99 months), so upload ages are midpoints.
+  - "Joined" dates are exact, but old accounts can be repurposed (flagged).
+  - Channels with 30+ long videos have no exact first-upload age.
+- **Rounded counts.**
+  - Subscriber counts are YouTube's rounded figures.
+  - Video views from channel pages are rounded to 3 significant figures. Only 2,178 videos have exact counts, from search pages.
+- **One day's snapshot** (2 Dec 2026).
+  - Lanes move fast. Great Lakes went from "open" in your earlier research to "crowded" now.
+  - Q4 ad prices are seasonally high, and January RPM runs about 34% lower (AIR).
+- **Small samples.**
+  - Many per-niche numbers rest on 5–40 channels, and the CIs are wide (shown in the tables).
+  - The naval/military new-channel figure (7 of 10) and most format-lane rows are small.
+  - AIR's Transport, News, Food and Business RPMs rest on 3–7 channels.
+- **Single RPM source.** The only large Studio-based RPM-by-category dataset comes from one vendor's client channels. AIR doesn't say which bucket history and geography channels fall into.
+- **Can't see what drove the views.** No traffic sources, click-through rates, thumbnails, or bought views. A few viral videos may be helped by off-platform promotion.
+- **Niche labels are fuzzy.** Channels are assigned to niches by the keywords they ranked for, and lanes overlap (rivers/lakes overlaps nature and Great Lakes). The language and kids filters are heuristics.
+- **Policy interpretation.** How YouTube's reviewers apply "inauthentic" and "unsatisfying" to a specific channel can't be measured here. The 1 Feb 2027 rule's handling of pending applications isn't stated on YouTube's page.
+- **The video-idea facts** come from my background knowledge and have to be verified while scripting.
+
+---

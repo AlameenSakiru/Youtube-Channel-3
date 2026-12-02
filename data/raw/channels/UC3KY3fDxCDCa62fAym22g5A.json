@@ -1,0 +1,205 @@
+{
+"channel_id": "UC3KY3fDxCDCa62fAym22g5A",
+"fetched_utc": "2026-12-02T20:36:15.352153+00:00",
+"name": "Empire of Machines",
+"handle": "@EmpireofMachines-LSN",
+"subs_text": "4 ",
+"videos_text": "16 ",
+"description": "Welcome to Empire of Machines \u2014 where giant machines, incredible inventions, and extraordinary engineering stories come to life.\n\nDiscover the fascinating history behind the machines that built our modern world. From massive steam shovels and towering cranes to giant excavators, powerful diesel engines, legendary locomotives, and extraordinary construction projects, we uncover the stories that history almost forgot.\n",
+"family_safe": true,
+"keywords": "\"Empire of Machines\" \"giant machines\" \"industrial history\" \"heavy machinery\" \"engineering history\" \"mega machines\" \"forgotten machines\" \"giant excavators\" \"steam engines\" \"diesel engines\" \"giant cranes\" \"mining machines\" \"bulldozer history\" \"dragline excavator\" \"industrial revolution\" \"engineering marvels\" \"vintage machinery\" \"railroad history\" \"Hoover Dam\" \"Panama Canal\" \"construction history\" \"machine documentaries\" \"engineering disasters\" \"powerful machines\" \"machines that built America\"",
+"videos": [
+{
+"video_id": "Ezg_47ZNGd4",
+"title": "The Machine That Ate Mountains \u2014 The Incredible History of the Steam Shovel",
+"views_text": "0",
+"views": 0,
+"published_text": "3h ago",
+"age_days_lower": 0.125,
+"age_days_mid": 0.125,
+"length_text": "21:20",
+"length_sec": 1280
+},
+{
+"video_id": "sPEQKZaG-PM",
+"title": "The Man They Called a Fraud \u2014 The Invention That Built the Modern World",
+"views_text": "0",
+"views": 0,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "11:43",
+"length_sec": 703
+},
+{
+"video_id": "77FngubMYG8",
+"title": "The Machines That Dug Under the English Channel \u2014 Then Were Buried Alive",
+"views_text": "12",
+"views": 12,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "13:00",
+"length_sec": 780
+},
+{
+"video_id": "L3Ayxtug0Bk",
+"title": "The Giant Crane That Walked Across a Construction Site \u2014 And Changed Engineering Forever",
+"views_text": "7",
+"views": 7,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "12:02",
+"length_sec": 722
+},
+{
+"video_id": "1BuufXe1Q8o",
+"title": "The Forgotten Machine That Could Move 1,000 Tons of Dirt a Day",
+"views_text": "16",
+"views": 16,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "11:48",
+"length_sec": 708
+},
+{
+"video_id": "HpSgTOMU7Tg",
+"title": "The Mining Machine That Took Years to Build \u2014 Then Minutes to Destroy",
+"views_text": "9",
+"views": 9,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "12:01",
+"length_sec": 721
+},
+{
+"video_id": "9KqwYfjz3mE",
+"title": "Why Early Crane Operators Had the Most Dangerous Job in Construction",
+"views_text": "36",
+"views": 36,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "11:58",
+"length_sec": 718
+},
+{
+"video_id": "7EtnWEjYFVI",
+"title": "The Machines That Built America's Interstate Highway | How Bulldozers Changed an Entire Nation",
+"views_text": "14",
+"views": 14,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "11:39",
+"length_sec": 699
+},
+{
+"video_id": "9shgiiu2y4o",
+"title": "The Machines That Built the Golden Gate Bridge | The Engineering Marvel That Cost 11 Lives",
+"views_text": "25",
+"views": 25,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "10:22",
+"length_sec": 622
+},
+{
+"video_id": "qoYN5C6Id-E",
+"title": "The Engine That Nearly Killed Its Inventor \u2014 The Deadly Secret Behind the Steam Revolution",
+"views_text": "104",
+"views": 104,
+"published_text": "4w ago",
+"age_days_lower": 28,
+"age_days_mid": 31.5,
+"length_text": "23:28",
+"length_sec": 1408
+},
+{
+"video_id": "2A1pkw9R_WE",
+"title": "The World's Biggest Dragline Was So Massive It Had Its Own Elevators \u2014 The Incredible Story of Big",
+"views_text": "369",
+"views": 369,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "21:43",
+"length_sec": 1303
+},
+{
+"video_id": "trWTlpNrpSs",
+"title": "The Machine That Moved More Dirt Than 100 Men With Shovels | The Steam Shovel",
+"views_text": "20",
+"views": 20,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "21:35",
+"length_sec": 1295
+},
+{
+"video_id": "1RkFizeBM6I",
+"title": "The Giant Machine That Could Hammer 100 Tons of Steel in One Blow | Industrial Titans",
+"views_text": "20",
+"views": 20,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "22:03",
+"length_sec": 1323
+},
+{
+"video_id": "vigOpSh43ek",
+"title": "The Machine That Dug the World's Deepest Tunnel \u2014 And Nearly Buried Its Crew",
+"views_text": "6",
+"views": 6,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "21:51",
+"length_sec": 1311
+},
+{
+"video_id": "3phPRZHFe00",
+"title": "The 13,000-Ton Machine That Walked Like an Insect | NASA's Giant Crawler-Transporter",
+"views_text": "31",
+"views": 31,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "21:40",
+"length_sec": 1300
+},
+{
+"video_id": "ylVOHYo1478",
+"title": "The Machine That Nearly Flooded New York\u2019s Subway \u2014 The Terrifying True Story of the 1905 Tunnel",
+"views_text": "21",
+"views": 21,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "21:34",
+"length_sec": 1294
+}
+],
+"vanity_url": "http://www.youtube.com/@EmpireofMachines-LSN",
+"joined_text": "Joined Oct 7, 2026",
+"joined_date": "2026-10-07",
+"total_views_text": "690 views",
+"total_views": 690,
+"about_subs_text": "4 subscribers",
+"about_videos_text": "16 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@EmpireofMachines-LSN",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:rel",
+"extra"
+]
+}

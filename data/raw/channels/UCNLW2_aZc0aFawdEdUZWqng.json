@@ -1,0 +1,73 @@
+{
+"channel_id": "UCNLW2_aZc0aFawdEdUZWqng",
+"fetched_utc": "2026-12-02T20:47:35.816978+00:00",
+"name": "North Documentary",
+"handle": "@NorthDocumentary",
+"subs_text": null,
+"videos_text": "6 ",
+"description": "NorthDocumentary looks at the big things people build, and at what it actually took to build them.\n\nEvery bridge, dam, tunnel, railway and city skyline has a longer story than the one on the postcard: budgets that ran out, engineers who guessed wrong, workers whose names never made it onto the plaque, and consequences nobody planned for. That\u2019s the part we\u2019re interested in.\n\nOur documentaries cover engineering history, infrastructure, and industrial and economic history. That means the construction sites and boomtowns, but also the business deals and political fights that decided what got built and what didn\u2019t. We explain the technical side clearly without dumbing it down, and we tell it as a story, not a list of facts.\n\nNo hype and no recycled trivia. Just well-researched history, told carefully.\n\nNew documentaries come out when they\u2019re ready. We\u2019d rather take longer than rush one.\n",
+"family_safe": true,
+"keywords": "documentary \"engineering history\" megaprojects \"history documentary\" infrastructure \"industrial history\" \"construction history\" \"civil engineering\" \"american history\" \"economic history\"",
+"videos": [
+{
+"video_id": "ou5cL18ZZ_E",
+"title": "The Gold Rush That Broke a Treaty: How America Took the Black Hills",
+"views_text": "5",
+"views": 5,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "8:22",
+"length_sec": 502
+},
+{
+"video_id": "rXJ56Ln6d0g",
+"title": "How America's Railroads Were Built (And Who Really Got Rich)",
+"views_text": "27",
+"views": 27,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "9:08",
+"length_sec": 548
+},
+{
+"video_id": "LQdOcPmPkYk",
+"title": "How a Canyon Became a Lake: The Story of Glen Canyon Dam",
+"views_text": "7",
+"views": 7,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:22",
+"length_sec": 502
+},
+{
+"video_id": "-e1TtOa1Yco",
+"title": "How the Empire State Building Was Built in 410 Days",
+"views_text": "3",
+"views": 3,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:20",
+"length_sec": 500
+}
+],
+"vanity_url": "http://www.youtube.com/@NorthDocumentary",
+"joined_text": "Joined Sep 1, 2026",
+"joined_date": "2026-09-01",
+"total_views_text": "770 views",
+"total_views": 770,
+"about_subs_text": null,
+"about_videos_text": "6 videos",
+"country": "Bosnia & Herzegovina",
+"canonical_url": "http://www.youtube.com/@NorthDocumentary",
+"niches": [
+"railroads"
+],
+"sources": [
+"railroads:rel",
+"extra"
+]
+}

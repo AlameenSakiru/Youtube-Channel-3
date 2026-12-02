@@ -1,0 +1,95 @@
+{
+"channel_id": "UCe848WbOWBAGuhP01vmn37w",
+"fetched_utc": "2026-12-02T20:28:40.351937+00:00",
+"name": "Capital Offense",
+"handle": "@CapitalOffenseDocs",
+"subs_text": "459 ",
+"videos_text": "6 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "HRuKEVUI2uw",
+"title": "The Most Hostile Place on Earth is a Toxic Wasteland",
+"views_text": "185",
+"views": 185,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "21:47",
+"length_sec": 1307
+},
+{
+"video_id": "iMEjZA9b3fA",
+"title": "The Spacecraft Graveyard at the Bottom of the World\u2019s Emptiest Ocean",
+"views_text": "471",
+"views": 471,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "11:47",
+"length_sec": 707
+},
+{
+"video_id": "TjfKXAQ119Y",
+"title": "Why We Can't Truly Reach The Continental Pole of Inaccessibility",
+"views_text": "143",
+"views": 143,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "21:31",
+"length_sec": 1291
+},
+{
+"video_id": "QHlzpfBByeY",
+"title": "Why Point Nemo Is The Most Inaccessible Place On Earth",
+"views_text": "201K",
+"views": 201000,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "20:31",
+"length_sec": 1231
+},
+{
+"video_id": "9pSpzKIX-dU",
+"title": "Why We Can't Truly Explore Deep Antarctica",
+"views_text": "1.6K",
+"views": 1600,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "28:04",
+"length_sec": 1684
+},
+{
+"video_id": "BDmX_6idPMY",
+"title": "The Dyslexic Farm Boy Who Created IKEA",
+"views_text": "64",
+"views": 64,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "18:51",
+"length_sec": 1131
+}
+],
+"vanity_url": "http://www.youtube.com/@CapitalOffenseDocs",
+"joined_text": "Joined Nov 19, 2026",
+"joined_date": "2026-11-19",
+"total_views_text": "144,763 views",
+"total_views": 144763,
+"about_subs_text": "459 subscribers",
+"about_videos_text": "6 videos",
+"country": "Denmark",
+"canonical_url": "http://www.youtube.com/@CapitalOffenseDocs",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

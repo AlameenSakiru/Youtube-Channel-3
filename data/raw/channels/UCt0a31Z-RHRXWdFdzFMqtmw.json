@@ -1,0 +1,183 @@
+{
+"channel_id": "UCt0a31Z-RHRXWdFdzFMqtmw",
+"fetched_utc": "2026-12-02T20:37:10.163590+00:00",
+"name": "Monument Tales",
+"handle": "@monumenttales-h3d",
+"subs_text": "4 ",
+"videos_text": "14 ",
+"description": "Welcome to Monument Tales! \ud83c\uddfa\ud83c\uddf8\n\nWe bring America's most iconic monuments to life through cinematic full-length documentaries. From the Statue of Liberty to Mount Rushmore, Ellis Island to the Lincoln Memorial \u2014 discover the untold stories, hidden history, and incredible engineering behind the landmarks that shaped the United States.\n\nNew documentary every week. Subscribe and join us on a journey through America's monumental past!\n\n#Documentary #AmericanHistory #Monuments #HistoryDocumentary\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "QZuihVjgSmQ",
+"title": "Gateway Arch: The Complete Untold Story (Full Documentary)",
+"views_text": "1",
+"views": 1,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "20:25",
+"length_sec": 1225
+},
+{
+"video_id": "7a3QZvDlMq4",
+"title": "The Hollywood Sign: The Complete Untold Story (Full Documentary)",
+"views_text": "8",
+"views": 8,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "19:37",
+"length_sec": 1177
+},
+{
+"video_id": "fBiKRcZzbP8",
+"title": "Grand Central Terminal: The Complete Untold Story (Full Documentary)",
+"views_text": "4",
+"views": 4,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "20:45",
+"length_sec": 1245
+},
+{
+"video_id": "jYzMLgsgiRI",
+"title": "Washington Monument: The Complete Untold Story (Full Documentary)",
+"views_text": "1",
+"views": 1,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "19:15",
+"length_sec": 1155
+},
+{
+"video_id": "B9aUfZwztd4",
+"title": "Lincoln Memorial: The Complete Untold Story (Full Documentary)",
+"views_text": "3",
+"views": 3,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "19:29",
+"length_sec": 1169
+},
+{
+"video_id": "fhwdLVvqqqI",
+"title": "Alcatraz: The Complete Untold Story (Full Documentary)",
+"views_text": "1",
+"views": 1,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "19:54",
+"length_sec": 1194
+},
+{
+"video_id": "48ubdAO4W_s",
+"title": "Brooklyn Bridge: The Complete Untold Story (Full Documentary)",
+"views_text": "31",
+"views": 31,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "19:20",
+"length_sec": 1160
+},
+{
+"video_id": "xi__of6bClo",
+"title": "The White House: The Complete Untold Story (Full Documentary)",
+"views_text": "170",
+"views": 170,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "18:15",
+"length_sec": 1095
+},
+{
+"video_id": "LTwncZ_c2nU",
+"title": "Hoover Dam: The Complete Untold Story (Full Documentary)",
+"views_text": "28",
+"views": 28,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "18:36",
+"length_sec": 1116
+},
+{
+"video_id": "RDcD0AvHUlM",
+"title": "Golden Gate Bridge: The Complete Untold Story (Full Documentary)",
+"views_text": "40",
+"views": 40,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "18:17",
+"length_sec": 1097
+},
+{
+"video_id": "DTn0Z_jzgXU",
+"title": "Empire State Building: The Complete Untold Story (Full Documentary)",
+"views_text": "225",
+"views": 225,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "19:04",
+"length_sec": 1144
+},
+{
+"video_id": "CmolGdrU3yc",
+"title": "Ellis Island: The Complete Untold Story (Full Documentary)",
+"views_text": "51",
+"views": 51,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "16:56",
+"length_sec": 1016
+},
+{
+"video_id": "9hDGxPN8c7Y",
+"title": "Mount Rushmore: The Complete Untold Story (Full Documentary)",
+"views_text": "36",
+"views": 36,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "18:16",
+"length_sec": 1096
+},
+{
+"video_id": "J9kJZjYrNLY",
+"title": "The Statue of Liberty: The Complete Untold Story (Full Documentary)",
+"views_text": "113",
+"views": 113,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "19:41",
+"length_sec": 1181
+}
+],
+"vanity_url": "http://www.youtube.com/@monumenttales-h3d",
+"joined_text": "Joined Sep 25, 2026",
+"joined_date": "2026-09-25",
+"total_views_text": "708 views",
+"total_views": 708,
+"about_subs_text": "4 subscribers",
+"about_videos_text": "14 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@monumenttales-h3d",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:rel",
+"extra"
+]
+}

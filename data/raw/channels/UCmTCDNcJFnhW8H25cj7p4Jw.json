@@ -1,0 +1,303 @@
+{
+"channel_id": "UCmTCDNcJFnhW8H25cj7p4Jw",
+"fetched_utc": "2026-12-02T19:52:15.278172+00:00",
+"name": "The Concourse",
+"handle": "@theconcourseyt",
+"subs_text": "1.27 thousand",
+"videos_text": "25 ",
+"description": "What's at the bottom of Pearl Harbor? Of Truk Lagoon, where Japan kept its supply fleet? We drain famous waters on their real depth data, one level at a time, and show what comes out as the water drops: battleships, cargo holds full of aircraft, tanks still parked on deck, submarines nobody raised.\n\nThe depths come from open survey data (NOAA, OpenStreetMap, satellite imagery). The footage comes from dives, surveys and wartime newsreels. Every find in a film is a real wreck, and every date and number is sourced in the description.\n\nThe drained floor is an illustration built from that data. Narration is AI-assisted.\n\nNew episodes every week.\n",
+"family_safe": true,
+"keywords": "\"we drained\" \"drained ocean\" \"what's at the bottom\" shipwrecks \"wwii shipwrecks\" \"sunken ships\" \"ghost fleet\" \"ocean floor\" seafloor \"underwater wrecks\" \"naval history\" \"pacific war\" \"pearl harbor\" \"truk lagoon\" \"uss arizona\"",
+"videos": [
+{
+"video_id": "BxPNJ8OqcZM",
+"title": "We Drained Lake Huron \u2014 The 1894 Lifeboat That Never Escaped",
+"views_text": "37",
+"views": 37,
+"published_text": "9h ago",
+"age_days_lower": 0.375,
+"age_days_mid": 0.375,
+"length_text": "10:48",
+"length_sec": 648
+},
+{
+"video_id": "EBwJYZB8qYg",
+"title": "We Drained the Gulf to the SS United States. Here's How Long She'll Last.",
+"views_text": "367",
+"views": 367,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "15:27",
+"length_sec": 927
+},
+{
+"video_id": "O1Eq8IVq4JQ",
+"title": "We Drained the Bermuda Triangle. One Ship Was Never Found.",
+"views_text": "635",
+"views": 635,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "22:16",
+"length_sec": 1336
+},
+{
+"video_id": "qlaKmkfs-nI",
+"title": "We Drained the Atlantic to Two Lost Nuclear Submarines",
+"views_text": "1K",
+"views": 1000,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "10:13",
+"length_sec": 613
+},
+{
+"video_id": "ZXMB-u-7phM",
+"title": "We Drained San Francisco Bay. Here's What Was Hidden at the Bottom.",
+"views_text": "30K",
+"views": 30000,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "11:38",
+"length_sec": 698
+},
+{
+"video_id": "BTsXafOLQ7Q",
+"title": "We Drained D-Day's Omaha Beach. Here's What Was Hidden at the Bottom.",
+"views_text": "1.4K",
+"views": 1400,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "10:47",
+"length_sec": 647
+},
+{
+"video_id": "VHWXZgBwkjs",
+"title": "We Drained Midway. Here's What Was Hidden at the Bottom.",
+"views_text": "5.4K",
+"views": 5400,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "12:08",
+"length_sec": 728
+},
+{
+"video_id": "TlaHXdM1B2U",
+"title": "We Drained Pearl Harbor's USS Utah. Here's What Was Hidden.",
+"views_text": "3.6K",
+"views": 3600,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "12:43",
+"length_sec": 763
+},
+{
+"video_id": "ZA9PEZMAJLo",
+"title": "We Drained Truk Lagoon. Here's What Was Hidden at the Bottom.",
+"views_text": "46K",
+"views": 46000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "10:31",
+"length_sec": 631
+},
+{
+"video_id": "5aXd7g19EzA",
+"title": "We Drained Pearl Harbor. Here's What Was Hidden at the Bottom.",
+"views_text": "947K",
+"views": 947000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "14:01",
+"length_sec": 841
+},
+{
+"video_id": "ER-IFcA6gDk",
+"title": "USS Arizona Had No Map for 40 Years. Then Divers Went Down",
+"views_text": "23K",
+"views": 23000,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "10:40",
+"length_sec": 640
+},
+{
+"video_id": "p9g2W2YrudE",
+"title": "They Lifted an Entire American City by Hand",
+"views_text": "267",
+"views": 267,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "12:10",
+"length_sec": 730
+},
+{
+"video_id": "OyFsBm6Per8",
+"title": "The Deadliest Plane Crash in History Happened Inside a Cloud. Tenerife Still Uses That Airport",
+"views_text": "361",
+"views": 361,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "9:50",
+"length_sec": 590
+},
+{
+"video_id": "HP4ZmBqdm_A",
+"title": "Lisbon Fell on 1 November 1755. They Rebuilt It to Sway, Not Break",
+"views_text": "175",
+"views": 175,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "7:39",
+"length_sec": 459
+},
+{
+"video_id": "uwPIj6nhh5E",
+"title": "Tesla's Flying Car Isn't New. America Had One in 1956 (Almost Nobody Bought It)",
+"views_text": "1.5K",
+"views": 1500,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "8:56",
+"length_sec": 536
+},
+{
+"video_id": "1rSuUCqbcLA",
+"title": "How People Live in Venice, the City With No Ground",
+"views_text": "640",
+"views": 640,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "18:56",
+"length_sec": 1136
+},
+{
+"video_id": "heOxIBiEvkQ",
+"title": "Sea Sand Is Rusting Taiwan's Buildings. China Used It Too",
+"views_text": "524",
+"views": 524,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "8:35",
+"length_sec": 515
+},
+{
+"video_id": "Qu1ytQzsNRw",
+"title": "How People Live in Tuvalu \u2014 the Nation Built on a Runway",
+"views_text": "1.5K",
+"views": 1500,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "7:10",
+"length_sec": 430
+},
+{
+"video_id": "g7qIfoGQStE",
+"title": "Why Dubai Is Abandoning the World's Busiest Airport",
+"views_text": "416",
+"views": 416,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "10:25",
+"length_sec": 625
+},
+{
+"video_id": "dpTVCxqoEOs",
+"title": "Why London Is Made of Brick",
+"views_text": "212",
+"views": 212,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "10:56",
+"length_sec": 656
+},
+{
+"video_id": "CiSCA3QjdDw",
+"title": "Seattle Raised Its Streets a Whole Storey. The Old City Is Still Underneath",
+"views_text": "325",
+"views": 325,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "11:18",
+"length_sec": 678
+},
+{
+"video_id": "JqESpf07elo",
+"title": "Why Paris Buildings All Look the Same",
+"views_text": "337",
+"views": 337,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "13:50",
+"length_sec": 830
+},
+{
+"video_id": "RbeWMZjMvZc",
+"title": "Why Do Ships Have Zinc Blocks on the Hull?",
+"views_text": "194",
+"views": 194,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "10:34",
+"length_sec": 634
+},
+{
+"video_id": "iM7k6-RYZsc",
+"title": "Why Do Cars Have a THIRD Brake Light?",
+"views_text": "131",
+"views": 131,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "9:24",
+"length_sec": 564
+},
+{
+"video_id": "mWBeg5wkDV4",
+"title": "Why Every Airliner Wing Has These Grey Pods (and What Breaks)",
+"views_text": "1K",
+"views": 1000,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "8:37",
+"length_sec": 517
+}
+],
+"vanity_url": "http://www.youtube.com/@theconcourseyt",
+"joined_text": "Joined Aug 26, 2022",
+"joined_date": "2022-08-26",
+"total_views_text": "1,065,193 views",
+"total_views": 1065193,
+"about_subs_text": "1.27K subscribers",
+"about_videos_text": "25 videos",
+"country": "Kazakhstan",
+"canonical_url": "http://www.youtube.com/@theconcourseyt",
+"niches": [
+"rivers_lakes_oceans"
+],
+"sources": [
+"rivers_lakes_oceans:views"
+]
+}

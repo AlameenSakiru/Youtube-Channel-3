@@ -1,0 +1,62 @@
+{
+"channel_id": "UCaA7h8roTRYrwvbK6Hh9kzQ",
+"fetched_utc": "2026-12-02T20:43:11.855602+00:00",
+"name": "Filed Under Forgotten",
+"handle": "@FilledUnderForgotten",
+"subs_text": "1 ",
+"videos_text": "3 ",
+"description": "Some things don't make the news when they disappear. A town empties out slowly. A letter never arrives. A job gets done in the dark and nobody films it.\nFiled Under Forgotten is the record of those things.\nNew case filed every week. Best listened to with the lights off.\n",
+"family_safe": true,
+"keywords": "\"sleep video\" ambient documentary Ireland \"post office\" relaxing \"background video\" quiet \"long video\" sleep",
+"videos": [
+{
+"video_id": "Y3ejftmSjvA",
+"title": "Lighthouse History for Sleep | 76 Minutes of Quiet Stories",
+"views_text": "5",
+"views": 5,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:15:59",
+"length_sec": 4559
+},
+{
+"video_id": "FQ_i4KvBJic",
+"title": "Case 002: The Clock at Dunmore Cross | Filed Under Forgotten",
+"views_text": "6",
+"views": 6,
+"published_text": "8mo ago",
+"age_days_lower": 243.52,
+"age_days_mid": 258.74,
+"length_text": "56:53",
+"length_sec": 3413
+},
+{
+"video_id": "rl5GlJD0dsM",
+"title": "Case001: The Last Post Office in Carrow Bay | Filed Under Forgotten",
+"views_text": "89",
+"views": 89,
+"published_text": "8mo ago",
+"age_days_lower": 243.52,
+"age_days_mid": 258.74,
+"length_text": "1:04:08",
+"length_sec": 3848
+}
+],
+"vanity_url": "http://www.youtube.com/@FilledUnderForgotten",
+"joined_text": "Joined Jul 8, 2020",
+"joined_date": "2020-07-08",
+"total_views_text": "100 views",
+"total_views": 100,
+"about_subs_text": "1 subscriber",
+"about_videos_text": "3 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@FilledUnderForgotten",
+"niches": [
+"maritime_ships"
+],
+"sources": [
+"maritime_ships:rel",
+"extra"
+]
+}

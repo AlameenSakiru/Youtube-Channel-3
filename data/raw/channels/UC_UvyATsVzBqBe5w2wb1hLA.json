@@ -1,0 +1,51 @@
+{
+"channel_id": "UC_UvyATsVzBqBe5w2wb1hLA",
+"fetched_utc": "2026-12-02T20:44:02.305468+00:00",
+"name": "What?",
+"handle": "@whatdocufilms",
+"subs_text": "3 ",
+"videos_text": "2 ",
+"description": "Only the best of the best\ud83d\udcf8",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "UuMUn2-Rpk8",
+"title": "The Navy Ship That Vanished in 1943 \u2013 What Really Happened",
+"views_text": "53",
+"views": 53,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "20:41",
+"length_sec": 1241
+},
+{
+"video_id": "SALSBAGUNhA",
+"title": "What Really Happened at the Dyatlov Pass?",
+"views_text": "86",
+"views": 86,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "15:28",
+"length_sec": 928
+}
+],
+"vanity_url": "http://www.youtube.com/@whatdocufilms",
+"joined_text": "Joined Nov 22, 2023",
+"joined_date": "2023-11-22",
+"total_views_text": "138 views",
+"total_views": 138,
+"about_subs_text": "3 subscribers",
+"about_videos_text": "2 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@whatdocufilms",
+"niches": [
+"maritime_ships"
+],
+"sources": [
+"maritime_ships:rel",
+"extra"
+]
+}

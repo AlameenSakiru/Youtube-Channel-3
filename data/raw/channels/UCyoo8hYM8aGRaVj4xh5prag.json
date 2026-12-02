@@ -1,0 +1,63 @@
+{
+"channel_id": "UCyoo8hYM8aGRaVj4xh5prag",
+"fetched_utc": "2026-12-02T20:22:43.980626+00:00",
+"name": "Punchmade",
+"handle": "@punchmade",
+"subs_text": "252 thousand",
+"videos_text": "3 ",
+"description": "",
+"family_safe": true,
+"keywords": "Punchmade \"Punchmade YouTube\"",
+"videos": [
+{
+"video_id": "wM5s444sFS0",
+"title": "I Solved The Mystery Of Ryker Webb The \u201cSkin-Walker\u201d",
+"views_text": "12M",
+"views": 12000000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "37:54",
+"length_sec": 2274
+},
+{
+"video_id": "gyz7gFs1Yis",
+"title": "Surviving 24 Hours In A Town That Attacks Black People\u2026",
+"views_text": "1.7M",
+"views": 1700000,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "21:21",
+"length_sec": 1281
+},
+{
+"video_id": "c47bSvcKggE",
+"title": "Surviving 24 Hours In A Cult\u2019s Abandoned Cabin\u2026",
+"views_text": "2.5M",
+"views": 2500000,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "41:05",
+"length_sec": 2465
+}
+],
+"vanity_url": "http://www.youtube.com/@punchmade",
+"joined_text": "Joined Dec 4, 2024",
+"joined_date": "2024-12-04",
+"total_views_text": "17,193,784 views",
+"total_views": 17193784,
+"about_subs_text": "252K subscribers",
+"about_videos_text": "3 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@punchmade",
+"niches": [
+"mysteries",
+"true_crime"
+],
+"sources": [
+"mysteries:views",
+"true_crime:views"
+]
+}

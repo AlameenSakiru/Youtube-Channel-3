@@ -1,0 +1,84 @@
+{
+"channel_id": "UC6lZyIUxFnIwkK_lRRrIleg",
+"fetched_utc": "2026-12-02T20:26:50.610837+00:00",
+"name": "The Engineering Story",
+"handle": "@TheEngineeringStoryDocs",
+"subs_text": null,
+"videos_text": "6 ",
+"description": "Every remarkable machine, structure and system has a story.\n\nThe Engineering Story explores how things work, why engineers make the choices they do, and what happens when designs meet the real world. Expect original documentaries about the mechanisms, trade-offs and ideas behind bridges, buildings, transport, energy and everyday technology.\n\nClear explanations. Sources you can follow. Engineering worth understanding.",
+"family_safe": true,
+"keywords": "\"engineering documentary\" \"how things work\" \"mechanical engineering\" \"civil engineering\" \"engineering explained\" infrastructure technology design innovation",
+"videos": [
+{
+"video_id": "sGeBLMiizf8",
+"title": "Mont Blanc Tunnel: Building a Road Through the Alps | Full Documentary",
+"views_text": "0",
+"views": 0,
+"published_text": "3h ago",
+"age_days_lower": 0.125,
+"age_days_mid": 0.125,
+"length_text": "33:58",
+"length_sec": 2038
+},
+{
+"video_id": "BT964WnZIYA",
+"title": "Liverpool's Waterfront: From George's Dock to 3 Graces",
+"views_text": "5",
+"views": 5,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "4:02",
+"length_sec": 242
+},
+{
+"video_id": "9EJwNmZXmZg",
+"title": "How the World\u2019s Highest Bridge Was Built \u2014 and Why It Has a Waterfall",
+"views_text": "15",
+"views": 15,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "4:23",
+"length_sec": 263
+},
+{
+"video_id": "ftgDFKRs6-U",
+"title": "How the Channel Tunnel Was Built\u2014and Why Machines Were Buried",
+"views_text": "3",
+"views": 3,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "8:22",
+"length_sec": 502
+},
+{
+"video_id": "96fUwXtmjc0",
+"title": "How the Humber Bridge Was Built | The Engineering Story",
+"views_text": "33",
+"views": 33,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "13:03",
+"length_sec": 783
+}
+],
+"vanity_url": "http://www.youtube.com/@TheEngineeringStoryDocs",
+"joined_text": "Joined Nov 8, 2026",
+"joined_date": "2026-11-08",
+"total_views_text": "403 views",
+"total_views": 403,
+"about_subs_text": null,
+"about_videos_text": "6 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@TheEngineeringStoryDocs",
+"niches": [
+"engineering"
+],
+"sources": [
+"engineering:rel",
+"extra"
+]
+}

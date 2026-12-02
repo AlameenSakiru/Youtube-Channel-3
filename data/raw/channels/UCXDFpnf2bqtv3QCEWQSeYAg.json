@@ -1,0 +1,40 @@
+{
+"channel_id": "UCXDFpnf2bqtv3QCEWQSeYAg",
+"fetched_utc": "2026-12-02T20:33:07.847531+00:00",
+"name": "The Shifting Map",
+"handle": "@TheShiftingMap-u8c",
+"subs_text": null,
+"videos_text": "3 ",
+"description": "The Shifting Map tells the story of countries, drawn on the map.\n\nOne country per video: how it began, how its borders grew, shrank and shifted, and how it became the country it is today. Every video is researched from reference and primary sources, and the maps are drawn to match the history.\n\nNew long-form history videos in English.\n\nStart here: 500 Years of American History in 30 Minutes.\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "nf_9kvnOOWU",
+"title": "500 Years of American History in 30 Minutes",
+"views_text": "3",
+"views": 3,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "28:14",
+"length_sec": 1694
+}
+],
+"vanity_url": "http://www.youtube.com/@TheShiftingMap-u8c",
+"joined_text": "Joined Nov 6, 2026",
+"joined_date": "2026-11-06",
+"total_views_text": "11 views",
+"total_views": 11,
+"about_subs_text": null,
+"about_videos_text": "3 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@TheShiftingMap-u8c",
+"niches": [
+"us_places"
+],
+"sources": [
+"us_places:rel",
+"extra"
+]
+}

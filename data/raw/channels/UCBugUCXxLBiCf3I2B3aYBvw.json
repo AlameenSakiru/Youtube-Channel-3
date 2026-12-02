@@ -1,0 +1,73 @@
+{
+"channel_id": "UCBugUCXxLBiCf3I2B3aYBvw",
+"fetched_utc": "2026-12-02T20:37:22.108683+00:00",
+"name": "Quiet Lantern History",
+"handle": "@quietlanternhistory",
+"subs_text": "3 ",
+"videos_text": "4 ",
+"description": "Calm, slow history to fall asleep to.\n\nSettle in, dim the lights, and drift through the past with long, gentle documentaries: shipwrecks and lighthouses, frontier winters and ancient cities, empires, explorers and the everyday lives of ordinary people.\n\nEvery episode is carefully researched and told at an unhurried pace, with no loud music and no sudden surprises. Listen closely, or let the story carry you off to sleep.\n\nNew long episodes every week.\n",
+"family_safe": true,
+"keywords": "\"history for sleep\" \"sleep history\" \"boring history for sleep\" \"bedtime history\" \"history documentary for sleep\" \"calm history\" \"history to fall asleep to\" \"american history\" \"great lakes\" shipwrecks \"medieval history\" \"ancient history\" \"sleep stories for adults\" \"documentary for sleep\" \"no ads history\"",
+"videos": [
+{
+"video_id": "caTBwufNE8E",
+"title": "How Ancient Rome REALLY Got Its Water | History for Sleep",
+"views_text": "16",
+"views": 16,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "2:25:33",
+"length_sec": 8733
+},
+{
+"video_id": "fYiWbi-nFiw",
+"title": "What Life Was REALLY Like for Native Americans on the Great Plains | History for Sleep",
+"views_text": "97",
+"views": 97,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "2:21:02",
+"length_sec": 8462
+},
+{
+"video_id": "3Qc4NaGYqoE",
+"title": "How the First Settlers Survived Their First Winter | History for Sleep",
+"views_text": "296",
+"views": 296,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "2:25:55",
+"length_sec": 8755
+},
+{
+"video_id": "t2JfGTcs0S8",
+"title": "Why So Many Ships Sank in the Great Lakes | Calm History for Sleep",
+"views_text": "175",
+"views": 175,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "2:15:49",
+"length_sec": 8149
+}
+],
+"vanity_url": "http://www.youtube.com/@quietlanternhistory",
+"joined_text": "Joined Nov 16, 2026",
+"joined_date": "2026-11-16",
+"total_views_text": "528 views",
+"total_views": 528,
+"about_subs_text": "3 subscribers",
+"about_videos_text": "4 videos",
+"country": "Kazakhstan",
+"canonical_url": "http://www.youtube.com/@quietlanternhistory",
+"niches": [
+"great_lakes"
+],
+"sources": [
+"great_lakes:rel",
+"extra"
+]
+}

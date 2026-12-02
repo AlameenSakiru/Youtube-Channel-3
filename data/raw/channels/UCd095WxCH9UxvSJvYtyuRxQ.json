@@ -1,0 +1,95 @@
+{
+"channel_id": "UCd095WxCH9UxvSJvYtyuRxQ",
+"fetched_utc": "2026-12-02T20:31:15.325914+00:00",
+"name": "Country Histories",
+"handle": "@Country_Histories_Channel",
+"subs_text": "3 ",
+"videos_text": "6 ",
+"description": "The Complete Story of Every Nation.",
+"family_safe": true,
+"keywords": "\"Country Histories\" \"history documentary\" \"world history\" \"country history\" \"entire history\" \"history of countries\" \"history of the world\" \"modern history\" \"historical documentary\" \"civilization history\" \"ancient civilizations\" \"rise and fall of empires\" \"history explained\" \"world civilizations\" \"historical events\" \"military history\" \"history of nations\" \"empire history\" \"geography and history\" \"educational documentaries\" \"human history\" \"country documentaries\" \"complete history\"",
+"videos": [
+{
+"video_id": "x8dJEc57jdE",
+"title": "The Entire History of New York in 22 Minutes",
+"views_text": "42",
+"views": 42,
+"published_text": "14h ago",
+"age_days_lower": 0.583,
+"age_days_mid": 0.583,
+"length_text": "22:36",
+"length_sec": 1356
+},
+{
+"video_id": "ofQnkrxRXU0",
+"title": "The Entire History of Iran in 31 Minutes",
+"views_text": "115",
+"views": 115,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "31:32",
+"length_sec": 1892
+},
+{
+"video_id": "kkEzLU_DIlI",
+"title": "The Entire History of China in 13 Minutes",
+"views_text": "13",
+"views": 13,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "13:28",
+"length_sec": 808
+},
+{
+"video_id": "m1JF9AjN1iE",
+"title": "The Entire History of South Korea in 17 Minutes",
+"views_text": "77",
+"views": 77,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "17:47",
+"length_sec": 1067
+},
+{
+"video_id": "sO2ypTOlINw",
+"title": "The Entire History of Britain in 18 Minutes",
+"views_text": "293",
+"views": 293,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "18:23",
+"length_sec": 1103
+},
+{
+"video_id": "TotRmmoByRY",
+"title": "The Entire History of Australia in 17 Minutes",
+"views_text": "111",
+"views": 111,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "17:06",
+"length_sec": 1026
+}
+],
+"vanity_url": "http://www.youtube.com/@Country_Histories_Channel",
+"joined_text": "Joined Oct 20, 2026",
+"joined_date": "2026-10-20",
+"total_views_text": "601 views",
+"total_views": 601,
+"about_subs_text": "3 subscribers",
+"about_videos_text": "6 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@Country_Histories_Channel",
+"niches": [
+"uk_aus_places"
+],
+"sources": [
+"uk_aus_places:rel",
+"extra"
+]
+}

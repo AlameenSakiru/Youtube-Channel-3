@@ -1,0 +1,249 @@
+{
+"channel_id": "UClvl3S8-zFlN5KnE-NInnZA",
+"fetched_utc": "2026-12-02T20:21:10.560437+00:00",
+"name": "Disaster Files",
+"handle": "@DisasterFilesDoc",
+"subs_text": "6 ",
+"videos_text": "20 ",
+"description": "Disaster Files tells the true stories behind the world's most shocking disasters \u2014 plane crashes, shipwrecks, collapses and catastrophes that changed safety forever.\n\nEvery day, a new 40-minute documentary: what happened, what went wrong, and what the official investigations revealed.\n\nNew videos daily \u2014 12:00 PM ET / 5:00 PM UK time.\n\nAll stories are told factually and respectfully, based on official investigation reports.\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "CJSD60xF3Ks",
+"title": "Japan Airlines Flight 123 1985 \u2013 The 747 That Fought for 32 Minutes | Disaster Documentary",
+"views_text": "4",
+"views": 4,
+"published_text": "19h ago",
+"age_days_lower": 0.792,
+"age_days_mid": 0.792,
+"length_text": "40:01",
+"length_sec": 2401
+},
+{
+"video_id": "RhZV5n3u5mg",
+"title": "Herald of Free Enterprise 1987 \u2013 The Ferry That Capsized in 90 Seconds | Disaster Documentary",
+"views_text": "25",
+"views": 25,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "40:04",
+"length_sec": 2404
+},
+{
+"video_id": "rriUGLZFKGA",
+"title": "Herald of Free Enterprise 1987 \u2013 The Ferry That Sailed With Open Doors | Disaster Documentary",
+"views_text": "33",
+"views": 33,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "40:03",
+"length_sec": 2403
+},
+{
+"video_id": "D3WQLp-D5d8",
+"title": "Kursk 2000 \u2013 The Submarine That Never Came Home | Disaster Documentary",
+"views_text": "64",
+"views": 64,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "40:06",
+"length_sec": 2406
+},
+{
+"video_id": "L37OPCbKMN0",
+"title": "Bhopal 1984 \u2013 The Night the Gas Came | Disaster Documentary",
+"views_text": "13",
+"views": 13,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "40:09",
+"length_sec": 2409
+},
+{
+"video_id": "p541BCALcmo",
+"title": "Grenfell Tower 2017 \u2013 The Fire That Should Never Have Happened | Disaster Documentary",
+"views_text": "23",
+"views": 23,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "40:04",
+"length_sec": 2404
+},
+{
+"video_id": "mu1uk63zn88",
+"title": "The 2004 Tsunami \u2013 The Wave That Shook the World | Disaster Documentary",
+"views_text": "32",
+"views": 32,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "40:06",
+"length_sec": 2406
+},
+{
+"video_id": "ioN-lgIniV0",
+"title": "Mount St. Helens 1980 \u2013 The Mountain That Exploded | Disaster Documentary",
+"views_text": "10",
+"views": 10,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "40:05",
+"length_sec": 2405
+},
+{
+"video_id": "-Ob6OnjoOJg",
+"title": "Tacoma Narrows 1940 \u2013 The Bridge That Twisted Apart | Disaster Documentary",
+"views_text": "14",
+"views": 14,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "40:06",
+"length_sec": 2406
+},
+{
+"video_id": "JVk3vnGWTDI",
+"title": "Chernobyl 1986 \u2013 The Night Reactor 4 Exploded | Disaster Documentary",
+"views_text": "13",
+"views": 13,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "40:06",
+"length_sec": 2406
+},
+{
+"video_id": "7W9Dj_bfgM0",
+"title": "Hyatt Regency 1981 \u2013 The Walkway Collapse | Disaster Documentary",
+"views_text": "7",
+"views": 7,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "39:15",
+"length_sec": 2355
+},
+{
+"video_id": "9bljIdlJS2E",
+"title": "Piper Alpha 1988 \u2013 Fire in the North Sea | Disaster Documentary",
+"views_text": "16",
+"views": 16,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "39:09",
+"length_sec": 2349
+},
+{
+"video_id": "xrhA3NXEi0o",
+"title": "Sewol Ferry Disaster 2014 \u2013 The Tragedy That Shook South Korea | Disaster Documentary",
+"views_text": "16",
+"views": 16,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "39:34",
+"length_sec": 2374
+},
+{
+"video_id": "UW7_Kg17E3I",
+"title": "SS El Faro 2015 \u2013 Lost in Hurricane Joaquin | Disaster Documentary",
+"views_text": "10",
+"views": 10,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "38:58",
+"length_sec": 2338
+},
+{
+"video_id": "JcE4cjTYFMs",
+"title": "Kegworth 1989 \u2013 The Wrong Engine | British Midland Flight 92 Disaster Documentary",
+"views_text": "455",
+"views": 455,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "39:21",
+"length_sec": 2361
+},
+{
+"video_id": "nmzCDtdjfr4",
+"title": "Deepwater Horizon 2010 \u2013 The Gulf Oil Disaster | Disaster Documentary",
+"views_text": "25",
+"views": 25,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "39:05",
+"length_sec": 2345
+},
+{
+"video_id": "Rk65_VPh9CY",
+"title": "\u00dcberlingen 2002 \u2013 Collision Over Lake Constance | Disaster Documentary",
+"views_text": "33",
+"views": 33,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "40:13",
+"length_sec": 2413
+},
+{
+"video_id": "NPKQJsc5ZS4",
+"title": "MS Estonia \u2013 Lost in the Baltic | Disaster Documentary",
+"views_text": "77",
+"views": 77,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "38:35",
+"length_sec": 2315
+},
+{
+"video_id": "ui2CNIfxdZg",
+"title": "Air France Flight 447 \u2013 Lost Over the Atlantic | Disaster Documentary",
+"views_text": "49",
+"views": 49,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "41:24",
+"length_sec": 2484
+},
+{
+"video_id": "o41WyIWS_VA",
+"title": "Tenerife 1977 \u2013 The Deadliest Crash in Aviation History | Disaster Documentary",
+"views_text": "24",
+"views": 24,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "39:06",
+"length_sec": 2346
+}
+],
+"vanity_url": "http://www.youtube.com/@DisasterFilesDoc",
+"joined_text": "Joined Nov 19, 2026",
+"joined_date": "2026-11-19",
+"total_views_text": "863 views",
+"total_views": 863,
+"about_subs_text": "6 subscribers",
+"about_videos_text": "20 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@DisasterFilesDoc",
+"niches": [
+"disasters"
+],
+"sources": [
+"disasters:rel",
+"extra"
+]
+}

@@ -1,0 +1,72 @@
+{
+"channel_id": "UCln5UF1NP-uAdtYmfTy6dcw",
+"fetched_utc": "2026-12-02T20:03:12.332574+00:00",
+"name": "The Last Shift",
+"handle": "@TheLastShift_YT",
+"subs_text": "4 ",
+"videos_text": "4 ",
+"description": "The Last Shift tells the stories of engineering failures, industrial disasters and the towns left behind.\n\nEach documentary begins with a physical event: a machine that failed, a factory that collapsed, or an industrial giant brought to its knees. We investigate what happened, why it happened, who was responsible, and how the consequences reshaped an entire community.\n\nFrom forgotten factories to abandoned company towns, these are stories of industrial ambition, human cost and communities that never recovered.\n\nWhen industry fails, an entire town pays the price.\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "4WZ7PQirY3w",
+"title": "They Asked to Leave. Four Days Later, the Grain Elevator Exploded",
+"views_text": "8",
+"views": 8,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "25:39",
+"length_sec": 1539
+},
+{
+"video_id": "axv0mBMjXb8",
+"title": "Why a Company Burned the Last Two Buildings of Its Own Town",
+"views_text": "15",
+"views": 15,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "22:15",
+"length_sec": 1335
+},
+{
+"video_id": "a0YeaGlMidw",
+"title": "The Coal Company That Moved a Whole Town Out of Its Way",
+"views_text": "163",
+"views": 163,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "27:09",
+"length_sec": 1629
+},
+{
+"video_id": "1bWUmjw6G_4",
+"title": "The Town Was Told It Was \"The Dam That Could Not Break\"",
+"views_text": "145",
+"views": 145,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "24:49",
+"length_sec": 1489
+}
+],
+"vanity_url": "http://www.youtube.com/@TheLastShift_YT",
+"joined_text": "Joined Aug 24, 2026",
+"joined_date": "2026-08-24",
+"total_views_text": "321 views",
+"total_views": 321,
+"about_subs_text": "4 subscribers",
+"about_videos_text": "4 videos",
+"country": "United Kingdom",
+"canonical_url": "http://www.youtube.com/@TheLastShift_YT",
+"niches": [
+"industry_mining"
+],
+"sources": [
+"industry_mining:rel"
+]
+}

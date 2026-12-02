@@ -1,0 +1,183 @@
+{
+"channel_id": "UCDiA6AESeVuDNb1F6aLjb6g",
+"fetched_utc": "2026-12-02T20:28:44.829754+00:00",
+"name": "Earth Pins",
+"handle": "@EarthPins",
+"subs_text": "9 ",
+"videos_text": "28 ",
+"description": "Maps that explain the world. Why places are where they are, the loneliest spots on Earth, and one question about every country on the map. Every fact is checked against two sources, and every map is drawn from open map data. A new long video and a new Short every day.",
+"family_safe": true,
+"keywords": "geography maps \"map explained\" \"remote places\" \"point nemo\" \"world map\" countries \"earth facts\"",
+"videos": [
+{
+"video_id": "Hz21Keb74EQ",
+"title": "Where Does the Day Begin? (The Date Line Isn't Straight)",
+"views_text": "0",
+"views": 0,
+"published_text": "5h ago",
+"age_days_lower": 0.208,
+"age_days_mid": 0.208,
+"length_text": "8:34",
+"length_sec": 514
+},
+{
+"video_id": "jgZIYyUgZPs",
+"title": "Why Are Some Countries Split Into Pieces?",
+"views_text": "1",
+"views": 1,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "8:37",
+"length_sec": 517
+},
+{
+"video_id": "TwjiGwVRrFs",
+"title": "Could You Move to the Most Remote Island on Earth?",
+"views_text": "3",
+"views": 3,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "8:04",
+"length_sec": 484
+},
+{
+"video_id": "of_3dkAQrMk",
+"title": "Why Does Antarctica Look So Huge on Maps? (True Size)",
+"views_text": "3",
+"views": 3,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "8:11",
+"length_sec": 491
+},
+{
+"video_id": "JR5PAYVi-Ak",
+"title": "Where Is the Hottest Place on Earth?",
+"views_text": "2",
+"views": 2,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "8:56",
+"length_sec": 536
+},
+{
+"video_id": "b8Q4rgpR6iw",
+"title": "How Many Countries Have No Coast at All?",
+"views_text": "2",
+"views": 2,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "8:45",
+"length_sec": 525
+},
+{
+"video_id": "BJ2ewEZ8IL8",
+"title": "What Is the Shortest Border Between Two Countries?",
+"views_text": "12",
+"views": 12,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "8:11",
+"length_sec": 491
+},
+{
+"video_id": "J-WXjB0bC4Q",
+"title": "How Big Is Alaska, Really? (True Size vs the Lower 48)",
+"views_text": "44",
+"views": 44,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "8:18",
+"length_sec": 498
+},
+{
+"video_id": "JEUaWY783Ko",
+"title": "Where Is the Coldest Place on Earth?",
+"views_text": "19",
+"views": 19,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "8:38",
+"length_sec": 518
+},
+{
+"video_id": "W_CJ8-16hlU",
+"title": "How Long Is Britain's Coastline? It Depends on Your Ruler",
+"views_text": "88",
+"views": 88,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "8:39",
+"length_sec": 519
+},
+{
+"video_id": "YQFMtIWzbUA",
+"title": "The Only 3 Countries Hidden Inside Another Country",
+"views_text": "38",
+"views": 38,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "8:32",
+"length_sec": 512
+},
+{
+"video_id": "RjV0ELlun_8",
+"title": "Is Greenland Really as Big as Africa?",
+"views_text": "34",
+"views": 34,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "8:26",
+"length_sec": 506
+},
+{
+"video_id": "V7v4n7Plric",
+"title": "Where Is the Loneliest Big City on Earth?",
+"views_text": "13",
+"views": 13,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "8:36",
+"length_sec": 516
+},
+{
+"video_id": "3YIconBPyM0",
+"title": "Where Is the Most Remote Place on Earth?",
+"views_text": "106",
+"views": 106,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "8:06",
+"length_sec": 486
+}
+],
+"vanity_url": "http://www.youtube.com/@EarthPins",
+"joined_text": "Joined Nov 19, 2026",
+"joined_date": "2026-11-19",
+"total_views_text": "10,799 views",
+"total_views": 10799,
+"about_subs_text": "9 subscribers",
+"about_videos_text": "28 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@EarthPins",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

@@ -1,0 +1,84 @@
+{
+"channel_id": "UCAFAntAy0TKm2TK4JyjKeJw",
+"fetched_utc": "2026-12-02T20:40:15.158180+00:00",
+"name": "Geo Documentary",
+"handle": "@GeoDocumentary-o9f",
+"subs_text": "1 ",
+"videos_text": "17 ",
+"description": "Welcome to Geo Documentary \ud83c\udf0d\n\nWhy is half of America empty? Why do some borders follow rivers, while others cut straight through deserts? And how can one narrow strait control the whole world's trade?\n\nHere we explain the world one place at a time \u2014 through geography, geopolitics and animated maps. Every video takes one question about a place and follows the land, the water, the climate and the history until the answer makes sense.\n\nStart with our first episode: \"Why Nobody Lives in the Middle of America\" \u2014 the invisible line that split a continent in two.\n\nNew videos every week. Subscribe and explore the world with us.\n\nGeography \u2022 Geopolitics \u2022 Animated Maps\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "MJw37OHBpDE",
+"title": "Why Russia Owns a Piece of Land Inside Europe",
+"views_text": "28",
+"views": 28,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "11:32",
+"length_sec": 692
+},
+{
+"video_id": "0eJ4qws5R6o",
+"title": "Why Nobody Lives in the Middle of Australia",
+"views_text": "65",
+"views": 65,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "7:42",
+"length_sec": 462
+},
+{
+"video_id": "sYQjBkbm6qA",
+"title": "Why Nobody Lives in the North of Canada",
+"views_text": "72",
+"views": 72,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "8:00",
+"length_sec": 480
+},
+{
+"video_id": "GioUBlWCFvU",
+"title": "How Geography Made America a Superpower",
+"views_text": "62",
+"views": 62,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "7:08",
+"length_sec": 428
+},
+{
+"video_id": "fILAfym5kaI",
+"title": "Why Nobody Lives in the Middle of America",
+"views_text": "13",
+"views": 13,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:29",
+"length_sec": 509
+}
+],
+"vanity_url": "http://www.youtube.com/@GeoDocumentary-o9f",
+"joined_text": "Joined Nov 16, 2026",
+"joined_date": "2026-11-16",
+"total_views_text": "1,135 views",
+"total_views": 1135,
+"about_subs_text": "1 subscriber",
+"about_videos_text": "17 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@GeoDocumentary-o9f",
+"niches": [
+"canada_places"
+],
+"sources": [
+"canada_places:rel",
+"extra"
+]
+}

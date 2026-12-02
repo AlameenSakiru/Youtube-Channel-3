@@ -1,0 +1,83 @@
+{
+"channel_id": "UCwfbbVAxr8KGE4d2VeDg87A",
+"fetched_utc": "2026-12-02T19:53:08.062645+00:00",
+"name": "Rakesh Thakare",
+"handle": "@rakeshthakare2363",
+"subs_text": "101 ",
+"videos_text": "5 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "xn6wGHb0TMQ",
+"title": "Why the Nelson River is the Scariest River in the World",
+"views_text": "1K",
+"views": 1000,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "25:03",
+"length_sec": 1503
+},
+{
+"video_id": "6XU2fVMAsrU",
+"title": "Why the Fraser River is the Scariest River in the World",
+"views_text": "9K",
+"views": 9000,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "26:30",
+"length_sec": 1590
+},
+{
+"video_id": "KuBJxq3FgXQ",
+"title": "Why the Mackenzie River is the Scariest River in the World",
+"views_text": "18K",
+"views": 18000,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "23:43",
+"length_sec": 1423
+},
+{
+"video_id": "7T_qSCDFGww",
+"title": "Why the St. Lawrence River is the Scariest River in the World",
+"views_text": "181",
+"views": 181,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "29:11",
+"length_sec": 1751
+},
+{
+"video_id": "CUiTKPs-7_0",
+"title": "A Walk Away From Everyday Life",
+"views_text": "19",
+"views": 19,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "4:42",
+"length_sec": 282
+}
+],
+"vanity_url": "http://www.youtube.com/@rakeshthakare2363",
+"joined_text": "Joined Apr 26, 2022",
+"joined_date": "2022-04-26",
+"total_views_text": "13,873 views",
+"total_views": 13873,
+"about_subs_text": "101 subscribers",
+"about_videos_text": "5 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@rakeshthakare2363",
+"niches": [
+"rivers_lakes_oceans"
+],
+"sources": [
+"rivers_lakes_oceans:rel"
+]
+}

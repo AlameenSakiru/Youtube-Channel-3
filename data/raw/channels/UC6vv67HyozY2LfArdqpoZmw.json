@@ -1,0 +1,51 @@
+{
+"channel_id": "UC6vv67HyozY2LfArdqpoZmw",
+"fetched_utc": "2026-12-02T20:21:53.019617+00:00",
+"name": "Sleepfall History",
+"handle": "@SleepfallHistory0",
+"subs_text": "11.3 thousand",
+"videos_text": "2 ",
+"description": "it's okay.\n\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "gL9reK3kTPg",
+"title": "Fall Asleep While I Tell You How Rome Destroyed Carthage | Boring History For Sleep",
+"views_text": "5",
+"views": 5,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "2:04:06",
+"length_sec": 7446
+},
+{
+"video_id": "IIK7t_3Omzs",
+"title": "Fall Asleep While I Tell You Why the Neanderthals Disappeared | Boring History For Sleep",
+"views_text": "271",
+"views": 271,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "2:06:56",
+"length_sec": 7616
+}
+],
+"vanity_url": "http://www.youtube.com/@SleepfallHistory0",
+"joined_text": "Joined Feb 4, 2016",
+"joined_date": "2016-02-04",
+"total_views_text": "274 views",
+"total_views": 274,
+"about_subs_text": "11.3K subscribers",
+"about_videos_text": "2 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@SleepfallHistory0",
+"niches": [
+"sleep_history"
+],
+"sources": [
+"sleep_history:rel",
+"extra"
+]
+}

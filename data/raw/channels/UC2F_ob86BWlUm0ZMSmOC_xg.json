@@ -1,0 +1,62 @@
+{
+"channel_id": "UC2F_ob86BWlUm0ZMSmOC_xg",
+"fetched_utc": "2026-12-02T20:49:54.211541+00:00",
+"name": "Hey Patch",
+"handle": "@HeyPatchHistory",
+"subs_text": "3 ",
+"videos_text": "3 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "wwKSOs9UK8k",
+"title": "How the First Ulfberht Sword Was Actually Made?",
+"views_text": "10",
+"views": 10,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "20:24",
+"length_sec": 1224
+},
+{
+"video_id": "TuPwTxUEj1c",
+"title": "What If the Sun Disappeared for 10 Years?",
+"views_text": "447",
+"views": 447,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "31:47",
+"length_sec": 1907
+},
+{
+"video_id": "TlyGzftVcjQ",
+"title": "How the First Real Damascus Sword Was Actually Made",
+"views_text": "271",
+"views": 271,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "15:20",
+"length_sec": 920
+}
+],
+"vanity_url": "http://www.youtube.com/@HeyPatchHistory",
+"joined_text": "Joined Nov 17, 2026",
+"joined_date": "2026-11-17",
+"total_views_text": "717 views",
+"total_views": 717,
+"about_subs_text": "3 subscribers",
+"about_videos_text": "3 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@HeyPatchHistory",
+"niches": [
+"old_trades_machines"
+],
+"sources": [
+"old_trades_machines:rel",
+"extra"
+]
+}

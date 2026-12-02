@@ -1,0 +1,73 @@
+{
+"channel_id": "UC5H5_-KGX83Dk9t96LnHM8A",
+"fetched_utc": "2026-12-02T20:30:11.491928+00:00",
+"name": "Guy Was Here",
+"handle": "@GuyWasHereReal",
+"subs_text": "6 ",
+"videos_text": "4 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "oSPtz1tjZ-k",
+"title": "What Did Christmas Look Like in an English Village 700 Years Ago?",
+"views_text": "8",
+"views": 8,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "20:10",
+"length_sec": 1210
+},
+{
+"video_id": "Q9jcFqp2QhE",
+"title": "How Much Could Two Pennies Buy in the Middle Ages?",
+"views_text": "3",
+"views": 3,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "19:32",
+"length_sec": 1172
+},
+{
+"video_id": "8bvQvwBdQJo",
+"title": "The Truth About the Men Who Built the Royal Tombs",
+"views_text": "2",
+"views": 2,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "17:57",
+"length_sec": 1077
+},
+{
+"video_id": "e-enGgt_YKc",
+"title": "The Roman Law About Things Falling Out of Windows (and the Man Who Lived Behind One)",
+"views_text": "1",
+"views": 1,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "20:02",
+"length_sec": 1202
+}
+],
+"vanity_url": "http://www.youtube.com/@GuyWasHereReal",
+"joined_text": "Joined May 3, 2026",
+"joined_date": "2026-05-03",
+"total_views_text": "8 views",
+"total_views": 8,
+"about_subs_text": "6 subscribers",
+"about_videos_text": "4 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@GuyWasHereReal",
+"niches": [
+"uk_aus_places"
+],
+"sources": [
+"uk_aus_places:rel",
+"extra"
+]
+}

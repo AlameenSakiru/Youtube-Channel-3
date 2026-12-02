@@ -1,0 +1,51 @@
+{
+"channel_id": "UC6GAvX3gFWD7wPa9dvz3ecw",
+"fetched_utc": "2026-12-02T20:41:15.977643+00:00",
+"name": "EARTHFRAME",
+"handle": "@earthframedocs",
+"subs_text": "48 ",
+"videos_text": "21 ",
+"description": "Cinematic nature, travel and wildlife documentaries from Earth's most breathtaking landscapes and hidden places.\n\nEARTHFRAME explores national parks, remote valleys, wild coastlines and the animals that live there, each story told through researched narration and immersive visuals.\n\n\ud83c\udf0d Nature & Travel Documentaries\n\ud83c\udfde\ufe0f Dream Destinations & Hidden Places\n\ud83d\udc3e Wildlife & the Natural World\n\nNew documentary every week. Subscribe and discover the extraordinary Earth.\n",
+"family_safe": true,
+"keywords": "EARTHFRAME \"nature documentary\" \"cinematic nature\" \"travel documentary\" \"wildlife documentary\" \"natural wonders\" \"hidden places\" \"dream destinations\" \"national parks\" wilderness \"breathtaking landscapes\" mountains waterfalls \"4K nature\" \"earth documentary\"",
+"videos": [
+{
+"video_id": "mK-073Q9ItA",
+"title": "The Long Wait for Winter | Polar Bears of Hudson Bay, Filmed by Their Own Cameras",
+"views_text": "48",
+"views": 48,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "8:32",
+"length_sec": 512
+},
+{
+"video_id": "yw1J7-eu8lM",
+"title": "Yellowstone: The Wild Heart of America | Supervolcano, Wolves, Bison & Geysers",
+"views_text": "165",
+"views": 165,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "14:51",
+"length_sec": 891
+}
+],
+"vanity_url": "http://www.youtube.com/@earthframedocs",
+"joined_text": "Joined Nov 16, 2026",
+"joined_date": "2026-11-16",
+"total_views_text": "27,644 views",
+"total_views": 27644,
+"about_subs_text": "48 subscribers",
+"about_videos_text": "21 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@earthframedocs",
+"niches": [
+"canada_places"
+],
+"sources": [
+"canada_places:rel",
+"extra"
+]
+}

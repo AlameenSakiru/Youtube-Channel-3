@@ -1,0 +1,127 @@
+{
+"channel_id": "UCAUIdIFC2hvQczjTalsLiNA",
+"fetched_utc": "2026-12-02T19:57:59.337503+00:00",
+"name": "Frank van Dam",
+"handle": "@frankvandam2003",
+"subs_text": "177 thousand",
+"videos_text": "14 ",
+"description": "I\u2019m a Dutch guy who loves to travel to extreme places and record it.",
+"family_safe": true,
+"keywords": "documentary \"frank van dam\" english \"travel documentary\" \"extreme travel\" travel",
+"videos": [
+{
+"video_id": "f2KBliRuae4",
+"title": "3 Days On A Deadly Snake Island!",
+"views_text": "678K",
+"views": 678000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "43:17",
+"length_sec": 2597
+},
+{
+"video_id": "gxSgv-7mp9s",
+"title": "The Fat-Shaming Capital Of The World (illegal to be fat)",
+"views_text": "949K",
+"views": 949000,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "31:37",
+"length_sec": 1897
+},
+{
+"video_id": "CfD1hLVNdjE",
+"title": "7 Days In The World's Most Dangerous Country! (Afghanistan)",
+"views_text": "6.3M",
+"views": 6300000,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "58:00",
+"length_sec": 3480
+},
+{
+"video_id": "l6NeLNYCGo0",
+"title": "The Zombies Of America! (i have never seen anything like this..)",
+"views_text": "194K",
+"views": 194000,
+"published_text": "5mo ago",
+"age_days_lower": 152.2,
+"age_days_mid": 167.42,
+"length_text": "17:50",
+"length_sec": 1070
+},
+{
+"video_id": "68_vztwU8mU",
+"title": "72 Hours In Skid Row! (there are no rules here)",
+"views_text": "348K",
+"views": 348000,
+"published_text": "6mo ago",
+"age_days_lower": 182.64,
+"age_days_mid": 197.86,
+"length_text": "20:13",
+"length_sec": 1213
+},
+{
+"video_id": "GKV3YMfT8is",
+"title": "7 Days In The Coldest Place On Earth!  (-71\u00b0C, -96\u00b0F)",
+"views_text": "1.7M",
+"views": 1700000,
+"published_text": "6mo ago",
+"age_days_lower": 182.64,
+"age_days_mid": 197.86,
+"length_text": "26:33",
+"length_sec": 1593
+},
+{
+"video_id": "NUC8nSbCMWY",
+"title": "3 Days in the World's Highest City Without Laws! (Murder on Camera)",
+"views_text": "772K",
+"views": 772000,
+"published_text": "8mo ago",
+"age_days_lower": 243.52,
+"age_days_mid": 258.74,
+"length_text": "28:22",
+"length_sec": 1702
+},
+{
+"video_id": "Kc_zcHDB1n4",
+"title": "72 Hours With The Last Hunter-Gatherer Tribe On Earth!",
+"views_text": "3.5M",
+"views": 3500000,
+"published_text": "8mo ago",
+"age_days_lower": 243.52,
+"age_days_mid": 258.74,
+"length_text": "29:15",
+"length_sec": 1755
+},
+{
+"video_id": "-IaGmGc4iZ4",
+"title": "100 Hours In The Coldest City On Earth! (-71\u00b0C, -96\u00b0F) - Yakutsk, Siberia",
+"views_text": "7.7M",
+"views": 7700000,
+"published_text": "10mo ago",
+"age_days_lower": 304.4,
+"age_days_mid": 319.62,
+"length_text": "25:46",
+"length_sec": 1546
+}
+],
+"vanity_url": "http://www.youtube.com/@frankvandam2003",
+"joined_text": "Joined Jan 28, 2019",
+"joined_date": "2019-01-28",
+"total_views_text": "55,007,736 views",
+"total_views": 55007736,
+"about_subs_text": "177K subscribers",
+"about_videos_text": "14 videos",
+"country": "Netherlands",
+"canonical_url": "http://www.youtube.com/@frankvandam2003",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:views"
+]
+}

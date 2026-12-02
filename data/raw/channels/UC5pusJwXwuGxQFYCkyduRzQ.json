@@ -1,0 +1,106 @@
+{
+"channel_id": "UC5pusJwXwuGxQFYCkyduRzQ",
+"fetched_utc": "2026-12-02T20:23:19.925461+00:00",
+"name": "After The Mill",
+"handle": "@ExhibitReel",
+"subs_text": "214 ",
+"videos_text": "7 ",
+"description": "America's dying mill, mine and rail towns, and the people who stayed.\n\nAfter the Mill tells the stories of famous American places that built the country and then got left behind: what made them, what emptied them, and what's still standing. Every figure is checked against the record.\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "iJvbHtDiu_U",
+"title": "Toledo, Ohio: The Forgotten Glass Capital of the World",
+"views_text": "0",
+"views": 0,
+"published_text": "16\u00a0min ago",
+"age_days_lower": 0.011,
+"age_days_mid": 0.011,
+"length_text": "23:30",
+"length_sec": 1410
+},
+{
+"video_id": "U9FfXQERTxU",
+"title": "Selma: The Forgotten City Behind the Bridge That Changed America",
+"views_text": "393",
+"views": 393,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "23:19",
+"length_sec": 1399
+},
+{
+"video_id": "Bs8dpFWeTA4",
+"title": "Scranton, Pennsylvania: The Forgotten Coal Capital Behind The Office",
+"views_text": "145",
+"views": 145,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "24:31",
+"length_sec": 1471
+},
+{
+"video_id": "1ZaK03ZizXQ",
+"title": "Trenton, New Jersey: The Forgotten City That Made What the World Took",
+"views_text": "276",
+"views": 276,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "23:30",
+"length_sec": 1410
+},
+{
+"video_id": "fAreqyYNvL4",
+"title": "Birmingham, Alabama: The Dying Magic City Its Own Suburbs Left Behind",
+"views_text": "29K",
+"views": 29000,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "24:16",
+"length_sec": 1456
+},
+{
+"video_id": "TkDtuTiypr0",
+"title": "Jackson, Mississippi: The Dying Capital Its Own Suburbs Left Behind",
+"views_text": "56K",
+"views": 56000,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "22:55",
+"length_sec": 1375
+},
+{
+"video_id": "tSOnZ0qEb-U",
+"title": "Welch, West Virginia: The Dying Coal Town That Once Powered America",
+"views_text": "877",
+"views": 877,
+"published_text": "11d ago",
+"age_days_lower": 11,
+"age_days_mid": 11,
+"length_text": "25:01",
+"length_sec": 1501
+}
+],
+"vanity_url": "http://www.youtube.com/@ExhibitReel",
+"joined_text": "Joined Apr 21, 2026",
+"joined_date": "2026-04-21",
+"total_views_text": "85,818 views",
+"total_views": 85818,
+"about_subs_text": "214 subscribers",
+"about_videos_text": "7 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@ExhibitReel",
+"niches": [
+"industry_mining"
+],
+"sources": [
+"industry_mining:rel",
+"extra"
+]
+}

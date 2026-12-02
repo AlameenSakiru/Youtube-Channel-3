@@ -1,0 +1,450 @@
+2026-12-02T19:33:41.193269 ok great_lakes | great lakes shipwreck | views_year | 20 results
+2026-12-02T19:33:44.320057 ok great_lakes | great lakes shipwreck | views_month | 20 results
+2026-12-02T19:33:47.984548 ok great_lakes | great lakes shipwreck | rel_month | 20 results
+2026-12-02T19:33:50.629025 ok great_lakes | lake superior documentary | views_year | 20 results
+2026-12-02T19:33:53.465047 ok great_lakes | lake superior documentary | views_month | 20 results
+2026-12-02T19:33:56.720125 ok great_lakes | lake superior documentary | rel_month | 20 results
+2026-12-02T19:34:00.570827 ok great_lakes | lake michigan history | views_year | 20 results
+2026-12-02T19:34:04.624978 ok great_lakes | lake michigan history | views_month | 20 results
+2026-12-02T19:34:08.190810 ok great_lakes | lake michigan history | rel_month | 20 results
+2026-12-02T19:34:10.892282 ok great_lakes | great lakes history documentary | views_year | 20 results
+2026-12-02T19:34:13.730218 ok great_lakes | great lakes history documentary | views_month | 20 results
+2026-12-02T19:34:17.708573 ok great_lakes | great lakes history documentary | rel_month | 20 results
+2026-12-02T19:34:20.643964 ok great_lakes | lake erie mystery | views_year | 20 results
+2026-12-02T19:34:23.348135 ok great_lakes | lake erie mystery | views_month | 16 results
+2026-12-02T19:34:26.316238 ok great_lakes | lake erie mystery | rel_month | 20 results
+2026-12-02T19:34:30.029314 ok us_places | american town history documentary | views_year | 20 results
+2026-12-02T19:34:33.508569 ok us_places | american town history documentary | views_month | 20 results
+2026-12-02T19:34:36.518247 ok us_places | american town history documentary | rel_month | 20 results
+2026-12-02T19:34:40.468204 ok us_places | appalachia documentary | views_year | 20 results
+2026-12-02T19:34:44.457268 ok us_places | appalachia documentary | views_month | 20 results
+2026-12-02T19:34:48.020738 ok us_places | appalachia documentary | rel_month | 20 results
+2026-12-02T19:34:51.787726 ok us_places | alaska history documentary | views_year | 20 results
+2026-12-02T19:34:55.264455 ok us_places | alaska history documentary | views_month | 20 results
+2026-12-02T19:34:57.763518 ok us_places | alaska history documentary | rel_month | 20 results
+2026-12-02T19:35:00.999161 ok us_places | us geography explained | views_year | 20 results
+2026-12-02T19:35:05.071983 ok us_places | us geography explained | views_month | 20 results
+2026-12-02T19:35:08.390280 ok us_places | us geography explained | rel_month | 20 results
+2026-12-02T19:35:12.378596 ok us_places | american state history | views_year | 20 results
+2026-12-02T19:35:15.118441 ok us_places | american state history | views_month | 20 results
+2026-12-02T19:35:18.863485 ok us_places | american state history | rel_month | 20 results
+2026-12-02T19:35:22.534058 ok canada_places | canada geography documentary | views_year | 20 results
+2026-12-02T19:35:26.045763 ok canada_places | canada geography documentary | views_month | 20 results
+2026-12-02T19:35:29.045732 ok canada_places | canada geography documentary | rel_month | 20 results
+2026-12-02T19:35:33.186863 ok canada_places | northern canada history | views_year | 20 results
+2026-12-02T19:35:36.024155 ok canada_places | northern canada history | views_month | 20 results
+2026-12-02T19:35:39.801946 ok canada_places | northern canada history | rel_month | 20 results
+2026-12-02T19:35:43.673772 ok canada_places | hudson bay documentary | views_year | 20 results
+2026-12-02T19:35:46.210820 ok canada_places | hudson bay documentary | views_month | 20 results
+2026-12-02T19:35:48.543408 ok canada_places | hudson bay documentary | rel_month | 20 results
+2026-12-02T19:35:51.565354 ok canada_places | canadian town history | views_year | 20 results
+2026-12-02T19:35:55.402228 ok canada_places | canadian town history | views_month | 20 results
+2026-12-02T19:35:59.289542 ok canada_places | canadian town history | rel_month | 20 results
+2026-12-02T19:36:02.144171 ok canada_places | newfoundland history | views_year | 20 results
+2026-12-02T19:36:04.704685 ok canada_places | newfoundland history | views_month | 20 results
+2026-12-02T19:36:07.101320 ok canada_places | newfoundland history | rel_month | 20 results
+2026-12-02T19:36:10.575493 ok uk_aus_places | scotland history documentary | views_year | 20 results
+2026-12-02T19:36:13.652684 ok uk_aus_places | scotland history documentary | views_month | 20 results
+2026-12-02T19:36:16.572193 ok uk_aus_places | scotland history documentary | rel_month | 20 results
+2026-12-02T19:36:20.641185 ok uk_aus_places | english village history | views_year | 20 results
+2026-12-02T19:36:24.021638 ok uk_aus_places | english village history | views_month | 20 results
+2026-12-02T19:36:27.435854 ok uk_aus_places | english village history | rel_month | 20 results
+2026-12-02T19:36:30.211792 ok uk_aus_places | australia outback documentary | views_year | 20 results
+2026-12-02T19:36:32.752464 ok uk_aus_places | australia outback documentary | views_month | 20 results
+2026-12-02T19:36:35.913344 ok uk_aus_places | australia outback documentary | rel_month | 20 results
+2026-12-02T19:36:38.504995 ok uk_aus_places | australian history documentary | views_year | 20 results
+2026-12-02T19:36:41.271811 ok uk_aus_places | australian history documentary | views_month | 20 results
+2026-12-02T19:36:44.862849 ok uk_aus_places | australian history documentary | rel_month | 20 results
+2026-12-02T19:36:47.968716 ok uk_aus_places | london underground history | views_year | 20 results
+2026-12-02T19:36:52.033697 ok uk_aus_places | london underground history | views_month | 20 results
+2026-12-02T19:36:55.518152 ok uk_aus_places | london underground history | rel_month | 20 results
+2026-12-02T19:36:59.422583 ok world_geography | geography documentary | views_year | 20 results
+2026-12-02T19:37:01.809312 ok world_geography | geography documentary | views_month | 20 results
+2026-12-02T19:37:04.905776 ok world_geography | geography documentary | rel_month | 20 results
+2026-12-02T19:37:07.819124 ok world_geography | why nobody lives here | views_year | 20 results
+2026-12-02T19:37:10.277866 ok world_geography | why nobody lives here | views_month | 20 results
+2026-12-02T19:37:13.237352 ok world_geography | why nobody lives here | rel_month | 20 results
+2026-12-02T19:37:16.066127 ok world_geography | most remote place on earth | views_year | 20 results
+2026-12-02T19:37:18.836582 ok world_geography | most remote place on earth | views_month | 20 results
+2026-12-02T19:37:22.159435 ok world_geography | most remote place on earth | rel_month | 20 results
+2026-12-02T19:37:24.739898 ok world_geography | border explained geography | views_year | 20 results
+2026-12-02T19:37:27.637491 ok world_geography | border explained geography | views_month | 20 results
+2026-12-02T19:37:31.629604 ok world_geography | border explained geography | rel_month | 20 results
+2026-12-02T19:37:35.437930 ok world_geography | island documentary | views_year | 20 results
+2026-12-02T19:37:39.249745 ok world_geography | island documentary | views_month | 20 results
+2026-12-02T19:37:41.616412 ok world_geography | island documentary | rel_month | 20 results
+2026-12-02T19:37:45.078644 ok rivers_lakes_oceans | mississippi river history | views_year | 20 results
+2026-12-02T19:37:47.941041 ok rivers_lakes_oceans | mississippi river history | views_month | 20 results
+2026-12-02T19:37:50.654615 ok rivers_lakes_oceans | mississippi river history | rel_month | 20 results
+2026-12-02T19:37:54.844441 ok rivers_lakes_oceans | lake documentary | views_year | 20 results
+2026-12-02T19:37:57.631845 ok rivers_lakes_oceans | lake documentary | views_month | 20 results
+2026-12-02T19:38:00.963798 ok rivers_lakes_oceans | lake documentary | rel_month | 20 results
+2026-12-02T19:38:04.005508 ok rivers_lakes_oceans | ocean documentary | views_year | 20 results
+2026-12-02T19:38:07.465529 ok rivers_lakes_oceans | ocean documentary | views_month | 20 results
+2026-12-02T19:38:09.934540 ok rivers_lakes_oceans | ocean documentary | rel_month | 20 results
+2026-12-02T19:38:13.396930 ok rivers_lakes_oceans | what if we drained | views_year | 20 results
+2026-12-02T19:38:15.783315 ok rivers_lakes_oceans | what if we drained | views_month | 20 results
+2026-12-02T19:38:19.310452 ok rivers_lakes_oceans | what if we drained | rel_month | 20 results
+2026-12-02T19:38:22.907578 ok rivers_lakes_oceans | river documentary | views_year | 20 results
+2026-12-02T19:38:25.870638 ok rivers_lakes_oceans | river documentary | views_month | 20 results
+2026-12-02T19:38:30.011797 ok rivers_lakes_oceans | river documentary | rel_month | 20 results
+2026-12-02T19:38:33.526359 ok maritime_ships | shipwreck documentary | views_year | 20 results
+2026-12-02T19:38:35.804688 ok maritime_ships | shipwreck documentary | views_month | 20 results
+2026-12-02T19:38:39.827336 ok maritime_ships | shipwreck documentary | rel_month | 20 results
+2026-12-02T19:38:42.580879 ok maritime_ships | ocean liner history | views_year | 20 results
+2026-12-02T19:38:45.828100 ok maritime_ships | ocean liner history | views_month | 20 results
+2026-12-02T19:38:49.956755 ok maritime_ships | ocean liner history | rel_month | 20 results
+2026-12-02T19:38:54.048091 ok maritime_ships | lighthouse history | views_year | 20 results
+2026-12-02T19:38:58.184672 ok maritime_ships | lighthouse history | views_month | 20 results
+2026-12-02T19:39:02.062592 ok maritime_ships | lighthouse history | rel_month | 20 results
+2026-12-02T19:39:05.611077 ok maritime_ships | navy ship history | views_year | 20 results
+2026-12-02T19:39:09.714157 ok maritime_ships | navy ship history | views_month | 20 results
+2026-12-02T19:39:13.328136 ok maritime_ships | navy ship history | rel_month | 20 results
+2026-12-02T19:39:17.408066 ok maritime_ships | ghost ship documentary | views_year | 20 results
+2026-12-02T19:39:21.246755 ok maritime_ships | ghost ship documentary | views_month | 20 results
+2026-12-02T19:39:24.577340 ok maritime_ships | ghost ship documentary | rel_month | 20 results
+2026-12-02T19:39:28.003165 ok railroads | railroad history documentary | views_year | 20 results
+2026-12-02T19:39:32.029334 ok railroads | railroad history documentary | views_month | 20 results
+2026-12-02T19:39:34.515942 ok railroads | railroad history documentary | rel_month | 20 results
+2026-12-02T19:39:37.573052 ok railroads | abandoned railway | views_year | 20 results
+2026-12-02T19:39:40.925958 ok railroads | abandoned railway | views_month | 20 results
+2026-12-02T19:39:43.664129 ok railroads | abandoned railway | rel_month | 20 results
+2026-12-02T19:39:46.337171 ok railroads | train history documentary | views_year | 20 results
+2026-12-02T19:39:49.036723 ok railroads | train history documentary | views_month | 20 results
+2026-12-02T19:39:52.057275 ok railroads | train history documentary | rel_month | 20 results
+2026-12-02T19:39:55.635240 ok railroads | transcontinental railroad | views_year | 20 results
+2026-12-02T19:39:59.025623 ok railroads | transcontinental railroad | views_month | 20 results
+2026-12-02T19:40:02.256894 ok railroads | transcontinental railroad | rel_month | 20 results
+2026-12-02T19:40:05.183793 ok railroads | steam locomotive history | views_year | 20 results
+2026-12-02T19:40:09.161735 ok railroads | steam locomotive history | views_month | 20 results
+2026-12-02T19:40:11.755681 ok railroads | steam locomotive history | rel_month | 20 results
+2026-12-02T19:40:14.911885 ok roads_infrastructure | highway history documentary | views_year | 20 results
+2026-12-02T19:40:18.034253 ok roads_infrastructure | highway history documentary | views_month | 20 results
+2026-12-02T19:40:21.351736 ok roads_infrastructure | highway history documentary | rel_month | 20 results
+2026-12-02T19:40:24.347181 ok roads_infrastructure | bridge history documentary | views_year | 20 results
+2026-12-02T19:40:26.816452 ok roads_infrastructure | bridge history documentary | views_month | 20 results
+2026-12-02T19:40:30.984008 ok roads_infrastructure | bridge history documentary | rel_month | 20 results
+2026-12-02T19:40:33.674839 ok roads_infrastructure | dam documentary | views_year | 20 results
+2026-12-02T19:40:36.856447 ok roads_infrastructure | dam documentary | views_month | 20 results
+2026-12-02T19:40:39.191789 ok roads_infrastructure | dam documentary | rel_month | 20 results
+2026-12-02T19:40:42.079764 ok roads_infrastructure | canal history | views_year | 20 results
+2026-12-02T19:40:45.298831 ok roads_infrastructure | canal history | views_month | 20 results
+2026-12-02T19:40:48.946743 ok roads_infrastructure | canal history | rel_month | 20 results
+2026-12-02T19:40:51.904094 ok roads_infrastructure | tunnel engineering documentary | views_year | 20 results
+2026-12-02T19:40:55.923588 ok roads_infrastructure | tunnel engineering documentary | views_month | 20 results
+2026-12-02T19:40:59.227787 ok roads_infrastructure | tunnel engineering documentary | rel_month | 20 results
+2026-12-02T19:41:01.883223 ok old_trades_machines | old machines documentary | views_year | 20 results
+2026-12-02T19:41:04.847602 ok old_trades_machines | old machines documentary | views_month | 14 results
+2026-12-02T19:41:08.502764 ok old_trades_machines | old machines documentary | rel_month | 20 results
+2026-12-02T19:41:12.031106 ok old_trades_machines | lost trades | views_year | 20 results
+2026-12-02T19:41:14.619700 ok old_trades_machines | lost trades | views_month | 20 results
+2026-12-02T19:41:17.281092 ok old_trades_machines | lost trades | rel_month | 20 results
+2026-12-02T19:41:20.558956 ok old_trades_machines | how it was made 1900s | views_year | 20 results
+2026-12-02T19:41:24.288926 ok old_trades_machines | how it was made 1900s | views_month | 20 results
+2026-12-02T19:41:27.412857 ok old_trades_machines | how it was made 1900s | rel_month | 20 results
+2026-12-02T19:41:31.303592 ok old_trades_machines | vintage factory documentary | views_year | 20 results
+2026-12-02T19:41:34.257372 ok old_trades_machines | vintage factory documentary | views_month | 19 results
+2026-12-02T19:41:38.279188 ok old_trades_machines | vintage factory documentary | rel_month | 20 results
+2026-12-02T19:41:41.295409 ok old_trades_machines | blacksmith history | views_year | 20 results
+2026-12-02T19:41:43.720693 ok old_trades_machines | blacksmith history | views_month | 20 results
+2026-12-02T19:41:46.647294 ok old_trades_machines | blacksmith history | rel_month | 20 results
+2026-12-02T19:41:49.435949 ok industry_mining | mining history documentary | views_year | 20 results
+2026-12-02T19:41:53.426295 ok industry_mining | mining history documentary | views_month | 20 results
+2026-12-02T19:41:56.480814 ok industry_mining | mining history documentary | rel_month | 20 results
+2026-12-02T19:41:59.709739 ok industry_mining | abandoned mine | views_year | 20 results
+2026-12-02T19:42:03.631982 ok industry_mining | abandoned mine | views_month | 20 results
+2026-12-02T19:42:07.603020 ok industry_mining | abandoned mine | rel_month | 20 results
+2026-12-02T19:42:10.866616 ok industry_mining | coal town history | views_year | 20 results
+2026-12-02T19:42:13.103809 ok industry_mining | coal town history | views_month | 20 results
+2026-12-02T19:42:16.916908 ok industry_mining | coal town history | rel_month | 20 results
+2026-12-02T19:42:20.184620 ok industry_mining | gold rush documentary | views_year | 20 results
+2026-12-02T19:42:23.255735 ok industry_mining | gold rush documentary | views_month | 20 results
+2026-12-02T19:42:27.300051 ok industry_mining | gold rush documentary | rel_month | 20 results
+2026-12-02T19:42:31.456893 ok industry_mining | steel industry history | views_year | 20 results
+2026-12-02T19:42:35.275645 ok industry_mining | steel industry history | views_month | 20 results
+2026-12-02T19:42:39.379944 ok industry_mining | steel industry history | rel_month | 20 results
+2026-12-02T19:42:41.925863 ok engineering | engineering documentary | views_year | 20 results
+2026-12-02T19:42:45.968815 ok engineering | engineering documentary | views_month | 20 results
+2026-12-02T19:42:48.810608 ok engineering | engineering documentary | rel_month | 20 results
+2026-12-02T19:42:51.710353 ok engineering | megaprojects | views_year | 20 results
+2026-12-02T19:42:54.353938 ok engineering | megaprojects | views_month | 20 results
+2026-12-02T19:42:57.812467 ok engineering | megaprojects | rel_month | 20 results
+2026-12-02T19:43:02.068841 ok engineering | world's biggest machine | views_year | 20 results
+2026-12-02T19:43:04.938681 ok engineering | world's biggest machine | views_month | 20 results
+2026-12-02T19:43:07.985032 ok engineering | world's biggest machine | rel_month | 20 results
+2026-12-02T19:43:12.095495 ok engineering | construction history | views_year | 20 results
+2026-12-02T19:43:16.050498 ok engineering | construction history | views_month | 20 results
+2026-12-02T19:43:19.921847 ok engineering | construction history | rel_month | 20 results
+2026-12-02T19:43:23.481570 ok engineering | engineering explained | views_year | 20 results
+2026-12-02T19:43:26.662806 ok engineering | engineering explained | views_month | 20 results
+2026-12-02T19:43:29.076826 ok engineering | engineering explained | rel_month | 20 results
+2026-12-02T19:43:31.959105 ok disasters | disaster documentary | views_year | 20 results
+2026-12-02T19:43:35.164576 ok disasters | disaster documentary | views_month | 20 results
+2026-12-02T19:43:38.759765 ok disasters | disaster documentary | rel_month | 20 results
+2026-12-02T19:43:42.519504 ok disasters | engineering disaster | views_year | 20 results
+2026-12-02T19:43:46.187099 ok disasters | engineering disaster | views_month | 20 results
+2026-12-02T19:43:49.763868 ok disasters | engineering disaster | rel_month | 20 results
+2026-12-02T19:43:52.954733 ok disasters | flood history documentary | views_year | 20 results
+2026-12-02T19:43:56.982909 ok disasters | flood history documentary | views_month | 20 results
+2026-12-02T19:44:01.045739 ok disasters | flood history documentary | rel_month | 20 results
+2026-12-02T19:44:04.515923 ok disasters | volcano eruption history | views_year | 20 results
+2026-12-02T19:44:07.063019 ok disasters | volcano eruption history | views_month | 20 results
+2026-12-02T19:44:09.676440 ok disasters | volcano eruption history | rel_month | 20 results
+2026-12-02T19:44:13.769912 ok disasters | worst storm history | views_year | 20 results
+2026-12-02T19:44:16.816967 ok disasters | worst storm history | views_month | 20 results
+2026-12-02T19:44:20.849245 ok disasters | worst storm history | rel_month | 20 results
+2026-12-02T19:44:23.465505 ok nostalgia | 80s 90s nostalgia | views_year | 20 results
+2026-12-02T19:44:26.388901 ok nostalgia | 80s 90s nostalgia | views_month | 20 results
+2026-12-02T19:44:29.991968 ok nostalgia | 80s 90s nostalgia | rel_month | 20 results
+2026-12-02T19:44:32.577091 ok nostalgia | dead mall | views_year | 20 results
+2026-12-02T19:44:36.424566 ok nostalgia | dead mall | views_month | 20 results
+2026-12-02T19:44:40.315986 ok nostalgia | dead mall | rel_month | 20 results
+2026-12-02T19:44:43.770662 ok nostalgia | dead brands | views_year | 20 results
+2026-12-02T19:44:46.226302 ok nostalgia | dead brands | views_month | 20 results
+2026-12-02T19:44:48.632140 ok nostalgia | dead brands | rel_month | 20 results
+2026-12-02T19:44:52.438267 ok nostalgia | retro technology | views_year | 20 results
+2026-12-02T19:44:55.261532 ok nostalgia | retro technology | views_month | 20 results
+2026-12-02T19:44:57.826120 ok nostalgia | retro technology | rel_month | 20 results
+2026-12-02T19:45:01.395478 ok nostalgia | abandoned theme park | views_year | 20 results
+2026-12-02T19:45:05.149910 ok nostalgia | abandoned theme park | views_month | 20 results
+2026-12-02T19:45:08.080419 ok nostalgia | abandoned theme park | rel_month | 20 results
+2026-12-02T19:45:12.037751 ok ghost_towns_abandoned | ghost town documentary | views_year | 20 results
+2026-12-02T19:45:15.211246 ok ghost_towns_abandoned | ghost town documentary | views_month | 20 results
+2026-12-02T19:45:17.828834 ok ghost_towns_abandoned | ghost town documentary | rel_month | 20 results
+2026-12-02T19:45:22.024931 ok ghost_towns_abandoned | abandoned places documentary | views_year | 20 results
+2026-12-02T19:45:32.089678 ok ghost_towns_abandoned | abandoned places documentary | views_month | 20 results
+2026-12-02T19:45:36.051301 ok ghost_towns_abandoned | abandoned places documentary | rel_month | 20 results
+2026-12-02T19:45:40.080022 ok ghost_towns_abandoned | abandoned city | views_year | 20 results
+2026-12-02T19:45:44.117113 ok ghost_towns_abandoned | abandoned city | views_month | 20 results
+2026-12-02T19:45:47.624690 ok ghost_towns_abandoned | abandoned city | rel_month | 20 results
+2026-12-02T19:45:50.644458 ok ghost_towns_abandoned | forgotten places | views_year | 20 results
+2026-12-02T19:45:53.788802 ok ghost_towns_abandoned | forgotten places | views_month | 20 results
+2026-12-02T19:45:57.310953 ok ghost_towns_abandoned | forgotten places | rel_month | 20 results
+2026-12-02T19:46:01.015822 ok ghost_towns_abandoned | urban exploration history | views_year | 20 results
+2026-12-02T19:46:04.492964 ok ghost_towns_abandoned | urban exploration history | views_month | 20 results
+2026-12-02T19:46:08.223908 ok ghost_towns_abandoned | urban exploration history | rel_month | 20 results
+2026-12-02T19:46:12.203131 ok history_general | history documentary | views_year | 20 results
+2026-12-02T19:46:15.501278 ok history_general | history documentary | views_month | 20 results
+2026-12-02T19:46:19.462974 ok history_general | history documentary | rel_month | 20 results
+2026-12-02T19:46:22.429343 ok history_general | forgotten history | views_year | 20 results
+2026-12-02T19:46:25.101034 ok history_general | forgotten history | views_month | 20 results
+2026-12-02T19:46:28.158779 ok history_general | forgotten history | rel_month | 20 results
+2026-12-02T19:46:31.722386 ok history_general | medieval history documentary | views_year | 20 results
+2026-12-02T19:46:34.621060 ok history_general | medieval history documentary | views_month | 20 results
+2026-12-02T19:46:37.530718 ok history_general | medieval history documentary | rel_month | 20 results
+2026-12-02T19:46:40.559976 ok history_general | american history documentary | views_year | 20 results
+2026-12-02T19:46:43.409359 ok history_general | american history documentary | views_month | 20 results
+2026-12-02T19:46:46.715500 ok history_general | american history documentary | rel_month | 20 results
+2026-12-02T19:46:49.649805 ok history_general | world war 2 documentary | views_year | 20 results
+2026-12-02T19:46:53.254092 ok history_general | world war 2 documentary | views_month | 20 results
+2026-12-02T19:46:57.032574 ok history_general | world war 2 documentary | rel_month | 20 results
+2026-12-02T19:47:00.651428 ok ancient_archaeology | ancient civilizations documentary | views_year | 20 results
+2026-12-02T19:47:03.316818 ok ancient_archaeology | ancient civilizations documentary | views_month | 20 results
+2026-12-02T19:47:07.387901 ok ancient_archaeology | ancient civilizations documentary | rel_month | 20 results
+2026-12-02T19:47:10.581545 ok ancient_archaeology | ancient egypt documentary | views_year | 20 results
+2026-12-02T19:47:14.057991 ok ancient_archaeology | ancient egypt documentary | views_month | 20 results
+2026-12-02T19:47:16.817862 ok ancient_archaeology | ancient egypt documentary | rel_month | 20 results
+2026-12-02T19:47:20.731360 ok ancient_archaeology | roman empire documentary | views_year | 20 results
+2026-12-02T19:47:24.239570 ok ancient_archaeology | roman empire documentary | views_month | 20 results
+2026-12-02T19:47:28.088975 ok ancient_archaeology | roman empire documentary | rel_month | 20 results
+2026-12-02T19:47:30.983347 ok ancient_archaeology | lost civilization | views_year | 20 results
+2026-12-02T19:47:34.430351 ok ancient_archaeology | lost civilization | views_month | 20 results
+2026-12-02T19:47:37.894024 ok ancient_archaeology | lost civilization | rel_month | 20 results
+2026-12-02T19:47:41.624180 ok ancient_archaeology | archaeology discovery | views_year | 20 results
+2026-12-02T19:47:44.518960 ok ancient_archaeology | archaeology discovery | views_month | 20 results
+2026-12-02T19:47:47.251845 ok ancient_archaeology | archaeology discovery | rel_month | 20 results
+2026-12-02T19:47:50.960271 ok military_history | military history documentary | views_year | 20 results
+2026-12-02T19:47:54.785484 ok military_history | military history documentary | views_month | 20 results
+2026-12-02T19:47:57.950097 ok military_history | military history documentary | rel_month | 20 results
+2026-12-02T19:48:01.820930 ok military_history | cold war documentary | views_year | 20 results
+2026-12-02T19:48:05.980124 ok military_history | cold war documentary | views_month | 20 results
+2026-12-02T19:48:09.225947 ok military_history | cold war documentary | rel_month | 20 results
+2026-12-02T19:48:12.309636 ok military_history | battleship history | views_year | 20 results
+2026-12-02T19:48:14.777107 ok military_history | battleship history | views_month | 20 results
+2026-12-02T19:48:17.637387 ok military_history | battleship history | rel_month | 20 results
+2026-12-02T19:48:21.449721 ok military_history | ww1 documentary | views_year | 20 results
+2026-12-02T19:48:25.441137 ok military_history | ww1 documentary | views_month | 20 results
+2026-12-02T19:48:29.502385 ok military_history | ww1 documentary | rel_month | 20 results
+2026-12-02T19:48:32.662281 ok military_history | nuclear bunker history | views_year | 20 results
+2026-12-02T19:48:35.395936 ok military_history | nuclear bunker history | views_month | 20 results
+2026-12-02T19:48:38.990595 ok military_history | nuclear bunker history | rel_month | 20 results
+2026-12-02T19:48:43.211986 ok aviation | aviation history documentary | views_year | 20 results
+2026-12-02T19:48:46.777578 ok aviation | aviation history documentary | views_month | 20 results
+2026-12-02T19:48:49.528769 ok aviation | aviation history documentary | rel_month | 20 results
+2026-12-02T19:48:52.191924 ok aviation | aircraft history | views_year | 20 results
+2026-12-02T19:48:55.837678 ok aviation | aircraft history | views_month | 20 results
+2026-12-02T19:48:58.871426 ok aviation | aircraft history | rel_month | 20 results
+2026-12-02T19:49:03.002120 ok aviation | concorde documentary | views_year | 20 results
+2026-12-02T19:49:06.697824 ok aviation | concorde documentary | views_month | 20 results
+2026-12-02T19:49:10.520162 ok aviation | concorde documentary | rel_month | 20 results
+2026-12-02T19:49:13.920490 ok aviation | abandoned airfield | views_year | 20 results
+2026-12-02T19:49:17.946737 ok aviation | abandoned airfield | views_month | 20 results
+2026-12-02T19:49:20.332963 ok aviation | abandoned airfield | rel_month | 20 results
+2026-12-02T19:49:23.137811 ok aviation | airport history | views_year | 20 results
+2026-12-02T19:49:26.304750 ok aviation | airport history | views_month | 20 results
+2026-12-02T19:49:28.974394 ok aviation | airport history | rel_month | 20 results
+2026-12-02T19:49:31.770990 ok science | science documentary | views_year | 20 results
+2026-12-02T19:49:34.632916 ok science | science documentary | views_month | 20 results
+2026-12-02T19:49:38.752795 ok science | science documentary | rel_month | 20 results
+2026-12-02T19:49:41.201111 ok science | physics explained | views_year | 20 results
+2026-12-02T19:49:44.106954 ok science | physics explained | views_month | 20 results
+2026-12-02T19:49:48.205264 ok science | physics explained | rel_month | 20 results
+2026-12-02T19:49:51.969199 ok science | biology documentary | views_year | 20 results
+2026-12-02T19:49:54.285623 ok science | biology documentary | views_month | 20 results
+2026-12-02T19:49:57.186614 ok science | biology documentary | rel_month | 20 results
+2026-12-02T19:49:59.906613 ok science | chemistry history | views_year | 20 results
+2026-12-02T19:50:02.279857 ok science | chemistry history | views_month | 20 results
+2026-12-02T19:50:05.230709 ok science | chemistry history | rel_month | 20 results
+2026-12-02T19:50:09.322020 ok science | science history | views_year | 20 results
+2026-12-02T19:50:12.410450 ok science | science history | views_month | 20 results
+2026-12-02T19:50:14.785322 ok science | science history | rel_month | 20 results
+2026-12-02T19:50:18.267021 ok space | space documentary | views_year | 20 results
+2026-12-02T19:50:21.010989 ok space | space documentary | views_month | 20 results
+2026-12-02T19:50:24.558657 ok space | space documentary | rel_month | 20 results
+2026-12-02T19:50:27.731561 ok space | universe documentary | views_year | 20 results
+2026-12-02T19:50:30.584266 ok space | universe documentary | views_month | 20 results
+2026-12-02T19:50:34.256011 ok space | universe documentary | rel_month | 20 results
+2026-12-02T19:50:36.780673 ok space | planets explained | views_year | 20 results
+2026-12-02T19:50:39.975318 ok space | planets explained | views_month | 20 results
+2026-12-02T19:50:42.591650 ok space | planets explained | rel_month | 20 results
+2026-12-02T19:50:46.002527 ok space | nasa history | views_year | 20 results
+2026-12-02T19:50:50.122367 ok space | nasa history | views_month | 20 results
+2026-12-02T19:50:53.437667 ok space | nasa history | rel_month | 20 results
+2026-12-02T19:50:57.630604 ok space | black hole documentary | views_year | 20 results
+2026-12-02T19:51:00.639611 ok space | black hole documentary | views_month | 20 results
+2026-12-02T19:51:03.394051 ok space | black hole documentary | rel_month | 20 results
+2026-12-02T19:51:05.871439 ok nature_earth | geology documentary | views_year | 20 results
+2026-12-02T19:51:08.699613 ok nature_earth | geology documentary | views_month | 20 results
+2026-12-02T19:51:12.287699 ok nature_earth | geology documentary | rel_month | 20 results
+2026-12-02T19:51:15.174060 ok nature_earth | nature documentary | views_year | 20 results
+2026-12-02T19:51:17.656207 ok nature_earth | nature documentary | views_month | 20 results
+2026-12-02T19:51:20.346491 ok nature_earth | nature documentary | rel_month | 20 results
+2026-12-02T19:51:24.148042 ok nature_earth | deep sea creatures | views_year | 20 results
+2026-12-02T19:51:27.906971 ok nature_earth | deep sea creatures | views_month | 20 results
+2026-12-02T19:51:31.961820 ok nature_earth | deep sea creatures | rel_month | 20 results
+2026-12-02T19:51:34.849302 ok nature_earth | weather explained | views_year | 20 results
+2026-12-02T19:51:37.497057 ok nature_earth | weather explained | views_month | 20 results
+2026-12-02T19:51:39.753945 ok nature_earth | weather explained | rel_month | 20 results
+2026-12-02T19:51:43.538287 ok nature_earth | volcano documentary | views_year | 20 results
+2026-12-02T19:51:46.066583 ok nature_earth | volcano documentary | views_month | 20 results
+2026-12-02T19:51:48.481930 ok nature_earth | volcano documentary | rel_month | 20 results
+2026-12-02T19:51:52.586268 ok mysteries | unsolved mysteries documentary | views_year | 20 results
+2026-12-02T19:51:55.055760 ok mysteries | unsolved mysteries documentary | views_month | 20 results
+2026-12-02T19:51:58.176935 ok mysteries | unsolved mysteries documentary | rel_month | 20 results
+2026-12-02T19:52:01.014969 ok mysteries | unexplained mystery | views_year | 20 results
+2026-12-02T19:52:03.771748 ok mysteries | unexplained mystery | views_month | 20 results
+2026-12-02T19:52:07.121946 ok mysteries | unexplained mystery | rel_month | 20 results
+2026-12-02T19:52:09.573558 ok mysteries | creepy places | views_year | 20 results
+2026-12-02T19:52:11.912196 ok mysteries | creepy places | views_month | 20 results
+2026-12-02T19:52:14.436395 ok mysteries | creepy places | rel_month | 20 results
+2026-12-02T19:52:18.161601 ok mysteries | mystery history | views_year | 20 results
+2026-12-02T19:52:21.787797 ok mysteries | mystery history | views_month | 20 results
+2026-12-02T19:52:24.827924 ok mysteries | mystery history | rel_month | 20 results
+2026-12-02T19:52:27.712561 ok mysteries | strange discoveries | views_year | 20 results
+2026-12-02T19:52:31.393739 ok mysteries | strange discoveries | views_month | 20 results
+2026-12-02T19:52:34.401594 ok mysteries | strange discoveries | rel_month | 20 results
+2026-12-02T19:52:37.924929 ok sleep_history | history for sleep | views_year | 20 results
+2026-12-02T19:52:41.009701 ok sleep_history | history for sleep | views_month | 20 results
+2026-12-02T19:52:44.426198 ok sleep_history | history for sleep | rel_month | 20 results
+2026-12-02T19:52:48.460955 ok sleep_history | boring history for sleep | views_year | 20 results
+2026-12-02T19:52:50.921229 ok sleep_history | boring history for sleep | views_month | 20 results
+2026-12-02T19:52:54.064676 ok sleep_history | boring history for sleep | rel_month | 20 results
+2026-12-02T19:52:58.380136 ok sleep_history | sleep documentary | views_year | 20 results
+2026-12-02T19:53:01.628317 ok sleep_history | sleep documentary | views_month | 20 results
+2026-12-02T19:53:04.088128 ok sleep_history | sleep documentary | rel_month | 20 results
+2026-12-02T19:53:08.211805 ok sleep_history | fall asleep history | views_year | 20 results
+2026-12-02T19:53:11.262919 ok sleep_history | fall asleep history | views_month | 20 results
+2026-12-02T19:53:13.741695 ok sleep_history | fall asleep history | rel_month | 20 results
+2026-12-02T19:53:17.897601 ok sleep_history | documentary to fall asleep to | views_year | 20 results
+2026-12-02T19:53:21.308541 ok sleep_history | documentary to fall asleep to | views_month | 20 results
+2026-12-02T19:53:24.489004 ok sleep_history | documentary to fall asleep to | rel_month | 20 results
+2026-12-02T19:53:27.502184 ok economics_geopolitics | economics explained | views_year | 20 results
+2026-12-02T19:53:30.305127 ok economics_geopolitics | economics explained | views_month | 20 results
+2026-12-02T19:53:33.512045 ok economics_geopolitics | economics explained | rel_month | 20 results
+2026-12-02T19:53:37.686586 ok economics_geopolitics | geopolitics explained | views_year | 20 results
+2026-12-02T19:53:41.591544 ok economics_geopolitics | geopolitics explained | views_month | 20 results
+2026-12-02T19:53:44.666561 ok economics_geopolitics | geopolitics explained | rel_month | 20 results
+2026-12-02T19:53:47.680998 ok economics_geopolitics | why is this country rich | views_year | 20 results
+2026-12-02T19:53:50.619331 ok economics_geopolitics | why is this country rich | views_month | 20 results
+2026-12-02T19:53:53.590399 ok economics_geopolitics | why is this country rich | rel_month | 20 results
+2026-12-02T19:53:56.537648 ok economics_geopolitics | business history documentary | views_year | 20 results
+2026-12-02T19:53:59.332742 ok economics_geopolitics | business history documentary | views_month | 20 results
+2026-12-02T19:54:01.732917 ok economics_geopolitics | business history documentary | rel_month | 20 results
+2026-12-02T19:54:05.536364 ok economics_geopolitics | how cities make money | views_year | 20 results
+2026-12-02T19:54:08.732201 ok economics_geopolitics | how cities make money | views_month | 20 results
+2026-12-02T19:54:11.745194 ok economics_geopolitics | how cities make money | rel_month | 20 results
+2026-12-02T19:54:15.548641 ok food_history | food history documentary | views_year | 20 results
+2026-12-02T19:54:19.270820 ok food_history | food history documentary | views_month | 20 results
+2026-12-02T19:54:23.281564 ok food_history | food history documentary | rel_month | 20 results
+2026-12-02T19:54:26.846731 ok food_history | history of food | views_year | 20 results
+2026-12-02T19:54:31.084450 ok food_history | history of food | views_month | 20 results
+2026-12-02T19:54:33.825530 ok food_history | history of food | rel_month | 20 results
+2026-12-02T19:54:37.324084 ok food_history | how food is made factory | views_year | 20 results
+2026-12-02T19:54:40.385270 ok food_history | how food is made factory | views_month | 20 results
+2026-12-02T19:54:42.992621 ok food_history | how food is made factory | rel_month | 20 results
+2026-12-02T19:54:45.993948 ok food_history | fast food history | views_year | 20 results
+2026-12-02T19:54:48.510707 ok food_history | fast food history | views_month | 20 results
+2026-12-02T19:54:52.283950 ok food_history | fast food history | rel_month | 20 results
+2026-12-02T19:54:54.934399 ok food_history | old recipes history | views_year | 20 results
+2026-12-02T19:54:58.272127 ok food_history | old recipes history | views_month | 20 results
+2026-12-02T19:55:01.238992 ok food_history | old recipes history | rel_month | 20 results
+2026-12-02T19:55:04.144050 ok architecture_cities | city history documentary | views_year | 20 results
+2026-12-02T19:55:06.965877 ok architecture_cities | city history documentary | views_month | 20 results
+2026-12-02T19:55:09.680095 ok architecture_cities | city history documentary | rel_month | 20 results
+2026-12-02T19:55:12.948885 ok architecture_cities | architecture documentary | views_year | 20 results
+2026-12-02T19:55:15.317874 ok architecture_cities | architecture documentary | views_month | 20 results
+2026-12-02T19:55:18.606087 ok architecture_cities | architecture documentary | rel_month | 20 results
+2026-12-02T19:55:20.987268 ok architecture_cities | skyscraper history | views_year | 20 results
+2026-12-02T19:55:24.687630 ok architecture_cities | skyscraper history | views_month | 20 results
+2026-12-02T19:55:27.451528 ok architecture_cities | skyscraper history | rel_month | 20 results
+2026-12-02T19:55:31.382988 ok architecture_cities | urban planning explained | views_year | 20 results
+2026-12-02T19:55:34.484131 ok architecture_cities | urban planning explained | views_month | 20 results
+2026-12-02T19:55:37.839748 ok architecture_cities | urban planning explained | rel_month | 20 results
+2026-12-02T19:55:40.563807 ok architecture_cities | castle history | views_year | 20 results
+2026-12-02T19:55:44.303841 ok architecture_cities | castle history | views_month | 20 results
+2026-12-02T19:55:47.691888 ok architecture_cities | castle history | rel_month | 20 results
+2026-12-02T19:55:50.280707 ok true_crime | true crime documentary | views_year | 20 results
+2026-12-02T19:55:54.066756 ok true_crime | true crime documentary | views_month | 20 results
+2026-12-02T19:55:57.238182 ok true_crime | true crime documentary | rel_month | 20 results
+2026-12-02T19:55:59.678321 ok true_crime | cold case | views_year | 20 results
+2026-12-02T19:56:02.300749 ok true_crime | cold case | views_month | 20 results
+2026-12-02T19:56:04.664954 ok true_crime | cold case | rel_month | 20 results
+2026-12-02T19:56:08.111796 ok true_crime | serial killer documentary | views_year | 20 results
+2026-12-02T19:56:11.866925 ok true_crime | serial killer documentary | views_month | 20 results
+2026-12-02T19:56:15.305135 ok true_crime | serial killer documentary | rel_month | 20 results
+2026-12-02T19:56:19.290959 ok true_crime | missing person case | views_year | 20 results
+2026-12-02T19:56:22.358048 ok true_crime | missing person case | views_month | 20 results
+2026-12-02T19:56:25.869920 ok true_crime | missing person case | rel_month | 20 results
+2026-12-02T19:56:28.915747 ok true_crime | crime story | views_year | 20 results
+2026-12-02T19:56:32.258550 ok true_crime | crime story | views_month | 20 results
+2026-12-02T19:56:34.807755 ok true_crime | crime story | rel_month | 20 results
+2026-12-02T19:56:38.363537 ok finance | personal finance | views_year | 20 results
+2026-12-02T19:56:41.793793 ok finance | personal finance | views_month | 20 results
+2026-12-02T19:56:44.931258 ok finance | personal finance | rel_month | 20 results
+2026-12-02T19:56:48.124014 ok finance | investing for beginners | views_year | 20 results
+2026-12-02T19:56:51.752491 ok finance | investing for beginners | views_month | 20 results
+2026-12-02T19:56:54.262622 ok finance | investing for beginners | rel_month | 20 results
+2026-12-02T19:56:57.250573 ok finance | stock market explained | views_year | 20 results
+2026-12-02T19:57:00.578368 ok finance | stock market explained | views_month | 20 results
+2026-12-02T19:57:04.604363 ok finance | stock market explained | rel_month | 20 results
+2026-12-02T19:57:08.631482 ok finance | passive income | views_year | 20 results
+2026-12-02T19:57:12.399248 ok finance | passive income | views_month | 20 results
+2026-12-02T19:57:16.309847 ok finance | passive income | rel_month | 20 results
+2026-12-02T19:57:19.060140 ok finance | money tips | views_year | 20 results
+2026-12-02T19:57:22.133635 ok finance | money tips | views_month | 20 results
+2026-12-02T19:57:26.037250 ok finance | money tips | rel_month | 20 results
+2026-12-02T19:57:30.039548 ok ai_tools | ai tools | views_year | 20 results
+2026-12-02T19:57:34.066943 ok ai_tools | ai tools | views_month | 20 results
+2026-12-02T19:57:38.037992 ok ai_tools | ai tools | rel_month | 20 results
+2026-12-02T19:57:41.593101 ok ai_tools | chatgpt tutorial | views_year | 20 results
+2026-12-02T19:57:44.295579 ok ai_tools | chatgpt tutorial | views_month | 20 results
+2026-12-02T19:57:47.132876 ok ai_tools | chatgpt tutorial | rel_month | 20 results
+2026-12-02T19:57:50.904062 ok ai_tools | best ai tools | views_year | 20 results
+2026-12-02T19:57:54.277308 ok ai_tools | best ai tools | views_month | 20 results
+2026-12-02T19:57:58.508123 ok ai_tools | best ai tools | rel_month | 20 results
+2026-12-02T19:58:02.457165 ok ai_tools | ai news | views_year | 20 results
+2026-12-02T19:58:05.398398 ok ai_tools | ai news | views_month | 20 results
+2026-12-02T19:58:08.994633 ok ai_tools | ai news | rel_month | 20 results
+2026-12-02T19:58:12.055209 ok ai_tools | ai automation | views_year | 20 results
+2026-12-02T19:58:14.656142 ok ai_tools | ai automation | views_month | 20 results
+2026-12-02T19:58:18.462633 ok ai_tools | ai automation | rel_month | 20 results

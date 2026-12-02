@@ -1,0 +1,50 @@
+{
+"channel_id": "UCzGOgrMVgeDJdQgjhijmSnQ",
+"fetched_utc": "2026-12-02T20:13:12.278224+00:00",
+"name": "Fun History",
+"handle": "@FunWorldHistory",
+"subs_text": "128 thousand",
+"videos_text": "14 ",
+"description": "Visit funhistory.tv to get free, members-only videos.\n\nMy aim is to make simple, historically-accurate history videos that are enjoyable and appropriate for all ages.\n",
+"family_safe": true,
+"keywords": "history documentary \"history documentary\" oversimplified \"oversimplified history\" \"simple history\" \"ancient history\" \"world history\" geography reallifelore",
+"videos": [
+{
+"video_id": "KnviRvdmFTc",
+"title": "The History of the World in 20 Minutes",
+"views_text": "2.9M",
+"views": 2900000,
+"published_text": "8mo ago",
+"age_days_lower": 243.52,
+"age_days_mid": 258.74,
+"length_text": "19:42",
+"length_sec": 1182
+},
+{
+"video_id": "5Pm_s2wzxo0",
+"title": "423 Years of American History in 13 Minutes",
+"views_text": "12M",
+"views": 12000000,
+"published_text": "1y ago",
+"age_days_lower": 365.25,
+"age_days_mid": 547.875,
+"length_text": "12:45",
+"length_sec": 765
+}
+],
+"vanity_url": "http://www.youtube.com/@FunWorldHistory",
+"joined_text": "Joined Sep 8, 2024",
+"joined_date": "2024-09-08",
+"total_views_text": "15,776,255 views",
+"total_views": 15776255,
+"about_subs_text": "128K subscribers",
+"about_videos_text": "14 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@FunWorldHistory",
+"niches": [
+"ancient_archaeology"
+],
+"sources": [
+"ancient_archaeology:views"
+]
+}

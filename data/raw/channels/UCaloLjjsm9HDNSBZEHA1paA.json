@@ -1,0 +1,51 @@
+{
+"channel_id": "UCaloLjjsm9HDNSBZEHA1paA",
+"fetched_utc": "2026-12-02T20:33:12.447412+00:00",
+"name": "History Unlocked Documentary",
+"handle": "@HistoryUnlockedDocumentary-c5t",
+"subs_text": null,
+"videos_text": "2 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "cOXsxiGps-8",
+"title": "When Did Humans First Start Keeping Dogs?",
+"views_text": "10",
+"views": 10,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "9:19",
+"length_sec": 559
+},
+{
+"video_id": "8o7kX_qVrEo",
+"title": "900 Years of American History Explained in 10 Minutes!",
+"views_text": "11",
+"views": 11,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "10:04",
+"length_sec": 604
+}
+],
+"vanity_url": "http://www.youtube.com/@HistoryUnlockedDocumentary-c5t",
+"joined_text": "Joined Nov 17, 2026",
+"joined_date": "2026-11-17",
+"total_views_text": "21 views",
+"total_views": 21,
+"about_subs_text": null,
+"about_videos_text": "2 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@HistoryUnlockedDocumentary-c5t",
+"niches": [
+"us_places"
+],
+"sources": [
+"us_places:rel",
+"extra"
+]
+}

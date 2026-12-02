@@ -1,0 +1,51 @@
+{
+"channel_id": "UCDcZxy-BPGXjslMiN-8fQ7Q",
+"fetched_utc": "2026-12-02T20:44:22.777456+00:00",
+"name": "Kenya Unmapped",
+"handle": "@KenyaUnmapped",
+"subs_text": "353 ",
+"videos_text": "2 ",
+"description": "Kenya Unmapped is a faceless documentary channel about the Kenya most Kenyans never notice.\n\nEvery video is a long-form journey into one place \u2014 a desert, a lost town, a lake, a forest, a mountain \u2014 told through 40 surprising facts. The places hiding in plain sight. The towns the maps forgot. The lakes, deserts and ruins with stories nobody told you.\n\nNew documentaries several times a week. One country. Endless secrets.\n\nSubscribe and see Kenya like you've never seen it before.\n\nNarration and visuals are created with AI-assisted tools; every fact is researched from public sources.\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "-Ig4WIvUjBw",
+"title": "Lake Turkana Is Hiding Something Most Kenyans Never Notice",
+"views_text": "111K",
+"views": 111000,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "33:08",
+"length_sec": 1988
+},
+{
+"video_id": "prNu84qHluI",
+"title": "Our Green Fields \ud83c\udf3e | Peaceful Farm View | Nature, Crops & Countryside Life",
+"views_text": "23",
+"views": 23,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "3:02",
+"length_sec": 182
+}
+],
+"vanity_url": "http://www.youtube.com/@KenyaUnmapped",
+"joined_text": "Joined Nov 24, 2026",
+"joined_date": "2026-11-24",
+"total_views_text": "94,278 views",
+"total_views": 94278,
+"about_subs_text": "353 subscribers",
+"about_videos_text": "2 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@KenyaUnmapped",
+"niches": [
+"rivers_lakes_oceans"
+],
+"sources": [
+"rivers_lakes_oceans:rel",
+"extra"
+]
+}

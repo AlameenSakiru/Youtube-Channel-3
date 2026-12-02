@@ -1,0 +1,84 @@
+{
+"channel_id": "UCOHg4CH51D2v7ikt6z3BJTg",
+"fetched_utc": "2026-12-02T20:28:49.959007+00:00",
+"name": "The Last Road Out",
+"handle": "@TheLastRoadOut",
+"subs_text": "1 ",
+"videos_text": "11 ",
+"description": "The Last Road Out is about the places where the road ends, and the people who live there anyway.\n\nHow do 240 people live on an island with no airport? What is daily life like at -50\u00b0C? What happens at a research station during six months of darkness? One remote place per video: remote islands, isolated villages, the coldest towns on Earth and the scientific bases at the ends of the map.\n\nEvery video starts with a map and is built on real data: population, distances, prices and climate, with sources in the description.\n\nOn this channel:\n\u2022 Remote islands\n\u2022 Isolated villages\n\u2022 The coldest places on Earth\n\u2022 Life in Antarctica and the Arctic\n\nNew videos every week.\n",
+"family_safe": true,
+"keywords": "\"remote places\" \"most remote places on earth\" \"isolated villages\" \"remote islands\" \"how people live\" \"life in extreme places\" \"coldest places on earth\" \"life in antarctica\" \"arctic life\" \"tristan da cunha\" \"pitcairn island\" oymyakon svalbard \"south pole\" geography documentary",
+"videos": [
+{
+"video_id": "4kDWCZ5p94g",
+"title": "The Most Remote Places People Live, Ranked by Distance",
+"views_text": "0",
+"views": 0,
+"published_text": "1h ago",
+"age_days_lower": 0.042,
+"age_days_mid": 0.042,
+"length_text": "15:50",
+"length_sec": 950
+},
+{
+"video_id": "tEp257HKses",
+"title": "Svalbard: Life in the Northernmost Town on Earth",
+"views_text": "3",
+"views": 3,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "12:02",
+"length_sec": 722
+},
+{
+"video_id": "Yb3zcDicNAI",
+"title": "Tristan da Cunha: How the Most Remote Village on Earth Survives",
+"views_text": "5",
+"views": 5,
+"published_text": "9d ago",
+"age_days_lower": 9,
+"age_days_mid": 9,
+"length_text": "14:32",
+"length_sec": 872
+},
+{
+"video_id": "Qtk6S5kKNGU",
+"title": "Pitcairn: How 35 People Live on the Bounty Mutineers' Island",
+"views_text": "4",
+"views": 4,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "13:21",
+"length_sec": 801
+},
+{
+"video_id": "pTqc0iUw1Ys",
+"title": "Oymyakon: How People Live at -50\u00b0C",
+"views_text": "119",
+"views": 119,
+"published_text": "12d ago",
+"age_days_lower": 12,
+"age_days_mid": 12,
+"length_text": "10:45",
+"length_sec": 645
+}
+],
+"vanity_url": "http://www.youtube.com/@TheLastRoadOut",
+"joined_text": "Joined Nov 20, 2026",
+"joined_date": "2026-11-20",
+"total_views_text": "703 views",
+"total_views": 703,
+"about_subs_text": "1 subscriber",
+"about_videos_text": "11 videos",
+"country": "Brazil",
+"canonical_url": "http://www.youtube.com/@TheLastRoadOut",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

@@ -1,0 +1,40 @@
+{
+"channel_id": "UC6AmTzQJuXpQ-K9FVv0YABw",
+"fetched_utc": "2026-12-02T20:28:22.768768+00:00",
+"name": "Terra Unseen",
+"handle": "@TerraUnseenDocs",
+"subs_text": null,
+"videos_text": "1 ",
+"description": "",
+"family_safe": true,
+"keywords": "\"remote islands\" \"most isolated places on earth\" \"geography documentary\" \"travel documentary\" \"faroe islands\" \"socotra island\" \"saint helena\" \"life on remote islands\" \"beyond the map\" \"extreme isolation\" \"unseen places\" \"human geography\" \"world history documentary\" \"national geographic style\" \"island documentary\" \"4k travel documentary\"",
+"videos": [
+{
+"video_id": "oK0jVIjjj_c",
+"title": "I Visited the 3 Most Remote Inhabited Islands on Earth",
+"views_text": "100",
+"views": 100,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "8:15",
+"length_sec": 495
+}
+],
+"vanity_url": "http://www.youtube.com/@TerraUnseenDocs",
+"joined_text": "Joined Nov 2, 2026",
+"joined_date": "2026-11-02",
+"total_views_text": "100 views",
+"total_views": 100,
+"about_subs_text": null,
+"about_videos_text": "1 video",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@TerraUnseenDocs",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

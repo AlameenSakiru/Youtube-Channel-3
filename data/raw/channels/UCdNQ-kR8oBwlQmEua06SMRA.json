@@ -1,0 +1,51 @@
+{
+"channel_id": "UCdNQ-kR8oBwlQmEua06SMRA",
+"fetched_utc": "2026-12-02T20:27:58.648468+00:00",
+"name": "Checkpoint Geo And History",
+"handle": "@Checkpointgeo",
+"subs_text": "52 ",
+"videos_text": "22 ",
+"description": "Maps, borders, and the history\nand basically general Geography \n\nNew explainers regularly. Subscribe and check in at the next checkpoint.\n\n",
+"family_safe": true,
+"keywords": "geography maps history geopolitics borders chokepoints straits explainer documentary \"world history\"",
+"videos": [
+{
+"video_id": "rM0zjEIUjKw",
+"title": "Point Nemo: The Most Isolated Place on Earth",
+"views_text": "86",
+"views": 86,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "8:14",
+"length_sec": 494
+},
+{
+"video_id": "tK-dRbxj-k8",
+"title": "Why China Fears the Strait of Malacca",
+"views_text": "1.1K",
+"views": 1100,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "6:00",
+"length_sec": 360
+}
+],
+"vanity_url": "http://www.youtube.com/@Checkpointgeo",
+"joined_text": "Joined Oct 8, 2026",
+"joined_date": "2026-10-08",
+"total_views_text": "39,615 views",
+"total_views": 39615,
+"about_subs_text": "52 subscribers",
+"about_videos_text": "22 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@Checkpointgeo",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

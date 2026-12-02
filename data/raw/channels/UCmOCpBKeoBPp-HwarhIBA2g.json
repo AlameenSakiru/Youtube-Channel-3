@@ -1,0 +1,116 @@
+{
+"channel_id": "UCmOCpBKeoBPp-HwarhIBA2g",
+"fetched_utc": "2026-12-02T19:58:46.195500+00:00",
+"name": "Best Documentary",
+"handle": "@BestDoc",
+"subs_text": "8.47 million",
+"videos_text": "3.5K",
+"description": "Welcome to Best Documentary \u2014 your home for full-length documentaries, investigative journalism, and compelling real-life stories.\n\nWe curate high-quality award-winning feature films, historical deep dives, true crime investigations, and social impact documentaries from top filmmakers around the world.\n\nNew full-length documentaries uploaded every day. Subscribe and turn on notifications to never miss an release!\n\n\u00a9 All content on Best Documentary is distributed under official rights agreements with original producers and copyright owners.\n",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "odQ9BWUkWm4",
+"title": "Anatomy of Disaster: 6 Tragedies That Shook History",
+"views_text": "12K",
+"views": 12000,
+"published_text": "6h ago",
+"age_days_lower": 0.25,
+"age_days_mid": 0.25,
+"length_text": "4:38:12",
+"length_sec": 16692
+},
+{
+"video_id": "nM-qOYg2-oU",
+"title": "How Engineers Built the World's Most Extreme Bridges",
+"views_text": "42K",
+"views": 42000,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "4:16:14",
+"length_sec": 15374
+},
+{
+"video_id": "ZvKjCU7dRTg",
+"title": "Hitler's Private World: Friendships & Rivalries in the Third Reich",
+"views_text": "609K",
+"views": 609000,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "1:32:13",
+"length_sec": 5533
+},
+{
+"video_id": "_jhtQ8gIkbY",
+"title": "Kidnapped by the Mob: The Rise and Fall of Edward Jones",
+"views_text": "16K",
+"views": 16000,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "1:38:13",
+"length_sec": 5893
+},
+{
+"video_id": "uvw2KjMFwYE",
+"title": "What Really Happens Inside El Salvador's Mega Prison?",
+"views_text": "60K",
+"views": 60000,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "56:11",
+"length_sec": 3371
+},
+{
+"video_id": "PA38RNt1f3Y",
+"title": "Iraq: Three Decades of War | With War Photographer David Pratt",
+"views_text": "68K",
+"views": 68000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "52:00",
+"length_sec": 3120
+},
+{
+"video_id": "MRBAcrCQyt4",
+"title": "Who Really Ran Nazi Germany? Inside the Bureaucracy of Chaos",
+"views_text": "562K",
+"views": 562000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "1:30:48",
+"length_sec": 5448
+},
+{
+"video_id": "vV7CieYwq-k",
+"title": "The Mind of Vladimir Putin: Ambition, War and Legacy",
+"views_text": "239K",
+"views": 239000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "58:24",
+"length_sec": 3504
+}
+],
+"vanity_url": "http://www.youtube.com/@BestDoc",
+"joined_text": "Joined May 3, 2016",
+"joined_date": "2016-05-03",
+"total_views_text": "2,300,019,521 views",
+"total_views": 2300019521,
+"about_subs_text": "8.47M subscribers",
+"about_videos_text": "3,539 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@BestDoc",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:rel"
+]
+}

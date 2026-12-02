@@ -1,0 +1,50 @@
+{
+"channel_id": "UCRP5p2RfxJgnKyWgve5pJ-Q",
+"fetched_utc": "2026-12-02T19:57:24.371257+00:00",
+"name": "Canal History Brasil",
+"handle": "@CanalHistory",
+"subs_text": "5.47 million",
+"videos_text": "33K",
+"description": "History oferece s\u00e9ries, document\u00e1rios e produ\u00e7\u00f5es originais que n\u00e3o apenas entret\u00eam, mas conectam voc\u00ea com seu lado curioso e emocional. Convidamos voc\u00ea a conhecer a hist\u00f3ria por tr\u00e1s da hist\u00f3ria, a explorar o misterioso, o desconhecido e o intrigante. Este \u00e9 o ponto de encontro para responder a perguntas sobre o passado ou encontrar uma perspectiva diferente da hist\u00f3ria para, dessa forma, dar mais sentido ao presente.\n",
+"family_safe": true,
+"keywords": "televis\u00e3o \"tv show\" document\u00e1rio history \"history channel\" \"history channel brasil\" hist\u00f3ria \"canal history\" \"history channel dublado\" \"alien\u00edgenas do passado\" \"trato feito\" \"ca\u00e7adores de rel\u00edquias\" \"quem da mais\" \"document\u00e1rios completos dublados\" \"document\u00e1rios history channel\" \"document\u00e1rios hist\u00f3ricos\" \"document\u00e1rios sobre o universo\" \"document\u00e1rios history\" \"document\u00e1rios completos dublados history\" document\u00e1rio \"document\u00e1rios brasileiros\" \"document\u00e1rios interessantes\"",
+"videos": [
+{
+"video_id": "10m34mA_fV4",
+"title": "\ud83d\udc6e\u200d\u2642\ufe0f Fiscal desmascara mentira e barra mala! | O MELHOR DE PARADOS NA FRONTEIRA | HISTORY",
+"views_text": "2.8K",
+"views": 2800,
+"published_text": "3h ago",
+"age_days_lower": 0.125,
+"age_days_mid": 0.125,
+"length_text": "17:02",
+"length_sec": 1022
+},
+{
+"video_id": "mASxAd9jnFQ",
+"title": "\ud83d\udc6e\u200d\u2642\ufe0f Fiscal abre mala lacrada e descobre fraude! | O MELHOR DE PARADOS NA FRONTEIRA | HISTORY",
+"views_text": "56K",
+"views": 56000,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "50:51",
+"length_sec": 3051
+}
+],
+"vanity_url": "http://www.youtube.com/@CanalHistory",
+"joined_text": "Joined Jan 28, 2012",
+"joined_date": "2012-01-28",
+"total_views_text": "1,503,464,570 views",
+"total_views": 1503464570,
+"about_subs_text": "5.47M subscribers",
+"about_videos_text": "33,551 videos",
+"country": "Brazil",
+"canonical_url": "http://www.youtube.com/@CanalHistory",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:views"
+]
+}

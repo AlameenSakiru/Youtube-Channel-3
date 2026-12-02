@@ -1,0 +1,62 @@
+{
+"channel_id": "UCUbYJ-_V5uNueD4AoeXyxBA",
+"fetched_utc": "2026-12-02T20:28:31.734724+00:00",
+"name": "Unsettled Earth",
+"handle": "@UnsettledEarth",
+"subs_text": "1 ",
+"videos_text": "8 ",
+"description": "Why do people live where they do, and why does almost nobody live everywhere else? Unsettled Earth answers with real satellite and elevation data, starting in orbit and coming down to the evidence.\n\nThe imagery is NASA's Blue Marble and Black Marble and Copernicus Sentinel; the terrain is built from SRTM and Copernicus elevation models. Population figures come from national statistics offices and censuses, and the explanations from agencies, universities and journals. Relief is exaggerated so you can read it, and the screen says so. No image of a real place is AI-generated. Diagrams, river animations and scale overlays are built for each episode.\n\nThe narrator's voice is synthetic; the research, script and fact-check are new for every place.\n\nData attributions, sources and image credits sit in each description. If a map is wrong, the comments are the place to say it. A new place every week or two.",
+"family_safe": true,
+"keywords": "geography \"geography explained\" \"why nobody lives there\" maps \"satellite imagery\" \"physical geography\" \"population density\" terrain \"remote places\" \"NASA satellite\"",
+"videos": [
+{
+"video_id": "smUY8lQEWbA",
+"title": "The Most Remote Town on Earth",
+"views_text": "49",
+"views": 49,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "12:14",
+"length_sec": 734
+},
+{
+"video_id": "LN-lVI88AmU",
+"title": "Why the Panama Canal Runs Out of Water",
+"views_text": "9",
+"views": 9,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "11:54",
+"length_sec": 714
+},
+{
+"video_id": "eKC1482MDrw",
+"title": "Why Most of Siberia Is Still EMPTY",
+"views_text": "348",
+"views": 348,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "13:42",
+"length_sec": 822
+}
+],
+"vanity_url": "http://www.youtube.com/@UnsettledEarth",
+"joined_text": "Joined Nov 26, 2026",
+"joined_date": "2026-11-26",
+"total_views_text": "988 views",
+"total_views": 988,
+"about_subs_text": "1 subscriber",
+"about_videos_text": "8 videos",
+"country": "Brazil",
+"canonical_url": "http://www.youtube.com/@UnsettledEarth",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

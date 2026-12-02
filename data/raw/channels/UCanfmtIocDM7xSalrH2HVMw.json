@@ -1,0 +1,51 @@
+{
+"channel_id": "UCanfmtIocDM7xSalrH2HVMw",
+"fetched_utc": "2026-12-02T20:26:32.387013+00:00",
+"name": "APEX CULTURE",
+"handle": "@ApexCultureMedia",
+"subs_text": "2 ",
+"videos_text": "7 ",
+"description": "Welcome to APEX CULTURE.\n\nWhere sports, speed, competition and gaming collide.\n\nFrom Formula 1 and MotoGP to football, supercars, automotive innovation and esports, we explore the stories, technology and moments that push competition beyond its limits.\n\nExpect cinematic documentaries, original storytelling, sports analysis and incredible discoveries.\n\nAPEX CULTURE \u2014 BEYOND THE LIMIT.\n",
+"family_safe": true,
+"keywords": "\"Formula 1\" F1 MotoGP motorsports football soccer supercars hypercars automotive \"car technology\" \"sports documentaries\" \"sports stories\" esports gaming racing \"sports analysis\" \"racing technology\" \"athlete stories\"",
+"videos": [
+{
+"video_id": "rVhp7vlfnfo",
+"title": "Ferrari Pure Automotive Perfection \ud83d\udd25",
+"views_text": "6",
+"views": 6,
+"published_text": "4w ago",
+"age_days_lower": 28,
+"age_days_mid": 31.5,
+"length_text": "0:18",
+"length_sec": 18
+},
+{
+"video_id": "zkkaDBhfwt4",
+"title": "Why Are F1 Cars So Fast? The Engineering Explained",
+"views_text": "10",
+"views": 10,
+"published_text": "4w ago",
+"age_days_lower": 28,
+"age_days_mid": 31.5,
+"length_text": "9:33",
+"length_sec": 573
+}
+],
+"vanity_url": "http://www.youtube.com/@ApexCultureMedia",
+"joined_text": "Joined Nov 3, 2026",
+"joined_date": "2026-11-03",
+"total_views_text": "46 views",
+"total_views": 46,
+"about_subs_text": "2 subscribers",
+"about_videos_text": "7 videos",
+"country": "North Macedonia",
+"canonical_url": "http://www.youtube.com/@ApexCultureMedia",
+"niches": [
+"engineering"
+],
+"sources": [
+"engineering:rel",
+"extra"
+]
+}

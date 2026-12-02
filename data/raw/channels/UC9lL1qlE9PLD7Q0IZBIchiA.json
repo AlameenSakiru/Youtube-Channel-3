@@ -1,0 +1,106 @@
+{
+"channel_id": "UC9lL1qlE9PLD7Q0IZBIchiA",
+"fetched_utc": "2026-12-02T20:18:20.207668+00:00",
+"name": "amithereyet",
+"handle": "@amithereyet",
+"subs_text": "1.82 thousand",
+"videos_text": "15 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "Gen6WV1d2bk",
+"title": "hiding from SECURITY + K9s in an ABANDONED hospital",
+"views_text": "4.3K",
+"views": 4300,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "13:08",
+"length_sec": 788
+},
+{
+"video_id": "6MLns5UQu-k",
+"title": "inside a trampoline park at 3AM... (OVERNIGHT CHALLENGE)",
+"views_text": "1K",
+"views": 1000,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "12:38",
+"length_sec": 758
+},
+{
+"video_id": "cKsumGm5zgE",
+"title": "IKEA OVERNIGHT CHALLENGE: CHASED BY SECURITY",
+"views_text": "1.8K",
+"views": 1800,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "8:25",
+"length_sec": 505
+},
+{
+"video_id": "CYXC654qYH0",
+"title": "escaping a police drone at a 325ft radio tower",
+"views_text": "3.3K",
+"views": 3300,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "25:25",
+"length_sec": 1525
+},
+{
+"video_id": "bECv6hXWw0w",
+"title": "inside an abandoned courthouse [police showed up]",
+"views_text": "8.2K",
+"views": 8200,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "10:23",
+"length_sec": 623
+},
+{
+"video_id": "IeB908pzFP4",
+"title": "escaping an abandoned school (aggressive dogs + police)",
+"views_text": "427K",
+"views": 427000,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "11:16",
+"length_sec": 676
+},
+{
+"video_id": "FM8cxSSG38Q",
+"title": "climbing a 240ft crane (security + police escape)",
+"views_text": "6.8K",
+"views": 6800,
+"published_text": "3mo ago",
+"age_days_lower": 91.32,
+"age_days_mid": 106.54,
+"length_text": "15:16",
+"length_sec": 916
+}
+],
+"vanity_url": "http://www.youtube.com/@amithereyet",
+"joined_text": "Joined Aug 19, 2026",
+"joined_date": "2026-08-19",
+"total_views_text": "461,940 views",
+"total_views": 461940,
+"about_subs_text": "1.82K subscribers",
+"about_videos_text": "15 videos",
+"country": "United Kingdom",
+"canonical_url": "http://www.youtube.com/@amithereyet",
+"niches": [
+"ghost_towns_abandoned"
+],
+"sources": [
+"ghost_towns_abandoned:rel",
+"extra"
+]
+}

@@ -1,0 +1,84 @@
+{
+"channel_id": "UC7BAbHnS6g3FGnSZvNYilrw",
+"fetched_utc": "2026-12-02T20:29:40.831086+00:00",
+"name": "The Odd Atlas",
+"handle": "@TheOddAtlas-h2v",
+"subs_text": "5 ",
+"videos_text": "5 ",
+"description": "The world's borders make less sense than you think.\n\nThe Odd Atlas explains the strangest places on the map: enclaves trapped inside other countries, borders drawn with a pen in a few minutes, rivers that start wars, and cities in places nobody should live.\n\nEvery video answers one question about why the world looks the way it does, told through animated maps built from real geographic data. No guesswork, just the history, the geography and the people living with the consequences.\n\nNew map explainers regularly. Subscribe if you've ever looked at a map and thought: \"Wait, why is that border there?\"\n",
+"family_safe": true,
+"keywords": "\"The Odd Atlas\" geography maps \"map explainer\" \"geography explained\" geopolitics borders \"strange borders\" enclaves exclaves \"border disputes\" \"animated maps\" \"world map\" history \"Central Asia\" \"geography facts\" \"political geography\" \"map animation\" documentary \"why countries look the way they do\"",
+"videos": [
+{
+"video_id": "-NcXyI_HJ2Y",
+"title": "Why Does Chile Look Like This?",
+"views_text": "2",
+"views": 2,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "9:52",
+"length_sec": 592
+},
+{
+"video_id": "3wb8q-jPV1c",
+"title": "Why You Can\u2019t Live in Most of Nevada",
+"views_text": "11",
+"views": 11,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:22",
+"length_sec": 502
+},
+{
+"video_id": "IQmnSELjtn4",
+"title": "7 Borders That Shouldn\u2019t Exist",
+"views_text": "40",
+"views": 40,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "11:27",
+"length_sec": 687
+},
+{
+"video_id": "Ml2igVfL-3s",
+"title": "Why 95% of Egyptians Live on 5% of the Land",
+"views_text": "6",
+"views": 6,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:48",
+"length_sec": 528
+},
+{
+"video_id": "51rwYt6S9Tg",
+"title": "Why Central Asia\u2019s Borders Make No Sense",
+"views_text": "270",
+"views": 270,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "10:29",
+"length_sec": 629
+}
+],
+"vanity_url": "http://www.youtube.com/@TheOddAtlas-h2v",
+"joined_text": "Joined Feb 9, 2026",
+"joined_date": "2026-02-09",
+"total_views_text": "326 views",
+"total_views": 326,
+"about_subs_text": "5 subscribers",
+"about_videos_text": "5 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@TheOddAtlas-h2v",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

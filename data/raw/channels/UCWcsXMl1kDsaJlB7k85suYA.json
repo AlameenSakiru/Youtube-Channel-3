@@ -1,0 +1,237 @@
+{
+"channel_id": "UCWcsXMl1kDsaJlB7k85suYA",
+"fetched_utc": "2026-12-02T20:20:29.715536+00:00",
+"name": "Beep Explores",
+"handle": "@BeepExplores",
+"subs_text": "820 ",
+"videos_text": "20 ",
+"description": "The universe is full of strange, fascinating questions. Let\u2019s explore them together.\n\nJoin Beep on animated journeys through space, science, and the biggest mysteries we can find. We\u2019ll follow the clues, meet mind-bending ideas, and discover what makes the universe so surprising.\n\nCurious? Subscribe and explore with Beep.\n\nSubscribe\n500 ------------------ 21/11/2026\n1000 ---------------- ?\n10000 -------------- ?\n50000 -------------- ?\n100000 ------------ ?\n200000 ------------ ?\n",
+"family_safe": true,
+"keywords": "space astronomy NASA planets \"solar system\" universe stars \"black holes\" \"space explained\" science",
+"videos": [
+{
+"video_id": "OfEvZMxQGtY",
+"title": "Every Volcano in the Solar System, Explained in 12 Minutes",
+"views_text": "5.3K",
+"views": 5300,
+"published_text": "14h ago",
+"age_days_lower": 0.583,
+"age_days_mid": 0.583,
+"length_text": "11:41",
+"length_sec": 701
+},
+{
+"video_id": "FX78repGxLg",
+"title": "The Coldest Place in the Universe Is Right Above Your Head",
+"views_text": "738",
+"views": 738,
+"published_text": "1d ago",
+"age_days_lower": 1,
+"age_days_mid": 1,
+"length_text": "9:40",
+"length_sec": 580
+},
+{
+"video_id": "YRrZvJHLDdg",
+"title": "Black Holes, Explained in 10 Minutes (It's Not a Hole)",
+"views_text": "2.8K",
+"views": 2800,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "10:49",
+"length_sec": 649
+},
+{
+"video_id": "nvZFOJFkl78",
+"title": "Every Kind of Rain in the Universe, Part 2: Snow That Falls Up",
+"views_text": "2.4K",
+"views": 2400,
+"published_text": "3d ago",
+"age_days_lower": 3,
+"age_days_mid": 3,
+"length_text": "8:36",
+"length_sec": 516
+},
+{
+"video_id": "XqIXCblZn0Q",
+"title": "Every Kind of Ocean in the Universe, Explained in 10 Minutes",
+"views_text": "8.2K",
+"views": 8200,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "9:58",
+"length_sec": 598
+},
+{
+"video_id": "uhKeBphmp-8",
+"title": "This Is What Newborn Stars Sound Like (Real NASA Data)",
+"views_text": "410",
+"views": 410,
+"published_text": "6d ago",
+"age_days_lower": 6,
+"age_days_mid": 6,
+"length_text": "7:32",
+"length_sec": 452
+},
+{
+"video_id": "Ou6SvHINWQg",
+"title": "The One Star Astronomers Use to Measure All the Others",
+"views_text": "1.5K",
+"views": 1500,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "9:14",
+"length_sec": 554
+},
+{
+"video_id": "2jE59ocBk84",
+"title": "Every Kind of Space Rock, Explained in 13 minutes",
+"views_text": "9.4K",
+"views": 9400,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "13:01",
+"length_sec": 781
+},
+{
+"video_id": "GN-MzV7zDmQ",
+"title": "Every Light in the Night Sky Explained in 9 Minutes",
+"views_text": "4.5K",
+"views": 4500,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "9:18",
+"length_sec": 558
+},
+{
+"video_id": "D3XOcWqtZw4",
+"title": "Every Kind of Storm in the Universe, Explained in 8 minutes",
+"views_text": "50K",
+"views": 50000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "7:57",
+"length_sec": 477
+},
+{
+"video_id": "UbUifWj5Hog",
+"title": "Every Kind of Rain in the Universe, Explained in 10 minutes",
+"views_text": "346K",
+"views": 346000,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "9:34",
+"length_sec": 574
+},
+{
+"video_id": "URU9x0S_dc0",
+"title": "12 Space Myths Almost Everyone Still Believes",
+"views_text": "5.1K",
+"views": 5100,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "10:35",
+"length_sec": 635
+},
+{
+"video_id": "__ocfzDDch8",
+"title": "Voyager 1 Is Almost One Light-Day Away. Here's How Far That Is",
+"views_text": "481",
+"views": 481,
+"published_text": "4w ago",
+"age_days_lower": 28,
+"age_days_mid": 31.5,
+"length_text": "7:44",
+"length_sec": 464
+},
+{
+"video_id": "iHKpeJa5rqw",
+"title": "Every Way the Universe Could End, Explained in 12 Minutes",
+"views_text": "6.5K",
+"views": 6500,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "12:14",
+"length_sec": 734
+},
+{
+"video_id": "stCwiwcmn9Q",
+"title": "Every Kind of Moon in the Universe, Explained in 7 Minutes",
+"views_text": "3.3K",
+"views": 3300,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "6:51",
+"length_sec": 411
+},
+{
+"video_id": "2xvoq9Tyuco",
+"title": "What If the Sun Disappeared Right Now?",
+"views_text": "772",
+"views": 772,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "7:26",
+"length_sec": 446
+},
+{
+"video_id": "wxdxDJqn_nY",
+"title": "The Fastest Things in the Universe, Ranked Up to Light Speed",
+"views_text": "1K",
+"views": 1000,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "8:31",
+"length_sec": 511
+},
+{
+"video_id": "eomcaaLhBdQ",
+"title": "What Happens If You Fall Into a Black Hole? Step by Step",
+"views_text": "624",
+"views": 624,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "8:05",
+"length_sec": 485
+},
+{
+"video_id": "LVOFOOXqtoU",
+"title": "Betelgeuse Might Be Hiding a Second Star Inside It",
+"views_text": "538",
+"views": 538,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "6:00",
+"length_sec": 360
+}
+],
+"vanity_url": "http://www.youtube.com/@BeepExplores",
+"joined_text": "Joined Aug 15, 2026",
+"joined_date": "2026-08-15",
+"total_views_text": "442,955 views",
+"total_views": 442955,
+"about_subs_text": "820 subscribers",
+"about_videos_text": "20 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@BeepExplores",
+"niches": [
+"space"
+],
+"sources": [
+"space:views"
+]
+}

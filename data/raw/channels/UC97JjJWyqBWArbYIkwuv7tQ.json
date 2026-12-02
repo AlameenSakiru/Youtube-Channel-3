@@ -1,0 +1,62 @@
+{
+"channel_id": "UC97JjJWyqBWArbYIkwuv7tQ",
+"fetched_utc": "2026-12-02T20:23:23.663334+00:00",
+"name": "Off the Spotlight",
+"handle": "@Offthe-Spotlight",
+"subs_text": "1 ",
+"videos_text": "3 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "aVdjK49TAWA",
+"title": "The Rise and Fall of an American City: Buffalo",
+"views_text": "44",
+"views": 44,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "39:51",
+"length_sec": 2391
+},
+{
+"video_id": "bHcaKC5H3_Y",
+"title": "Why America Abandoned the Town Burning Underground: Centralia",
+"views_text": "33",
+"views": 33,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "33:45",
+"length_sec": 2025
+},
+{
+"video_id": "cA2b0LLYPSA",
+"title": "The Rise and Fall of America s Greatest Industrial City: Detroit",
+"views_text": "159",
+"views": 159,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "40:48",
+"length_sec": 2448
+}
+],
+"vanity_url": "http://www.youtube.com/@Offthe-Spotlight",
+"joined_text": "Joined Nov 3, 2026",
+"joined_date": "2026-11-03",
+"total_views_text": "236 views",
+"total_views": 236,
+"about_subs_text": "1 subscriber",
+"about_videos_text": "3 videos",
+"country": "Brazil",
+"canonical_url": "http://www.youtube.com/@Offthe-Spotlight",
+"niches": [
+"industry_mining"
+],
+"sources": [
+"industry_mining:rel",
+"extra"
+]
+}

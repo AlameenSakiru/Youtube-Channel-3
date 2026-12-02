@@ -1,0 +1,84 @@
+{
+"channel_id": "UCNoLDnVreUyddLY-V_KadVA",
+"fetched_utc": "2026-12-02T20:27:54.408880+00:00",
+"name": "The Unlived Earth",
+"handle": "@TheUnlivedEarth",
+"subs_text": null,
+"videos_text": "5 ",
+"description": "Why do millions of square kilometres stay empty? We fly over the world's emptiest places in 3D \u2014 Greenland, deserts, frozen north \u2014 and explain the climate, geography and history that kept people away.",
+"family_safe": true,
+"keywords": "geography \"empty places\" \"why nobody lives\" Greenland deserts \"3D terrain\" maps \"uninhabited places\"",
+"videos": [
+{
+"video_id": "bJeYnHnEDOg",
+"title": "Why Nobody Lives in Antarctica \u2014 Minus 89 Degrees, Almost Empty",
+"views_text": "8",
+"views": 8,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "12:07",
+"length_sec": 727
+},
+{
+"video_id": "GzSaXJrULLo",
+"title": "Why Nobody Lives in the Atacama \u2014 The Driest Place on Earth, Almost Empty",
+"views_text": "2",
+"views": 2,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "12:51",
+"length_sec": 771
+},
+{
+"video_id": "Vh3-ykhRb2o",
+"title": "Why Nobody Lives in Siberia \u2014 Minus 68 Degrees, Almost Empty",
+"views_text": "6",
+"views": 6,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "12:59",
+"length_sec": 779
+},
+{
+"video_id": "AN6uo6GNDXE",
+"title": "Why Nobody Lives in the Sahara \u2014 9,200,000 km\u00b2, Almost Empty",
+"views_text": "4",
+"views": 4,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "13:18",
+"length_sec": 798
+},
+{
+"video_id": "ZRlDvHSYdJY",
+"title": "Why Nobody Lives in Greenland \u2014 56,000 People on the World's Largest Island",
+"views_text": "47",
+"views": 47,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "13:39",
+"length_sec": 819
+}
+],
+"vanity_url": "http://www.youtube.com/@TheUnlivedEarth",
+"joined_text": "Joined Nov 7, 2026",
+"joined_date": "2026-11-07",
+"total_views_text": "67 views",
+"total_views": 67,
+"about_subs_text": null,
+"about_videos_text": "5 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@TheUnlivedEarth",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

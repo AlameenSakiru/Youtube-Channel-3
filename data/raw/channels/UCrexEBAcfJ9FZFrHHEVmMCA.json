@@ -1,0 +1,73 @@
+{
+"channel_id": "UCrexEBAcfJ9FZFrHHEVmMCA",
+"fetched_utc": "2026-12-02T20:28:35.807904+00:00",
+"name": "BELOW ZERO",
+"handle": "@belowzero-r9q",
+"subs_text": "5 ",
+"videos_text": "6 ",
+"description": "\ud83c\udf0a Welcome to Below Zero \u2014 Explore the Unknown.\n\nDive into the mysterious depths of the ocean, where incredible creatures, hidden worlds, and untold secrets await.\n\nThrough cinematic 2D animations and immersive storytelling, we take you on extraordinary journeys into the unknown. Discover terrifying deep-sea creatures, explore forgotten underwater worlds, and experience what it's like to venture into places no human was meant to reach.\n\nFrom the darkest corners of the Mariana Trench to mysterious worlds beneath the ocean floor, every journey reveals something extraordinary.\n\nThe deeper you go, the more mysterious it gets.\n\n**Subscribe to Below Zero and explore what lies beneath.**\n\n\ud83c\udf11 The ocean hides more than you can imagine.\n",
+"family_safe": true,
+"keywords": "\"deep ocean\" \"ocean mysteries\" \"deep sea\" \"ocean facts\" \"unexplored ocean\" \"underwater world\" \"ocean exploration\" \"deep sea creatures\" \"mysterious ocean\" \"ocean stories\" \"underwater mysteries\" \"ocean documentary\" \"marine life\" \"abyssal zone\" \"hadal zone\" \"Mariana Trench\" \"deepest part of the ocean\" \"underwater survival\" \"ocean science\" \"strange sea creatures\" \"ocean discoveries\" \"deep sea exploration\" \"mysterious sea\" \"underwater world explained\" \"ocean explained\" \"sea mysteries\"",
+"videos": [
+{
+"video_id": "0MeQKl03CAE",
+"title": "A Shark Is Circling Your Raft at Point Nemo. What Do You Do?",
+"views_text": "30",
+"views": 30,
+"published_text": "10d ago",
+"age_days_lower": 10,
+"age_days_mid": 10,
+"length_text": "9:14",
+"length_sec": 554
+},
+{
+"video_id": "U9-2IuLILzA",
+"title": "You Wake Up at the Most Remote Place on Earth. Can You Survive 24 Hours?",
+"views_text": "78",
+"views": 78,
+"published_text": "13d ago",
+"age_days_lower": 13,
+"age_days_mid": 13,
+"length_text": "10:18",
+"length_sec": 618
+},
+{
+"video_id": "N1CIkcE7t80",
+"title": "POV: A Ghost Ship Just Sent You an SOS",
+"views_text": "25",
+"views": 25,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "9:04",
+"length_sec": 544
+},
+{
+"video_id": "TufRpKwhpO8",
+"title": "11,000 Meters Down, He Turned Off the Lights. Then Came 3 Knocks",
+"views_text": "34",
+"views": 34,
+"published_text": "2w ago",
+"age_days_lower": 14,
+"age_days_mid": 17.5,
+"length_text": "8:50",
+"length_sec": 530
+}
+],
+"vanity_url": "http://www.youtube.com/@belowzero-r9q",
+"joined_text": "Joined Oct 3, 2026",
+"joined_date": "2026-10-03",
+"total_views_text": "2,855 views",
+"total_views": 2855,
+"about_subs_text": "5 subscribers",
+"about_videos_text": "6 videos",
+"country": "United States",
+"canonical_url": "http://www.youtube.com/@belowzero-r9q",
+"niches": [
+"world_geography"
+],
+"sources": [
+"world_geography:rel",
+"extra"
+]
+}

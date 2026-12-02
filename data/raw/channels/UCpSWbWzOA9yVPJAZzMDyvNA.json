@@ -1,0 +1,73 @@
+{
+"channel_id": "UCpSWbWzOA9yVPJAZzMDyvNA",
+"fetched_utc": "2026-12-02T20:36:38.864675+00:00",
+"name": "How Giants Fall",
+"handle": "@HowGiantsFall-d2c",
+"subs_text": "1 ",
+"videos_text": "4 ",
+"description": "How Giants Fall \u2014 the stories of the world's biggest buildings, companies and empires: how they rose, how they ruled, and how they fell. Cinematic documentaries, verified facts, and stories that make you look twice. New documentary every week.",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "1ajBXiswcmA",
+"title": "How Humans Built a Bridge That Shouldn't Exist \u2014 The Golden Gate Bridge",
+"views_text": "0",
+"views": 0,
+"published_text": "18h ago",
+"age_days_lower": 0.75,
+"age_days_mid": 0.75,
+"length_text": "20:03",
+"length_sec": 1203
+},
+{
+"video_id": "hLNPMFHJkLc",
+"title": "How Humans Dug Under the Sea \u2014 The Channel Tunnel ",
+"views_text": "0",
+"views": 0,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "20:31",
+"length_sec": 1231
+},
+{
+"video_id": "-cYtscE9Ezw",
+"title": "How a Broke, Jobless America Built the Biggest Dam on Earth",
+"views_text": "1",
+"views": 1,
+"published_text": "7d ago",
+"age_days_lower": 7,
+"age_days_mid": 7,
+"length_text": "20:34",
+"length_sec": 1234
+},
+{
+"video_id": "mJ2k2xf3xCM",
+"title": "828 Metres: How Humans Built the Tallest Building on Earth",
+"views_text": "1",
+"views": 1,
+"published_text": "8d ago",
+"age_days_lower": 8,
+"age_days_mid": 8,
+"length_text": "21:52",
+"length_sec": 1312
+}
+],
+"vanity_url": "http://www.youtube.com/@HowGiantsFall-d2c",
+"joined_text": "Joined Aug 21, 2026",
+"joined_date": "2026-08-21",
+"total_views_text": "2 views",
+"total_views": 2,
+"about_subs_text": "1 subscriber",
+"about_videos_text": "4 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@HowGiantsFall-d2c",
+"niches": [
+"roads_infrastructure"
+],
+"sources": [
+"roads_infrastructure:rel",
+"extra"
+]
+}

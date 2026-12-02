@@ -1,0 +1,117 @@
+{
+"channel_id": "UCuCKO17jj9SIOSe6MJHxkOQ",
+"fetched_utc": "2026-12-02T20:32:59.434901+00:00",
+"name": "5 Minutes World History ",
+"handle": "@5minutesworldhistory",
+"subs_text": "35 ",
+"videos_text": "41 ",
+"description": "",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "ttC63cmTiDI",
+"title": "423 Years of American History in 10 Minutes",
+"views_text": "22",
+"views": 22,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "10:12",
+"length_sec": 612
+},
+{
+"video_id": "clDn86KXEwI",
+"title": "Why Knights Got Off Their Horses",
+"views_text": "18",
+"views": 18,
+"published_text": "4d ago",
+"age_days_lower": 4,
+"age_days_mid": 4,
+"length_text": "10:21",
+"length_sec": 621
+},
+{
+"video_id": "QWg3l_KOjPc",
+"title": "The History of the World in 15 Minutes",
+"views_text": "91",
+"views": 91,
+"published_text": "5d ago",
+"age_days_lower": 5,
+"age_days_mid": 5,
+"length_text": "15:45",
+"length_sec": 945
+},
+{
+"video_id": "03-mEUYuXek",
+"title": "I Tested Legal Chinese Stimulants",
+"views_text": "87",
+"views": 87,
+"published_text": "3w ago",
+"age_days_lower": 21,
+"age_days_mid": 24.5,
+"length_text": "25:29",
+"length_sec": 1529
+},
+{
+"video_id": "VCr0GbHSRd4",
+"title": "The Most Confusing Battle of WW2  Operation Crusader 1941 Documentary",
+"views_text": "61",
+"views": 61,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "23:05",
+"length_sec": 1385
+},
+{
+"video_id": "gi-X30I3wLg",
+"title": "2001 Invasion of Afghanistan Ousting the Taliban Documentary",
+"views_text": "155",
+"views": 155,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "27:31",
+"length_sec": 1651
+},
+{
+"video_id": "bKgg91wRUds",
+"title": "Soviet War in Afghanistan 1979 1989 Full Documentary",
+"views_text": "114",
+"views": 114,
+"published_text": "1mo ago",
+"age_days_lower": 30.44,
+"age_days_mid": 45.66,
+"length_text": "1:14:45",
+"length_sec": 4485
+},
+{
+"video_id": "yERaO2Lj6WU",
+"title": "The Failed US Invasion of Canada 1812 Documentary - The shocking 1812 American military disaster",
+"views_text": "241",
+"views": 241,
+"published_text": "2mo ago",
+"age_days_lower": 60.88,
+"age_days_mid": 76.1,
+"length_text": "27:57",
+"length_sec": 1677
+}
+],
+"vanity_url": "http://www.youtube.com/@5minutesworldhistory",
+"joined_text": "Joined Oct 2, 2025",
+"joined_date": "2025-10-02",
+"total_views_text": "16,197 views",
+"total_views": 16197,
+"about_subs_text": "35 subscribers",
+"about_videos_text": "41 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@5minutesworldhistory",
+"niches": [
+"us_places"
+],
+"sources": [
+"us_places:rel",
+"extra"
+]
+}

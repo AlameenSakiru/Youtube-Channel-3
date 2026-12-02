@@ -1,0 +1,51 @@
+{
+"channel_id": "UCPRMawSb9Yd2wZBAu0oMgew",
+"fetched_utc": "2026-12-02T20:23:47.264769+00:00",
+"name": "Coal Camp Chronicle",
+"handle": "@CoalCampChronicle",
+"subs_text": "31 ",
+"videos_text": "49 ",
+"description": "Calm, narrated documentaries about the coal camps and company towns of Appalachia: the company store, the camp school, Saturday nights, and the people who stayed after the mines went quiet. Real places, real history, from Southwest Virginia, West Virginia, Kentucky and Tennessee. New stories every week.",
+"family_safe": true,
+"keywords": "",
+"videos": [
+{
+"video_id": "WdCZCe8GAmg",
+"title": "Did Coal Miners Really Owe Their Souls to the Company Store?",
+"views_text": "122",
+"views": 122,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "20:25",
+"length_sec": 1225
+},
+{
+"video_id": "jt9zDXuhXP0",
+"title": "The 13-Foot Coal Seam That Built a Town | Pocahontas, VA",
+"views_text": "135",
+"views": 135,
+"published_text": "2d ago",
+"age_days_lower": 2,
+"age_days_mid": 2,
+"length_text": "22:55",
+"length_sec": 1375
+}
+],
+"vanity_url": "http://www.youtube.com/@CoalCampChronicle",
+"joined_text": "Joined May 15, 2025",
+"joined_date": "2025-05-15",
+"total_views_text": "29,856 views",
+"total_views": 29856,
+"about_subs_text": "31 subscribers",
+"about_videos_text": "49 videos",
+"country": null,
+"canonical_url": "http://www.youtube.com/@CoalCampChronicle",
+"niches": [
+"industry_mining"
+],
+"sources": [
+"industry_mining:rel",
+"extra"
+]
+}
