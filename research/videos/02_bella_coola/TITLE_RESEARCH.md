@@ -6,7 +6,7 @@
 | Until 1953 Highway 20 ended at Anahim Lake, 137 km from Bella Coola; the **province "considered the terrain too difficult and refused to extend it"** | Wikipedia, BC Highway 20 (citing *A Road Runs West*) |
 | **Local volunteers** finished the "Freedom Road" with **two bulldozers** and **supplies bought on credit**. The Board of Trade, led by Cliff Kopas, organized it; Alf Bracewell (D6) and George Dalshaug (TD18) drove the bulldozers | Wikipedia; Gerry Bracewell site; Bella Coola Valley Museum (via search) |
 | The bulldozers **met on 26 Sept 1953**; official opening **18 July 1955** (by Public Works Minister Phil Gaglardi) | Wikipedia; The Tyee (via search). ⚠️ One lodge site says "August 1953", so use Sept 26 |
-| "The Hill": a 9 km section with **grades up to 18%**, drops up to **320 m without guardrails**, in places one vehicle wide; Heckman Pass at 1,524 m | Wikipedia |
+| "The Hill": Wikipedia gives a 9 km section with **grades up to 18%**; ⚠️ The Tyee (2025, on site) says **15% grades today** and a drop of **1,200 m over 18 km**. Use The Tyee's figures, drops up to **320 m without guardrails**, in places one vehicle wide; Heckman Pass at 1,524 m | Wikipedia |
 | Bella Coola is where **Alexander Mackenzie** reached the Pacific in **1793**, the first recorded crossing of the continent north of Mexico; it's Nuxalk territory; valley population 2,163 (2021) | Wikipedia |
 
 ## What already exists on YouTube (most viewed + relevance, 6 queries, 118 long videos)
@@ -34,12 +34,12 @@
 - It's a true, specific, hopeful hook (an underdog story) and doesn't use the danger words that tested neutral.
 - No existing video uses this angle.
 
-**A/B test backup:** *Bella Coola Hill: The 18% Grade, No-Guardrail Road Locals Built When the Province Said No*
+**A/B test backup:** *Bella Coola Hill: The No-Guardrail Mountain Road Locals Built When the Province Said No* (the earlier "18% Grade" version was dropped because The Tyee's 2025 on-site reporting says the grades today reach 15%)
 
 **Thumbnail:**
-- **Text:** `BELLA COOLA HILL` (snow) + `BUILT BY LOCALS` (gold), plus a small `18% GRADE` tag and the BRITISH COLUMBIA pill.
+- **Text:** `BELLA COOLA HILL` (snow) + `BUILT BY LOCALS` (gold), plus a small `NO GUARDRAILS` tag and the BRITISH COLUMBIA pill.
 - **Photo:** a real photo of the switchbacks. Check Wikimedia Commons *Category:British Columbia Highway 20* for a licensed one.
 
-**SEO (description, first 2 lines):** "Bella Coola Hill on Highway 20 in British Columbia climbs from the valley floor to 1,524-metre Heckman Pass, with grades up to 18% and drops of up to 320 metres without guardrails. In 1953 the province refused to build it, so the people of Bella Coola did it themselves with two bulldozers and supplies bought on credit."
+**SEO (description, first 2 lines):** "Bella Coola Hill on Highway 20 in British Columbia climbs from the valley floor to 1,524-metre Heckman Pass, with grades of up to 15% and no guardrails, dropping 1,200 metres in 18 km. In 1953 the province refused to build it, so the people of Bella Coola did it themselves with two bulldozers and supplies bought on credit."
 
 **Tags:** `Bella Coola, Bella Coola Hill, Highway 20, Freedom Road, Chilcotin Highway, Heckman Pass, dangerous roads Canada, steepest road Canada, British Columbia history, Nuxalk`
