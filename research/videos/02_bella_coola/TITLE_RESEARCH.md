@@ -40,6 +40,6 @@
 - **Text:** `BELLA COOLA HILL` (snow) + `BUILT BY LOCALS` (gold), plus a small `18% GRADE` tag and the BRITISH COLUMBIA pill.
 - **Photo:** a real photo of the switchbacks. Check Wikimedia Commons *Category:British Columbia Highway 20* for a licensed one.
 
-**SEO (description, first 2 lines):** "Bella Coola Hill on Highway 20 in British Columbia drops 1,500 metres with grades up to 18% and no guardrails. In 1953 the province refused to build it, so the people of Bella Coola did it themselves with two bulldozers and supplies bought on credit."
+**SEO (description, first 2 lines):** "Bella Coola Hill on Highway 20 in British Columbia climbs from the valley floor to 1,524-metre Heckman Pass, with grades up to 18% and drops of up to 320 metres without guardrails. In 1953 the province refused to build it, so the people of Bella Coola did it themselves with two bulldozers and supplies bought on credit."
 
 **Tags:** `Bella Coola, Bella Coola Hill, Highway 20, Freedom Road, Chilcotin Highway, Heckman Pass, dangerous roads Canada, steepest road Canada, British Columbia history, Nuxalk`
