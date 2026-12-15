@@ -20,11 +20,13 @@
 | Claim | Source |
 |---|---|
 | *Ice Road Truckers* season 1 (History, 2007) was filmed on the **Tibbitt to Contwoyto Winter Road**; after the show, cameras were banned from 2008 and season 2 moved to the Tuktoyaktuk road | Wikipedia (TCWR; *Ice Road Truckers* season 1), via search |
-| **No road for the 2026–27 season**; the joint-venture committee isn't planning a 2027 program; planning to resume for 2028; Ekati (in receivership, PwC) gets no dedicated road; Diavik is near the end of its life | Cabin Radio (14 Sept 2026), CKLB (16 Sept 2026), CBC/RCI (17 Sept 2026); Wikipedia: "Construction for 2027 has been cancelled" |
+| **No road for the 2026–27 season**: the joint-venture committee isn't planning a 2027 program, and planning is expected to resume for 2028 (it "could restart" if needed). Ekati (in receivership, PwC) gets no road. Diavik stopped producing on 26 Mar 2026. This is the first time since 1982 | JV release (16 Sept 2026); CBC (14 Sept 2026); RCI (15 Sept 2026); CKLB (16 Sept 2026). Cabin Radio broke it but blocks automated reading |
 | **400–600 km**, the "world's longest heavy-haul ice road", **85–87% on frozen lakes**, open 8–10 weeks from late January; loaded trucks max 25 km/h; first built 1982 (earlier routes 1960–61 and 1979) | Wikipedia, TCWR |
 | **>$20 million a year** to build and maintain | CKLB (16 Sept 2026) |
 | **Bathurst caribou: ~470,000 (mid-1980s) → 3,609 (2025)** = −99.2%; 6,851 in 2022 | Government of NWT, 2025 survey release |
-| Mines and roads have disrupted the herd's migration (new maps, Dec 2025); a local hunter hopes the pause helps the herd heal | University of Wyoming / WWF (Dec 2025); CBC/RCI (Sept 2026) |
+| The mine ice roads are "almost completely impermeable" to caribou (new maps, 18 Dec 2025). Marc Whitford (North Slave Métis Alliance) says no road access will likely give the herds a break from hunters. Bobby Drygeese (YKDFN): "It'll be good for caribou to replenish." GNWT: the effect is "difficult to predict". GNWT's own wording: the herd "has declined by 99% over the past 30 years" | UWyo/WWF; CBC 14 Sept 2026; CKLB 17 Sept 2026; GNWT 21 Mar 2025 |
+
+**Corrected 15 Dec after reading the primary sources:** dates (CBC 14 Sept, RCI 15 Sept, JV 16 Sept, not 17 Sept), and the "local hunter" was Marc Whitford, president of the North Slave Métis Alliance, paraphrased by CBC. Full sourcing is in `RESEARCH.md`.
 
 **Honesty note for the script:** **the road didn't cause the decline on its own.** Harvest, climate, predators and industrial disturbance all play a part, so say "could help", never "will save". Also cover the truckers and Yellowknife jobs lost; that's the other side.
 
