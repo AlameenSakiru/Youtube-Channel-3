@@ -17,6 +17,8 @@ for c in sys.argv[2:]:
         g = lambda k: re.sub("<[^>]+>", "", html.unescape(m.get(k, {}).get("value", "")))[:150].strip()
         items.append({"file": p["title"], "page": ii.get("descriptionurl"), "license": g("LicenseShortName"), "artist": g("Artist"),
                       "date": g("DateTimeOriginal"), "w": ii.get("width"), "h": ii.get("height")})
-    out[c] = items; print(c, len(items), flush=True); time.sleep(8)
+    out[c] = items; print(c, len(items), flush=True)
+    json.dump(out, open(sys.argv[1], "w"), indent=1)  # save after every category
+    time.sleep(8)
 json.dump(out, open(sys.argv[1], "w"), indent=1)
 print("done")
