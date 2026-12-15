@@ -1,7 +1,7 @@
 # SCRIPT — Canada's Ice Road Truckers Road Is Closed This Winter. A Caribou Herd Down 99% Could Get a Break
 
 **Channel:** True West Canada
-**Length:** 3,142 words of narration, about **20:57 at 150 words per minute** (roughly 22–24 minutes with pauses and visuals). That sits in the 15–25 minute band that broke out most in our data. Don't pad it.
+**Length:** 3,170 words of narration, about **21:08 at 150 words per minute** (roughly 22–24 minutes with pauses and visuals). That sits in the 15–25 minute band that broke out most in our data. Don't pad it.
 **Voice:** calm, curious, documentary pace. Pause about one second at each `/`.
 
 **Pronunciation (approximate; check before recording, and set phonetic spellings in the AI voice tool if needed):**
@@ -54,7 +54,7 @@ This is the story of a road made of ice: why it's closing, who loses, and what m
 
 ---
 
-## 1. THE ROAD FROM THE TV SHOW (1:08–3:26)
+## 1. THE ROAD FROM THE TV SHOW (1:08–3:36)
 
 **VISUAL:** Map zoom: Yellowknife, the Ingraham Trail (Highway 4) heading east, ending at Tibbitt Lake.
 **ON-SCREEN:** `TIBBITT LAKE · END OF HIGHWAY 4`
@@ -84,9 +84,11 @@ It became a hit. And the people who ran the road weren't thrilled. According to 
 The show simply moved. Season two was filmed on a different ice road, to Tuktoyaktuk on the Arctic coast. /
 And here's a detail fans may not know: that famous opening shot, the truck crashing through the ice? It was a miniature model, filmed in a studio.
 
+But the truckers were never the only ones out on that frozen country every winter. / Hold on to that thought. We'll come back to it.
+
 ---
 
-## 2. HOW YOU BUILD A ROAD ON A LAKE (3:26–5:32)
+## 2. HOW YOU BUILD A ROAD ON A LAKE (3:36–5:44)
 
 **VISUAL:** Stock: snow ploughs clearing lake ice; close-up of clear black ice.
 
@@ -102,7 +104,7 @@ Then the ice is measured. The first machine onto the lakes is a Swedish-made Hä
 **ON-SCREEN:** `74 cm TO OPEN · 100 cm FOR FULL LOADS`
 
 The road can't open until the ice is at least seventy-four centimetres thick, about twenty-nine inches. Full-weight loads have to wait until it's a metre thick. /
-On the lakes, the road is about fifty metres wide, wide enough for trucks to pass in a blizzard. The portages are narrower, packed with snow and flooded to put a skin of ice on top.
+On the lakes, the road is about fifty metres wide, so trucks can pass each other, and so a blizzard can't easily block it. The portages are narrower, packed with snow and flooded to put a skin of ice on top.
 
 **VISUAL:** Animated convoy: four trucks, then a gap, then four more.
 **ON-SCREEN:** `CONVOYS OF 4 · EVERY 20 MINUTES`
@@ -118,7 +120,7 @@ Diamonds.
 
 ---
 
-## 3. DIAMONDS UNDER THE TUNDRA (5:32–7:04)
+## 3. DIAMONDS UNDER THE TUNDRA (5:44–7:16)
 
 **VISUAL:** Map: Lac de Gras, with pins for Ekati, Diavik and Gahcho Kué.
 
@@ -142,7 +144,7 @@ For two decades, these mines turned the winter road into one of the most importa
 
 ---
 
-## 4. 2026: THE YEAR IT RAN OUT (7:04–9:03)
+## 4. 2026: THE YEAR IT RAN OUT (7:16–9:15)
 
 **VISUAL:** Graph: loads north, 2007 (10,922) vs 2026 (~3,200).
 **ON-SCREEN:** `2007: 10,922 LOADS · 2026: ~3,200`
@@ -172,7 +174,7 @@ But for now, the trucks aren't coming. / CBC reported it would be the first time
 
 ---
 
-## 5. WHAT'S LOST (9:03–10:30)
+## 5. WHAT'S LOST (9:15–10:42)
 
 **VISUAL:** Yellowknife streets in winter, the Ingraham Trail, a truck yard (stock or licensed).
 
@@ -193,7 +195,7 @@ Because the trucks were never the only ones travelling across that frozen countr
 
 ---
 
-## 6. THE OTHER TRAVELLERS (10:30–12:24)
+## 6. THE OTHER TRAVELLERS (10:42–12:37)
 
 **VISUAL:** Stock: caribou herd crossing snow, wide; then a map of the Bathurst range from the NWT down toward northern Saskatchewan and up to Bathurst Inlet.
 **ON-SCREEN:** `BATHURST CARIBOU HERD`
@@ -218,7 +220,7 @@ And in 2025, the latest survey found just three thousand six hundred and nine ad
 
 **ON-SCREEN:** `−99%`
 
-From four hundred and seventy thousand to about three and a half thousand. / The territorial government's own words: the Bathurst herd "has declined by 99% over the past 30 years."
+From four hundred and seventy thousand to just over three and a half thousand. / The territorial government's own words: the Bathurst herd "has declined by 99% over the past 30 years."
 
 Since 2015, hunting the Bathurst herd has been banned altogether inside a protected zone that moves with the animals. Hunting rules have changed and management plans have been written. And the herd has kept falling.
 
@@ -226,7 +228,7 @@ For the Dene, Métis and Inuit communities of this region, caribou have been foo
 
 ---
 
-## 7. A WALL MADE OF ICE (12:24–16:05)
+## 7. A WALL MADE OF ICE (12:37–16:16)
 
 **VISUAL:** Map overlay: the ice road line cutting across the caribou winter range. Animate dots (caribou) stopping at the line and moving parallel to it.
 
@@ -254,7 +256,7 @@ Inuit hunters see the same thing on winter roads. Allen Niptanatiak, who chairs 
 
 **VISUAL:** Photo of an inuksuk on the tundra (Commons, licensed).
 
-People here have known this for a very long time. For thousands of years, Inuit built lines of stone figures called inuksuit across the tundra to steer caribou where hunters wanted them. As one caribou researcher at Université Laval put it, "It's been known for thousands of years that caribou don't want to cross" human-made lines across the landscape. "You can imagine a standard road with traffic is just that on steroids."
+People here have known this for a very long time. Traditionally, Inuit built short stone structures called inuksuit on the tundra, to funnel caribou where hunters wanted them. As one caribou researcher at Université Laval put it, "It's been known for thousands of years that caribou don't want to cross" human-made lines across the landscape. "You can imagine a standard road with traffic is just that on steroids."
 
 **VISUAL:** Neutral footage: a frozen lake, sunset, no people. No images of dead animals.
 
@@ -266,7 +268,7 @@ Most hunters follow the rules and their teachings. But in the 2024-to-2025 seaso
 
 ---
 
-## 8. A WINTER WITHOUT THE ROAD (16:05–18:52)
+## 8. A WINTER WITHOUT THE ROAD (16:16–19:02)
 
 **VISUAL:** Empty frozen lake, wind-blown snow, no tracks. Silence for two seconds.
 
@@ -299,7 +301,7 @@ But for the first time in a generation, scientists and guardians get to see what
 
 ---
 
-## 9. WHAT COMES NEXT (18:52–20:10)
+## 9. WHAT COMES NEXT (19:02–20:20)
 
 **VISUAL:** Map: a dashed line for the proposed all-season corridor from the NWT north-east to Grays Bay on the Arctic coast, crossing the Bathurst range near the calving grounds.
 **ON-SCREEN:** `PROPOSED: ARCTIC ECONOMIC AND SECURITY CORRIDOR`
@@ -314,7 +316,7 @@ That's why this winter matters to people on every side of that debate. / The gua
 
 ---
 
-## 10. CLOSE (20:10–20:57)
+## 10. CLOSE (20:20–21:08)
 
 **VISUAL:** Slow drift across tundra at dusk. A small group of caribou in the distance (stock, labelled "caribou (illustrative)").
 
