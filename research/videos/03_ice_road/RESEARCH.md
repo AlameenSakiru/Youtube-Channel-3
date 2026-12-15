@@ -202,7 +202,44 @@ ice road truckers, ice roads in canada, tibbitt to contwoyto winter road, ice ro
 ---
 
 ## 8. Image sources found on Wikimedia Commons
-(see `commons_images.json`; filled in below after the lookup)
+Full list with links in `commons_images.json`.
+- **Found:** 40 files from three categories.
+- **No Commons images:** the Tibbitt to Contwoyto Winter Road, Diavik and Ekati.
+- **Not read:** Wikimedia rate-limited the barren-ground caribou and inuksuit categories, so those were never fetched. Use stock footage for those shots.
+- **Check before use:** the content of the starred (★) files hasn't been confirmed. Open each one on Commons first; we stopped rather than keep requesting.
+
+**Licence rules:**
+- **CC0 / public domain:** free; credit is optional but good practice.
+- **CC BY:** credit the author and the licence in the description.
+- **CC BY-SA:** credit as above. If you change the image (crop, text overlay), the changed image should carry the same licence. Putting it unchanged in a video with credit is the usual practice.
+
+### Best picks by chapter
+| Use | File | Licence | Author | Date |
+|---|---|---|---|---|
+| **Thumbnail / cold open** ★ | NWT Ice Road (Unsplash).jpg (4368×2912) | **CC0** | Shannon McInnes | 2017 |
+| Cold open / ch.2 trucks ★ (author is an ice-road trucker and writer; may be this road) | Truck shot Ice Road.jpg (4290×2856) | CC BY-SA 3.0 | MJ Preston | Mar 2013 |
+| Ch.1 / ch.4: Yellowknife dispatch point (low-res, 604 px, so use small or with a slow blur) ★ | Dispatch point Yellowknife.jpg | CC BY 2.0 | Marke Clinger | Mar 2009 |
+| Ch.1: where the highway ends | End of The Road - Yellowknife, Canada (5325754204).jpg | CC BY-SA 2.0 | TravelingOtter | Nov |
+| Ch.1: end of the Ingraham Trail ★ | IngrahamTrailEnd-DSC00733.jpg (portrait) | CC BY-SA 4.0 | DrReload | — |
+| Ch.1: Ingraham Trail | Ingraham Trail.JPG | CC BY-SA 3.0 | CambridgeBayWeather | Jul 2008 |
+| Ch.2: "it really is ice" close-up | Taking a stroll on the ice road, it really is ice!.jpg | CC BY 2.0 | US Mission Canada | — |
+| Ch.8 / close: quiet night on the ice | Northern lights on the ice road.jpg | CC BY-SA 4.0 | SenileSlayer15 | Feb 2019 |
+| Ch.1: the show moved to Tuktoyaktuk (label it as the Mackenzie River ice road) | Mackenzie River ice road -d.jpg | CC BY 2.0 | Ian Mackenzie | Apr 2008 |
+| Ch.1: Tuktoyaktuk | Tuktoyaktuk Panorama.jpg (very wide) | CC BY 3.0 | Dlogic | Mar 2010 |
+| Ch.2: other northern ice roads, labelled "an ice road in Nunavut" | Ice Road to West Arm Cambridge Bay.JPG | CC BY-SA 3.0 | CambridgeBayWeather | Mar 2011 |
+| Ch.2 B-roll, labelled "a winter road in northern Alberta" | Fort Chipewyan ice road junction 2020.JPG; Peace-Athabasca Delta road.JPG | **CC0** | awmcphee | Feb 2020 |
+| History texture (optional): ice roads are old in Canada | Quebec ice bridge (HS85-10-23065).jpg (c.1910) | Public domain | Alfred Dupré | c.1910 |
+
+**Labelling rule:** any photo that isn't the Tibbitt to Contwoyto road gets an on-screen label saying where it is (e.g. "Ice road, Mackenzie River, NWT"). Never pass another road off as this one.
+
+### Still needed (stock or permission)
+- **Caribou herds on snow:** Pexels/Pixabay. Label "caribou (illustrative)".
+- **The diamond mines from the air:** ask Rio Tinto (Diavik) and De Beers (Gahcho Kué) media pages, or use a map instead.
+- **Real TCWR photos:**
+  - the JV gallery (jvtcwinterroad.ca/gallery)
+  - the North Slave Métis Alliance guardian photos
+  - GNWT caribou survey photos
+  Email each one for permission first.
 
 ---
 
