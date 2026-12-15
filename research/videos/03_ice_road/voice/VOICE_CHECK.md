@@ -11,10 +11,15 @@
 - Most differences are the transcriber mishearing ("crews" → "cruise", "carats" → "carrots"), not the voice.
 - This check can't hear pronunciation. It can only show where something *may* be wrong. Listen to the spots below.
 
-## Must fix
-- **Section 11 (the close) is missing.** The recording ends after section 10 ("…what happens when the trucks go away").
-  - Generate section 11 on its own, with the same voice and settings, and save it as `11.mp3`.
-  - It contains the payoff ("caribou crossing stone"), the final line and the subscribe ask.
+## Section 11 — added 15 Dec
+`11.mp3` was recorded separately: 0:44 long, −14.6 LUFS, peak −0.3 dB.
+- **Words:** all 129 are there, with nothing skipped.
+- **"Tłı̨chǫ" (at 0:12.6):** transcribed as "tweets oh". Listen to check it sounds like "TLEE-chon".
+- **Pace:** 177 words/min, the fastest section. The close should be the slowest part of the video. In the edit, add:
+  - **1 s** after "caribou crossing stone." (0:15.5)
+  - **2 s** before "Maybe, out there in the dark…" (0:26.0)
+  - **2 s** after "…finally get to cross." (0:30.6), before the subscribe ask
+  These three pauses bring the close to about 0:49.
 
 ## Listen to these spots (about 2 minutes in total)
 | What | Where |
@@ -59,9 +64,9 @@
 | 08 | 3:37 |
 | 09 | 2:32 |
 | 10 | 1:14 |
-| 11 | missing |
+| 11 | 0:44 |
 
-**Total so far:** 19:21. Adding section 11 should bring it to about 20 minutes.
+**Total:** 20:05 before added pauses (about 20:30 with the pauses below).
 
 ## Fix pace and pauses in the edit (no need to regenerate)
 Add silence by hand at these points:
