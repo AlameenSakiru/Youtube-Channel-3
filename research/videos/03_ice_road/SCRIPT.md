@@ -22,6 +22,8 @@
 - The road is **paused**, not gone forever. Never say the road caused the caribou decline.
 - No *Ice Road Truckers* footage, music, stills or cast names.
 
+**Voiceover version:** `Ice_Road_Voiceover_Script.docx` (one shaded box per audio file, all numbers written out in words) and `NARRATION.txt` are what the AI voice reads. This file is the edit plan.
+
 **How to read this file:**
 - `VISUAL` lines and `ON-SCREEN` text are production notes. They are **not read aloud**.
 - Narration is the plain paragraphs.
@@ -193,6 +195,8 @@ So this isn't a happy ending. / But it isn't the whole story either.
 
 Because the trucks were never the only ones travelling across that frozen country.
 
+If you're finding this interesting, subscribe. We tell the stories of Western Canada and the North that most people never hear.
+
 ---
 
 ## 6. THE OTHER TRAVELLERS (10:42–12:37)
@@ -244,7 +248,7 @@ Impermeability. / In other words, for caribou, the ice road works almost like a 
 **VISUAL:** Stock of a lone snowmobile or pickup on a winter road; tundra; guardian camp (licensed NSMA photo if permission given).
 
 Since 2020, guardians from the North Slave Métis Alliance have been monitoring the road. Since 2024, they've kept a camp on it for the whole season, watching. Orna Phelan, the Alliance's wildlife biologist, told Mongabay that since 2024 they've seen caribou walk parallel to the road, but only once seen them actually cross it. /
-"From our perspective," she said, "it seems like big trucks and loud noises are dissuading the caribou from the road."
+"From our perspective," Phelan said, "it seems like big trucks and loud noises are dissuading the caribou from the road."
 
 **ON-SCREEN:** `STORM CLOSES ROAD → 24 HOURS OF SILENCE → CARIBOU CROSS`
 
@@ -332,7 +336,7 @@ Maybe, out there in the dark, a few caribou will finally get to cross.
 **ON-SCREEN:** `TRUE WEST CANADA`
 **END SCREEN:** next video + the "The North" playlist.
 
-If you want more stories from the places in Western Canada and the North that most people never get to see, subscribe. / There's a lot more of this country to explore.
+If you want more stories from the places in Western Canada and the North that most people never get to see, subscribe. / And if you live up north, tell us in the comments what this winter looks like without the road.
 
 ---
 
