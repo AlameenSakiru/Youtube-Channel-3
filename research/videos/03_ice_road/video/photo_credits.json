@@ -1,0 +1,56 @@
+{
+ "herd": {
+  "file": "photos/nps_gaar-caribou-jared-hughey-2016.jpg",
+  "on_screen_credit": "Caribou, Western Arctic herd, Alaska (illustrative) · NPS / Jared Hughey",
+  "source": "https://www.nps.gov/gaar/learn/nature/caribou.htm",
+  "licence": "U.S. National Park Service photo (NPS/Jared Hughey), public domain"
+ },
+ "run": {
+  "file": "photos/nps_2013-cover-photo.jpg",
+  "on_screen_credit": "Caribou in spring, Alaska (illustrative) · NPS / Kyle Joly",
+  "source": "https://www.nps.gov/im/arcn/caribou.htm",
+  "licence": "Credited \"Kyle Joly\" on an NPS page; NPS biologist; public-domain status not stated explicitly"
+ },
+ "diavik": {
+  "file": "photos/nasa_PIA21536.jpg",
+  "on_screen_credit": "Diavik mine, Lac de Gras, from NASA's Terra satellite (false colour) · NASA/METI/AIST/Japan Space Systems, U.S./Japan ASTER Science Team",
+  "source": "https://images.nasa.gov/details/PIA21536",
+  "licence": "NASA imagery, public domain (US Gov), no endorsement implied",
+  "original_title": "Diavik Mine, Canada"
+ },
+ "lakes": {
+  "file": "photos/nasa_PIA13963.jpg",
+  "on_screen_credit": "Lake country in Nunavut from NASA's Terra satellite (false colour) · NASA/GSFC/METI/ERSDAC/JAROS, U.S./Japan ASTER Science Team",
+  "source": "https://images.nasa.gov/details/PIA13963",
+  "licence": "NASA imagery, public domain (US Gov), no endorsement implied",
+  "original_title": "Nunavut Territory, Canada"
+ },
+ "delta": {
+  "file": "photos/nasa_PIA10620.jpg",
+  "on_screen_credit": "Mackenzie River Delta, NWT, in summer, from NASA's Terra satellite · NASA/GSFC/METI/ERSDAC/JAROS, U.S./Japan ASTER Science Team",
+  "source": "https://images.nasa.gov/details/PIA10620",
+  "licence": "NASA imagery, public domain (US Gov), no endorsement implied",
+  "original_title": "Mackenzie River Delta, Canada"
+ },
+ "aurora": {
+  "file": "photos/nasa_iss072e709711.jpg",
+  "on_screen_credit": "Aurora over Canada, from the International Space Station · NASA",
+  "source": "https://images.nasa.gov/details/iss072e709711",
+  "licence": "NASA imagery, public domain (US Gov), no endorsement implied",
+  "original_title": "The aurora borealis crowns Earth's horizon above Canada"
+ },
+ "aurora2": {
+  "file": "photos/nasa_iss073e0780439.jpg",
+  "on_screen_credit": "Aurora over Canada, from the International Space Station · NASA / Jonny Kim",
+  "source": "https://images.nasa.gov/details/iss073e0780439",
+  "licence": "NASA imagery, public domain (US Gov), no endorsement implied",
+  "original_title": "A diffuse aurora glows above Earth's horizon over Canada"
+ },
+ "dempster": {
+  "file": "photos/wm_Dempster_Highway_ice_road_crossing_at_Tsiigehtchic.jpg",
+  "on_screen_credit": "An ice road crossing at Tsiigehtchic, NWT (a different ice road) · OhanaUnited, CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dempster_Highway_ice_road_crossing_at_Tsiigehtchic.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "OhanaUnited"
+ }
+}
