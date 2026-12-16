@@ -1,0 +1,4810 @@
+{
+"ca_elnino_vs_winter": {
+"terms": [
+"el nino",
+"no snow",
+"winter forecast",
+"polar vortex",
+"ice road"
+],
+"data": [
+{
+"time": "1789516800",
+"formattedTime": "Sep 16, 2026",
+"formattedAxisTime": "Sep 16",
+"value": [
+9,
+0,
+1,
+17,
+1
+],
+"hasData": [
+true,
+false,
+true,
+true,
+true
+],
+"formattedValue": [
+"9",
+"0",
+"1",
+"17",
+"1"
+]
+},
+{
+"time": "1789603200",
+"formattedTime": "Sep 17, 2026",
+"formattedAxisTime": "Sep 17",
+"value": [
+11,
+0,
+2,
+4,
+0
+],
+"hasData": [
+true,
+false,
+true,
+true,
+false
+],
+"formattedValue": [
+"11",
+"0",
+"2",
+"4",
+"0"
+]
+},
+{
+"time": "1789689600",
+"formattedTime": "Sep 18, 2026",
+"formattedAxisTime": "Sep 18",
+"value": [
+9,
+1,
+2,
+2,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"9",
+"1",
+"2",
+"2",
+"0"
+]
+},
+{
+"time": "1789776000",
+"formattedTime": "Sep 19, 2026",
+"formattedAxisTime": "Sep 19",
+"value": [
+6,
+0,
+0,
+0,
+0
+],
+"hasData": [
+true,
+false,
+false,
+false,
+false
+],
+"formattedValue": [
+"6",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1789862400",
+"formattedTime": "Sep 20, 2026",
+"formattedAxisTime": "Sep 20",
+"value": [
+7,
+0,
+0,
+0,
+0
+],
+"hasData": [
+true,
+false,
+false,
+false,
+false
+],
+"formattedValue": [
+"7",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1789948800",
+"formattedTime": "Sep 21, 2026",
+"formattedAxisTime": "Sep 21",
+"value": [
+11,
+0,
+0,
+0,
+0
+],
+"hasData": [
+true,
+false,
+false,
+false,
+false
+],
+"formattedValue": [
+"11",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1790035200",
+"formattedTime": "Sep 22, 2026",
+"formattedAxisTime": "Sep 22",
+"value": [
+17,
+1,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"17",
+"1",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1790121600",
+"formattedTime": "Sep 23, 2026",
+"formattedAxisTime": "Sep 23",
+"value": [
+12,
+1,
+2,
+6,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"12",
+"1",
+"2",
+"6",
+"1"
+]
+},
+{
+"time": "1790208000",
+"formattedTime": "Sep 24, 2026",
+"formattedAxisTime": "Sep 24",
+"value": [
+12,
+0,
+2,
+0,
+1
+],
+"hasData": [
+true,
+false,
+true,
+false,
+true
+],
+"formattedValue": [
+"12",
+"0",
+"2",
+"0",
+"1"
+]
+},
+{
+"time": "1790294400",
+"formattedTime": "Sep 25, 2026",
+"formattedAxisTime": "Sep 25",
+"value": [
+11,
+1,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"11",
+"1",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1790380800",
+"formattedTime": "Sep 26, 2026",
+"formattedAxisTime": "Sep 26",
+"value": [
+9,
+0,
+1,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"9",
+"0",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1790467200",
+"formattedTime": "Sep 27, 2026",
+"formattedAxisTime": "Sep 27",
+"value": [
+9,
+0,
+2,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"9",
+"0",
+"2",
+"0",
+"0"
+]
+},
+{
+"time": "1790553600",
+"formattedTime": "Sep 28, 2026",
+"formattedAxisTime": "Sep 28",
+"value": [
+9,
+1,
+2,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"9",
+"1",
+"2",
+"0",
+"0"
+]
+},
+{
+"time": "1790640000",
+"formattedTime": "Sep 29, 2026",
+"formattedAxisTime": "Sep 29",
+"value": [
+6,
+0,
+1,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"6",
+"0",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1790726400",
+"formattedTime": "Sep 30, 2026",
+"formattedAxisTime": "Sep 30",
+"value": [
+7,
+0,
+1,
+0,
+1
+],
+"hasData": [
+true,
+false,
+true,
+false,
+true
+],
+"formattedValue": [
+"7",
+"0",
+"1",
+"0",
+"1"
+]
+},
+{
+"time": "1790812800",
+"formattedTime": "Oct 1, 2026",
+"formattedAxisTime": "Oct 1",
+"value": [
+8,
+0,
+1,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"8",
+"0",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1790899200",
+"formattedTime": "Oct 2, 2026",
+"formattedAxisTime": "Oct 2",
+"value": [
+6,
+1,
+0,
+0,
+1
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"6",
+"1",
+"0",
+"0",
+"1"
+]
+},
+{
+"time": "1790985600",
+"formattedTime": "Oct 3, 2026",
+"formattedAxisTime": "Oct 3",
+"value": [
+5,
+0,
+0,
+0,
+0
+],
+"hasData": [
+true,
+false,
+false,
+false,
+false
+],
+"formattedValue": [
+"5",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1791072000",
+"formattedTime": "Oct 4, 2026",
+"formattedAxisTime": "Oct 4",
+"value": [
+5,
+0,
+1,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"5",
+"0",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1791158400",
+"formattedTime": "Oct 5, 2026",
+"formattedAxisTime": "Oct 5",
+"value": [
+5,
+1,
+2,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"5",
+"1",
+"2",
+"0",
+"0"
+]
+},
+{
+"time": "1791244800",
+"formattedTime": "Oct 6, 2026",
+"formattedAxisTime": "Oct 6",
+"value": [
+5,
+0,
+0,
+0,
+0
+],
+"hasData": [
+true,
+false,
+false,
+false,
+false
+],
+"formattedValue": [
+"5",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1791331200",
+"formattedTime": "Oct 7, 2026",
+"formattedAxisTime": "Oct 7",
+"value": [
+7,
+1,
+18,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"7",
+"1",
+"18",
+"0",
+"0"
+]
+},
+{
+"time": "1791417600",
+"formattedTime": "Oct 8, 2026",
+"formattedAxisTime": "Oct 8",
+"value": [
+6,
+1,
+5,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"6",
+"1",
+"5",
+"0",
+"0"
+]
+},
+{
+"time": "1791504000",
+"formattedTime": "Oct 9, 2026",
+"formattedAxisTime": "Oct 9",
+"value": [
+6,
+1,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"6",
+"1",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1791590400",
+"formattedTime": "Oct 10, 2026",
+"formattedAxisTime": "Oct 10",
+"value": [
+7,
+0,
+2,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"7",
+"0",
+"2",
+"0",
+"0"
+]
+},
+{
+"time": "1791676800",
+"formattedTime": "Oct 11, 2026",
+"formattedAxisTime": "Oct 11",
+"value": [
+5,
+0,
+2,
+0,
+1
+],
+"hasData": [
+true,
+false,
+true,
+false,
+true
+],
+"formattedValue": [
+"5",
+"0",
+"2",
+"0",
+"1"
+]
+},
+{
+"time": "1791763200",
+"formattedTime": "Oct 12, 2026",
+"formattedAxisTime": "Oct 12",
+"value": [
+5,
+0,
+2,
+0,
+1
+],
+"hasData": [
+true,
+false,
+true,
+false,
+true
+],
+"formattedValue": [
+"5",
+"0",
+"2",
+"0",
+"1"
+]
+},
+{
+"time": "1791849600",
+"formattedTime": "Oct 13, 2026",
+"formattedAxisTime": "Oct 13",
+"value": [
+7,
+1,
+2,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"7",
+"1",
+"2",
+"0",
+"0"
+]
+},
+{
+"time": "1791936000",
+"formattedTime": "Oct 14, 2026",
+"formattedAxisTime": "Oct 14",
+"value": [
+6,
+1,
+0,
+0,
+1
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"6",
+"1",
+"0",
+"0",
+"1"
+]
+},
+{
+"time": "1792022400",
+"formattedTime": "Oct 15, 2026",
+"formattedAxisTime": "Oct 15",
+"value": [
+5,
+0,
+7,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"5",
+"0",
+"7",
+"0",
+"0"
+]
+},
+{
+"time": "1792108800",
+"formattedTime": "Oct 16, 2026",
+"formattedAxisTime": "Oct 16",
+"value": [
+6,
+0,
+5,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"6",
+"0",
+"5",
+"0",
+"0"
+]
+},
+{
+"time": "1792195200",
+"formattedTime": "Oct 17, 2026",
+"formattedAxisTime": "Oct 17",
+"value": [
+4,
+1,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"4",
+"1",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1792281600",
+"formattedTime": "Oct 18, 2026",
+"formattedAxisTime": "Oct 18",
+"value": [
+4,
+1,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"4",
+"1",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1792368000",
+"formattedTime": "Oct 19, 2026",
+"formattedAxisTime": "Oct 19",
+"value": [
+4,
+0,
+1,
+0,
+1
+],
+"hasData": [
+true,
+false,
+true,
+false,
+true
+],
+"formattedValue": [
+"4",
+"0",
+"1",
+"0",
+"1"
+]
+},
+{
+"time": "1792454400",
+"formattedTime": "Oct 20, 2026",
+"formattedAxisTime": "Oct 20",
+"value": [
+17,
+0,
+14,
+0,
+0
+],
+"hasData": [
+true,
+false,
+true,
+false,
+false
+],
+"formattedValue": [
+"17",
+"0",
+"14",
+"0",
+"0"
+]
+},
+{
+"time": "1792540800",
+"formattedTime": "Oct 21, 2026",
+"formattedAxisTime": "Oct 21",
+"value": [
+8,
+1,
+4,
+0,
+4
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"8",
+"1",
+"4",
+"0",
+"4"
+]
+},
+{
+"time": "1792627200",
+"formattedTime": "Oct 22, 2026",
+"formattedAxisTime": "Oct 22",
+"value": [
+8,
+0,
+1,
+0,
+2
+],
+"hasData": [
+true,
+false,
+true,
+false,
+true
+],
+"formattedValue": [
+"8",
+"0",
+"1",
+"0",
+"2"
+]
+},
+{
+"time": "1792713600",
+"formattedTime": "Oct 23, 2026",
+"formattedAxisTime": "Oct 23",
+"value": [
+5,
+0,
+1,
+0,
+1
+],
+"hasData": [
+true,
+false,
+true,
+false,
+true
+],
+"formattedValue": [
+"5",
+"0",
+"1",
+"0",
+"1"
+]
+},
+{
+"time": "1792800000",
+"formattedTime": "Oct 24, 2026",
+"formattedAxisTime": "Oct 24",
+"value": [
+4,
+1,
+0,
+0,
+0
+],
+"hasData": [
+true,
+true,
+false,
+false,
+false
+],
+"formattedValue": [
+"4",
+"1",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1792886400",
+"formattedTime": "Oct 25, 2026",
+"formattedAxisTime": "Oct 25",
+"value": [
+6,
+1,
+1,
+13,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"6",
+"1",
+"1",
+"13",
+"0"
+]
+},
+{
+"time": "1792972800",
+"formattedTime": "Oct 26, 2026",
+"formattedAxisTime": "Oct 26",
+"value": [
+5,
+0,
+9,
+37,
+1
+],
+"hasData": [
+true,
+false,
+true,
+true,
+true
+],
+"formattedValue": [
+"5",
+"0",
+"9",
+"37",
+"1"
+]
+},
+{
+"time": "1793059200",
+"formattedTime": "Oct 27, 2026",
+"formattedAxisTime": "Oct 27",
+"value": [
+6,
+1,
+9,
+7,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"6",
+"1",
+"9",
+"7",
+"1"
+]
+},
+{
+"time": "1793145600",
+"formattedTime": "Oct 28, 2026",
+"formattedAxisTime": "Oct 28",
+"value": [
+24,
+1,
+16,
+20,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"24",
+"1",
+"16",
+"20",
+"1"
+]
+},
+{
+"time": "1793232000",
+"formattedTime": "Oct 29, 2026",
+"formattedAxisTime": "Oct 29",
+"value": [
+20,
+1,
+17,
+4,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"20",
+"1",
+"17",
+"4",
+"1"
+]
+},
+{
+"time": "1793318400",
+"formattedTime": "Oct 30, 2026",
+"formattedAxisTime": "Oct 30",
+"value": [
+9,
+1,
+9,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"9",
+"1",
+"9",
+"0",
+"0"
+]
+},
+{
+"time": "1793404800",
+"formattedTime": "Oct 31, 2026",
+"formattedAxisTime": "Oct 31",
+"value": [
+4,
+2,
+2,
+2,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"4",
+"2",
+"2",
+"2",
+"0"
+]
+},
+{
+"time": "1793491200",
+"formattedTime": "Nov 1, 2026",
+"formattedAxisTime": "Nov 1",
+"value": [
+6,
+1,
+2,
+21,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"6",
+"1",
+"2",
+"21",
+"0"
+]
+},
+{
+"time": "1793577600",
+"formattedTime": "Nov 2, 2026",
+"formattedAxisTime": "Nov 2",
+"value": [
+11,
+0,
+2,
+11,
+0
+],
+"hasData": [
+true,
+false,
+true,
+true,
+false
+],
+"formattedValue": [
+"11",
+"0",
+"2",
+"11",
+"0"
+]
+},
+{
+"time": "1793664000",
+"formattedTime": "Nov 3, 2026",
+"formattedAxisTime": "Nov 3",
+"value": [
+9,
+1,
+2,
+3,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"9",
+"1",
+"2",
+"3",
+"0"
+]
+},
+{
+"time": "1793750400",
+"formattedTime": "Nov 4, 2026",
+"formattedAxisTime": "Nov 4",
+"value": [
+9,
+0,
+2,
+5,
+0
+],
+"hasData": [
+true,
+false,
+true,
+true,
+false
+],
+"formattedValue": [
+"9",
+"0",
+"2",
+"5",
+"0"
+]
+},
+{
+"time": "1793836800",
+"formattedTime": "Nov 5, 2026",
+"formattedAxisTime": "Nov 5",
+"value": [
+8,
+0,
+2,
+3,
+0
+],
+"hasData": [
+true,
+false,
+true,
+true,
+false
+],
+"formattedValue": [
+"8",
+"0",
+"2",
+"3",
+"0"
+]
+},
+{
+"time": "1793923200",
+"formattedTime": "Nov 6, 2026",
+"formattedAxisTime": "Nov 6",
+"value": [
+7,
+1,
+2,
+3,
+2
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"7",
+"1",
+"2",
+"3",
+"2"
+]
+},
+{
+"time": "1794009600",
+"formattedTime": "Nov 7, 2026",
+"formattedAxisTime": "Nov 7",
+"value": [
+6,
+1,
+2,
+16,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"6",
+"1",
+"2",
+"16",
+"1"
+]
+},
+{
+"time": "1794096000",
+"formattedTime": "Nov 8, 2026",
+"formattedAxisTime": "Nov 8",
+"value": [
+6,
+1,
+2,
+5,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"6",
+"1",
+"2",
+"5",
+"0"
+]
+},
+{
+"time": "1794182400",
+"formattedTime": "Nov 9, 2026",
+"formattedAxisTime": "Nov 9",
+"value": [
+8,
+1,
+2,
+10,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"8",
+"1",
+"2",
+"10",
+"0"
+]
+},
+{
+"time": "1794268800",
+"formattedTime": "Nov 10, 2026",
+"formattedAxisTime": "Nov 10",
+"value": [
+7,
+1,
+1,
+1,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"7",
+"1",
+"1",
+"1",
+"0"
+]
+},
+{
+"time": "1794355200",
+"formattedTime": "Nov 11, 2026",
+"formattedAxisTime": "Nov 11",
+"value": [
+7,
+1,
+2,
+100,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"7",
+"1",
+"2",
+"100",
+"1"
+]
+},
+{
+"time": "1794441600",
+"formattedTime": "Nov 12, 2026",
+"formattedAxisTime": "Nov 12",
+"value": [
+11,
+2,
+1,
+56,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"11",
+"2",
+"1",
+"56",
+"0"
+]
+},
+{
+"time": "1794528000",
+"formattedTime": "Nov 13, 2026",
+"formattedAxisTime": "Nov 13",
+"value": [
+12,
+2,
+1,
+59,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"12",
+"2",
+"1",
+"59",
+"0"
+]
+},
+{
+"time": "1794614400",
+"formattedTime": "Nov 14, 2026",
+"formattedAxisTime": "Nov 14",
+"value": [
+25,
+1,
+3,
+24,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"25",
+"1",
+"3",
+"24",
+"1"
+]
+},
+{
+"time": "1794700800",
+"formattedTime": "Nov 15, 2026",
+"formattedAxisTime": "Nov 15",
+"value": [
+7,
+2,
+1,
+7,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"7",
+"2",
+"1",
+"7",
+"0"
+]
+},
+{
+"time": "1794787200",
+"formattedTime": "Nov 16, 2026",
+"formattedAxisTime": "Nov 16",
+"value": [
+8,
+1,
+1,
+2,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"8",
+"1",
+"1",
+"2",
+"0"
+]
+},
+{
+"time": "1794873600",
+"formattedTime": "Nov 17, 2026",
+"formattedAxisTime": "Nov 17",
+"value": [
+8,
+1,
+0,
+0,
+0
+],
+"hasData": [
+true,
+true,
+false,
+false,
+false
+],
+"formattedValue": [
+"8",
+"1",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1794960000",
+"formattedTime": "Nov 18, 2026",
+"formattedAxisTime": "Nov 18",
+"value": [
+9,
+3,
+1,
+1,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"9",
+"3",
+"1",
+"1",
+"0"
+]
+},
+{
+"time": "1795046400",
+"formattedTime": "Nov 19, 2026",
+"formattedAxisTime": "Nov 19",
+"value": [
+6,
+2,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"6",
+"2",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1795132800",
+"formattedTime": "Nov 20, 2026",
+"formattedAxisTime": "Nov 20",
+"value": [
+7,
+2,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"7",
+"2",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1795219200",
+"formattedTime": "Nov 21, 2026",
+"formattedAxisTime": "Nov 21",
+"value": [
+7,
+2,
+2,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"7",
+"2",
+"2",
+"0",
+"0"
+]
+},
+{
+"time": "1795305600",
+"formattedTime": "Nov 22, 2026",
+"formattedAxisTime": "Nov 22",
+"value": [
+13,
+2,
+0,
+0,
+0
+],
+"hasData": [
+true,
+true,
+false,
+false,
+false
+],
+"formattedValue": [
+"13",
+"2",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1795392000",
+"formattedTime": "Nov 23, 2026",
+"formattedAxisTime": "Nov 23",
+"value": [
+9,
+2,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"9",
+"2",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1795478400",
+"formattedTime": "Nov 24, 2026",
+"formattedAxisTime": "Nov 24",
+"value": [
+9,
+2,
+2,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"9",
+"2",
+"2",
+"0",
+"0"
+]
+},
+{
+"time": "1795564800",
+"formattedTime": "Nov 25, 2026",
+"formattedAxisTime": "Nov 25",
+"value": [
+20,
+1,
+11,
+2,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"20",
+"1",
+"11",
+"2",
+"1"
+]
+},
+{
+"time": "1795651200",
+"formattedTime": "Nov 26, 2026",
+"formattedAxisTime": "Nov 26",
+"value": [
+9,
+2,
+12,
+0,
+1
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"9",
+"2",
+"12",
+"0",
+"1"
+]
+},
+{
+"time": "1795737600",
+"formattedTime": "Nov 27, 2026",
+"formattedAxisTime": "Nov 27",
+"value": [
+7,
+2,
+0,
+0,
+0
+],
+"hasData": [
+true,
+true,
+false,
+false,
+false
+],
+"formattedValue": [
+"7",
+"2",
+"0",
+"0",
+"0"
+]
+},
+{
+"time": "1795824000",
+"formattedTime": "Nov 28, 2026",
+"formattedAxisTime": "Nov 28",
+"value": [
+6,
+2,
+2,
+1,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"6",
+"2",
+"2",
+"1",
+"1"
+]
+},
+{
+"time": "1795910400",
+"formattedTime": "Nov 29, 2026",
+"formattedAxisTime": "Nov 29",
+"value": [
+9,
+2,
+1,
+1,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"9",
+"2",
+"1",
+"1",
+"1"
+]
+},
+{
+"time": "1795996800",
+"formattedTime": "Nov 30, 2026",
+"formattedAxisTime": "Nov 30",
+"value": [
+8,
+3,
+1,
+1,
+0
+],
+"hasData": [
+true,
+true,
+true,
+true,
+false
+],
+"formattedValue": [
+"8",
+"3",
+"1",
+"1",
+"0"
+]
+},
+{
+"time": "1796083200",
+"formattedTime": "Dec 1, 2026",
+"formattedAxisTime": "Dec 1",
+"value": [
+11,
+4,
+1,
+0,
+0
+],
+"hasData": [
+true,
+true,
+true,
+false,
+false
+],
+"formattedValue": [
+"11",
+"4",
+"1",
+"0",
+"0"
+]
+},
+{
+"time": "1796169600",
+"formattedTime": "Dec 2, 2026",
+"formattedAxisTime": "Dec 2",
+"value": [
+10,
+4,
+1,
+0,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"10",
+"4",
+"1",
+"<1",
+"1"
+]
+},
+{
+"time": "1796256000",
+"formattedTime": "Dec 3, 2026",
+"formattedAxisTime": "Dec 3",
+"value": [
+16,
+5,
+1,
+0,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"16",
+"5",
+"1",
+"<1",
+"1"
+]
+},
+{
+"time": "1796342400",
+"formattedTime": "Dec 4, 2026",
+"formattedAxisTime": "Dec 4",
+"value": [
+15,
+5,
+1,
+1,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"15",
+"5",
+"1",
+"1",
+"1"
+]
+},
+{
+"time": "1796428800",
+"formattedTime": "Dec 5, 2026",
+"formattedAxisTime": "Dec 5",
+"value": [
+13,
+4,
+1,
+0,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"13",
+"4",
+"1",
+"<1",
+"1"
+]
+},
+{
+"time": "1796515200",
+"formattedTime": "Dec 6, 2026",
+"formattedAxisTime": "Dec 6",
+"value": [
+13,
+4,
+1,
+0,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"13",
+"4",
+"1",
+"<1",
+"1"
+]
+},
+{
+"time": "1796601600",
+"formattedTime": "Dec 7, 2026",
+"formattedAxisTime": "Dec 7",
+"value": [
+15,
+4,
+1,
+6,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"15",
+"4",
+"1",
+"6",
+"1"
+]
+},
+{
+"time": "1796688000",
+"formattedTime": "Dec 8, 2026",
+"formattedAxisTime": "Dec 8",
+"value": [
+14,
+3,
+1,
+8,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"14",
+"3",
+"1",
+"8",
+"1"
+]
+},
+{
+"time": "1796774400",
+"formattedTime": "Dec 9, 2026",
+"formattedAxisTime": "Dec 9",
+"value": [
+12,
+3,
+1,
+6,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"12",
+"3",
+"1",
+"6",
+"1"
+]
+},
+{
+"time": "1796860800",
+"formattedTime": "Dec 10, 2026",
+"formattedAxisTime": "Dec 10",
+"value": [
+12,
+3,
+1,
+10,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"12",
+"3",
+"1",
+"10",
+"1"
+]
+},
+{
+"time": "1796947200",
+"formattedTime": "Dec 11, 2026",
+"formattedAxisTime": "Dec 11",
+"value": [
+10,
+3,
+1,
+1,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"10",
+"3",
+"1",
+"1",
+"1"
+]
+},
+{
+"time": "1797033600",
+"formattedTime": "Dec 12, 2026",
+"formattedAxisTime": "Dec 12",
+"value": [
+9,
+3,
+1,
+2,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"9",
+"3",
+"1",
+"2",
+"1"
+]
+},
+{
+"time": "1797120000",
+"formattedTime": "Dec 13, 2026",
+"formattedAxisTime": "Dec 13",
+"value": [
+10,
+4,
+1,
+1,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"10",
+"4",
+"1",
+"1",
+"1"
+]
+},
+{
+"time": "1797206400",
+"formattedTime": "Dec 14, 2026",
+"formattedAxisTime": "Dec 14",
+"value": [
+13,
+4,
+1,
+0,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"13",
+"4",
+"1",
+"<1",
+"1"
+]
+},
+{
+"time": "1797292800",
+"formattedTime": "Dec 15, 2026",
+"formattedAxisTime": "Dec 15",
+"value": [
+11,
+3,
+1,
+0,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"11",
+"3",
+"1",
+"<1",
+"1"
+]
+},
+{
+"time": "1797379200",
+"formattedTime": "Dec 16, 2026",
+"formattedAxisTime": "Dec 16",
+"value": [
+8,
+3,
+1,
+0,
+1
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"8",
+"3",
+"1",
+"<1",
+"1"
+],
+"isPartial": true
+}
+]
+},
+"ca_north": {
+"terms": [
+"yellowknife",
+"whitehorse",
+"dawson city",
+"ice road",
+"el nino"
+],
+"data": [
+{
+"time": "1789516800",
+"formattedTime": "Sep 16, 2026",
+"formattedAxisTime": "Sep 16",
+"value": [
+38,
+55,
+9,
+4,
+34
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"38",
+"55",
+"9",
+"4",
+"34"
+]
+},
+{
+"time": "1789603200",
+"formattedTime": "Sep 17, 2026",
+"formattedAxisTime": "Sep 17",
+"value": [
+44,
+53,
+7,
+0,
+42
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"44",
+"53",
+"7",
+"0",
+"42"
+]
+},
+{
+"time": "1789689600",
+"formattedTime": "Sep 18, 2026",
+"formattedAxisTime": "Sep 18",
+"value": [
+45,
+55,
+5,
+0,
+37
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"45",
+"55",
+"5",
+"0",
+"37"
+]
+},
+{
+"time": "1789776000",
+"formattedTime": "Sep 19, 2026",
+"formattedAxisTime": "Sep 19",
+"value": [
+53,
+67,
+0,
+0,
+23
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"53",
+"67",
+"0",
+"0",
+"23"
+]
+},
+{
+"time": "1789862400",
+"formattedTime": "Sep 20, 2026",
+"formattedAxisTime": "Sep 20",
+"value": [
+48,
+57,
+0,
+0,
+28
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"48",
+"57",
+"0",
+"0",
+"28"
+]
+},
+{
+"time": "1789948800",
+"formattedTime": "Sep 21, 2026",
+"formattedAxisTime": "Sep 21",
+"value": [
+49,
+57,
+0,
+0,
+45
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"49",
+"57",
+"0",
+"0",
+"45"
+]
+},
+{
+"time": "1790035200",
+"formattedTime": "Sep 22, 2026",
+"formattedAxisTime": "Sep 22",
+"value": [
+41,
+47,
+5,
+0,
+65
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"41",
+"47",
+"5",
+"0",
+"65"
+]
+},
+{
+"time": "1790121600",
+"formattedTime": "Sep 23, 2026",
+"formattedAxisTime": "Sep 23",
+"value": [
+49,
+56,
+5,
+4,
+46
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"49",
+"56",
+"5",
+"4",
+"46"
+]
+},
+{
+"time": "1790208000",
+"formattedTime": "Sep 24, 2026",
+"formattedAxisTime": "Sep 24",
+"value": [
+47,
+56,
+5,
+5,
+48
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"47",
+"56",
+"5",
+"5",
+"48"
+]
+},
+{
+"time": "1790294400",
+"formattedTime": "Sep 25, 2026",
+"formattedAxisTime": "Sep 25",
+"value": [
+46,
+57,
+6,
+0,
+42
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"46",
+"57",
+"6",
+"0",
+"42"
+]
+},
+{
+"time": "1790380800",
+"formattedTime": "Sep 26, 2026",
+"formattedAxisTime": "Sep 26",
+"value": [
+38,
+41,
+5,
+0,
+37
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"38",
+"41",
+"5",
+"0",
+"37"
+]
+},
+{
+"time": "1790467200",
+"formattedTime": "Sep 27, 2026",
+"formattedAxisTime": "Sep 27",
+"value": [
+30,
+45,
+8,
+0,
+36
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"30",
+"45",
+"8",
+"0",
+"36"
+]
+},
+{
+"time": "1790553600",
+"formattedTime": "Sep 28, 2026",
+"formattedAxisTime": "Sep 28",
+"value": [
+42,
+51,
+3,
+0,
+36
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"42",
+"51",
+"3",
+"0",
+"36"
+]
+},
+{
+"time": "1790640000",
+"formattedTime": "Sep 29, 2026",
+"formattedAxisTime": "Sep 29",
+"value": [
+41,
+62,
+6,
+0,
+25
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"41",
+"62",
+"6",
+"0",
+"25"
+]
+},
+{
+"time": "1790726400",
+"formattedTime": "Sep 30, 2026",
+"formattedAxisTime": "Sep 30",
+"value": [
+39,
+41,
+4,
+4,
+26
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"39",
+"41",
+"4",
+"4",
+"26"
+]
+},
+{
+"time": "1790812800",
+"formattedTime": "Oct 1, 2026",
+"formattedAxisTime": "Oct 1",
+"value": [
+38,
+47,
+7,
+0,
+30
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"38",
+"47",
+"7",
+"0",
+"30"
+]
+},
+{
+"time": "1790899200",
+"formattedTime": "Oct 2, 2026",
+"formattedAxisTime": "Oct 2",
+"value": [
+38,
+50,
+0,
+5,
+23
+],
+"hasData": [
+true,
+true,
+false,
+true,
+true
+],
+"formattedValue": [
+"38",
+"50",
+"0",
+"5",
+"23"
+]
+},
+{
+"time": "1790985600",
+"formattedTime": "Oct 3, 2026",
+"formattedAxisTime": "Oct 3",
+"value": [
+39,
+52,
+7,
+0,
+20
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"39",
+"52",
+"7",
+"0",
+"20"
+]
+},
+{
+"time": "1791072000",
+"formattedTime": "Oct 4, 2026",
+"formattedAxisTime": "Oct 4",
+"value": [
+33,
+42,
+0,
+0,
+21
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"33",
+"42",
+"0",
+"0",
+"21"
+]
+},
+{
+"time": "1791158400",
+"formattedTime": "Oct 5, 2026",
+"formattedAxisTime": "Oct 5",
+"value": [
+42,
+48,
+4,
+0,
+21
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"42",
+"48",
+"4",
+"0",
+"21"
+]
+},
+{
+"time": "1791244800",
+"formattedTime": "Oct 6, 2026",
+"formattedAxisTime": "Oct 6",
+"value": [
+50,
+50,
+5,
+0,
+20
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"50",
+"50",
+"5",
+"0",
+"20"
+]
+},
+{
+"time": "1791331200",
+"formattedTime": "Oct 7, 2026",
+"formattedAxisTime": "Oct 7",
+"value": [
+42,
+62,
+4,
+0,
+26
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"42",
+"62",
+"4",
+"0",
+"26"
+]
+},
+{
+"time": "1791417600",
+"formattedTime": "Oct 8, 2026",
+"formattedAxisTime": "Oct 8",
+"value": [
+46,
+51,
+8,
+0,
+25
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"46",
+"51",
+"8",
+"0",
+"25"
+]
+},
+{
+"time": "1791504000",
+"formattedTime": "Oct 9, 2026",
+"formattedAxisTime": "Oct 9",
+"value": [
+46,
+51,
+0,
+0,
+26
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"46",
+"51",
+"0",
+"0",
+"26"
+]
+},
+{
+"time": "1791590400",
+"formattedTime": "Oct 10, 2026",
+"formattedAxisTime": "Oct 10",
+"value": [
+32,
+41,
+0,
+0,
+29
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"32",
+"41",
+"0",
+"0",
+"29"
+]
+},
+{
+"time": "1791676800",
+"formattedTime": "Oct 11, 2026",
+"formattedAxisTime": "Oct 11",
+"value": [
+34,
+44,
+4,
+4,
+21
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"34",
+"44",
+"4",
+"4",
+"21"
+]
+},
+{
+"time": "1791763200",
+"formattedTime": "Oct 12, 2026",
+"formattedAxisTime": "Oct 12",
+"value": [
+33,
+44,
+6,
+5,
+21
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"33",
+"44",
+"6",
+"5",
+"21"
+]
+},
+{
+"time": "1791849600",
+"formattedTime": "Oct 13, 2026",
+"formattedAxisTime": "Oct 13",
+"value": [
+39,
+49,
+4,
+0,
+27
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"39",
+"49",
+"4",
+"0",
+"27"
+]
+},
+{
+"time": "1791936000",
+"formattedTime": "Oct 14, 2026",
+"formattedAxisTime": "Oct 14",
+"value": [
+42,
+51,
+6,
+4,
+22
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"42",
+"51",
+"6",
+"4",
+"22"
+]
+},
+{
+"time": "1792022400",
+"formattedTime": "Oct 15, 2026",
+"formattedAxisTime": "Oct 15",
+"value": [
+45,
+53,
+5,
+0,
+22
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"45",
+"53",
+"5",
+"0",
+"22"
+]
+},
+{
+"time": "1792108800",
+"formattedTime": "Oct 16, 2026",
+"formattedAxisTime": "Oct 16",
+"value": [
+42,
+54,
+7,
+0,
+24
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"42",
+"54",
+"7",
+"0",
+"24"
+]
+},
+{
+"time": "1792195200",
+"formattedTime": "Oct 17, 2026",
+"formattedAxisTime": "Oct 17",
+"value": [
+35,
+46,
+0,
+0,
+18
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"35",
+"46",
+"0",
+"0",
+"18"
+]
+},
+{
+"time": "1792281600",
+"formattedTime": "Oct 18, 2026",
+"formattedAxisTime": "Oct 18",
+"value": [
+28,
+35,
+5,
+0,
+15
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"28",
+"35",
+"5",
+"0",
+"15"
+]
+},
+{
+"time": "1792368000",
+"formattedTime": "Oct 19, 2026",
+"formattedAxisTime": "Oct 19",
+"value": [
+49,
+48,
+5,
+4,
+17
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"49",
+"48",
+"5",
+"4",
+"17"
+]
+},
+{
+"time": "1792454400",
+"formattedTime": "Oct 20, 2026",
+"formattedAxisTime": "Oct 20",
+"value": [
+53,
+50,
+5,
+0,
+69
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"53",
+"50",
+"5",
+"0",
+"69"
+]
+},
+{
+"time": "1792540800",
+"formattedTime": "Oct 21, 2026",
+"formattedAxisTime": "Oct 21",
+"value": [
+35,
+50,
+5,
+17,
+31
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"35",
+"50",
+"5",
+"17",
+"31"
+]
+},
+{
+"time": "1792627200",
+"formattedTime": "Oct 22, 2026",
+"formattedAxisTime": "Oct 22",
+"value": [
+37,
+52,
+0,
+9,
+30
+],
+"hasData": [
+true,
+true,
+false,
+true,
+true
+],
+"formattedValue": [
+"37",
+"52",
+"0",
+"9",
+"30"
+]
+},
+{
+"time": "1792713600",
+"formattedTime": "Oct 23, 2026",
+"formattedAxisTime": "Oct 23",
+"value": [
+42,
+50,
+4,
+4,
+20
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"42",
+"50",
+"4",
+"4",
+"20"
+]
+},
+{
+"time": "1792800000",
+"formattedTime": "Oct 24, 2026",
+"formattedAxisTime": "Oct 24",
+"value": [
+31,
+50,
+4,
+0,
+16
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"31",
+"50",
+"4",
+"0",
+"16"
+]
+},
+{
+"time": "1792886400",
+"formattedTime": "Oct 25, 2026",
+"formattedAxisTime": "Oct 25",
+"value": [
+41,
+43,
+4,
+0,
+24
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"41",
+"43",
+"4",
+"0",
+"24"
+]
+},
+{
+"time": "1792972800",
+"formattedTime": "Oct 26, 2026",
+"formattedAxisTime": "Oct 26",
+"value": [
+42,
+48,
+5,
+3,
+22
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"42",
+"48",
+"5",
+"3",
+"22"
+]
+},
+{
+"time": "1793059200",
+"formattedTime": "Oct 27, 2026",
+"formattedAxisTime": "Oct 27",
+"value": [
+45,
+47,
+0,
+3,
+22
+],
+"hasData": [
+true,
+true,
+false,
+true,
+true
+],
+"formattedValue": [
+"45",
+"47",
+"0",
+"3",
+"22"
+]
+},
+{
+"time": "1793145600",
+"formattedTime": "Oct 28, 2026",
+"formattedAxisTime": "Oct 28",
+"value": [
+34,
+49,
+4,
+4,
+93
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"34",
+"49",
+"4",
+"4",
+"93"
+]
+},
+{
+"time": "1793232000",
+"formattedTime": "Oct 29, 2026",
+"formattedAxisTime": "Oct 29",
+"value": [
+44,
+48,
+6,
+4,
+80
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"44",
+"48",
+"6",
+"4",
+"80"
+]
+},
+{
+"time": "1793318400",
+"formattedTime": "Oct 30, 2026",
+"formattedAxisTime": "Oct 30",
+"value": [
+38,
+55,
+4,
+0,
+35
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"38",
+"55",
+"4",
+"0",
+"35"
+]
+},
+{
+"time": "1793404800",
+"formattedTime": "Oct 31, 2026",
+"formattedAxisTime": "Oct 31",
+"value": [
+34,
+50,
+7,
+0,
+17
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"34",
+"50",
+"7",
+"0",
+"17"
+]
+},
+{
+"time": "1793491200",
+"formattedTime": "Nov 1, 2026",
+"formattedAxisTime": "Nov 1",
+"value": [
+31,
+41,
+0,
+0,
+25
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"31",
+"41",
+"0",
+"0",
+"25"
+]
+},
+{
+"time": "1793577600",
+"formattedTime": "Nov 2, 2026",
+"formattedAxisTime": "Nov 2",
+"value": [
+45,
+50,
+0,
+0,
+43
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"45",
+"50",
+"0",
+"0",
+"43"
+]
+},
+{
+"time": "1793664000",
+"formattedTime": "Nov 3, 2026",
+"formattedAxisTime": "Nov 3",
+"value": [
+45,
+51,
+0,
+0,
+36
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"45",
+"51",
+"0",
+"0",
+"36"
+]
+},
+{
+"time": "1793750400",
+"formattedTime": "Nov 4, 2026",
+"formattedAxisTime": "Nov 4",
+"value": [
+42,
+46,
+5,
+0,
+36
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"42",
+"46",
+"5",
+"0",
+"36"
+]
+},
+{
+"time": "1793836800",
+"formattedTime": "Nov 5, 2026",
+"formattedAxisTime": "Nov 5",
+"value": [
+41,
+46,
+4,
+0,
+33
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"41",
+"46",
+"4",
+"0",
+"33"
+]
+},
+{
+"time": "1793923200",
+"formattedTime": "Nov 6, 2026",
+"formattedAxisTime": "Nov 6",
+"value": [
+33,
+48,
+5,
+6,
+29
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"33",
+"48",
+"5",
+"6",
+"29"
+]
+},
+{
+"time": "1794009600",
+"formattedTime": "Nov 7, 2026",
+"formattedAxisTime": "Nov 7",
+"value": [
+35,
+49,
+0,
+5,
+25
+],
+"hasData": [
+true,
+true,
+false,
+true,
+true
+],
+"formattedValue": [
+"35",
+"49",
+"0",
+"5",
+"25"
+]
+},
+{
+"time": "1794096000",
+"formattedTime": "Nov 8, 2026",
+"formattedAxisTime": "Nov 8",
+"value": [
+27,
+48,
+4,
+0,
+24
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"27",
+"48",
+"4",
+"0",
+"24"
+]
+},
+{
+"time": "1794182400",
+"formattedTime": "Nov 9, 2026",
+"formattedAxisTime": "Nov 9",
+"value": [
+42,
+54,
+0,
+0,
+32
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"42",
+"54",
+"0",
+"0",
+"32"
+]
+},
+{
+"time": "1794268800",
+"formattedTime": "Nov 10, 2026",
+"formattedAxisTime": "Nov 10",
+"value": [
+39,
+51,
+0,
+0,
+26
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"39",
+"51",
+"0",
+"0",
+"26"
+]
+},
+{
+"time": "1794355200",
+"formattedTime": "Nov 11, 2026",
+"formattedAxisTime": "Nov 11",
+"value": [
+36,
+39,
+4,
+4,
+29
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"36",
+"39",
+"4",
+"4",
+"29"
+]
+},
+{
+"time": "1794441600",
+"formattedTime": "Nov 12, 2026",
+"formattedAxisTime": "Nov 12",
+"value": [
+40,
+51,
+4,
+0,
+43
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"40",
+"51",
+"4",
+"0",
+"43"
+]
+},
+{
+"time": "1794528000",
+"formattedTime": "Nov 13, 2026",
+"formattedAxisTime": "Nov 13",
+"value": [
+39,
+43,
+4,
+0,
+46
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"39",
+"43",
+"4",
+"0",
+"46"
+]
+},
+{
+"time": "1794614400",
+"formattedTime": "Nov 14, 2026",
+"formattedAxisTime": "Nov 14",
+"value": [
+35,
+43,
+5,
+4,
+100
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"35",
+"43",
+"5",
+"4",
+"100"
+]
+},
+{
+"time": "1794700800",
+"formattedTime": "Nov 15, 2026",
+"formattedAxisTime": "Nov 15",
+"value": [
+25,
+42,
+0,
+0,
+27
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"25",
+"42",
+"0",
+"0",
+"27"
+]
+},
+{
+"time": "1794787200",
+"formattedTime": "Nov 16, 2026",
+"formattedAxisTime": "Nov 16",
+"value": [
+44,
+46,
+6,
+0,
+32
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"44",
+"46",
+"6",
+"0",
+"32"
+]
+},
+{
+"time": "1794873600",
+"formattedTime": "Nov 17, 2026",
+"formattedAxisTime": "Nov 17",
+"value": [
+45,
+49,
+5,
+0,
+33
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"45",
+"49",
+"5",
+"0",
+"33"
+]
+},
+{
+"time": "1794960000",
+"formattedTime": "Nov 18, 2026",
+"formattedAxisTime": "Nov 18",
+"value": [
+42,
+58,
+0,
+0,
+35
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"42",
+"58",
+"0",
+"0",
+"35"
+]
+},
+{
+"time": "1795046400",
+"formattedTime": "Nov 19, 2026",
+"formattedAxisTime": "Nov 19",
+"value": [
+43,
+48,
+5,
+0,
+23
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"43",
+"48",
+"5",
+"0",
+"23"
+]
+},
+{
+"time": "1795132800",
+"formattedTime": "Nov 20, 2026",
+"formattedAxisTime": "Nov 20",
+"value": [
+44,
+46,
+4,
+0,
+28
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"44",
+"46",
+"4",
+"0",
+"28"
+]
+},
+{
+"time": "1795219200",
+"formattedTime": "Nov 21, 2026",
+"formattedAxisTime": "Nov 21",
+"value": [
+44,
+41,
+5,
+0,
+28
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"44",
+"41",
+"5",
+"0",
+"28"
+]
+},
+{
+"time": "1795305600",
+"formattedTime": "Nov 22, 2026",
+"formattedAxisTime": "Nov 22",
+"value": [
+39,
+42,
+5,
+0,
+53
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"39",
+"42",
+"5",
+"0",
+"53"
+]
+},
+{
+"time": "1795392000",
+"formattedTime": "Nov 23, 2026",
+"formattedAxisTime": "Nov 23",
+"value": [
+43,
+45,
+5,
+0,
+36
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"43",
+"45",
+"5",
+"0",
+"36"
+]
+},
+{
+"time": "1795478400",
+"formattedTime": "Nov 24, 2026",
+"formattedAxisTime": "Nov 24",
+"value": [
+37,
+48,
+5,
+0,
+35
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"37",
+"48",
+"5",
+"0",
+"35"
+]
+},
+{
+"time": "1795564800",
+"formattedTime": "Nov 25, 2026",
+"formattedAxisTime": "Nov 25",
+"value": [
+41,
+51,
+0,
+4,
+79
+],
+"hasData": [
+true,
+true,
+false,
+true,
+true
+],
+"formattedValue": [
+"41",
+"51",
+"0",
+"4",
+"79"
+]
+},
+{
+"time": "1795651200",
+"formattedTime": "Nov 26, 2026",
+"formattedAxisTime": "Nov 26",
+"value": [
+36,
+48,
+0,
+4,
+37
+],
+"hasData": [
+true,
+true,
+false,
+true,
+true
+],
+"formattedValue": [
+"36",
+"48",
+"0",
+"4",
+"37"
+]
+},
+{
+"time": "1795737600",
+"formattedTime": "Nov 27, 2026",
+"formattedAxisTime": "Nov 27",
+"value": [
+45,
+51,
+3,
+0,
+26
+],
+"hasData": [
+true,
+true,
+true,
+false,
+true
+],
+"formattedValue": [
+"45",
+"51",
+"3",
+"0",
+"26"
+]
+},
+{
+"time": "1795824000",
+"formattedTime": "Nov 28, 2026",
+"formattedAxisTime": "Nov 28",
+"value": [
+35,
+48,
+4,
+5,
+24
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"35",
+"48",
+"4",
+"5",
+"24"
+]
+},
+{
+"time": "1795910400",
+"formattedTime": "Nov 29, 2026",
+"formattedAxisTime": "Nov 29",
+"value": [
+32,
+41,
+5,
+5,
+35
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"32",
+"41",
+"5",
+"5",
+"35"
+]
+},
+{
+"time": "1795996800",
+"formattedTime": "Nov 30, 2026",
+"formattedAxisTime": "Nov 30",
+"value": [
+48,
+47,
+0,
+0,
+32
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"48",
+"47",
+"0",
+"0",
+"32"
+]
+},
+{
+"time": "1796083200",
+"formattedTime": "Dec 1, 2026",
+"formattedAxisTime": "Dec 1",
+"value": [
+40,
+44,
+0,
+0,
+44
+],
+"hasData": [
+true,
+true,
+false,
+false,
+true
+],
+"formattedValue": [
+"40",
+"44",
+"0",
+"0",
+"44"
+]
+},
+{
+"time": "1796169600",
+"formattedTime": "Dec 2, 2026",
+"formattedAxisTime": "Dec 2",
+"value": [
+38,
+46,
+4,
+3,
+40
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"38",
+"46",
+"4",
+"3",
+"40"
+]
+},
+{
+"time": "1796256000",
+"formattedTime": "Dec 3, 2026",
+"formattedAxisTime": "Dec 3",
+"value": [
+37,
+45,
+4,
+3,
+62
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"37",
+"45",
+"4",
+"3",
+"62"
+]
+},
+{
+"time": "1796342400",
+"formattedTime": "Dec 4, 2026",
+"formattedAxisTime": "Dec 4",
+"value": [
+40,
+47,
+3,
+3,
+61
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"40",
+"47",
+"3",
+"3",
+"61"
+]
+},
+{
+"time": "1796428800",
+"formattedTime": "Dec 5, 2026",
+"formattedAxisTime": "Dec 5",
+"value": [
+36,
+44,
+3,
+3,
+53
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"36",
+"44",
+"3",
+"3",
+"53"
+]
+},
+{
+"time": "1796515200",
+"formattedTime": "Dec 6, 2026",
+"formattedAxisTime": "Dec 6",
+"value": [
+33,
+38,
+3,
+3,
+50
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"33",
+"38",
+"3",
+"3",
+"50"
+]
+},
+{
+"time": "1796601600",
+"formattedTime": "Dec 7, 2026",
+"formattedAxisTime": "Dec 7",
+"value": [
+39,
+46,
+4,
+3,
+60
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"39",
+"46",
+"4",
+"3",
+"60"
+]
+},
+{
+"time": "1796688000",
+"formattedTime": "Dec 8, 2026",
+"formattedAxisTime": "Dec 8",
+"value": [
+39,
+50,
+4,
+3,
+56
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"39",
+"50",
+"4",
+"3",
+"56"
+]
+},
+{
+"time": "1796774400",
+"formattedTime": "Dec 9, 2026",
+"formattedAxisTime": "Dec 9",
+"value": [
+37,
+47,
+4,
+3,
+46
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"37",
+"47",
+"4",
+"3",
+"46"
+]
+},
+{
+"time": "1796860800",
+"formattedTime": "Dec 10, 2026",
+"formattedAxisTime": "Dec 10",
+"value": [
+40,
+49,
+4,
+3,
+48
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"40",
+"49",
+"4",
+"3",
+"48"
+]
+},
+{
+"time": "1796947200",
+"formattedTime": "Dec 11, 2026",
+"formattedAxisTime": "Dec 11",
+"value": [
+41,
+51,
+4,
+3,
+41
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"41",
+"51",
+"4",
+"3",
+"41"
+]
+},
+{
+"time": "1797033600",
+"formattedTime": "Dec 12, 2026",
+"formattedAxisTime": "Dec 12",
+"value": [
+36,
+43,
+3,
+3,
+36
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"36",
+"43",
+"3",
+"3",
+"36"
+]
+},
+{
+"time": "1797120000",
+"formattedTime": "Dec 13, 2026",
+"formattedAxisTime": "Dec 13",
+"value": [
+47,
+42,
+3,
+4,
+41
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"47",
+"42",
+"3",
+"4",
+"41"
+]
+},
+{
+"time": "1797206400",
+"formattedTime": "Dec 14, 2026",
+"formattedAxisTime": "Dec 14",
+"value": [
+40,
+47,
+3,
+3,
+49
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"40",
+"47",
+"3",
+"3",
+"49"
+]
+},
+{
+"time": "1797292800",
+"formattedTime": "Dec 15, 2026",
+"formattedAxisTime": "Dec 15",
+"value": [
+39,
+46,
+4,
+3,
+44
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"39",
+"46",
+"4",
+"3",
+"44"
+]
+},
+{
+"time": "1797379200",
+"formattedTime": "Dec 16, 2026",
+"formattedAxisTime": "Dec 16",
+"value": [
+34,
+42,
+3,
+3,
+33
+],
+"hasData": [
+true,
+true,
+true,
+true,
+true
+],
+"formattedValue": [
+"34",
+"42",
+"3",
+"3",
+"33"
+],
+"isPartial": true
+}
+]
+}
+}
