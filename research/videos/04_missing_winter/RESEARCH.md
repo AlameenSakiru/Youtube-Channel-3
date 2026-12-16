@@ -130,6 +130,30 @@ Rankings use each town's spliced daily record (`data/eccc_ranking.txt`, `data/ch
 | Last winter (2025–26) was the opposite: one of the coldest this century in the NWT; Yellowknife's Dec–Feb averaged **−26.9 °C** (19th-coldest in 84 years); the Dettah ice road opened 21 Dec and closed 11 days late | [R] CBC `cbc-2026-cold-winter-roads-open-longer` |
 | **Jan 2026, Nunavut:** temperatures "more than 30 degrees above normal"; 8 °C and rain in Pangnirtung on 4 Jan; people dug clams in January. It's on ECCC's **top 10 weather events of 2026**, and a January record was set at the northernmost station (1.8 °C) | [R] CBC `cbc-2026-eastern-arctic-warm-wet-weird`, `cbc-2026-12-15-top10-weather-2026` |
 
+### 3.5b The government's own record: opening dates 1993/94–2023/24 [V]+[D]
+Source: GNWT workbook *NWT Winter Roads, Ice Roads, and Ice Crossings – Historical Open and Close Dates* (last updated 31 Jan 2025; seasons 1993/94–2023/24), `sources/gnwt-winter-roads-open-close-dates.xlsx`. Parsed in `data/gnwt_winter_road_dates.json`. The deltas below are our own arithmetic against each road's 31-season median.
+
+| Road / crossing | Median opening | 1997–98 (super El Niño) | 2015–16 (very strong) | 2023–24 (strong) |
+|---|---|---|---|---|
+| Wrigley–Tulı́t'a winter road | 20 Dec | **+48 days** | −2 | 0 |
+| Tulı́t'a–Norman Wells | 23 Dec | **+30** (latest on record) | −2 | −4 |
+| Norman Wells–Fort Good Hope | 22 Dec | +22 | −2 | −4 |
+| Sambaa K'e winter road | 21 Dec | **+32** (latest) | 0 | −2 |
+| Aklavik ice road | 22 Dec | **+35** (latest) | −11 | +21 |
+| Mackenzie crossing at Camsell Bend | 14 Dec | **+29** (latest) | +2 | +5 |
+| **Liard River crossing at Fort Simpson** | 27 Nov | 0 | +13 | **+32 (latest: 29 Dec 2023)** |
+| **Dettah ice road** (Yellowknife) | 21 Dec | −3 | +12 | **+38 (latest)** |
+| **Tibbitt–Contwoyto** (diamond-mine road) | 30 Jan | −11 | +10 | **+13 (latest)** |
+
+**Read (narrate carefully):**
+- **Every strong El Niño winter delayed some roads, but not the same ones.**
+  - In 1997–98 the Mackenzie Valley roads were 3–7 weeks late.
+  - In 2023–24 the Mackenzie Valley roads opened on time, while the Liard crossing, the Dettah ice road and the diamond-mine road all set their latest openings in 31 seasons.
+- **This year's Liard crossing** opened the weekend of 13–14 Dec (CBC). That is later than 28 of the 30 seasons with a recorded opening. Only 2023–24 (29 Dec) was clearly later; 1993–94 (14 Dec) is about level.
+  - The workbook does not include 2024–25 or 2025–26, so say "**one of the latest openings since the 1990s**", not "the latest ever".
+- CBC's "usual opening of Dec. 4" is GNWT's recent average. The 31-season median is 27 Nov.
+- **Correction to §2:** in 2023–24 the *Mackenzie Valley* road was not late. The late openings that year were Dettah, Liard, Aklavik and the Tibbitt–Contwoyto road.
+
 ### 3.6 The long trend (climate change)
 | Fact | Source |
 |---|---|
@@ -185,5 +209,6 @@ Rankings use each town's spliced daily record (`data/eccc_ranking.txt`, `data/ch
 - [ ] The Mackenzie Valley winter road and Tulı́t'a/Délı̨nę crossing status (gnwt.ca / CBC North), on the day.
 - [ ] Dawson ice bridge 2026–27 status (yukon.ca / 511yukon / CBC Yukon).
 - [ ] Re-run `data/eccc_fetch.py` and `data/eccc_analyze.py` to update the ranks through the latest date.
-- [ ] Read the GNWT December water bulletin directly (gnwt.ca).
+- [ ] Read the GNWT December water bulletin directly (gnwt.ca is now allowed; the bulletin URL wasn't found yet).
+- [ ] Ask GNWT/StatsNWT for the 2024–25 and 2025–26 rows of the open/close workbook.
 - [ ] YouTube competition and title-duplicate check (when it's safe to load YouTube again).
