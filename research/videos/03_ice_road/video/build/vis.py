@@ -559,5 +559,8 @@ PHOTO = {
  "aurora2": {"file": "nasa_iss073e0780439.jpg", "credit": "Aurora over Canada, from the International Space Station · NASA / Jonny Kim"},
  "dempster":{"file": "wm_Dempster_Highway_ice_road_crossing_at_Tsiigehtchic.jpg", "credit": "An ice road crossing at Tsiigehtchic, NWT (a different ice road) · OhanaUnited, CC BY-SA 4.0"},
 }
+import json as _json
+for _k, _v in _json.load(open(REPO + "/fws_photos.json")).items():
+    PHOTO[_k] = {"file": _v["file"], "credit": _v["credit"]}
 def PH(key, **kw):
     kw.setdefault("credit", PHOTO[key]["credit"]); return Photo(key, **kw)

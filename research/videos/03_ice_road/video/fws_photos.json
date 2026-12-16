@@ -1,0 +1,232 @@
+{
+ "swim": {
+  "file": "fws_swim.jpg",
+  "credit": "Caribou swimming across a lake in Canada (illustrative) · Andre Bergerson, volunteer/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/aerial-view-caribou-swimming-across-lake",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1950,
+   2600
+  ]
+ },
+ "graze": {
+  "file": "fws_graze.jpg",
+  "credit": "Caribou herd, Arctic National Wildlife Refuge, Alaska (illustrative) · Alexis Bonogofsky/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/arctic-refuge-caribou-herd",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   2600,
+   1735
+  ]
+ },
+ "aurora3": {
+  "file": "fws_aurora3.jpg",
+  "credit": "Northern lights over Alaska · Keith Ramos/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/aurora-borealis-or-northern-lights-over-alaska",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   2600,
+   1720
+  ]
+ },
+ "selawik": {
+  "file": "fws_selawik.jpg",
+  "credit": "Caribou in snow, Selawik Refuge, Alaska (illustrative) · Lisa Hupp/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/caribou-forage-selawik-refuge",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   2600,
+   1734
+  ]
+ },
+ "lichensnow": {
+  "file": "fws_lichensnow.jpg",
+  "credit": "Caribou foraging for lichens in snow, Alaska (illustrative) · Kyle Joly /NPS (public domain)",
+  "source": "https://www.fws.gov/media/caribou-foraging-lichens-snow-kyle-joly-nps",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1400,
+   933
+  ]
+ },
+ "kobuk": {
+  "file": "fws_kobuk.jpg",
+  "credit": "Caribou swimming the Kobuk River, Alaska (illustrative) · USFWS (public domain)",
+  "source": "https://www.fws.gov/media/caribou-kobuk-river-usfws",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1200,
+   800
+  ]
+ },
+ "jolyrun": {
+  "file": "fws_jolyrun.jpg",
+  "credit": "Caribou running through snow, Alaska (illustrative) · Kyle Joly /NPS (public domain)",
+  "source": "https://www.fws.gov/media/caribou-kyle-joly-nps",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1400,
+   865
+  ]
+ },
+ "single": {
+  "file": "fws_single.jpg",
+  "credit": "Caribou running over snow, Alaska (illustrative) · Matt Cameron/NPS (public domain)",
+  "source": "https://www.fws.gov/media/caribou-running-over-snow-matt-cameron-nps",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1400,
+   800
+  ]
+ },
+ "selawik2": {
+  "file": "fws_selawik2.jpg",
+  "credit": "Caribou in snow, Selawik Refuge, Alaska (illustrative) · Lisa Hupp/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/caribou-selawik-refuge-0",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   800,
+   534
+  ]
+ },
+ "selawik3": {
+  "file": "fws_selawik3.jpg",
+  "credit": "Caribou in snow, Selawik Refuge, Alaska (illustrative) · Lisa Hupp/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/caribou-selawik-refuge",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   800,
+   534
+  ]
+ },
+ "bull": {
+  "file": "fws_bull.jpg",
+  "credit": "Caribou in snowy shrubland, Alaska (illustrative) · Kent Miller /NPS (public domain)",
+  "source": "https://www.fws.gov/media/caribou-snow-shrub-kent-miller",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1200,
+   801
+  ]
+ },
+ "lichen": {
+  "file": "fws_lichen.jpg",
+  "credit": "Lichen, a favourite caribou food · Tina Shaw/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/cariboulichenjpg",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   800,
+   530
+  ]
+ },
+ "nose": {
+  "file": "fws_nose.jpg",
+  "credit": "Caribou in winter, Alaska (illustrative) · Kent Miller /NPS (public domain)",
+  "source": "https://www.fws.gov/media/close-caribou-snow-nose-kent-miller-nps",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1200,
+   802
+  ]
+ },
+ "crater": {
+  "file": "fws_crater.jpg",
+  "credit": "Snow dug up by caribou feeding on lichen, Alaska · Kyle Joly /NPS (public domain)",
+  "source": "https://www.fws.gov/media/evidence-caribou-trundra-kyle-joly-nps",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1400,
+   933
+  ]
+ },
+ "herdsnow": {
+  "file": "fws_herdsnow.jpg",
+  "credit": "Caribou herd travelling through snow, Alaska (illustrative) · Kyle Joly /NPS (public domain)",
+  "source": "https://www.fws.gov/media/heard-caribou-kyle-jolynps",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1400,
+   933
+  ]
+ },
+ "icelake": {
+  "file": "fws_icelake.jpg",
+  "credit": "Ice on Lake Mistassini, Quebec, from a survey plane · Matt Weegman/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/ice-lake-mistassini-northernmost-part-crew-area",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1430,
+   1073
+  ]
+ },
+ "izembek": {
+  "file": "fws_izembek.jpg",
+  "credit": "Caribou in snow, Izembek Refuge, Alaska (illustrative) · Katrina Liebich (public domain)",
+  "source": "https://www.fws.gov/media/katrina-liebich-izembek-cariboujpg",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1728,
+   1152
+  ]
+ },
+ "trail": {
+  "file": "fws_trail.jpg",
+  "credit": "Snowmobile trail on the frozen Kobuk River, Alaska · Susan Georgette/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/kobuk-river-selawik-shungnak-trailjpg",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   2000,
+   1500
+  ]
+ },
+ "mbice": {
+  "file": "fws_mbice.jpg",
+  "credit": "Lake ice in northern Manitoba, from a survey plane · Sarah F. Yates/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/little-ice-remained-largest-lakes-northern-manitoba-boreal-forest",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1430,
+   1073
+  ]
+ },
+ "sled": {
+  "file": "fws_sled.jpg",
+  "credit": "Snowmobile towing a sled across the tundra, Alaska · Lisa Hupp/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/snow-machiner-tows-sled-selawik-refuge",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   2600,
+   1734
+  ]
+ },
+ "lakesplane": {
+  "file": "fws_lakesplane.jpg",
+  "credit": "Northern lake country from a survey plane · Matt Weegman/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/taking-break-one-many-lakes-crew-area",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1430,
+   1073
+  ]
+ },
+ "inuvik": {
+  "file": "fws_inuvik.jpg",
+  "credit": "Tundra north of Inuvik, Northwest Territories · Barret Fortier/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/tundra-north-inuvik-northwest-territories",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   1440,
+   1920
+  ]
+ },
+ "planesnow": {
+  "file": "fws_planesnow.jpg",
+  "credit": "Bush plane and snowmobiles on the snow, Alaska · Cody Smith/USFWS (public domain)",
+  "source": "https://www.fws.gov/media/winter-law-enforcement-collaboration",
+  "licence": "Public Domain (USFWS media library)",
+  "size": [
+   2016,
+   1512
+  ]
+ }
+}

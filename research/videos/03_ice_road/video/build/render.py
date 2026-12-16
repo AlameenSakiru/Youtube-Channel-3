@@ -112,6 +112,6 @@ if __name__ == "__main__":
         for k in range(nproc): f.write(f"file 'part{k:02d}.mp4'\n")
     out = REPO + "/ice_road_draft_1080p.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", outdir + "/list.txt", "-i", SP + "/narration.wav",
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "pan=stereo|c0=c0|c1=c0,alimiter=limit=0.85:level=false:attack=2:release=50", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
                     "-movflags", "+faststart", "-shortest", out], check=True)
     print("wrote", out)
