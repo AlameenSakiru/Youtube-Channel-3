@@ -67,8 +67,8 @@ class Visual:
     def frame(self, t, dur): raise NotImplementedError
 
 class Photo(Visual):
-    def __init__(self, key, z=(1.0, 1.1), c0=(.5, .5), c1=(.5, .5), mode="cover", credit=None, lt=None, dark=0.0):
-        self.key, self.z, self.c0, self.c1, self.mode, self.credit, self.lt, self.dark = key, z, c0, c1, mode, credit, lt, dark
+    def __init__(self, key, z=(1.0, 1.1), c0=(.5, .5), c1=(.5, .5), mode="cover", credit=None, lt=None, dark=0.0, maxs=None):
+        self.key, self.z, self.c0, self.c1, self.mode, self.credit, self.lt, self.dark, self.maxs = key, z, c0, c1, mode, credit, lt, dark, maxs
     def plate(self):
         def mk():
             src = Image.open(PHOTOS + "/" + PHOTO[self.key]["file"]).convert("RGB")
@@ -78,6 +78,7 @@ class Photo(Visual):
                 bg = cover(src, (PLATE[0]//4, PLATE[1]//4)).filter(ImageFilter.GaussianBlur(10)).resize(PLATE, Image.BICUBIC)
                 bg = Image.blend(bg, Image.new("RGB", PLATE, NAVY), 0.55)
                 s = PLATE[1]*0.92/src.height
+                if getattr(self, "maxs", None): s = min(s, self.maxs)
                 fg = src.resize((round(src.width*s), round(src.height*s)), Image.LANCZOS)
                 bg.paste(fg, ((PLATE[0]-fg.width)//2, (PLATE[1]-fg.height)//2)); p = bg
             if self.dark: p = Image.blend(p, Image.new("RGB", PLATE, NAVY), self.dark)
@@ -460,9 +461,14 @@ class Ice(Visual):
             a = fade(t, self.st[2])
             for k, (cm, lab) in enumerate([(74, "74 cm (29 in): road can open"), (100, "100 cm (39 in): full-weight loads")]):
                 yy = top + 300*cm/100; aa = fade(t, self.st[2] + 0.4 + k*1.8)
-                d.line((W-760, yy, W-120, yy), fill=(231, 169, 58, int(255*aa)), width=6)
-                d.text((W-760, yy-12), lab, font=font(BLACK, 40), fill=(243, 239, 230, int(255*aa)), anchor="ls",
-                       stroke_width=4, stroke_fill=(15, 28, 46, int(255*aa)))
+                if aa <= 0: continue
+                d.line((W-820, yy, W-80, yy), fill=(231, 169, 58, int(255*aa)), width=6)
+                f = font(BLACK, 38); tw = d.textlength(lab, font=f)
+                bx0 = W-820; by1 = yy - 10
+                ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+                od.rounded_rectangle((bx0, by1-58, bx0+tw+40, by1), radius=8, fill=(15, 28, 46, int(235*aa)))
+                od.text((bx0+20, by1-29), lab, font=f, fill=(243, 239, 230, int(255*aa)), anchor="lm")
+                im.paste(ov, (0, 0), ov); d = ImageDraw.Draw(im, "RGBA")
         return im
 
 class Convoy(Visual):
@@ -497,18 +503,25 @@ class Year2026(Visual):
         d.line((X0, Y, X1, Y), fill="#4A6A88", width=6)
         for m, lab in enumerate("JFMAMJJASOND"):
             x = X0 + (m+0.5)/12*(X1-X0); d.text((x, Y+44), lab, font=font(SEMI, 30), fill="#8FA6B8", anchor="mm")
+        # layout: (month position, side, stem length)
+        LAY = [(2.5, "up", 110), (6.0, "down", 110), (8.0, "up", 110), (8.5, "down", 300)]
         for i, ((mo, date, txt), tt) in enumerate(zip(self.EV, self.times)):
             if tt is None or t < tt: continue
-            a = fade(t, tt); x = X0 + (mo-1+0.5)/12*(X1-X0) if i < 3 else X0 + (9-1+0.5)/12*(X1-X0)
-            up = i % 2 == 0
-            yy = Y - 90 if up else Y + 150
-            if i == 3: yy = Y - 230
+            a = fade(t, tt); pos, side, ln = LAY[i]
+            x = X0 + pos/12*(X1-X0)
             col = (231, 169, 58) if i != 3 else (110, 195, 201)
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
             od.ellipse((x-16, Y-16, x+16, Y+16), fill=col + (int(255*a),))
-            od.line((x, Y, x, yy), fill=col + (int(255*a),), width=3)
-            od.text((x, yy - (10 if up or i == 3 else -10)), date, font=font(BLACK, 46), fill=(243, 239, 230, int(255*a)), anchor="ms" if (up or i == 3) else "mt")
-            od.text((x, yy + (34 if up or i == 3 else 70)), txt, font=font(SEMI, 32), fill=(201, 211, 220, int(255*a)), anchor="mm")
+            if side == "up":
+                yy = Y - ln
+                od.line((x, Y, x, yy), fill=col + (int(255*a),), width=3)
+                od.text((x, yy - 14), txt, font=font(SEMI, 32), fill=(201, 211, 220, int(255*a)), anchor="ms")
+                od.text((x, yy - 62), date, font=font(BLACK, 46), fill=(243, 239, 230, int(255*a)), anchor="ms")
+            else:
+                yy = Y + ln
+                od.line((x, Y, x, yy), fill=col + (int(255*a),), width=3)
+                od.text((x, yy + 12), date, font=font(BLACK, 46), fill=(243, 239, 230, int(255*a)), anchor="mt")
+                od.text((x, yy + 70), txt, font=font(SEMI, 32), fill=(201, 211, 220, int(255*a)), anchor="mt")
             im.paste(ov, (0, 0), ov)
         return im
 
@@ -558,6 +571,14 @@ PHOTO = {
  "aurora":  {"file": "nasa_iss072e709711.jpg", "credit": "Aurora over Canada, from the International Space Station · NASA"},
  "aurora2": {"file": "nasa_iss073e0780439.jpg", "credit": "Aurora over Canada, from the International Space Station · NASA / Jonny Kim"},
  "dempster":{"file": "wm_Dempster_Highway_ice_road_crossing_at_Tsiigehtchic.jpg", "credit": "An ice road crossing at Tsiigehtchic, NWT (a different ice road) · OhanaUnited, CC BY-SA 4.0"},
+ "nwtice":  {"file": "wm_NWT_Ice_Road__Unsplash_.jpg", "credit": "Ice on a Northwest Territories ice road · Shannon McInnes (CC0)"},
+ "truck":   {"file": "wm_Truck_shot_Ice_Road.jpg", "credit": "A truck on an ice road at night, 2013 · MJ Preston, CC BY-SA 3.0"},
+ "auroratrucks": {"file": "wm_Northern_lights_on_the_ice_road.jpg", "credit": "Northern lights over trucks on an ice road · SenileSlayer15, CC BY-SA 4.0"},
+ "dispatch":{"file": "wm_Dispatch_point_Yellowknife.jpg", "credit": "Ice road dispatch point, Yellowknife, 2009 · Marke Clinger, CC BY 2.0"},
+ "endroad": {"file": "wm_End_of_The_Road___Yellowknife__Canada__5325754204_.jpg", "credit": "End of the road, Ingraham Trail, near Yellowknife, in winter · TravelingOtter, CC BY-SA 2.0"},
+ "trailend":{"file": "wm_IngrahamTrailEnd_DSC00733.jpg", "credit": "End of the Ingraham Trail (Highway 4), in summer · DrReload, CC BY-SA 4.0"},
+ "mackcross":{"file": "wm_Ice_road_across_the_Mackenzie__at_Tsiigehtchic__Northwest_Te.jpg", "credit": "Ice road across the Mackenzie River at Tsiigehtchic, NWT (a different ice road) · Ian Mackenzie, CC BY 2.0"},
+ "mackd":   {"file": "wm_Mackenzie_River_ice_road__d.jpg", "credit": "Ice road sign for Aklavik and Tuktoyaktuk, Mackenzie River, 2008 · Ian Mackenzie, CC BY 2.0"},
 }
 import json as _json
 for _k, _v in _json.load(open(REPO + "/fws_photos.json")).items():

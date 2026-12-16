@@ -49,7 +49,7 @@ def add(t, fn): SHOTS.append((round(t, 3), fn))
 add(0.0, lambda st: Map("north", "light", z=(1.0, 2.6), c0=(.5, .5), c1=(.405, .43),
         layers=[{"kind": "pin", "place": "Yellowknife", "big": True, "fs": 1.6, "size": 1.6, "t": 1.0, "d": 0.6}],
         lt="NORTHWEST TERRITORIES · CANADA"))
-add(P("1.1"), lambda st: PH("dempster", z=(1.0, 1.12), c0=(.45, .5), c1=(.55, .5)))
+add(P("1.1"), lambda st: PH("nwtice", z=(1.0, 1.12), c0=(.45, .5), c1=(.55, .5)))
 add(WT("1.1", "and for a few weeks"), lambda st: Map("region", "light", z=(1.0, 1.08), c0=(.55, .58), c1=(.55, .52),
         layers=[{"kind": "pin", "place": "Yellowknife"}, {"kind": "route", "t": 0.3, "d": 5.0, "upto": 0.7},
                 {"kind": "pin", "place": "Diavik", "text": "Diamond mines", "t": 4.5, "d": 0.4}],
@@ -64,9 +64,10 @@ add(P("1.5"), lambda st: CARD("THE ICE ROAD THAT WON'T OPEN", kicker="True West 
 # ================================================================ 2 the road from the TV show
 add(P("2.0"), lambda st: CARD("TIBBITT TO CONTWOYTO WINTER ROAD", kicker="Northwest Territories · Nunavut", tsize=96))
 add(P("2.1"), lambda st: Map("yk", "light", z=(1.0, 1.08), c0=(.45, .55), c1=(.55, .5),
-        layers=[{"kind": "pin", "place": "Yellowknife", "big": True}, {"kind": "hwy4", "t": 2.0, "d": 4.0, "color": "#5B7A94", "w": 0.8},
-                {"kind": "pin", "place": "Tibbitt Lake", "big": True, "t": 5.5, "d": 0.5}],
+        layers=[{"kind": "pin", "place": "Yellowknife", "big": True}, {"kind": "hwy4", "t": 1.0, "d": 3.0, "color": "#5B7A94", "w": 0.8},
+                {"kind": "pin", "place": "Tibbitt Lake", "big": True, "t": 3.6, "d": 0.5}],
         lt="TIBBITT LAKE · END OF HIGHWAY 4", note="highway line simplified"))
+add(WT("2.1", "the ingraham trail"), lambda st: PH("trailend", z=(1.0, 1.06), c0=(.5, .42), c1=(.5, .47), lt="THE PAVEMENT ENDS · TIBBITT LAKE"))
 add(WT("2.1", "the country to the north"), lambda st: PH("lakes", z=(1.0, 1.12), credit=PHOTO["lakes"]["credit"], lt="REACHED BY AIR ~10 MONTHS A YEAR"))
 add(P("2.2"), lambda st: Map("ldg", "light", z=(1.0, 1.1), c0=(.5, .5), c1=(.45, .6),
         layers=[{"kind": "route", "upto": 0.7, "t": 0.5, "d": 5.0}], lt="~85% FROZEN LAKES · ~15% LAND", note="road route approximate"))
@@ -78,13 +79,14 @@ add(P("2.3"), lambda st: Map("region", "light", z=(1.0, 1.05), c0=(.55, .5), c1=
 add(P("2.4"), lambda st: STATS("2007: THE BUSIEST YEAR", [("73", "days open"), ("700+", "drivers registered"), ("10,922", "loads north")],
         times=[WT("2.4", "seventy-three") - st, WT("2.4", "more than seven hundred") - st, WT("2.4", "nearly eleven thousand") - st],
         foot="More than 330,000 tonnes of freight · Source: TCWR Joint Venture"))
-add(P("2.5"), lambda st: PH("dempster", z=(1.15, 1.02), c0=(.6, .55), c1=(.5, .5)))
+add(P("2.5"), lambda st: PH("truck", z=(1.12, 1.0), c0=(.45, .55), c1=(.5, .5)))
 add(P("2.6"), lambda st: CARD("ICE ROAD TRUCKERS", kicker="History channel · June 2007", sub="Season 1 followed drivers hauling to the diamond mines on this road", tsize=120))
 add(WT("2.7", "so for the two thousand and eight"), lambda st: CARD("NO MEDIA CAMERAS IN OR ON THE TRUCKS", kicker="New rule for 2008", tsize=84))
 add(P("2.7"), lambda st: CARD("“PORTRAYED THE ROAD NEGATIVELY”", kicker="The mining company's view, as reported at the time", tsize=84))
 add(P("2.8"), lambda st: Map("north", "light", z=(1.0, 1.5), c0=(.5, .5), c1=(.32, .36),
         layers=[{"kind": "pin", "place": "Yellowknife", "fs": 1.4, "size": 1.4}, {"kind": "pin", "place": "Tuktoyaktuk", "big": True, "fs": 1.4, "size": 1.4, "t": 2.0, "d": 0.5, "color": TEAL}],
         lt="SEASON 2: THE ICE ROAD TO TUKTOYAKTUK"))
+add(WT("2.8", "to tuktoyaktuk"), lambda st: PH("mackd", z=(1.0, 1.08), c0=(.55, .5), c1=(.5, .5)))
 add(P("2.9"), lambda st: CARD("A MINIATURE MODEL", kicker="That famous crash-through-the-ice opening shot?", sub="Filmed in a studio", tsize=120))
 add(P("2.10"), lambda st: PH("izembek", z=(1.0, 1.1), c0=(.45, .5), c1=(.55, .5)))
 
@@ -94,11 +96,13 @@ add(P("3.1"), lambda st: PH("lakesplane", z=(1.0, 1.12), lt="REBUILT FROM SCRATC
 add(P("3.2"), lambda st: Ice([WT("3.2", "scrape it off") - st, P("3.3") - st, P("3.4") - st]))
 add(P("3.5"), lambda st: Map("ldg", "light", z=(1.25, 1.4), c0=(.5, .55), c1=(.47, .62),
         layers=[{"kind": "route", "upto": 0.7, "w": 1.6}], lt="ABOUT 50 M WIDE ON THE LAKES", note="road route approximate"))
-add(P("3.6"), lambda st: Convoy())
+add(P("3.6"), lambda st: PH("auroratrucks", z=(1.0, 1.06), c0=(.5, .95), c1=(.52, .9)))
+add(WT("3.6", "they were dispatched"), lambda st: PH("dispatch", mode="contain", maxs=2.2, z=(1.0, 1.06)))
+add(WT("3.6", "loaded trucks"), lambda st: Convoy())
 add(P("3.7"), lambda st: STATS("SECURITY PATROLS 24 HOURS A DAY", [("DOME LAKE", "camp"), ("LOCKHART LAKE", "camp"), ("LAC DE GRAS", "camp")],
         times=[WT("3.7", "dome lake") - st, WT("3.7", "lockhart") - st, WT("3.7", "lac de gras") - st]))
 add(P("3.8"), lambda st: BIG("$20M+", "a year to build and run the road", kicker="Cost"))
-add(P("3.9"), lambda st: Snow("night"))
+add(P("3.9"), lambda st: PH("dempster", z=(1.15, 1.02), c0=(.6, .55), c1=(.5, .5)))
 add(P("3.10", lead=0.05), lambda st: CARD("DIAMONDS.", tsize=200, title_color=AMBER, at=(0, 0.0, 0)))
 
 # ================================================================ 4 diamonds
@@ -121,7 +125,7 @@ add(P("4.5"), lambda st: Map("region", "light", z=(1.0, 1.06), c0=(.5, .55), c1=
 add(WT("4.5", "in two thousand and six"), lambda st: CARD("2006: THE ICE FROZE LATE AND THAWED EARLY", kicker="When the road falls short", sub="What Diavik couldn't truck in had to come in by air", tsize=80))
 
 # ================================================================ 5 2026
-add(P("5.0"), lambda st: Snow("calm"))
+add(P("5.0"), lambda st: PH("mackcross", z=(1.0, 1.08), c0=(.45, .5), c1=(.55, .5)))
 add(P("5.1"), lambda st: Loads(WT("5.1", "three thousand two hundred") - st))
 add(P("5.2"), lambda st: PH("diavik", mode="contain", z=(1.12, 1.0)))
 add(P("5.3"), lambda st: Year2026([0.4, P("5.4") - st, P("5.5") - st, P("5.6") - st]))
@@ -129,7 +133,7 @@ add(WT("5.6", "in its own words"), lambda st: QUOTE("not planning a winter road 
         "Tibbitt to Contwoyto Winter Road Joint Venture", "16 September 2026", size=58))
 add(P("5.7"), lambda st: CARD("PLANNING EXPECTED TO RESUME FOR 2028", kicker="Camps shut down and maintained", tsize=92,
         sub="“could restart planning if future needs support a 2027 winter road” — the road's director"))
-add(P("5.8"), lambda st: Snow("night", lt="NO ROAD THIS WINTER · FIRST TIME SINCE 1982"))
+add(P("5.8"), lambda st: PH("endroad", z=(1.0, 1.1), c0=(.55, .5), c1=(.6, .45), lt="NO ROAD THIS WINTER · FIRST TIME SINCE 1982"))
 
 # ================================================================ 6 what's lost
 add(P("6.0"), lambda st: Map("region", "light", z=(1.08, 1.0), c0=(.55, .55), c1=(.5, .5),

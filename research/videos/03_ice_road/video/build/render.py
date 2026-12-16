@@ -111,8 +111,8 @@ if __name__ == "__main__":
     with open(outdir + "/list.txt", "w") as f:
         for k in range(nproc): f.write(f"file 'part{k:02d}.mp4'\n")
     out = REPO + "/ice_road_draft_1080p.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", outdir + "/list.txt", "-i", SP + "/narration.wav",
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "pan=stereo|c0=c0|c1=c0,loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=-14.06:measured_TP=-0.10:measured_LRA=2.60:measured_thresh=-24.43:offset=0.03:linear=true,aresample=48000",
-                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+    # final_audio.wav = narration + music bed, already normalised to -14 LUFS (see music.py)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", outdir + "/list.txt", "-i", SP + "/final_audio.wav",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-movflags", "+faststart", "-shortest", out], check=True)
     print("wrote", out)
