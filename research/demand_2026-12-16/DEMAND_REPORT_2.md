@@ -9,7 +9,8 @@ This report follows the 15 Dec report (`../demand_2026-12-15/DEMAND_REPORT.md`).
 | Autocomplete re-run (`autocomplete_rerun.json`) | The same 118 suggestion lists, one day later | 118 lists, 56 new suggestions | Done (suggestqueries, not YouTube pages) |
 | CBC regional news (`cbc_north.xml`, `cbc_bc.xml`, `cbc_calgary.xml`) | Today's headlines for North, BC and Alberta | 60 headlines | Done |
 | Google Year in Search 2026 (Canada) and YouTube Canada 2026 recap | Published year-end lists | Web search | Done |
-| Google Trends, Wikipedia pageviews | Rising searches, interest in articles | — | ❌ **Blocked by this environment's network**; access requested |
+| **Wikipedia pageviews** (`wiki_pageviews.json`, `wiki_pageviews.py`) | Daily English-Wikipedia views (users only), 1 Oct – 15 Dec | 50 articles | Done after network access was approved (rate-limited; Retry-After honoured) |
+| Google Trends | Rising searches | — | Access approved at the end; not pulled in this pass |
 | New keyword crawl (`crawl2.py`, 70 keywords) | Views-sorted week and month searches | — | ❌ **Not run**: YouTube had just bot-checked us |
 
 **Measured keywords:**
@@ -151,6 +152,48 @@ This is the clearest signal that YouTube has started recommending a video.
 - **A warm, low-snow northern winter is the live news story this week**, and it connects directly to our ice-road video.
 - Yesterday's report also found *The Truth About Canada's Delayed Winter* growing about 11K/day on a 1,850-subscriber channel.
 
+## 5b. Wikipedia pageviews: what people look up (independent of YouTube)
+Average daily views on English Wikipedia, 2–15 Dec vs October.
+- **Baseline:** across all 50 articles the median change is **0.91×**. December is quieter, so ~0.9× counts as flat.
+- **Undercounts:** redirects are not counted. For example, *Caribou* mostly lands on *Reindeer*, and *Coquihalla Highway* on the BC Highway 5 article, so those rows are too low.
+
+| Article | Views/day, 2–15 Dec | October | Change | Read |
+|---|---|---|---|---|
+| SS Edmund Fitzgerald | 2,632 | 3,733 | 0.71× | Still the biggest; November anniversary fading |
+| Polar bear | 2,505 | 2,384 | 1.05× | Seasonal (Churchill) |
+| Aurora | 2,150 | 1,994 | 1.08× | Seasonal |
+| Nunavut | 1,941 | 2,072 | 0.94× | Large, steady |
+| Franklin's lost expedition | 1,367 | 1,558 | 0.88× | Large, steady |
+| **Northwest Territories** | 1,168 | 1,315 | 0.89× | **Doubled 13–15 Dec (1,810 / 2,041 / 1,589 vs ~1,000)**; cause not identified |
+| Yukon | 1,146 | 1,485 | 0.77× | |
+| Hudson's Bay Company | 970 | 1,123 | 0.86× | Largest of our queue topics |
+| Lake Superior | 852 | 1,093 | 0.78× | |
+| Northwest Passage | 754 | 753 | 1.00× | Jumped to 1,224 on 14 Dec, same days as NWT |
+| **Tumbler Ridge** | 632 | 201 | 3.15× | Spike of 2,759 on 9 Dec (the day Google's Year in Search came out), now fading. Check the cause before touching |
+| Klondike Gold Rush | 524 | 536 | 0.98× | Steady |
+| Churchill, Manitoba | 408 | 417 | 0.98× | Steady; beats Dawson City and the Alaska Highway |
+| **Inuvik** | 301 | 270 | 1.11× | 849 on 14 Dec, same days as NWT |
+| Rankin Inlet | 288 | 140 | 2.05× | Spike in early Dec (state of emergency), back to ~140 |
+| Dawson City | 259 | 295 | 0.88× | |
+| Ice Road Truckers | 232 | 287 | 0.81× | |
+| Alaska Highway | 179 | 248 | 0.72× | Falling more than baseline |
+| Moose Jaw | 176 | 213 | 0.83× | |
+| Bella Coola | 96 | 98 | 0.98× | Small but steady |
+| Drumheller | 87 | 113 | 0.77× | |
+| Ice road | 68 | 65 | 1.05× | |
+| Rogers Pass (BC) | 49 | 54 | 0.91× | Small |
+| Mackenzie Highway | 38 | 20 | 1.92× | Small but rising (the winter road extends it) |
+| Tibbitt to Contwoyto Winter Road | 25 | 32 | 0.78× | Small: people search the TV show, not the road's name |
+
+**Read:**
+- **The Northwest Territories / Arctic cluster spiked 13–15 Dec** (NWT, Inuvik, Northwest Passage together). I could not find what caused it; no news story turned up for those dates, so I'm not attributing it. It is still a live interest signal right before our ice-road upload.
+- **Topic sizes on Wikipedia confirm the queue order is sound.** HBC (970/day) and Churchill (408) are bigger general-interest topics than Dawson City (259), the Alaska Highway (179) or Rogers Pass (49).
+  - Wikipedia interest isn't YouTube demand: the Alaska Highway videos still have a median of 253K.
+  - But it backs keeping **Churchill** and **HBC** high, and Rogers Pass lower.
+- **The big evergreen magnets in our region are Arctic and North:** Edmund Fitzgerald, polar bears, aurora, Nunavut, Franklin.
+  - Franklin's lost expedition (1,367/day) is not in our queue and is a candidate.
+  - Check YouTube competition first; it is heavily covered.
+
 ---
 
 ## 6. What this means for us
@@ -189,4 +232,5 @@ This is the clearest signal that YouTube has started recommending a video.
 
 ## 7. Next measurements
 - **Day 3 tracking:** once YouTube access is safe again (not today), re-measure the same 174 videos once.
-- **Allowing `trends.google.com` and `wikimedia.org`** would add two independent demand signals without loading YouTube pages: rising searches, and Wikipedia pageviews for each topic (for example *Alaska Highway* vs *Dawson City* vs *Rogers Pass*).
+- **Google Trends** (now allowed) for rising searches in Canada and the US on the queue topics. Pageviews are in §5b.
+- **Re-check the Wikipedia articles weekly**, to see whether the NWT spike repeats.
