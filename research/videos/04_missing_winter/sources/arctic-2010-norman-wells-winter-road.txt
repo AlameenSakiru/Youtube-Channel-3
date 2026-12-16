@@ -1,0 +1,724 @@
+                                                                      ARCTIC
+                                                      VOL. 63, NO. 2 (JUNE 2010) P. 227 – 239
+
+
+
+       A Study of the Meteorological Conditions Associated with Anomalously Early
+                and Late Openings of a Northwest Territories Winter Road
+                             K. Emma Knowland,1,2 John R. Gyakum1 and Charles A. Lin1
+
+
+                                    (Received 24 June 2008; accepted in revised form 2 November 2009)
+
+
+     Abstract. In the Canadian Arctic, winter roads are engineered across the frozen land, rivers, and lakes. The strength and
+     longevity of these roads depend on particular weather conditions. Our research focuses on the winter road between Tulita and
+     Norman Wells, Northwest Territories, which has been maintained officially by the territorial government since 1982. Statistical
+     analysis of the opening dates for the winter road showed five seasons with extremely early dates and five with extremely
+     late dates. The extremely early-opening seasons are distinguished by anomalously high sea-level pressures, anomalously cold
+     tropospheric air, and northwesterly surface winds during the November prior to the road opening. The extremely late-opening
+     seasons are characterized by an anomalously strong Aleutian low in the preceding November. The extremely late-opening
+     years are correlated with strong El Niño seasons, whereas the extremely early-opening years are not systematically associated
+     with teleconnection patterns. Our analysis of meteorological conditions near Norman Wells, associated with the extreme
+     opening dates for this winter road, may provide planners with more precise information germane to this road construction.
+     Key words: Northwest Territories weather, winter roads meteorology, interannual variability, regional climate
+
+     RÉSUMÉ. Dans l’Arctique canadien, les routes hivernales sont construites sur le sol, les lacs et les rivières gelées. La solidité
+     et la durabilité de ces routes dépendent de conditions météorologiques particulières. Nos recherches mettent l’emphase sur la
+     route hivernale officiellement entretenue par le gouvernement territorial depuis 1982, entre Tulita et Norman Wells dans les
+     Territoires du Nord-Ouest. L’analyse des statistiques relativement aux dates d’ouverture de cette route ont permis de dénoter
+     des dates d’ouverture très hâtives dans le cas de cinq saisons, et très tardives dans le cas de cinq autres saisons. Les années
+     où l’ouverture est extrêmement hâtive sont distinguées par une pression au niveau de la mer irrégulièrement haute, de l’air
+     troposphérique irrégulièrement froid, et des vents de surface du nord-ouest durant le mois de novembre précédant l’ouverture
+     de la route. Les cinq années dont l’ouverture est extrêmement tardive sont précédées par un mois de novembre où la basse
+     pression des Aléoutiennes y est irrégulièrement forte. Les résultats démontrent que les années où l’ouverture est extrêmement
+     tardive sont des saisons influencées par El Niño tandis que les années dont l’ouverture est extrêmement hâtive ne sont pas
+     systématiquement associées avec des signaux de téléconnexions. L’analyse des conditions météorologiques près de Norman
+     Wells, associée avec les dates d’ouvertures extrêmes pour cette route, procure aux planificateurs de ces routes de l’information
+     plus précise pour la construction de celles-ci.
+     Mots clés : conditions climatiques des Territoires du Nord-Ouest, météorologie des routes hivernales, variabilité interannuelle,
+     climat régional
+
+
+
+                       Introduction                                         as possible, but the weather conditions play a major part in
+                                                                            efficient and safe road construction.
+Every winter, roads cross the frozen lakes, rivers, and tun-                   In the Northwest Territories (NWT), the Department of
+dra in the Canadian Arctic. These transportation corridors                  Transportation is in charge of the networks of winter and
+are known as winter roads if they are mainly over land and                  ice roads. Depending on the road and the weather condi-
+ice roads if they traverse frozen lakes and rivers (ACIA,                   tions, construction can begin as early as November, and the
+2005:933). Such temporary winter transportation routes                      roads may be maintained until April. The Government of
+connect the remote communities and the oil, mining, and                     the Northwest Territories has compiled opening and clos-
+gas industries with the all-season paved or gravel roads.                   ing dates for the winter and ice roads since 1982 (GNWT,
+They are used to bring in heavy machinery, fuel, and sup-                   2007a).
+plies that otherwise could be transported only by air—an                       Given the substantial interannual variability in the doc-
+expensive alternative (ACIA, 2005; Hinzman et al., 2005).                   umented durations of the winter and ice road seasons, our
+There is pressure from industries to open the roads as soon                 objective is to determine, and to understand, the synoptic-
+
+
+ 1
+   Department of Atmospheric and Oceanic Sciences, McGill University, 805 Sherbrooke Street West, Montreal, Quebec H3A 2K6,
+   Canada
+ 2
+   Corresponding author: ktm321@gmail.com
+© The Arctic Institute of North America
+228 • K.E. KNOWLAND et al.
+
+
+scale atmospheric circulation structures and the meteorol-
+ogy associated with the varying winter road opening dates.
+Though we might consider studying the meteorological con-
+ditions associated with varying winter and ice road closing
+dates, such an exercise would not be useful, because the clo-
+sures are often associated with non-meteorological factors,
+such as early completion of annual shipping or other eco-
+nomic issues. Considering that there is typically much pres-
+sure to open the winter and ice roads as soon as possible in
+the early winter, the meteorology is the dominant factor in
+determining the opening of the roads. Therefore, we focus
+on the meteorology associated with the opening dates.
+   For this study, we selected the winter road, approxi-
+mately 88 km in length, between Norman Wells (65˚18' N,
+126˚48' W) and Tulita (64˚54' N, 125˚36' W), NWT, (see
+Fig. 1), located in the Mackenzie River Basin (MRB),
+because there is a reliable, long-term record of both surface
+and upper-air (radiosonde) meteorological observations at
+Norman Wells. The objective of this study is to identify
+physically relevant meteorological features associated with
+years of extremely early and late openings of this particular
+road.                                                            FIG. 1. November climatology for northwestern North America and
+                                                                 surrounding water bodies. Solid lines show sea-level pressure (contour
+                                                                 interval = 4 hPa) and dashed lines indicate 1000–500 hPa thickness (contour
+Winter Road Construction                                         interval = 6 dam). Latitude and longitude lines are five degrees apart. Dots
+                                                                 indicate weather stations at Norman Wells, Tulita, and Fort Simpson.
+    Our analysis requires an understanding of both winter
+road construction and the meteorological factors that are        a sufficiently high albedo (Lafrance, 2007; R. Gunderson,
+generally accepted to be most crucial in this construction.      pers. comm. 2007).
+    Initially, a predetermined path over land that connects         It is important to have very cold temperatures when con-
+the different frozen bodies of water is cleared of all trees     structing ice bridges. Initial ice formation occurs on fresh-
+and bush. Then, year after year, this same trail is used.        water lakes when daily mean temperatures are less than
+The crossings over water are known as ice bridges and can        -5˚C with weak winds (Williams and Stefan, 2006). As
+traverse a frozen lake, river, or creek (Lafrance, 2007). Cru-   temperatures continue to drop, the strength in the ice grad-
+cial factors influencing the start of the winter road season     ually increases until -18˚C, after which point the strength
+include air temperature, solar radiation, wind speed, and        of the ice remains constant (Lafrance, 2007). Techniques to
+snow cover, as well as the currents, size, and depth of the      increase ice thickness as part of the ice bridge construction
+water body, which affect initial ice freeze-up and the rate      process include flooding ice bridges with water (Lafrance,
+of ice growth (ACIA, 2005; Williams and Stefan, 2006).           2007). Flooding pumps water from below the ice over the
+Freeze-up is usually fastest for shallow, slow-moving bod-       ice bridge (Lafrance, 2007). Lafrance (2007) provides gen-
+ies of water (Lafrance, 2007).                                   eral guidance for flooding a bridge between 45 and 60 m
+    Ice thickness varies throughout the frozen surface, so it    wide. At a daily mean temperature of -18˚C, 5 cm can suc-
+is important to measure its depth accurately. The ice must       cessfully freeze overnight, and at a daily mean temperature
+reach a minimum thickness (typically 10 cm) before con-          of -31˚C or lower, 9 cm can freeze overnight. Significant
+struction (techniques to speed ice growth) of an ice bridge      snow pack early in the season insulates the underlying cryo-
+can begin and another crucial minimum thickness (typi-           sphere, resulting in unsafe ice conditions throughout the
+cally 100 cm) before public travel across the bridge is          year (Lafrance, 2007). During construction, therefore, the
+allowed (ACIA, 2005). Testing and flooding stop when the         snow is either cleared or packed down to remove its insulat-
+ice reaches a depth of 127 cm (R. Gunderson, pers. comm.         ing abilities (GNWT, 2007b).
+2007). A crucial issue for tundra regions is the protection of
+the existing vegetative cover, so that any active layer must     Background Climate of the Northwest Territories
+be frozen to a depth sufficient to avoid damage to the vege-
+tation from the vehicular traffic (ACIA, 2005). Once estab-         During the cold season (October through April), the
+lished, this frozen layer is covered with a combination of       Aleutian Low appears in the Gulf of Alaska, transport-
+snow and water for in situ freezing (ACIA, 2005). Ten cen-       ing moisture at upper levels into the MRB from the south-
+timeters of compacted snow is required on all of the win-        west (e.g., Smirnov and Moore, 1999, 2001). An example
+ter road surfaces, including all ice bridges and permanent       of the Aleutian Low is shown by the November mean sea-
+bridges, in order to provide better traction and to maintain     level pressure (SLP) and 1000 – 500 hPa mean temperature
+                                    METEOROLOGICAL CONDITIONS AND OPENINGS OF A NWT WINTER ROAD • 229
+
+
+(thickness) field in Figure 1. The moisture-laden air is                The influence of the PNA is often well correlated with
+forced to rise over the Rocky Mountains, often loses                the El Niño/Southern Oscillation (ENSO) (e.g., van Loon
+much of its water vapor to condensation, and subsequently           and Madden, 1981; Renwick and Wallace, 1996; Bonsal et
+warms dry adiabatically (through compressional warming              al., 2006). A positive PNA accompanied by positive ENSO
+of unsaturated air) on its lee-side descent. The moisture at        produces an anomalously strong southerly flow in the east-
+upper levels is either transported out of the basin or remains      ern North Pacific–western North America region (van
+in the atmosphere to precipitate later (Smirnov and Moore,          Loon and Madden, 1981) owing to the stronger Aleutian
+1999). Despite the fact that precipitation amounts are par-         Low (Szeto et al., 2007) and extensive ridge over western
+ticularly low in the cold season (Bjornsson et al., 1995), this     Canada (Wallace and Gutzler, 1981). The result is warmer,
+frozen precipitation plays an important role in conditioning        drier conditions in the MRB. On the other hand, when the
+the surface for winter road construction. Generally, signifi-       PNA and ENSO are both negative, the frequency of block-
+cant precipitation in the MRB is preceded by an extended            ing high-pressure events in the North Pacific increases
+period during which the tropospheric air becomes satu-              (Renwick and Wallace, 1996). The result is a split flow, with
+rated with water vapor from precipitation aloft (Lackmann           Pacific cyclones passing to the west of Alaska (Szeto, 2008)
+and Gyakum, 1996). However, because air is drier at lower           and colder conditions in the MRB (Szeto et al., 2007).
+tropospheric levels, sub-cloud evaporation and sublima-
+tion reduce the amount of precipitation reaching the ground         Data
+(Szeto et al., 1997; Smirnov and Moore, 1999; Stewart et al.,
+2004). Fort Simpson (61˚30; N, 121˚0' W) lacks low-level               This study used opening and closing dates for winter
+moisture in the cold season (Liu and Stewart, 2003; Hudak           roads and hourly and daily weather observations. The pub-
+et al., 2004; Stewart et al., 2004) because it is located inland,   lic NWT winter road opening dates were obtained for the
+in the lee of the Rocky Mountains. Although Fort Simpson            period 1982 – 2007 (GNWT, 2007a). Hourly and daily sur-
+is located about 550 km to the south (Fig. 1), similar scenar-      face weather observations at Norman Wells were obtained
+ios could affect precipitation amounts in Norman Wells.             for the period of 1971 – 2007 (Environment Canada, 2007).
+    Little literature exists related to weather systems affect-     As discussed earlier, our reasons for choosing the Tulita-
+ing the MRB region surrounding Norman Wells. Pacific-               to-Norman Wells winter road include the fact that Norman
+origin disturbances and subsequently lee cyclogenesis could         Wells has consistent records of hourly and daily surface
+occur over the Mackenzie Mountains and affect weather in            observations since 1943 (Environment Canada, 2007) and
+Norman Wells, just as they do in the southern MRB (e.g.,            upper-air soundings since 1955. An archive of upper-air
+Lackmann and Gyakum, 1996) or in the northern MRB                   soundings since 1973 may be found at http://weather.uwyo.
+(Asuma et al., 1998, 2000). However, the amount of precipi-         edu/upperair/sounding.html. As the meteorological station
+tation would be affected by the presence or absence of low-         at Tulita reports observations only during its usual operat-
+level moisture (e.g., Asuma et al., 1998, 2000; Stewart et al.,     ing hours (typically 8 – 9 hours a day), these observations
+2004).                                                              were not used in this study. The daily weather observations
+    Figure 1, which shows the November synoptic clima-              that were used from Norman Wells include maximum, min-
+tology, also illustrates two opposing processes that affect         imum, and mean temperature, total rain, total snow, and
+winter roads. The Aleutian Low in the Gulf of Alaska facil-         total precipitation (rain and snow-water equivalent). Rela-
+itates the transport of heat and moisture from the Gulf of          tive humidity, cloud cover, wind speed, and wind direction
+Alaska into the MRB. The cold anticyclone in the Arctic             were taken from the hourly reports at Norman Wells.
+Ocean and Beaufort Sea has the potential to enhance cold,              The analysis of synoptic conditions prior to winter road
+dry flow into the Tulita/Norman Wells region. As we will            opening dates used the National Centers for Environmen-
+see later in this study, November is a particularly crucial         tal Prediction/National Center of Atmospheric Research
+month for meteorological conditioning for winter road con-          (NCEP/NCAR) global reanalysis with an approximate hor-
+struction: it happens to be the month when the mean daily           izontal resolution of 250 km (Kalnay et al., 1996). Addi-
+surface temperatures typically cool to -18˚C, a critical tem-       tionally, the sounding analysis is derived from the North
+perature for ice bridge construction.                               American Regional Reanalysis (NARR, Mesinger at al.,
+    Bonsal et al. (2006) investigated how large-scale telecon-      2006), with an approximate horizontal resolution of 32 km.
+nection patterns affect freeze-up and breakup dates of lakes
+and rivers across Canada. Their results related to river ice
+freeze-up are of interest here, since the winter road between                               Methods
+Tulita and Norman Wells crosses only rivers and creeks.
+They found that the rivers in most of the NWT are freezing          Opening Dates
+five days later in years with a positive autumn (September
+through December) Pacific–North American (PNA) pattern                 We used the opening dates of the winter road from Tul-
+(Wallace and Gutzler, 1981) than in years with a neutral            ita to Norman Wells for the years 1982 through 2006. We
+PNA pattern, a result that is statistically significant from        identified 10 extreme opening dates, namely those that were
+that of the Norman Wells region.                                    more than 0.9 standard deviations earlier or later than the
+230 • K.E. KNOWLAND et al.
+
+
+                                                                                 (snow and rain) at Norman Wells to compute the monthly
+                                                                                 amounts for the different composites (early-opening years,
+                                                                                 late-opening years, and the 1971 – 2000 climatology). The
+                                                                                 monthly values for the composite of early-opening years,
+                                                                                 the composite of late-opening years, and the 1971 – 2000
+                                                                                 climatology were then compared.
+
+                                                                                 Sea-level Pressure and 1000 – 500 hPa Thickness Analyses
+
+                                                                                    To assess large-scale atmospheric circulations associated
+                                                                                 with each class of extreme winter road openings, we com-
+                                                                                 puted November composite fields of SLP and 1000 – 500 hPa
+                                                                                 thicknesses for each set of extreme values (anomalously
+                                                                                 early- and late-opening years). The mean 30-year Novem-
+                                                                                 ber climatological values were then subtracted from the
+FIG. 2. Time series of opening date anomalies for the winter road from Tulita    corresponding values for the early- and late-opening years
+to Norman Wells between 1982–83 and 2006–07. The average opening date is
+7 January. Solid lines show criteria for extreme early and late opening dates.
+                                                                                 to produce SLP and 1000 – 500 hPa thickness anomalies.
+The circles highlight the seasons of the anomalously early- and late-opening
+dates discussed in this paper.                                                   Wind Roses
+
+mean opening date. To analyze the extreme years, we exam-                           Surface winds reported at Norman Wells were used to
+ined how temperature, precipitation, winds, and synoptic                         construct a 30-year climatology of November wind vec-
+structures (for the study period 1 October through 31 Janu-                      tors. The November wind vectors in each of the five-case
+ary) differed between early-opening years and late-opening                       samples of anomalously early- and late-opening years were
+years, as well as how they differed from the 30-year clima-                      collected and graphed as wind roses, which are graphical
+tology (1971 – 2000).                                                            displays of frequency of wind speed and direction (Lakes
+   As only five extreme early-opening years and five                             Environmental, 2007). The wind roses were then compared
+extreme late-opening years existed in our small sample of                        to corresponding conceptual models based upon our com-
+25 years, the few degrees of freedom generally preclude                          posite fields of SLP.
+our demonstrating statistically significant differences. Only
+comparing the early-opening years to the late-opening years                      Soundings
+produced a few statistically significant results. However,
+comparison of composite means of the different weather                              Composite soundings for Norman Wells of tempera-
+parameters for the five extreme early opening years to those                     ture, dewpoint, and wind were computed from the NARR
+for the late-opening years showed physical differences that                      (Mesinger et al., 2006), and from the NCEP/NCAR global
+were clearly important, though not statistically signifi-                        reanalyses (Kalnay et al., 1996) data for November of the
+cant. It should also be noted that variability in the sensible                   anomalously early- and late-opening year samples.
+weather parameters increases as the season changes from
+summer to winter (Hudak et al., 1995).
+                                                                                                          Results
+Temperature
+                                                                                 Opening Dates
+   To assess the relationship of temperature on the open-
+ing dates of the anomalously early- and late-opening years,                         The mean opening date for the Tulita-to-Norman Wells
+we produced composite time series from the Norman Wells                          road is 7 January. An extreme early-opening year is defined
+daily mean surface air temperatures for each of these                            as a year when the road opens on or before 27 December,
+extreme samples and for the differences between them.                            and an extreme late-opening year as one when it opens on
+Additionally, we computed the climatological time series of                      or after 18 January (Fig. 2). We identified five extreme early-
+daily mean surface air temperatures and the associated con-                      opening years: 1985 – 86, 1989 – 90, 1991 – 92, 2005 – 06,
+fidence intervals, with magnitudes defined by one standard                       and 2006 – 07 and five extreme late-opening years: 1982 –
+deviation.                                                                       83, 1986 – 87, 1994 – 95, 1997 – 98, and 2002 – 03 (Fig. 2).
+
+Precipitation                                                                    Relationship of PNA and ENSO Indices to Opening Dates
+
+   To assess the possible role of precipitation in contribut-                       Table 1 shows both PNA and ENSO indices, begin-
+ing to conditions associated with extreme winter road open-                      ning in August of the preceding summer, for the late- and
+ings, we used daily amounts for each precipitation type                          early-opening seasons. The late-opening years were all
+                                     METEOROLOGICAL CONDITIONS AND OPENINGS OF A NWT WINTER ROAD • 231
+
+
+Table 1. Monthly Pacific-North American (PNA) and three-monthly Oceanic Niño Index (ONI) indices as a function of the extremely
+early (rows in bold) and extremely late opening dates.
+
+					 PNA						                                                                             ONI
+             Opening							                                             August to September to October to November to
+Extreme Year Date    August September October November December January October    November December        January
+
+1982–83         27 Jan 83    0.34      1.05    -0.93    -0.48     0.75     1.18       1.5         1.9        2.2        2.3
+1985–86         23 Dec 85   -0.5      -0.71    -1.51    -1.9      1.39     0.97      -0.5        -0.4       -0.3       -0.4
+1986–87         19 Jan 87   -1.45     -0.29     0.92    -0.73     1.37     1          0.7         0.9        1.1        1.2
+1989–90         16 Dec 89   -0.24      0.54    -1.13    -0.72     0.87    -0.34      -0.3        -0.3       -0.2       -0.1
+1991–92         20 Dec 91   -0.25      1.43    -2.28     0.24     0.47     1.28       0.9         1          1.4        1.6
+1994–95         18 Jan 95   -1.34     -2.38    -0.23    -1.67     0.69     0.66       0.7         0.9        1.2        1.3
+1997–98         23 Jan 98   -0.52      0.31    -0.26     0.91     1.16     0.74       2.2         2.4        2.5        2.5
+2002–03         22 Jan 03    0.64      0.77    -0.65     1.54     1.59     1.29       1.1         1.3        1.5        1.4
+2005–06         19 Dec 05    0.72      1.63     0.9     -0.76     1.38     0.43       0.2        -0.1       -0.4       -0.7
+2006–07         20 Dec 06   -1.41      0.42    -0.84    -1.39     1.86     0.72       0.6         0.9        1.1        1.1
+Late Composite		            -0.466    -0.108   -0.23    -0.086    1.112    0.974      1.24        1.48       1.7        1.74
+Early Composite		           -0.336     0.662   -0.972   -0.906    1.194    0.612      0.18        0.22       0.32       0.3
+
+
+characterized by strong El Niño (positive ENSO) episodes         warming effect at the global level. However, a more lim-
+(NOAA, 2010) occurring as early as April in the preced-          ited warming effect was observed in North America
+ing spring. The existence of an El Niño several months           (Angell and Korshover, 1984).
+prior to opening is consistent with the likelihood that it          The late-opening seasons of 1997 – 98 and 2002 – 03 were
+takes several months for this tropical forcing to influence      both especially warm seasons. During the construction
+the high-latitude regions. The positive PNA indices become       period, which we define as 1 November through 15 Decem-
+apparent for the late-opening years only during the months       ber, there was not a single day at Norman Wells when the
+of December and January. El Niño/La Niña events are mon-         mean air temperature was below -30˚C. The mean air tem-
+itored by the National Oceanic and Atmospheric Admin-            perature was below -18˚C for only 16 days in 1997–98 and 5
+istration (NOAA) through the Oceanic Niño Index (ONI)            days in 2002 – 03, two especially warm seasons. This made
+(NOAA, 2010). ONI is the three-month running mean of             ice bridge construction a long process.
+sea-surface temperature departures from the average for             In the falls of 1997 and 2002, large spikes in the daily
+the central equatorial Pacific Ocean Niño 3.4 region (5˚ N       temperature profiles, with temperatures above freezing,
+to 5˚ S, 120˚ W to 170˚ W) (NOAA, 2010). An El Niño (or          were experienced at Norman Wells. These spikes were due
+La Niña) event is defined as a period with ONI greater than      to the “pineapple express,” a transport of warm moist air
++ 0.5˚C (or less than - 0.5˚C) for at least five consecutive     from the tropics near Hawaii to the northwestern United
+three-month averages (NOAA, 2010). Since 1980, there             States, which leads to intense precipitation on the wind-
+have been nine El Niño events according to this definition.      ward side of the Rocky Mountains and large increases in
+When related to the winter road opening dates, five of the       temperature from chinook winds on the lee side (Lack-
+El Niño events occurred during the winter of an extreme          mann and Gyakum, 1999). Roberge et al. (2009) defined a
+late-opening year, three occurred during the winter of an        pineapple express as northward moisture transport greater
+extreme early-opening year, and one occurred during the          than two standard deviations from the 57-year mean (1948
+spring and summer. However, the ONI values were highest          to 2005) for at least a day within the region of 45˚ to 55˚ N
+for the El Niño events that corresponded to the late-opening     and 160˚ to 120˚ W. This region covers the northwestern
+years.                                                           United States, the southern half of British Columbia, and
+   The territorial government opened the winter road for         the neighboring Pacific Ocean. Only two events during the
+the first time in 1982 – 83. However, the federal government     construction period of the extremely late-opening years,
+had already started Mackenzie Valley winter roads in the         on 8 November 1997 and 25 November 2002, met the Rob-
+early 1970s (R. Gunderson, pers. comm. 2008). Therefore,         erge et al. (2009) criteria for a pineapple express. On these
+the trail for the road did not need to be cleared during the     particular pineapple express days, temperatures at Norman
+construction period for the 1982 – 83 season. Such a clear-      Wells began to rise. Two days later they reached their maxi-
+ing operation would have delayed the opening date.               mum warming, as similarly observed by Lackmann and
+   During the spring of 1982, the El Chichón volcano in          Gyakum (1999). Temperatures returned to pre-event levels
+Mexico erupted. At the time, it was the largest influx of sul-   two days after the spike for the 1997 event and four days
+fur dioxide into the atmosphere during the 20th century,         after the spike for the 2002 event. Rain was associated with
+second now to Mt. Pinatubo in 1991. Normally, with a vol-        the pineapple express event in 2002, but no precipitation
+canic eruption, there is a cooling effect. However, the 1982     was observed during the event in 1997.
+El Niño episode, with ONI values greater than 0.5 begin-            There was no particular relationship between the early-
+ning in the spring, had been the strongest El Niño on record     opening years and the occurrence of negative PNA or La
+(second now to 1997 – 98). The two phenomena counter-            Niña events (see Table 1). In fact, three of these early-open-
+balanced each other, producing no general cooling or             ing years were El Niño seasons (Table 1).
+232 • K.E. KNOWLAND et al.
+
+
+
+                                               20
+                                                 1 Oct     11 Oct       21 Oct          31 Oct   10 Nov   20 Nov   30 Nov    10 Dec   20 Dec    30 Dec    9 Jan    19 Jan    29 Jan
+
+
+
+
+                                               10
+ Daily mean surface air temperature (ºC)
+
+
+
+
+                                                 0
+
+
+
+
+                                           -   10
+
+
+
+
+                                           -   20
+                                                         Early-opening years
+                                                         Late-opening years
+                                                         30-year climatology
+                                                         One standard deviation above
+                                           -   30
+                                                         and below 30-year climatology
+                                                         Late-opening years minus
+                                                         early-opening years
+
+                                           -40
+
+
+
+
+FIG. 3. Time series of composites of daily mean surface air temperatures at Norman Wells for early-opening years (heavy solid line), late-opening years (heavy
+dashed line), and the 30-year period (dotted line). Light solid lines indicate one standard deviation above and below the 30-year mean. The orange solid line shows
+the difference between the late and early composites (late-opening years minus early-opening years).
+
+   The 1991 – 92 winter road season was an El Niño season,                                                             Further Analysis of Opening Dates
+but it was not a late-opening year. We hypothesize that the
+cooling effect on the atmosphere of an increase in sulfuric                                                               Figure 3 shows time series (1 October–31 January) of
+aerosols from the Mt. Pinatubo volcanic eruption was the                                                               the composite daily mean surface air temperatures at Nor-
+cause. A cooling trend in the monthly mean temperatures                                                                man Wells for the early-opening years and the late-opening
+at 700 hPa (as compared to the 1982 – 91 mean) can be seen                                                             years, as well as the 30-year climatological mean and one
+in the Northern Hemisphere shortly after the Mt. Pinatubo                                                              standard deviation above and below that mean. The clima-
+eruption, simultaneously with an El Niño event (Dutton and                                                             tological mean falls below -18˚C starting in mid-November,
+Christy, 1992). Without the effects from the Mt. Pinatubo                                                              which gives more than a month for constructing the winter
+eruption, the El Niño event would likely have caused a                                                                 roads before the average opening date of 7 January. Note
+warming trend (McCormick et al., 1995).                                                                                the predominantly positive difference between the late-
+   The most recent years considered in this study, 2005 –                                                              opening years and early-opening years (mean = +3.48˚C)
+06 and 2006 – 07, were early-opening years and also had El                                                             in the crucial period from 20 October to 15 December. The
+Niño episodes. The strong El Niño episodes corresponding                                                               persistence of either relatively warm, or relatively cold, tem-
+with the late-opening years began in spring or early sum-                                                              peratures affects winter road construction (ACIA, 2005).
+mer and lasted about a year (NOAA, 2010). The 2005 – 06                                                                   The composite of daily mean surface air temperature
+and 2006 – 07 El Niño episodes were weaker and did not last                                                            for early-opening years (heavy solid line) is higher than
+as long (NOAA, 2010). With the permanent bridge struc-                                                                 the 30-year climatological mean (dotted line) through the
+tures completed by the 2005 – 06 season, some effects from                                                             beginning of October, and then lower from the last week of
+the weak El Niño episodes would have been missed. Since                                                                October until the beginning of December (Fig. 3). For the
+2003, 23 permanent bridge structures have been built in the                                                            early-opening years, daily mean temperatures were below
+Northwest Territories over rivers and creeks (R. Gunder-                                                               -18˚C for 75% of the construction period and below -30˚C
+son, pers. comm. 2007), and three of these bridges are on                                                              for 11% of that period. For late-opening years, the daily
+the road from Tulita to Norman Wells. These structures are                                                             mean temperatures were below -18˚C for less than 54% (and
+intended to reduce the influence of weather on the winter                                                              below -30˚C for only 9%) of the same construction period.
+road seasons by limiting the need for ice bridge construc-                                                                Daily mean temperatures below -18˚C are crucial to
+tion (Infrastructure Canada, 2004).                                                                                    the formation of ice bridges. For early-opening years, this
+                                   METEOROLOGICAL CONDITIONS AND OPENINGS OF A NWT WINTER ROAD • 233
+
+
+level is achieved for the entire construction period, includ-                                        30
+
+
+ing the period in December when temperatures are above
+the 30-year mean. For late-opening years, the composite of                                           25
+
+
+daily mean surface air temperatures (heavy dashed line) is
+colder than the 30-year mean in the beginning of October
+
+
+
+
+                                                                  Monthly Total Preciptiation (mm)
+                                                                                                     20
+
+
+(Fig. 3), but then becomes warmer until mid-November.
+   This late-opening pattern of a colder October and a                                               15
+
+
+warmer November is opposite to the pattern for the com-
+posite of early-opening years (Fig. 3); it therefore appears                                         10
+
+
+to be a crucial factor in the meteorology leading up to the
+extremely early winter road opening dates. The differences                                            5
+
+between the daily temperatures for late-opening and early-
+opening years are statistically significant at the 95% level                                          0
+                                                                                                          October                         January
+                                                                                                                    November   December
+on 4 – 6 October, 4 and 5 November, and 13 – 15 November.
+   The composite temperatures for late-opening years are
+                                                                 FIG. 4. Monthly total precipitation (mm) in October, November, December,
+more than one standard deviation above the 30-year mean          and January for the composite of early-opening years (white) and the composite
+for the eight-day period starting 9 December and are above       of late-opening years (black) compared to the 30-year mean (grey).
+-18˚C for four of these days, negatively affecting ice bridge
+construction. The pattern of temperatures above the clima-       with anomalously cold air situated in the area of the NWT
+tological mean continues from the end of November through        and the Yukon, with a peak cold anomaly over the Norman
+mid December.                                                    Wells region of nearly 6 dam—nearly 3˚C colder than aver-
+                                                                 age in the 1000 – 500 hPa layer (Fig. 5c). Cold air from the
+Precipitation                                                    Arctic Ocean also arrives on the back side of the low situ-
+                                                                 ated over the Eastern Arctic region.
+   Figure 4 illustrates the importance of precipitation with         The late-opening years are characterized by two small
+monthly totals for October, November, December, and Janu-        SLP negative anomalies (Fig. 5b), one over the Bering Sea
+ary. The difference in monthly total precipitation between       and the majority of Alaska and the other over a portion of
+composites of late- and early-opening years is statistically     Nunavut. The Aleutian Low is deeper in the composite of
+significant at the 95% level for November only. Not shown        late-opening years than in either the composite of early-
+in the figure is the differentiation between rain and snow.      opening years or the 30-year climatology. The composite
+In October, the early-opening years received more rain but       Arctic high, which extends inland in Figure 5a, is weaker
+less snow than either the late-opening years or the 30-year      and remains over the Beaufort Sea in Figure 5b. This pat-
+period. In November, no rain was observed during the early-      tern will result in less cold air coming in over the NWT
+opening years, but rain was observed for the late-opening        from the Arctic Ocean. There is a large area of small pos-
+years. On average, the early-opening years received over         itive thickness anomalies (Fig. 5d), with a positive 1 dam
+twice as much snow as the late-opening years and just under      anomaly over Norman Wells.
+twice as much snow as the 30-year period. Ten centimeters of         There is, as would be expected, some variability among
+snow is required on all portions of a winter road for traction   the years within each sample. However, this variability is
+and to avoid damage to the ice bridges and tundra (Lafrance,     not so substantial as to refute the basic conclusions made
+2007). Any excess snow is removed or compacted to avoid          from the composites. Indeed, each of the late-opening years
+the insulating properties of snow (GNWT, 2007b).                 is characterized by an anomalously strong Aleutian low, and
+                                                                 each of the early-opening years is associated with anoma-
+Sea-level Pressure and 1000 – 500 hPa Thickness Analyses         lously strong surface ridging in the vicinity of the winter
+                                                                 road. We have tested the sensitivity of our composite results
+   The synoptic maps show the November composites of             to the removal of individual years from the sample. This
+SLP (Fig. 5a and b) and 1000 – 500 hPa thickness values          testing reveals that our synoptic-scale SLP and 1000 – 500
+(Fig. 5c and d) calculated for the extreme opening years         hPa thickness structures, as depicted in Figure 5, do not
+(light solid contours). The anomalies from the 30-year cli-      change substantively as a result of such changes in the sam-
+matology are also shown (heavy contours).                        ple’s members.
+   The November composite for the early-opening years
+has a strong high-pressure region over the northern Yukon        Wind Roses
+and Alaska (light solid contour, Fig. 5a) that is not observed
+in the climatological field (Fig. 1). The associated, anom-         We hypothesize, from the results of the synoptic compos-
+alously high SLP (greater than 8 hPa) evident throughout         ites, that anomalous sources of warm or cold air might be
+northwestern Canada extends westward to its center over          seen through monthly wind rose frequencies. The 1971 –2000
+the Bering Sea (heavy solid contours; Fig. 5a). The anoma-       climatological wind roses for Norman Wells (Fig. 6) show
+lously strong SLP and ridging of that center are associated      bimodalities in the northwest/southeast directions. Pressure-
+234 • K.E. KNOWLAND et al.
+
+
+     November composite early-opening years                                                November composite late-opening years
+
+
+
+
+                                                                       Sea-level
+                                                                     pressure (hPa)
+
+
+
+
+                                                                     1000 – 500 hPa
+                                                                    thickness (dam)
+
+
+
+
+FIG. 5. November composites of sea-level pressure (a, b; hPa; light solid contours) and 1000–500 hPa thickness (c, d; dam; light solid contours) with anomalies
+from the 30-year climatology (bold) for early-opening years (a, c) and late-opening years (b, d), where positive contours are solid and negative contours are
+dashed.
+
+driven channeling, associated with synoptic-scale pressure                        and nearly calm winds is associated with conditions near such
+gradients, is likely to be a major factor associated with these                   an Arctic anticyclone. The late-opening years composite has
+bimodalities. Norman Wells is located on the Mackenzie                            a greater frequency of southerly-component winds (Fig. 7d),
+River, between the Norman Mountain range 10 km to the                             which is associated with the deeper Aleutian Low present in
+northeast and the Mackenzie Mountain Range 40 km to the                           the November of the late-opening years (Figs. 5b, 7b). The
+southwest (see Fig. 6). The winds of the early-opening years                      difference between early-opening years and late-opening
+(Fig. 7c) had a greater frequency of northerly-component                          years in the frequencies of northerly component winds and
+winds than those of the late-opening years (Fig. 7d), which                       southerly component winds in November is statistically sig-
+correlates to the anomalous high-pressure system in the com-                      nificant at the 99% confidence level.
+posite of early-opening years (Fig. 7a). The presence and
+extent of the Arctic high-pressure region (Figs. 5a, 7a) could                    Soundings
+also account for the increased frequency of calm winds in
+the early-opening years (Fig. 7c). The radiative cooling that                       For November, composite soundings were plotted for
+occurs over snow-and ice-covered regions with clear skies                         Norman Wells for early-opening years and late-opening
+                                   METEOROLOGICAL CONDITIONS AND OPENINGS OF A NWT WINTER ROAD • 235
+
+
+years using the NARR (Mesinger et al., 2006), shown in
+Figure 8, and using NCEP/NCAR global reanalysis (with
+similar results, which are therefore not shown). These plots
+illustrate the differences between the extreme opening
+years with regard to winds and temperatures at the surface,
+as shown in the wind roses (Fig. 7) and temperature time
+series (Fig. 3), as well as the amount of moisture throughout
+the troposphere, especially below 700 hPa, which affects
+the amount of precipitation observed at the surface (Fig. 4).
+   The November composite soundings for the early-open-
+ing years and the late-opening years (Fig. 8) are different.
+The composite temperatures are colder for the early-opening
+years, not just at the surface, but throughout the troposphere
+(heavy solid line). Composite November precipitation in the
+early-opening years was twice that in the late-opening years
+(Fig. 4). Figure 8 reflects this difference, in that the layer
+below 700 hPa is more saturated in the composite of early-
+opening years (Fig. 8a) than in that of late-opening years       FIG. 6. November wind climatology at Norman Wells (1971–2000). Wind
+(Fig. 8b). The surface wind for early-opening years (Fig. 8a)    speed (in knots; 1 knot = 0.52 m s-1) is divided into six bins: 1–4 (black), 4–7
+                                                                 (yellow), 7–11 (red), 11–17 (blue), 17–21 (green), and greater than 22 knots
+also shows a northwesterly component, which corresponds          (cyan). Wind direction is shown as compass points, and wind directions are
+to the increase in frequency of winds with northerly com-        separated into 16 different directions. North is oriented towards the top of
+ponents (or decrease with southerly components) seen in          the page.
+Fig. 7c. The surface wind for the composite of late-opening
+years (Fig. 8b) is a light wind from the southwest, which        a 1˚C increase in mean air temperature in a climate-change
+represents the average of the winds seen in Figure 7d.           scenario delays a lake’s ice-in date by approximately five
+   The deep tropospheric winds and wind shear are gener-         days. Although our study did not explicitly address the cli-
+ally stronger in the late-opening composite (Fig. 8b). This      mate-change issue, our computed temperature difference of
+pattern is consistent with the synoptic setting at Norman        3.48˚C between our two samples of anomalously late- and
+Wells (Fig. 5c, d), in which the Novembers of the late-open-     early-opening dates suggests approximately a 17-day delay
+ing years are associated with preferentially strong 1000–        in the ice-in date for the winter road. This time difference is
+500 hPa thickness gradients (Fig. 5d).                           less than our observed 33-day difference between the mean
+                                                                 opening dates of the extreme early- and late-opening years
+                                                                 (Table 1 and Fig. 2). Though we should not expect any more
+             Summary and Discussion                              of a quantitative agreement between our results and the
+                                                                 empirical results of Williams et al. (2004), because of the
+   Statistical analysis of the opening dates of the win-         differing regions of analysis and the very different criteria
+ter road between Tulita and Norman Wells led us to the           for determining dates, we have established the qualitative
+selection of five extremely early-opening years and five         inference that surface temperature anomalies contribute to
+extremely late-opening years. Weather parameters, includ-        anomalies in winter road opening dates. It is important to
+ing air temperature, precipitation, and wind, and synop-         have cold temperatures not only to freeze the lakes and riv-
+tic patterns were studied for these extreme opening years.       ers, but to penetrate into the ground, allowing it to harden
+Knowledge of winter road construction was used to ana-           to support large loads of over 64 000 kg. During November,
+lyze the results of the extreme opening year composite           early-opening years experience daily mean temperatures
+comparisons. Natural ice growth is sensitive to surface air      colder than those of the late-opening years or the 30-year
+temperature, precipitation amounts and type, wind speed,         climatology.
+insolation, evaporation, and convection (Williams and Ste-          Another difference in the ice formation forcings is the
+fan, 2006). According to Williams and Stefan (2006), ini-        amount of precipitation received. It is important to consider
+tial ice formation on freshwater lakes requires daily mean       precipitation because it plays an important role in the con-
+air temperatures less than -5˚C and winds less than 5 m s-1.     struction of both ice bridges and winter roads. Snow can
+Temperatures remain below -5˚C from 17 October onward            insulate the underlying surface. If snow falls on freshly
+for the composite of early-opening years and from 23 Octo-       formed ice early in the season, then the ice below it will
+ber onward for the composite of late-opening years. We           not grow as quickly. In October, our data suggest (though
+found that late-opening years had surface temperatures           this result is not statistically significant), more precipitation
+averaging 3.48˚C warmer than those of the early-opening          occurs in late-opening years than in early-opening years
+years from 20 October to 15 December (Fig. 3). An empir-         (Fig. 4), insulating the ground and the initial ice formation.
+ical calculation performed by Williams et al. (2004) for a       Later on, snow is necessary on the winter roads to protect
+sample of 143 North American freshwater lakes finds that         the underlying vegetation (ACIA, 2005). In November,
+236 • K.E. KNOWLAND et al.
+
+
+       November composite early-opening years                                              November composite late-opening years
+
+
+
+
+FIG. 7. Schematics for November of extreme opening years with corresponding wind rose. (a) Cold conditions at Norman Wells in early-opening years are caused
+by an influx of northerly component winds. High represents the Arctic high in the Beaufort Sea, to the north of the Mackenzie Mountains (solid triangles), with
+northwesterly winds (arrows) channeled along the Mackenzie River past Norman Wells. (b) Warm conditions at Norman Wells in late-opening years are caused
+by an influx of southerly component winds. Low represents the Aleutian Low, to the southwest of the Mackenzie Mountains (solid triangles), with winds (arrows)
+channeled along the Mackenzie River past Norman Wells. November wind roses (plotting convention as in Fig. 6) for (c) early-opening years and (d) late opening
+years.
+
+precipitation was greatly reduced for the composite of late-                      that blows away snow, followed by a period of cold, calm
+opening years. For the composite of early-opening years,                          conditions as the anticyclone approaches the region. These
+precipitation (all snow) was twice that of late-opening years                     calm conditions allow enhanced interactions between the
+and nearly twice that of the 30-year period.                                      atmosphere and water below the ice, which are conducive
+    During November in early-opening years, there was a sta-                      to ice growth.
+tistically significant increase in the amount of winds with a                        Synoptic structure anomalies correspond to the differ-
+northerly component and a corresponding decrease in winds                         ences in surface observations at Norman Wells. For the
+with a southerly component. Ice growth is faster if wind can                      composite of early-opening years, there was higher SLP
+blow off the snow and keep the air moving above the ice                           in the Gulf of Alaska in October (not shown) and higher
+surface, allowing for more heat to be exchanged with the                          SLP stretching from the Bering Sea to Nunavut in Novem-
+colder air above (Williams and Stefan, 2006). There is also                       ber (Fig. 5a), resulting in lower 1000 – 500 hPa thicknesses
+a higher frequency of calm conditions in the early-opening                        (Fig. 5c). Particularly in November, the high-pressure
+years. This fact likely reflects the relatively calm conditions                   region over the Beaufort Sea extended southward to the
+occurring in the region of anomalously cold surface anticy-                       northern coast of Alaska/Yukon/NWT (Fig. 5a), bringing
+clones that compose the climatology of early-opening years                        more cold air from the north to Norman Wells. Comple-
+(Fig. 5a, 5c). We speculate that optimal meteorological con-                      mentary results were seen also in the November soundings,
+ditions for ice formation involve relatively strong winds at                      as the troposphere was colder in the composite of early-
+the periphery of an anomalously cold surface anticyclone                          opening years than in that of late-opening years (Fig. 8).
+                                        METEOROLOGICAL CONDITIONS AND OPENINGS OF A NWT WINTER ROAD • 237
+
+
+
+             November composite early-opening years                               November composite late-opening years
+
+
+
+
+Pressure                                                                                                                               Wind
+ (hPa)                                                                                                                                (knots)
+
+
+
+
+                         Temperature (˚C)                                                      Temperature (˚C)
+                               a)                                                                    b)
+
+FIG. 8. November composite skew-T soundings of temperature (solid line) and dew point (dashed line) using the North American Regional Reanalysis for
+(a) early-opening years and (b) late-opening years. For panel b, the 1000 hPa wind barb is the southwest wind.
+
+The anomalously cold Novembers with a relative prepon-                                         Acknowledgements
+derance of northwesterly surface winds are associated with
+a flow from cold surface anticyclogenesis to the north. In                     This research has been supported in part by the Government
+the significant precipitation events, cold, northwesterly flow              of Canada Program for International Polar Year (IPY) network
+linked with a deep surface cyclone to the east is associated                grant, a Canada Foundation for Climate and Atmospheric Sci-
+with an upshear thickness trough that dominates the forcing                 ences (CFCAS) Drought initiative network grant, and a Natural
+for synoptic-scale ascent. For the composite of late-opening                Sciences and Engineering Research Council of Canada (NSERC)
+years, lower SLP was observed in October over the Pacific                   Discovery grant. The authors would like to acknowledge Dr.
+Ocean (not shown) and in November over the Bering Sea                       Eyad Atallah for technical assistance in processing the exten-
+(Fig. 5b). An anomalously strong Aleutian Low is common                     sive data set used to produce Figure 8 and Bob Kochtubajda of
+for El Niño events and positive PNA episodes (Table 1 and                   Environment Canada for providing us with data that was other-
+Fig. 5b). The relatively dry air in the late-opening cases may              wise reported as missing in the online data set. Rod Gunderson
+arise from the descent associated with cross-barrier flow.                  of the NWT Department of Transportation provided informa-
+   In the context of the larger network of winter and ice                   tion regarding winter road construction, and Alain Roberge and
+roads in the Northwest Territories, Knowland (2008) points                  Vincent Guertin assisted in the French translation of the abstract.
+out that the various road networks all indicate varying sec-                Three anonymous reviewers and the editor, Karen McCullough,
+ular trends in length of season, with season length generally               provided constructive comments.
+increasing in the north and decreasing in the Yellowknife
+region, south of our study area. This substantial regional
+variability in any secular trend suggests the need for a more                                         REFERENCES
+comprehensive study of winter and ice road meteorology to
+improve our understanding of meteorology and climate in                     ACIA. 2005. Arctic climate impact assessment: Scientific report.
+the region.                                                                   Cambridge: Cambridge University Press. 1042 p.
+   Given our results for the relatively small sample of                     Angell, J.K., and Korshover, J. 1984. Comparison of tropospheric
+extreme winter road opening dates, it appears that the                        temperatures following Agung and El Chichón volcanic
+month of November may provide the most comprehensive                          eruptions. Monthly Weather Review 112:1457 – 1463.
+set of meteorological precursors that would be either favora-               Asuma, Y., Iwata, S., Kikuchi, K., Moore, G.W.K., Kimura, R.,
+ble or unfavorable to the construction of winter roads in the                 and Tsuboki, K. 1998. Precipitation features observed by
+Norman Wells region. A more comprehensive analysis of                         Doppler radar at Tuktoyaktuk, Northwest Territories, Canada,
+the complete winter road network, using the techniques dis-                   during the Beaufort and Arctic Storms Experiment. Monthly
+cussed in this paper, will provide systematic insight into the                Weather Review 126:2384 – 2405.
+impacts of interannual variability, possibly improvements                   Asuma, Y., Inoue, Y., Kikuchi, K., Kajikawa, M., Sato, N., and
+in seasonal forecasting, and perhaps a better understanding                   Hayaaka, T. 2000. Wintertime precipitation behavior in the
+of climate change throughout the Northwest Territories.                       western Canadian Arctic region. Journal of Geophysical
+                                                                              Research 105:14927 – 14939.
+238 • K.E. KNOWLAND et al.
+
+
+Bjornsson, H., Mysak, L.A., and Brown, R.D. 1995. On the                ———. 1999. Heavy cold-season precipitation in the North-
+   interannual variability of precipitation and runoff in the              western United States: Synoptic climatology and an analysis
+   Mackenzie drainage basin. Climate Dynamics 12:67 – 76.                  of the flood of 17–18 January 1986. Weather Forecasting 14:
+Bonsal, B.R., Prowse, T.D., Duguay, C.R., and Lacroix, M.P.                687 – 700.
+   2006. Impacts of large-scale teleconnections on freshwater-          Lafrance, M. 2007. Ice bridge safety document: Safety guide for
+   ice break/freeze-up dates over Canada. Journal of Hydrology             operations over ice. Yellowknife: Department of Transport-
+   330:340 – 353, doi:10.1016/j.jhydrol.2006.03.022.                       ation, Government of the Northwest Territories.
+Dutton, E.G., and Christy, J.R. 1992. Solar radiative forcing at        Lakes Environmental. 2007. WRPLOT View: Wind rose plots for
+   selected locations and evidence for global lower tropospheric           meteorological data. http://www.weblakes.com/lakewrpl.html.
+   cooling following the eruptions of El Chichón and Pinatubo.          Lawford, R. 1994. Knowns and unknowns in the hydroclimatology
+   Geophysical Research Letters 19:2313 – 2316.                            in the Mackenzie River Basin. In: Cohen, S.J., ed. Mackenzie
+Environment Canada. 2003. Canadian effects – El Niño:                      Basin Impact Study Interim Report No. 2. North York, Ontario:
+   Mackenzie District – mean climate conditions. http://www.               Environment Canada. 173 – 196.
+   msc-smc.ec.gc.ca/education/elnino/canadian/region/index_             Liu, J., and Sewart, R.E. 2003. Water vapour transport over the
+   mean_e.cfm? region=mackenzie_district.                                  Saskatchewan River Basin. Journal of Hydrometeorology
+———. 2007. Canadian climate data for Norman Wells 1970–                    4:944 – 959.
+   2007. http://www.climate.weatheroffice.ec.gc.ca/climateData/         McCormick, M.P., Thomason, L.W., and Trepte, C.R. 1995.
+   canada_e.html.                                                          Atmospheric effects of the Mt Pinatubo eruption. Nature
+GNWT (Government of Northwest Territories). 2007a. NWT road                373:399 – 404.
+   reports. GNWT Department of Transportation. http://www.              Mesinger, F., DiMego, G., Kalnay, E., Mitchell, K., Shafran, P.C.,
+   dot.gov.nt.ca/_live/pages/wpPages/roadConditions.aspx.                  Ebisuzaki, W., Jović, D., et al. 2006. North American regional
+———. 2007b. A field guide to ice construction safety.                      reanalysis. Bulletin of the American Meteorological Society
+   GNWT Department of Transportation. http://www.dot.gov.                  87:343 – 360, doi:10.1175/BAMS-87-3-343.
+   nt.ca/_live/documents/documentManagerUpload/Ice%20                   NOAA (National Oceanic and Atmospheric Administration). 2010.
+   Construction%20Field%20Guide%20web.pdf.                                 ENSO Cycle: Recent evolution, current status and predictions.
+Hinzman, L.D., Bettez, N.D., Bolton, W.R., Chapin, F.S.,                   http://www.cpc.ncep.noaa.gov/products/analysis_monitoring/
+   Dyurgerov, M.B., Fastie, C.L., Griffith, B., et al. 2005.               lanina/enso_evolution-status-fcsts-web.pdf.
+   Evidence and implications of recent climate change in northern       Renwick, J.A., and Wallace, J.M. 1996. Relationships between
+   Alaska and other Arctic regions. Climate Change 72:251 – 298,           North Pacific wintertime blocking, El Niño, and the PNA
+   doi:10.1007/s10584-005-5352-2.                                          pattern. Monthly Weather Review 124:2071 – 2076.
+Hudak, D.R., Stewart, R.E., Moore, G.W.K., and Hudson, E.T.             Roberge, A., Gyakum, J.R., and Atallah, E.H. 2009. Analysis of
+   1995. Synoptic conditions of storms in the southern Beaufort            intense poleward water vapor transports into high latitudes
+   Sea, Expectations for BASE. Proceedings of the Conference               of western North America. Weather and Forecasting 24(6):
+   Polar Meteorology and Oceanography 4:234 – 237.                         1732 – 1747, doi:10.1175/2009WAF2222198.1.
+Hudak, D., Currie, B., Stewart, R., Rodriguez, P., Burford, J.,         Smirnov, V.V., and Moore, G.W.K. 1999. Spatial and temporal
+   Bussières, N., and Kochtubajda, B. 2004. Weather systems                structure of atmospheric water vapor transport in the Mackenzie
+   occurring over Fort Simpson, Northwest Territories, Canada,             River Basin. Journal of Climate 12:681 – 696.
+   during three seasons of 1998 – 1999: 1. Cloud features. Journal      ———. 2001. Short-term and seasonal variability of the
+   of Geophysical Research 109, D22108, doi:10.1029/2004JD                 atmospheric water vapor transport through the Mackenzie
+   004876.                                                                 River Basin. Journal of Hydrometeorology 2:441–452.
+Infrastructure Canada. 2004. Highway improvements in North-             Stewart, R.E., Burford, J.E., Hudak, D.R., Currie, B.,
+   west Territories increase access, safety and productivity. http://      Kochtubajda, B., Rodriguez, P., and Liu, J. 2004. Weather
+   www.infc.gc.ca/media/news-nouvelles/csif-fcis/2004/2004                 systems occurring over Fort Simpson, Northwest Territories,
+   0520yellowknife-eng.html.                                               Canada, during three seasons of 1998 – 99: 2. Precipitation
+Kalnay, E., Kanamitsu, M., Kistler, R., Collins, W., Deaven, D.,           features. Journal of Geophysical Research 109, D22109,
+   Gandin, L., Iredell, M., et al. 1996. The NCEP/NCAR 40-year             doi:10.1029/2004JD004929.
+   reanalysis project. Bulletin of the American Meteorological          Szeto, K.K. 2008. On the extreme variability and change of cold-
+   Society 77:437 – 471.                                                   season temperatures in Northwest Canada. Journal of Climate
+Knowland, K.E. 2008. A study of the meteorological conditions              21:94 – 113, doi:10.1175/2007JCLI1583.1.
+   associated with anomalously early and anomalously late               Szeto, K.K., Stewart, R.E., and Hanesiak, J.M. 1997. High latitude
+   openings of a Northwest Territories winter road. MSc thesis,            cold season frontal cloud systems and their precipitation
+   McGill University, Montreal, Quebec. 71 p.                              efficiency. Tellus Series A 49:439 – 454.
+Lackmann, G.M., and Gyakum, J.R. 1996. The synoptic- and                Szeto, K.K., Stewart, R.E., Yau, M.K., and Gyakum, J. 2007.
+   planetary-scale signatures of precipitating systems over the            Northern tales: A synthesis of MAGS atmospheric and
+   Mackenzie River Basin. Atmosphere-Ocean 34:647 – 674.                   hydrometeorological research. Bulletin of the American
+                                                                           Meteorological Society 88:1411–1425, doi: 10.1175/BAMS-88-
+                                                                           9-1411.
+                                   METEOROLOGICAL CONDITIONS AND OPENINGS OF A NWT WINTER ROAD • 239
+
+
+Van Loon, H., and Madden, R.A. 1981. The Southern Oscillation.   Williams, S.G., and Stefan, H.G. 2006. Modeling of lake ice
+  Part I: Global associations with pressure and temperature in     characteristics in North America using climate, geography,
+  northern winter. Monthly Weather Review 109:1150 – 1162.         and lake bathymetry. Journal of Cold Regions Engineering
+Wallace, J.M., and Gutzler, D.S. 1981. Teleconnections in the      20:140 – 167, doi:10.1061/(ASCE)0887-381X(2006)20:4(140).
+  geopotential height field during the Northern Hemisphere       Williams, S.G., Layman, K.L., and Stefan, H.G. 2004. Dependence
+  winter. Monthly Weather Review 109:784 – 812.                    of lake ice covers on climatic, geographic and bathymetric
+                                                                   variables. Cold Regions Science and Technology 40:145 – 164,
+                                                                   doi:10.1016/j.coldregions.2004.06.010.
+

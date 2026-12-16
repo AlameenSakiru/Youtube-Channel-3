@@ -1,0 +1,2072 @@
+{
+"dawson": [
+{
+"year": 1898,
+"nov_mean": -29.0,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1899,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1900,
+"nov_mean": -26.6,
+"oct1_dec15_mean": -19.51,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1901,
+"nov_mean": -16.23,
+"oct1_dec15_mean": -11.58,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1902,
+"nov_mean": -21.18,
+"oct1_dec15_mean": -14.3,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1903,
+"nov_mean": -19.91,
+"oct1_dec15_mean": -14.06,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1904,
+"nov_mean": -17.59,
+"oct1_dec15_mean": -10.14,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1905,
+"nov_mean": -12.08,
+"oct1_dec15_mean": -11.79,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1906,
+"nov_mean": -17.11,
+"oct1_dec15_mean": -14.74,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1907,
+"nov_mean": -17.62,
+"oct1_dec15_mean": -12.22,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1908,
+"nov_mean": -17.63,
+"oct1_dec15_mean": -14.25,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1909,
+"nov_mean": -23.11,
+"oct1_dec15_mean": -17.56,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1910,
+"nov_mean": -16.91,
+"oct1_dec15_mean": -13.84,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1911,
+"nov_mean": -20.15,
+"oct1_dec15_mean": -11.59,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1912,
+"nov_mean": -17.01,
+"oct1_dec15_mean": -11.44,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1913,
+"nov_mean": -15.74,
+"oct1_dec15_mean": -12.54,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1914,
+"nov_mean": -13.74,
+"oct1_dec15_mean": -9.9,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1915,
+"nov_mean": -13.33,
+"oct1_dec15_mean": -12.06,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1916,
+"nov_mean": -14.13,
+"oct1_dec15_mean": -12.14,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1917,
+"nov_mean": -20.29,
+"oct1_dec15_mean": -18.37,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1918,
+"nov_mean": -15.69,
+"oct1_dec15_mean": -14.4,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1919,
+"nov_mean": -22.78,
+"oct1_dec15_mean": -17.26,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1920,
+"nov_mean": -15.12,
+"oct1_dec15_mean": -14.35,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1921,
+"nov_mean": -22.8,
+"oct1_dec15_mean": -14.8,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1922,
+"nov_mean": -14.16,
+"oct1_dec15_mean": -11.57,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1923,
+"nov_mean": -10.84,
+"oct1_dec15_mean": -9.55,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1924,
+"nov_mean": -15.99,
+"oct1_dec15_mean": -13.98,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1925,
+"nov_mean": -11.99,
+"oct1_dec15_mean": -9.63,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1926,
+"nov_mean": -15.17,
+"oct1_dec15_mean": -11.69,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1927,
+"nov_mean": -26.16,
+"oct1_dec15_mean": -18.87,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1928,
+"nov_mean": -11.83,
+"oct1_dec15_mean": -11.01,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1929,
+"nov_mean": -12.24,
+"oct1_dec15_mean": -9.6,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1930,
+"nov_mean": -18.5,
+"oct1_dec15_mean": -13.59,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1931,
+"nov_mean": -16.13,
+"oct1_dec15_mean": -11.97,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1932,
+"nov_mean": -24.98,
+"oct1_dec15_mean": -16.59,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1933,
+"nov_mean": -15.96,
+"oct1_dec15_mean": -15.9,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1934,
+"nov_mean": -16.32,
+"oct1_dec15_mean": -8.64,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1935,
+"nov_mean": -21.41,
+"oct1_dec15_mean": -17.85,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1936,
+"nov_mean": -13.59,
+"oct1_dec15_mean": -11.92,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1937,
+"nov_mean": -13.66,
+"oct1_dec15_mean": -10.62,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1938,
+"nov_mean": -15.32,
+"oct1_dec15_mean": -7.96,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1939,
+"nov_mean": -14.12,
+"oct1_dec15_mean": -12.23,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1940,
+"nov_mean": -19.12,
+"oct1_dec15_mean": -10.77,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1941,
+"nov_mean": -20.92,
+"oct1_dec15_mean": -17.02,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1942,
+"nov_mean": -19.61,
+"oct1_dec15_mean": -12.58,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1943,
+"nov_mean": -8.51,
+"oct1_dec15_mean": -6.72,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1944,
+"nov_mean": -14.94,
+"oct1_dec15_mean": -9.25,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1945,
+"nov_mean": -23.61,
+"oct1_dec15_mean": -14.66,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1946,
+"nov_mean": -21.23,
+"oct1_dec15_mean": -17.26,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1947,
+"nov_mean": -8.84,
+"oct1_dec15_mean": -6.84,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1948,
+"nov_mean": -18.28,
+"oct1_dec15_mean": -15.18,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1949,
+"nov_mean": -7.06,
+"oct1_dec15_mean": -7.5,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1950,
+"nov_mean": -27.43,
+"oct1_dec15_mean": -16.43,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1951,
+"nov_mean": -14.72,
+"oct1_dec15_mean": -14.52,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1952,
+"nov_mean": -6.97,
+"oct1_dec15_mean": -6.82,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1953,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1954,
+"nov_mean": -10.55,
+"oct1_dec15_mean": -10.42,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1955,
+"nov_mean": -26.96,
+"oct1_dec15_mean": -17.5,
+"snow_on_ground_dec15_cm": 16.0
+},
+{
+"year": 1956,
+"nov_mean": -16.88,
+"oct1_dec15_mean": -17.86,
+"snow_on_ground_dec15_cm": 37.0
+},
+{
+"year": 1957,
+"nov_mean": -9.84,
+"oct1_dec15_mean": -9.57,
+"snow_on_ground_dec15_cm": 38.0
+},
+{
+"year": 1958,
+"nov_mean": -17.35,
+"oct1_dec15_mean": -16.53,
+"snow_on_ground_dec15_cm": 48.0
+},
+{
+"year": 1959,
+"nov_mean": -17.5,
+"oct1_dec15_mean": -13.81,
+"snow_on_ground_dec15_cm": 46.0
+},
+{
+"year": 1960,
+"nov_mean": -17.64,
+"oct1_dec15_mean": -11.32,
+"snow_on_ground_dec15_cm": 10.0
+},
+{
+"year": 1961,
+"nov_mean": -20.79,
+"oct1_dec15_mean": -15.55,
+"snow_on_ground_dec15_cm": 48.0
+},
+{
+"year": 1962,
+"nov_mean": -12.01,
+"oct1_dec15_mean": -9.11,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 1963,
+"nov_mean": -20.92,
+"oct1_dec15_mean": -11.31,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 1964,
+"nov_mean": -16.59,
+"oct1_dec15_mean": -12.97,
+"snow_on_ground_dec15_cm": 41.0
+},
+{
+"year": 1965,
+"nov_mean": -21.45,
+"oct1_dec15_mean": -14.33,
+"snow_on_ground_dec15_cm": 41.0
+},
+{
+"year": 1966,
+"nov_mean": -21.46,
+"oct1_dec15_mean": -18.18,
+"snow_on_ground_dec15_cm": 43.0
+},
+{
+"year": 1967,
+"nov_mean": -14.7,
+"oct1_dec15_mean": -10.51,
+"snow_on_ground_dec15_cm": 46.0
+},
+{
+"year": 1968,
+"nov_mean": -13.73,
+"oct1_dec15_mean": -13.88,
+"snow_on_ground_dec15_cm": 38.0
+},
+{
+"year": 1969,
+"nov_mean": -16.5,
+"oct1_dec15_mean": -9.74,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 1970,
+"nov_mean": -15.21,
+"oct1_dec15_mean": -14.94,
+"snow_on_ground_dec15_cm": 43.0
+},
+{
+"year": 1971,
+"nov_mean": -17.53,
+"oct1_dec15_mean": -14.81,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1972,
+"nov_mean": -15.02,
+"oct1_dec15_mean": -13.2,
+"snow_on_ground_dec15_cm": 46.0
+},
+{
+"year": 1973,
+"nov_mean": -26.99,
+"oct1_dec15_mean": -17.36,
+"snow_on_ground_dec15_cm": 33.0
+},
+{
+"year": 1974,
+"nov_mean": -14.98,
+"oct1_dec15_mean": -11.45,
+"snow_on_ground_dec15_cm": 56.0
+},
+{
+"year": 1975,
+"nov_mean": -24.1,
+"oct1_dec15_mean": -19.81,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 1976,
+"nov_mean": -10.01,
+"oct1_dec15_mean": -11.13,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 1977,
+"nov_mean": -23.55,
+"oct1_dec15_mean": -19.13,
+"snow_on_ground_dec15_cm": 31.0
+},
+{
+"year": 1978,
+"nov_mean": -19.65,
+"oct1_dec15_mean": -12.61,
+"snow_on_ground_dec15_cm": 75.0
+},
+{
+"year": 1979,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": 20.0
+},
+{
+"year": 1980,
+"nov_mean": -10.98,
+"oct1_dec15_mean": -11.08,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 1981,
+"nov_mean": -10.47,
+"oct1_dec15_mean": -8.88,
+"snow_on_ground_dec15_cm": 37.0
+},
+{
+"year": 1982,
+"nov_mean": -19.44,
+"oct1_dec15_mean": -15.15,
+"snow_on_ground_dec15_cm": 32.0
+},
+{
+"year": 1983,
+"nov_mean": -13.93,
+"oct1_dec15_mean": -14.34,
+"snow_on_ground_dec15_cm": 34.0
+},
+{
+"year": 1984,
+"nov_mean": -17.51,
+"oct1_dec15_mean": -14.54,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 1985,
+"nov_mean": -25.45,
+"oct1_dec15_mean": -17.08,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 1986,
+"nov_mean": -24.94,
+"oct1_dec15_mean": -15.36,
+"snow_on_ground_dec15_cm": 46.0
+},
+{
+"year": 1987,
+"nov_mean": -11.99,
+"oct1_dec15_mean": -8.77,
+"snow_on_ground_dec15_cm": 47.0
+},
+{
+"year": 1988,
+"nov_mean": -18.45,
+"oct1_dec15_mean": -14.02,
+"snow_on_ground_dec15_cm": 42.0
+},
+{
+"year": 1989,
+"nov_mean": -21.87,
+"oct1_dec15_mean": -13.55,
+"snow_on_ground_dec15_cm": 46.0
+},
+{
+"year": 1990,
+"nov_mean": -26.97,
+"oct1_dec15_mean": -18.82,
+"snow_on_ground_dec15_cm": 40.0
+},
+{
+"year": 1991,
+"nov_mean": -18.66,
+"oct1_dec15_mean": -16.14,
+"snow_on_ground_dec15_cm": 42.0
+},
+{
+"year": 1992,
+"nov_mean": -13.79,
+"oct1_dec15_mean": -12.94,
+"snow_on_ground_dec15_cm": 45.0
+},
+{
+"year": 1993,
+"nov_mean": -16.94,
+"oct1_dec15_mean": -11.77,
+"snow_on_ground_dec15_cm": 40.0
+},
+{
+"year": 1994,
+"nov_mean": -19.01,
+"oct1_dec15_mean": -14.45,
+"snow_on_ground_dec15_cm": 42.0
+},
+{
+"year": 1995,
+"nov_mean": -25.17,
+"oct1_dec15_mean": -17.99,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1996,
+"nov_mean": -23.69,
+"oct1_dec15_mean": -18.73,
+"snow_on_ground_dec15_cm": 42.0
+},
+{
+"year": 1997,
+"nov_mean": -12.97,
+"oct1_dec15_mean": -11.84,
+"snow_on_ground_dec15_cm": 42.0
+},
+{
+"year": 1998,
+"nov_mean": -15.16,
+"oct1_dec15_mean": -11.89,
+"snow_on_ground_dec15_cm": 21.0
+},
+{
+"year": 1999,
+"nov_mean": -16.86,
+"oct1_dec15_mean": -12.45,
+"snow_on_ground_dec15_cm": 47.0
+},
+{
+"year": 2000,
+"nov_mean": -12.12,
+"oct1_dec15_mean": -11.55,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 2001,
+"nov_mean": -16.5,
+"oct1_dec15_mean": -13.89,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 2002,
+"nov_mean": -7.09,
+"oct1_dec15_mean": -4.71,
+"snow_on_ground_dec15_cm": 16.0
+},
+{
+"year": 2003,
+"nov_mean": -19.65,
+"oct1_dec15_mean": -13.58,
+"snow_on_ground_dec15_cm": 37.0
+},
+{
+"year": 2004,
+"nov_mean": -15.73,
+"oct1_dec15_mean": -11.96,
+"snow_on_ground_dec15_cm": 31.0
+},
+{
+"year": 2005,
+"nov_mean": -18.76,
+"oct1_dec15_mean": -12.39,
+"snow_on_ground_dec15_cm": 46.0
+},
+{
+"year": 2006,
+"nov_mean": -28.46,
+"oct1_dec15_mean": -16.4,
+"snow_on_ground_dec15_cm": 21.0
+},
+{
+"year": 2007,
+"nov_mean": -11.58,
+"oct1_dec15_mean": -11.35,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 2008,
+"nov_mean": -14.63,
+"oct1_dec15_mean": -13.02,
+"snow_on_ground_dec15_cm": 39.0
+},
+{
+"year": 2009,
+"nov_mean": -17.17,
+"oct1_dec15_mean": -11.14,
+"snow_on_ground_dec15_cm": 24.0
+},
+{
+"year": 2010,
+"nov_mean": -11.81,
+"oct1_dec15_mean": -11.31,
+"snow_on_ground_dec15_cm": 29.0
+},
+{
+"year": 2011,
+"nov_mean": -22.39,
+"oct1_dec15_mean": -12.56,
+"snow_on_ground_dec15_cm": 33.0
+},
+{
+"year": 2012,
+"nov_mean": -26.16,
+"oct1_dec15_mean": -19.16,
+"snow_on_ground_dec15_cm": 41.0
+},
+{
+"year": 2013,
+"nov_mean": -19.68,
+"oct1_dec15_mean": -13.02,
+"snow_on_ground_dec15_cm": 32.0
+},
+{
+"year": 2014,
+"nov_mean": -15.79,
+"oct1_dec15_mean": -10.89,
+"snow_on_ground_dec15_cm": 32.0
+},
+{
+"year": 2015,
+"nov_mean": -15.36,
+"oct1_dec15_mean": -8.67,
+"snow_on_ground_dec15_cm": 27.0
+},
+{
+"year": 2016,
+"nov_mean": -14.49,
+"oct1_dec15_mean": -14.55,
+"snow_on_ground_dec15_cm": 24.0
+},
+{
+"year": 2017,
+"nov_mean": -23.83,
+"oct1_dec15_mean": -12.34,
+"snow_on_ground_dec15_cm": 43.0
+},
+{
+"year": 2018,
+"nov_mean": -14.53,
+"oct1_dec15_mean": -10.0,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 2019,
+"nov_mean": -14.78,
+"oct1_dec15_mean": -10.48,
+"snow_on_ground_dec15_cm": 40.0
+},
+{
+"year": 2020,
+"nov_mean": -22.62,
+"oct1_dec15_mean": -14.93,
+"snow_on_ground_dec15_cm": 48.0
+},
+{
+"year": 2021,
+"nov_mean": -19.21,
+"oct1_dec15_mean": -13.28,
+"snow_on_ground_dec15_cm": 34.0
+},
+{
+"year": 2022,
+"nov_mean": -14.97,
+"oct1_dec15_mean": -10.66,
+"snow_on_ground_dec15_cm": 37.0
+},
+{
+"year": 2023,
+"nov_mean": -11.55,
+"oct1_dec15_mean": -9.53,
+"snow_on_ground_dec15_cm": 29.0
+},
+{
+"year": 2024,
+"nov_mean": -17.03,
+"oct1_dec15_mean": -11.96,
+"snow_on_ground_dec15_cm": 39.0
+},
+{
+"year": 2025,
+"nov_mean": -11.71,
+"oct1_dec15_mean": -10.6,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 2026,
+"nov_mean": -8.44,
+"oct1_dec15_mean": -6.88,
+"snow_on_ground_dec15_cm": 32.0
+}
+],
+"fort_simpson": [
+{
+"year": 1897,
+"nov_mean": -18.0,
+"oct1_dec15_mean": -14.86,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1898,
+"nov_mean": -23.75,
+"oct1_dec15_mean": -15.35,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1899,
+"nov_mean": -12.74,
+"oct1_dec15_mean": -12.35,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1900,
+"nov_mean": -18.7,
+"oct1_dec15_mean": -14.25,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1901,
+"nov_mean": -21.46,
+"oct1_dec15_mean": -13.01,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1902,
+"nov_mean": -20.26,
+"oct1_dec15_mean": -13.58,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1903,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1904,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1905,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1906,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1907,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1908,
+"nov_mean": -18.01,
+"oct1_dec15_mean": -12.67,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1909,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1910,
+"nov_mean": -14.12,
+"oct1_dec15_mean": -11.05,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1911,
+"nov_mean": -15.8,
+"oct1_dec15_mean": -9.41,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1912,
+"nov_mean": -12.63,
+"oct1_dec15_mean": -9.62,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1913,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1914,
+"nov_mean": -14.89,
+"oct1_dec15_mean": -10.0,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1915,
+"nov_mean": -15.94,
+"oct1_dec15_mean": -12.3,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1916,
+"nov_mean": -12.04,
+"oct1_dec15_mean": -10.86,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1917,
+"nov_mean": -13.92,
+"oct1_dec15_mean": -13.09,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1918,
+"nov_mean": -14.84,
+"oct1_dec15_mean": -13.47,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1919,
+"nov_mean": -18.65,
+"oct1_dec15_mean": -14.11,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1920,
+"nov_mean": -13.16,
+"oct1_dec15_mean": -11.62,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1921,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1922,
+"nov_mean": -13.92,
+"oct1_dec15_mean": -9.79,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1923,
+"nov_mean": -9.74,
+"oct1_dec15_mean": -7.86,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1924,
+"nov_mean": -14.54,
+"oct1_dec15_mean": -11.8,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1925,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1926,
+"nov_mean": -12.66,
+"oct1_dec15_mean": -9.91,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1927,
+"nov_mean": -20.17,
+"oct1_dec15_mean": -13.2,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1928,
+"nov_mean": -8.26,
+"oct1_dec15_mean": -8.27,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1929,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1930,
+"nov_mean": -14.5,
+"oct1_dec15_mean": -9.52,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1931,
+"nov_mean": -11.92,
+"oct1_dec15_mean": -8.51,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1932,
+"nov_mean": -21.5,
+"oct1_dec15_mean": -14.44,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1933,
+"nov_mean": -16.85,
+"oct1_dec15_mean": -13.65,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1934,
+"nov_mean": -13.36,
+"oct1_dec15_mean": -7.8,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1935,
+"nov_mean": -18.4,
+"oct1_dec15_mean": -14.17,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1936,
+"nov_mean": -11.89,
+"oct1_dec15_mean": -10.78,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1937,
+"nov_mean": -13.92,
+"oct1_dec15_mean": -10.51,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1938,
+"nov_mean": -12.82,
+"oct1_dec15_mean": -7.39,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1939,
+"nov_mean": -13.48,
+"oct1_dec15_mean": -11.44,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1940,
+"nov_mean": -16.47,
+"oct1_dec15_mean": -10.78,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1941,
+"nov_mean": -18.88,
+"oct1_dec15_mean": -13.71,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1942,
+"nov_mean": -17.31,
+"oct1_dec15_mean": -11.09,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1943,
+"nov_mean": -8.38,
+"oct1_dec15_mean": -6.03,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1944,
+"nov_mean": -13.76,
+"oct1_dec15_mean": -7.57,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1945,
+"nov_mean": -20.18,
+"oct1_dec15_mean": -12.6,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1946,
+"nov_mean": -16.06,
+"oct1_dec15_mean": -13.12,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1947,
+"nov_mean": -10.64,
+"oct1_dec15_mean": -8.15,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1948,
+"nov_mean": -13.43,
+"oct1_dec15_mean": -11.42,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1949,
+"nov_mean": -7.98,
+"oct1_dec15_mean": -8.21,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1950,
+"nov_mean": -19.94,
+"oct1_dec15_mean": -13.9,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1951,
+"nov_mean": -13.21,
+"oct1_dec15_mean": -11.83,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1952,
+"nov_mean": -7.79,
+"oct1_dec15_mean": -6.3,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1953,
+"nov_mean": -11.74,
+"oct1_dec15_mean": -8.58,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1954,
+"nov_mean": -8.79,
+"oct1_dec15_mean": -8.05,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1955,
+"nov_mean": -22.15,
+"oct1_dec15_mean": -14.1,
+"snow_on_ground_dec15_cm": 18.0
+},
+{
+"year": 1956,
+"nov_mean": -11.64,
+"oct1_dec15_mean": -12.57,
+"snow_on_ground_dec15_cm": 14.0
+},
+{
+"year": 1957,
+"nov_mean": -13.02,
+"oct1_dec15_mean": -9.81,
+"snow_on_ground_dec15_cm": 38.0
+},
+{
+"year": 1958,
+"nov_mean": -14.37,
+"oct1_dec15_mean": -10.46,
+"snow_on_ground_dec15_cm": 41.0
+},
+{
+"year": 1959,
+"nov_mean": -14.84,
+"oct1_dec15_mean": -11.42,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1960,
+"nov_mean": -17.73,
+"oct1_dec15_mean": -11.32,
+"snow_on_ground_dec15_cm": 36.0
+},
+{
+"year": 1961,
+"nov_mean": -17.01,
+"oct1_dec15_mean": -14.0,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 1962,
+"nov_mean": -14.13,
+"oct1_dec15_mean": -8.58,
+"snow_on_ground_dec15_cm": 20.0
+},
+{
+"year": 1963,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1964,
+"nov_mean": -16.61,
+"oct1_dec15_mean": -10.96,
+"snow_on_ground_dec15_cm": 38.0
+},
+{
+"year": 1965,
+"nov_mean": -16.1,
+"oct1_dec15_mean": -10.97,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 1966,
+"nov_mean": -22.75,
+"oct1_dec15_mean": -16.04,
+"snow_on_ground_dec15_cm": 43.0
+},
+{
+"year": 1967,
+"nov_mean": -13.31,
+"oct1_dec15_mean": -9.85,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1968,
+"nov_mean": -15.0,
+"oct1_dec15_mean": -11.76,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 1969,
+"nov_mean": -14.27,
+"oct1_dec15_mean": -7.78,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 1970,
+"nov_mean": -14.85,
+"oct1_dec15_mean": -12.61,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1971,
+"nov_mean": -17.3,
+"oct1_dec15_mean": -13.86,
+"snow_on_ground_dec15_cm": 43.0
+},
+{
+"year": 1972,
+"nov_mean": -15.82,
+"oct1_dec15_mean": -11.15,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1973,
+"nov_mean": -19.71,
+"oct1_dec15_mean": -13.38,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1974,
+"nov_mean": -14.91,
+"oct1_dec15_mean": -13.2,
+"snow_on_ground_dec15_cm": 51.0
+},
+{
+"year": 1975,
+"nov_mean": -21.73,
+"oct1_dec15_mean": -16.93,
+"snow_on_ground_dec15_cm": 48.0
+},
+{
+"year": 1976,
+"nov_mean": -9.86,
+"oct1_dec15_mean": -8.85,
+"snow_on_ground_dec15_cm": 8.0
+},
+{
+"year": 1977,
+"nov_mean": -16.69,
+"oct1_dec15_mean": -13.78,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 1978,
+"nov_mean": -15.69,
+"oct1_dec15_mean": -11.13,
+"snow_on_ground_dec15_cm": 35.0
+},
+{
+"year": 1979,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": 15.0
+},
+{
+"year": 1980,
+"nov_mean": -12.2,
+"oct1_dec15_mean": -10.38,
+"snow_on_ground_dec15_cm": 24.0
+},
+{
+"year": 1981,
+"nov_mean": -14.23,
+"oct1_dec15_mean": -10.71,
+"snow_on_ground_dec15_cm": 64.0
+},
+{
+"year": 1982,
+"nov_mean": -21.35,
+"oct1_dec15_mean": -14.15,
+"snow_on_ground_dec15_cm": 52.0
+},
+{
+"year": 1983,
+"nov_mean": -10.4,
+"oct1_dec15_mean": -11.84,
+"snow_on_ground_dec15_cm": 36.0
+},
+{
+"year": 1984,
+"nov_mean": -18.25,
+"oct1_dec15_mean": -13.61,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 1985,
+"nov_mean": -20.12,
+"oct1_dec15_mean": -13.82,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 1986,
+"nov_mean": -19.67,
+"oct1_dec15_mean": -11.41,
+"snow_on_ground_dec15_cm": 24.0
+},
+{
+"year": 1987,
+"nov_mean": -13.4,
+"oct1_dec15_mean": -8.5,
+"snow_on_ground_dec15_cm": 42.0
+},
+{
+"year": 1988,
+"nov_mean": -18.57,
+"oct1_dec15_mean": -11.71,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1989,
+"nov_mean": -21.63,
+"oct1_dec15_mean": -13.29,
+"snow_on_ground_dec15_cm": 46.0
+},
+{
+"year": 1990,
+"nov_mean": -23.22,
+"oct1_dec15_mean": -15.89,
+"snow_on_ground_dec15_cm": 41.0
+},
+{
+"year": 1991,
+"nov_mean": -18.63,
+"oct1_dec15_mean": -15.33,
+"snow_on_ground_dec15_cm": 43.0
+},
+{
+"year": 1992,
+"nov_mean": -10.05,
+"oct1_dec15_mean": -7.75,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1993,
+"nov_mean": -12.39,
+"oct1_dec15_mean": -8.99,
+"snow_on_ground_dec15_cm": 20.0
+},
+{
+"year": 1994,
+"nov_mean": -16.97,
+"oct1_dec15_mean": -11.3,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1995,
+"nov_mean": -18.57,
+"oct1_dec15_mean": -13.64,
+"snow_on_ground_dec15_cm": 15.0
+},
+{
+"year": 1996,
+"nov_mean": -16.28,
+"oct1_dec15_mean": -12.16,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 1997,
+"nov_mean": -11.15,
+"oct1_dec15_mean": -8.78,
+"snow_on_ground_dec15_cm": 29.0
+},
+{
+"year": 1998,
+"nov_mean": -12.45,
+"oct1_dec15_mean": -8.07,
+"snow_on_ground_dec15_cm": 17.0
+},
+{
+"year": 1999,
+"nov_mean": -13.58,
+"oct1_dec15_mean": -11.07,
+"snow_on_ground_dec15_cm": 51.0
+},
+{
+"year": 2000,
+"nov_mean": -13.4,
+"oct1_dec15_mean": -11.48,
+"snow_on_ground_dec15_cm": 39.0
+},
+{
+"year": 2001,
+"nov_mean": -12.77,
+"oct1_dec15_mean": -10.99,
+"snow_on_ground_dec15_cm": 62.0
+},
+{
+"year": 2002,
+"nov_mean": -10.08,
+"oct1_dec15_mean": -6.78,
+"snow_on_ground_dec15_cm": 16.0
+},
+{
+"year": 2003,
+"nov_mean": -14.58,
+"oct1_dec15_mean": -9.46,
+"snow_on_ground_dec15_cm": 34.0
+},
+{
+"year": 2004,
+"nov_mean": -13.1,
+"oct1_dec15_mean": -12.04,
+"snow_on_ground_dec15_cm": 44.0
+},
+{
+"year": 2005,
+"nov_mean": -12.78,
+"oct1_dec15_mean": -8.28,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 2006,
+"nov_mean": -20.41,
+"oct1_dec15_mean": -11.5,
+"snow_on_ground_dec15_cm": 45.0
+},
+{
+"year": 2007,
+"nov_mean": -14.26,
+"oct1_dec15_mean": -10.93,
+"snow_on_ground_dec15_cm": 54.0
+},
+{
+"year": 2008,
+"nov_mean": -12.39,
+"oct1_dec15_mean": -9.49,
+"snow_on_ground_dec15_cm": 47.0
+},
+{
+"year": 2009,
+"nov_mean": -13.8,
+"oct1_dec15_mean": -10.12,
+"snow_on_ground_dec15_cm": 27.0
+},
+{
+"year": 2010,
+"nov_mean": -12.63,
+"oct1_dec15_mean": -9.78,
+"snow_on_ground_dec15_cm": 39.0
+},
+{
+"year": 2011,
+"nov_mean": -18.43,
+"oct1_dec15_mean": -10.05,
+"snow_on_ground_dec15_cm": 34.0
+},
+{
+"year": 2012,
+"nov_mean": -19.37,
+"oct1_dec15_mean": -14.04,
+"snow_on_ground_dec15_cm": 56.0
+},
+{
+"year": 2013,
+"nov_mean": -13.89,
+"oct1_dec15_mean": -9.44,
+"snow_on_ground_dec15_cm": 29.0
+},
+{
+"year": 2014,
+"nov_mean": -17.78,
+"oct1_dec15_mean": -11.49,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 2015,
+"nov_mean": -11.97,
+"oct1_dec15_mean": -8.12,
+"snow_on_ground_dec15_cm": 35.0
+},
+{
+"year": 2016,
+"nov_mean": -12.13,
+"oct1_dec15_mean": -9.86,
+"snow_on_ground_dec15_cm": 15.0
+},
+{
+"year": 2017,
+"nov_mean": -17.36,
+"oct1_dec15_mean": -9.68,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 2018,
+"nov_mean": -13.85,
+"oct1_dec15_mean": -8.64,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 2019,
+"nov_mean": -13.93,
+"oct1_dec15_mean": -10.45,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 2020,
+"nov_mean": -16.15,
+"oct1_dec15_mean": -10.14,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 2021,
+"nov_mean": -13.16,
+"oct1_dec15_mean": -9.7,
+"snow_on_ground_dec15_cm": 34.0
+},
+{
+"year": 2022,
+"nov_mean": -14.11,
+"oct1_dec15_mean": -9.22,
+"snow_on_ground_dec15_cm": 36.0
+},
+{
+"year": 2023,
+"nov_mean": -10.05,
+"oct1_dec15_mean": -6.83,
+"snow_on_ground_dec15_cm": 9.0
+},
+{
+"year": 2024,
+"nov_mean": -14.53,
+"oct1_dec15_mean": -10.06,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 2025,
+"nov_mean": -9.28,
+"oct1_dec15_mean": -7.94,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 2026,
+"nov_mean": -6.74,
+"oct1_dec15_mean": -5.51,
+"snow_on_ground_dec15_cm": 26.0
+}
+],
+"yellowknife": [
+{
+"year": 1942,
+"nov_mean": -16.7,
+"oct1_dec15_mean": -10.34,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1943,
+"nov_mean": -8.06,
+"oct1_dec15_mean": -6.31,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1944,
+"nov_mean": -11.22,
+"oct1_dec15_mean": -6.48,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1945,
+"nov_mean": -16.78,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1946,
+"nov_mean": -16.96,
+"oct1_dec15_mean": -13.61,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1947,
+"nov_mean": -11.85,
+"oct1_dec15_mean": -8.75,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1948,
+"nov_mean": -12.4,
+"oct1_dec15_mean": -10.65,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1949,
+"nov_mean": -10.23,
+"oct1_dec15_mean": -10.3,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1950,
+"nov_mean": -18.75,
+"oct1_dec15_mean": -12.86,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1951,
+"nov_mean": -16.28,
+"oct1_dec15_mean": -13.33,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1952,
+"nov_mean": -10.45,
+"oct1_dec15_mean": -6.87,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1953,
+"nov_mean": -7.85,
+"oct1_dec15_mean": -6.69,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1954,
+"nov_mean": -9.22,
+"oct1_dec15_mean": -7.59,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1955,
+"nov_mean": -19.46,
+"oct1_dec15_mean": -12.39,
+"snow_on_ground_dec15_cm": 26.0
+},
+{
+"year": 1956,
+"nov_mean": -11.88,
+"oct1_dec15_mean": -12.75,
+"snow_on_ground_dec15_cm": 32.0
+},
+{
+"year": 1957,
+"nov_mean": -15.18,
+"oct1_dec15_mean": -11.02,
+"snow_on_ground_dec15_cm": 43.0
+},
+{
+"year": 1958,
+"nov_mean": -15.51,
+"oct1_dec15_mean": -11.49,
+"snow_on_ground_dec15_cm": 13.0
+},
+{
+"year": 1959,
+"nov_mean": -15.65,
+"oct1_dec15_mean": -12.34,
+"snow_on_ground_dec15_cm": 41.0
+},
+{
+"year": 1960,
+"nov_mean": -17.55,
+"oct1_dec15_mean": -11.76,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 1961,
+"nov_mean": -15.73,
+"oct1_dec15_mean": -14.16,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 1962,
+"nov_mean": -16.08,
+"oct1_dec15_mean": -9.89,
+"snow_on_ground_dec15_cm": 15.0
+},
+{
+"year": 1963,
+"nov_mean": -13.48,
+"oct1_dec15_mean": -7.89,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 1964,
+"nov_mean": -14.2,
+"oct1_dec15_mean": -9.98,
+"snow_on_ground_dec15_cm": 10.0
+},
+{
+"year": 1965,
+"nov_mean": -15.86,
+"oct1_dec15_mean": -10.45,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 1966,
+"nov_mean": -24.35,
+"oct1_dec15_mean": -16.7,
+"snow_on_ground_dec15_cm": 20.0
+},
+{
+"year": 1967,
+"nov_mean": -10.52,
+"oct1_dec15_mean": -7.04,
+"snow_on_ground_dec15_cm": 20.0
+},
+{
+"year": 1968,
+"nov_mean": -11.87,
+"oct1_dec15_mean": -9.75,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 1969,
+"nov_mean": -14.05,
+"oct1_dec15_mean": -7.44,
+"snow_on_ground_dec15_cm": 10.0
+},
+{
+"year": 1970,
+"nov_mean": -14.16,
+"oct1_dec15_mean": -11.01,
+"snow_on_ground_dec15_cm": 13.0
+},
+{
+"year": 1971,
+"nov_mean": -14.41,
+"oct1_dec15_mean": -10.95,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1972,
+"nov_mean": -15.39,
+"oct1_dec15_mean": -12.87,
+"snow_on_ground_dec15_cm": 36.0
+},
+{
+"year": 1973,
+"nov_mean": -15.21,
+"oct1_dec15_mean": -11.17,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 1974,
+"nov_mean": -11.41,
+"oct1_dec15_mean": -11.16,
+"snow_on_ground_dec15_cm": 48.0
+},
+{
+"year": 1975,
+"nov_mean": -17.2,
+"oct1_dec15_mean": -14.87,
+"snow_on_ground_dec15_cm": 41.0
+},
+{
+"year": 1976,
+"nov_mean": -9.45,
+"oct1_dec15_mean": -9.31,
+"snow_on_ground_dec15_cm": 15.0
+},
+{
+"year": 1977,
+"nov_mean": -14.43,
+"oct1_dec15_mean": -12.1,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 1978,
+"nov_mean": -15.91,
+"oct1_dec15_mean": -11.7,
+"snow_on_ground_dec15_cm": 27.0
+},
+{
+"year": 1979,
+"nov_mean": -7.18,
+"oct1_dec15_mean": -7.16,
+"snow_on_ground_dec15_cm": 20.0
+},
+{
+"year": 1980,
+"nov_mean": -12.13,
+"oct1_dec15_mean": -10.13,
+"snow_on_ground_dec15_cm": 21.0
+},
+{
+"year": 1981,
+"nov_mean": -10.08,
+"oct1_dec15_mean": -8.05,
+"snow_on_ground_dec15_cm": 16.0
+},
+{
+"year": 1982,
+"nov_mean": -21.72,
+"oct1_dec15_mean": -14.11,
+"snow_on_ground_dec15_cm": 26.0
+},
+{
+"year": 1983,
+"nov_mean": -5.96,
+"oct1_dec15_mean": -8.69,
+"snow_on_ground_dec15_cm": 5.0
+},
+{
+"year": 1984,
+"nov_mean": -16.96,
+"oct1_dec15_mean": -14.04,
+"snow_on_ground_dec15_cm": 18.0
+},
+{
+"year": 1985,
+"nov_mean": -19.01,
+"oct1_dec15_mean": -13.15,
+"snow_on_ground_dec15_cm": 38.0
+},
+{
+"year": 1986,
+"nov_mean": -18.88,
+"oct1_dec15_mean": -11.7,
+"snow_on_ground_dec15_cm": 15.0
+},
+{
+"year": 1987,
+"nov_mean": -12.78,
+"oct1_dec15_mean": -6.98,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 1988,
+"nov_mean": -16.86,
+"oct1_dec15_mean": -11.1,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 1989,
+"nov_mean": -20.24,
+"oct1_dec15_mean": -13.38,
+"snow_on_ground_dec15_cm": 24.0
+},
+{
+"year": 1990,
+"nov_mean": -20.62,
+"oct1_dec15_mean": -14.52,
+"snow_on_ground_dec15_cm": 44.0
+},
+{
+"year": 1991,
+"nov_mean": -17.2,
+"oct1_dec15_mean": -15.44,
+"snow_on_ground_dec15_cm": 31.0
+},
+{
+"year": 1992,
+"nov_mean": -9.2,
+"oct1_dec15_mean": -6.97,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1993,
+"nov_mean": null,
+"oct1_dec15_mean": null,
+"snow_on_ground_dec15_cm": 19.0
+},
+{
+"year": 1994,
+"nov_mean": -12.41,
+"oct1_dec15_mean": -8.85,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 1995,
+"nov_mean": -16.04,
+"oct1_dec15_mean": -12.39,
+"snow_on_ground_dec15_cm": 10.0
+},
+{
+"year": 1996,
+"nov_mean": -13.14,
+"oct1_dec15_mean": -10.18,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 1997,
+"nov_mean": -9.59,
+"oct1_dec15_mean": -7.57,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 1998,
+"nov_mean": -6.76,
+"oct1_dec15_mean": -4.13,
+"snow_on_ground_dec15_cm": 20.0
+},
+{
+"year": 1999,
+"nov_mean": -9.41,
+"oct1_dec15_mean": -8.07,
+"snow_on_ground_dec15_cm": 26.0
+},
+{
+"year": 2000,
+"nov_mean": -11.02,
+"oct1_dec15_mean": -10.91,
+"snow_on_ground_dec15_cm": null
+},
+{
+"year": 2001,
+"nov_mean": -11.33,
+"oct1_dec15_mean": -9.96,
+"snow_on_ground_dec15_cm": 29.0
+},
+{
+"year": 2002,
+"nov_mean": -11.3,
+"oct1_dec15_mean": -8.51,
+"snow_on_ground_dec15_cm": 15.0
+},
+{
+"year": 2003,
+"nov_mean": -13.25,
+"oct1_dec15_mean": -8.28,
+"snow_on_ground_dec15_cm": 18.0
+},
+{
+"year": 2004,
+"nov_mean": -14.95,
+"oct1_dec15_mean": -12.57,
+"snow_on_ground_dec15_cm": 32.0
+},
+{
+"year": 2005,
+"nov_mean": -9.05,
+"oct1_dec15_mean": -6.52,
+"snow_on_ground_dec15_cm": 20.0
+},
+{
+"year": 2006,
+"nov_mean": -17.43,
+"oct1_dec15_mean": -10.3,
+"snow_on_ground_dec15_cm": 35.0
+},
+{
+"year": 2007,
+"nov_mean": -12.26,
+"oct1_dec15_mean": -9.78,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 2008,
+"nov_mean": -9.56,
+"oct1_dec15_mean": -8.28,
+"snow_on_ground_dec15_cm": 33.0
+},
+{
+"year": 2009,
+"nov_mean": -10.88,
+"oct1_dec15_mean": -9.36,
+"snow_on_ground_dec15_cm": 16.0
+},
+{
+"year": 2010,
+"nov_mean": -11.97,
+"oct1_dec15_mean": -9.34,
+"snow_on_ground_dec15_cm": 14.0
+},
+{
+"year": 2011,
+"nov_mean": -14.83,
+"oct1_dec15_mean": -8.54,
+"snow_on_ground_dec15_cm": 21.0
+},
+{
+"year": 2012,
+"nov_mean": -17.53,
+"oct1_dec15_mean": -12.85,
+"snow_on_ground_dec15_cm": 25.0
+},
+{
+"year": 2013,
+"nov_mean": -14.09,
+"oct1_dec15_mean": -10.72,
+"snow_on_ground_dec15_cm": 18.0
+},
+{
+"year": 2014,
+"nov_mean": -16.52,
+"oct1_dec15_mean": -10.79,
+"snow_on_ground_dec15_cm": 29.0
+},
+{
+"year": 2015,
+"nov_mean": -10.04,
+"oct1_dec15_mean": -6.79,
+"snow_on_ground_dec15_cm": 28.0
+},
+{
+"year": 2016,
+"nov_mean": -7.43,
+"oct1_dec15_mean": -7.45,
+"snow_on_ground_dec15_cm": 18.0
+},
+{
+"year": 2017,
+"nov_mean": -16.3,
+"oct1_dec15_mean": -10.03,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 2018,
+"nov_mean": -13.34,
+"oct1_dec15_mean": -9.13,
+"snow_on_ground_dec15_cm": 30.0
+},
+{
+"year": 2019,
+"nov_mean": -12.9,
+"oct1_dec15_mean": -10.88,
+"snow_on_ground_dec15_cm": 23.0
+},
+{
+"year": 2020,
+"nov_mean": -15.43,
+"oct1_dec15_mean": -10.15,
+"snow_on_ground_dec15_cm": 21.0
+},
+{
+"year": 2021,
+"nov_mean": -11.1,
+"oct1_dec15_mean": -7.74,
+"snow_on_ground_dec15_cm": 21.0
+},
+{
+"year": 2022,
+"nov_mean": -11.79,
+"oct1_dec15_mean": -9.15,
+"snow_on_ground_dec15_cm": 16.0
+},
+{
+"year": 2023,
+"nov_mean": -9.59,
+"oct1_dec15_mean": -5.68,
+"snow_on_ground_dec15_cm": 24.0
+},
+{
+"year": 2024,
+"nov_mean": -12.25,
+"oct1_dec15_mean": -9.27,
+"snow_on_ground_dec15_cm": 48.0
+},
+{
+"year": 2025,
+"nov_mean": -9.75,
+"oct1_dec15_mean": -8.23,
+"snow_on_ground_dec15_cm": 22.0
+},
+{
+"year": 2026,
+"nov_mean": -6.16,
+"oct1_dec15_mean": -4.76,
+"snow_on_ground_dec15_cm": 23.0
+}
+]
+}
