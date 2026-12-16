@@ -22,6 +22,8 @@ def get_initial_data(s, url, tries=3):
         try:
             r = s.get(url, timeout=40)
         except requests.RequestException as e:
+            if "/sorry/" in str(e) or "google.com/sorry" in str(e):
+                raise BotCheck(f"Redirected to Google's bot check at {url}")
             last = e; time.sleep(5 * (i + 1)); continue
         if r.status_code == 429 or "unusual traffic" in r.text or "/sorry/" in r.url or "google.com/sorry" in r.text[:5000]:
             raise BotCheck(f"Bot check / rate limit at {url} (status {r.status_code})")
