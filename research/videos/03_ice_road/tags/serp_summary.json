@@ -1,0 +1,482 @@
+[
+{
+"q": "yellowknife",
+"n": 20,
+"median_views": 26157,
+"recent_1y": 6,
+"median_recent_views": 10210,
+"on_topic": 20,
+"same_story": 0,
+"ac_score": 17.8
+},
+{
+"q": "winter road",
+"n": 20,
+"median_views": 361747,
+"recent_1y": 8,
+"median_recent_views": 373479,
+"on_topic": 13,
+"same_story": 0,
+"ac_score": 14.9
+},
+{
+"q": "ice road truckers season 1",
+"n": 16,
+"median_views": 305509,
+"recent_1y": 3,
+"median_recent_views": 147552,
+"on_topic": 13,
+"same_story": 0,
+"ac_score": 7.7
+},
+{
+"q": "ice road canada",
+"n": 20,
+"median_views": 385683,
+"recent_1y": 8,
+"median_recent_views": 88667,
+"on_topic": 17,
+"same_story": 1,
+"ac_score": 6.7
+},
+{
+"q": "ice road truckers",
+"n": 16,
+"median_views": 245940,
+"recent_1y": 5,
+"median_recent_views": 183150,
+"on_topic": 14,
+"same_story": 0,
+"ac_score": 6.2
+},
+{
+"q": "ice road truckers canada",
+"n": 19,
+"median_views": 336039,
+"recent_1y": 4,
+"median_recent_views": 165351,
+"on_topic": 16,
+"same_story": 1,
+"ac_score": 5.7
+},
+{
+"q": "ice road truckers yellowknife",
+"n": 19,
+"median_views": 168469,
+"recent_1y": 2,
+"median_recent_views": 213397,
+"on_topic": 17,
+"same_story": 1,
+"ac_score": 4.7
+},
+{
+"q": "ice road documentary",
+"n": 20,
+"median_views": 312993,
+"recent_1y": 5,
+"median_recent_views": 147552,
+"on_topic": 14,
+"same_story": 0,
+"ac_score": 4.3
+},
+{
+"q": "ice road yellowknife",
+"n": 16,
+"median_views": 5337,
+"recent_1y": 3,
+"median_recent_views": 118774,
+"on_topic": 16,
+"same_story": 1,
+"ac_score": 4.0
+},
+{
+"q": "tibbitt to contwoyto winter road",
+"n": 12,
+"median_views": 8740,
+"recent_1y": 7,
+"median_recent_views": 380,
+"on_topic": 12,
+"same_story": 3,
+"ac_score": 4.0
+},
+{
+"q": "diavik diamond mine",
+"n": 18,
+"median_views": 17975,
+"recent_1y": 7,
+"median_recent_views": 7101,
+"on_topic": 16,
+"same_story": 5,
+"ac_score": 4.0
+},
+{
+"q": "ice road trucking",
+"n": 19,
+"median_views": 336039,
+"recent_1y": 8,
+"median_recent_views": 227902,
+"on_topic": 15,
+"same_story": 0,
+"ac_score": 3.9
+},
+{
+"q": "caribou migration",
+"n": 20,
+"median_views": 28198,
+"recent_1y": 1,
+"median_recent_views": 2164,
+"on_topic": 17,
+"same_story": 0,
+"ac_score": 3.9
+},
+{
+"q": "caribou crossing",
+"n": 18,
+"median_views": 10159,
+"recent_1y": 2,
+"median_recent_views": 130308,
+"on_topic": 12,
+"same_story": 0,
+"ac_score": 3.4
+},
+{
+"q": "ice road truckers behind the scenes",
+"n": 20,
+"median_views": 128691,
+"recent_1y": 1,
+"median_recent_views": 11370,
+"on_topic": 17,
+"same_story": 0,
+"ac_score": 3.3
+},
+{
+"q": "ice road building",
+"n": 18,
+"median_views": 86211,
+"recent_1y": 9,
+"median_recent_views": 79835,
+"on_topic": 15,
+"same_story": 2,
+"ac_score": 3.3
+},
+{
+"q": "diamond mines documentary",
+"n": 20,
+"median_views": 620607,
+"recent_1y": 3,
+"median_recent_views": 40334,
+"on_topic": 3,
+"same_story": 1,
+"ac_score": 3.3
+},
+{
+"q": "yellowknife northwest territories",
+"n": 20,
+"median_views": 34600,
+"recent_1y": 10,
+"median_recent_views": 5718,
+"on_topic": 20,
+"same_story": 0,
+"ac_score": 3.3
+},
+{
+"q": "ice road driving",
+"n": 20,
+"median_views": 741406,
+"recent_1y": 9,
+"median_recent_views": 509140,
+"on_topic": 8,
+"same_story": 0,
+"ac_score": 3.2
+},
+{
+"q": "caribou herd",
+"n": 20,
+"median_views": 71147,
+"recent_1y": 4,
+"median_recent_views": 11899,
+"on_topic": 18,
+"same_story": 0,
+"ac_score": 3.1
+},
+{
+"q": "diamond mine canada",
+"n": 20,
+"median_views": 31319,
+"recent_1y": 8,
+"median_recent_views": 4143,
+"on_topic": 17,
+"same_story": 5,
+"ac_score": 2.8
+},
+{
+"q": "ice road truckers where are they now",
+"n": 20,
+"median_views": 3704,
+"recent_1y": 10,
+"median_recent_views": 1560,
+"on_topic": 20,
+"same_story": 0,
+"ac_score": 2.5
+},
+{
+"q": "ice roads in canada",
+"n": 20,
+"median_views": 327003,
+"recent_1y": 9,
+"median_recent_views": 97500,
+"on_topic": 16,
+"same_story": 1,
+"ac_score": 2.2
+},
+{
+"q": "caribou migration canada",
+"n": 20,
+"median_views": 22560,
+"recent_1y": 2,
+"median_recent_views": 10591,
+"on_topic": 18,
+"same_story": 0,
+"ac_score": 2.2
+},
+{
+"q": "caribou canada",
+"n": 20,
+"median_views": 31258,
+"recent_1y": 9,
+"median_recent_views": 19019,
+"on_topic": 19,
+"same_story": 0,
+"ac_score": 2.2
+},
+{
+"q": "how ice roads are built",
+"n": 16,
+"median_views": 114879,
+"recent_1y": 7,
+"median_recent_views": 30184,
+"on_topic": 14,
+"same_story": 2,
+"ac_score": 2.0
+},
+{
+"q": "ekati diamond mine",
+"n": 20,
+"median_views": 5073,
+"recent_1y": 4,
+"median_recent_views": 996,
+"on_topic": 19,
+"same_story": 2,
+"ac_score": 2.0
+},
+{
+"q": "canadian diamond mine",
+"n": 17,
+"median_views": 10088,
+"recent_1y": 6,
+"median_recent_views": 1063,
+"on_topic": 13,
+"same_story": 5,
+"ac_score": 2.0
+},
+{
+"q": "northwest territories",
+"n": 20,
+"median_views": 65480,
+"recent_1y": 7,
+"median_recent_views": 59160,
+"on_topic": 17,
+"same_story": 0,
+"ac_score": 2.0
+},
+{
+"q": "barren ground caribou",
+"n": 20,
+"median_views": 5980,
+"recent_1y": 2,
+"median_recent_views": 1040,
+"on_topic": 20,
+"same_story": 1,
+"ac_score": 2.0
+},
+{
+"q": "arctic canada",
+"n": 20,
+"median_views": 106705,
+"recent_1y": 7,
+"median_recent_views": 43107,
+"on_topic": 19,
+"same_story": 0,
+"ac_score": 2.0
+},
+{
+"q": "canadian arctic",
+"n": 20,
+"median_views": 209984,
+"recent_1y": 6,
+"median_recent_views": 143635,
+"on_topic": 19,
+"same_story": 0,
+"ac_score": 2.0
+},
+{
+"q": "ice road 2026",
+"n": 20,
+"median_views": 125740,
+"recent_1y": 12,
+"median_recent_views": 73124,
+"on_topic": 10,
+"same_story": 1,
+"ac_score": 2.0
+},
+{
+"q": "ice road",
+"n": 20,
+"median_views": 245940,
+"recent_1y": 9,
+"median_recent_views": 438950,
+"on_topic": 10,
+"same_story": 0,
+"ac_score": 1.7
+},
+{
+"q": "grays bay road",
+"n": 20,
+"median_views": 975,
+"recent_1y": 16,
+"median_recent_views": 953,
+"on_topic": 18,
+"same_story": 0,
+"ac_score": 1.0
+},
+{
+"q": "ice road truckers real",
+"n": 18,
+"median_views": 541009,
+"recent_1y": 4,
+"median_recent_views": 146418,
+"on_topic": 16,
+"same_story": 0,
+"ac_score": 0
+},
+{
+"q": "winter roads canada",
+"n": 20,
+"median_views": 253934,
+"recent_1y": 7,
+"median_recent_views": 308020,
+"on_topic": 9,
+"same_story": 1,
+"ac_score": 0
+},
+{
+"q": "gahcho kue",
+"n": 20,
+"median_views": 661,
+"recent_1y": 3,
+"median_recent_views": 190,
+"on_topic": 5,
+"same_story": 0,
+"ac_score": 0
+},
+{
+"q": "bathurst caribou",
+"n": 20,
+"median_views": 392,
+"recent_1y": 5,
+"median_recent_views": 354,
+"on_topic": 20,
+"same_story": 0,
+"ac_score": 0
+},
+{
+"q": "caribou decline",
+"n": 20,
+"median_views": 865,
+"recent_1y": 13,
+"median_recent_views": 397,
+"on_topic": 20,
+"same_story": 0,
+"ac_score": 0
+},
+{
+"q": "ice road closed",
+"n": 19,
+"median_views": 52742,
+"recent_1y": 11,
+"median_recent_views": 34965,
+"on_topic": 13,
+"same_story": 2,
+"ac_score": 0
+},
+{
+"q": "ice road 2027",
+"n": 20,
+"median_views": 281762,
+"recent_1y": 7,
+"median_recent_views": 118774,
+"on_topic": 15,
+"same_story": 2,
+"ac_score": 0
+},
+{
+"q": "ice road melting",
+"n": 18,
+"median_views": 69074,
+"recent_1y": 6,
+"median_recent_views": 13153,
+"on_topic": 13,
+"same_story": 0,
+"ac_score": 0
+},
+{
+"q": "ice roads climate change",
+"n": 20,
+"median_views": 23557,
+"recent_1y": 8,
+"median_recent_views": 11344,
+"on_topic": 19,
+"same_story": 2,
+"ac_score": 0
+},
+{
+"q": "most dangerous road",
+"n": 17,
+"median_views": 1127090,
+"recent_1y": 11,
+"median_recent_views": 642509,
+"on_topic": 0,
+"same_story": 0,
+"ac_score": 0
+},
+{
+"q": "lupin mine",
+"n": 20,
+"median_views": 84293,
+"recent_1y": 1,
+"median_recent_views": 75932,
+"on_topic": 18,
+"same_story": 0,
+"ac_score": 0
+},
+{
+"q": "northern canada documentary",
+"n": 20,
+"median_views": 262617,
+"recent_1y": 9,
+"median_recent_views": 197219,
+"on_topic": 9,
+"same_story": 0,
+"ac_score": 0
+},
+{
+"q": "arctic documentary",
+"n": 20,
+"median_views": 2032070,
+"recent_1y": 5,
+"median_recent_views": 63093,
+"on_topic": 16,
+"same_story": 0,
+"ac_score": 0
+}
+]
