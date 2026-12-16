@@ -152,7 +152,7 @@ Source: GNWT workbook *NWT Winter Roads, Ice Roads, and Ice Crossings – Histor
 - **This year's Liard crossing** opened the weekend of 13–14 Dec (CBC). That is later than 28 of the 30 seasons with a recorded opening. Only 2023–24 (29 Dec) was clearly later; 1993–94 (14 Dec) is about level.
   - The workbook does not include 2024–25 or 2025–26, so say "**one of the latest openings since the 1990s**", not "the latest ever".
 - CBC's "usual opening of Dec. 4" is GNWT's recent average. The 31-season median is 27 Nov.
-- **Correction to §2:** in 2023–24 the *Mackenzie Valley* road was not late. The late openings that year were Dettah, Liard, Aklavik and the Tibbitt–Contwoyto road.
+- **Note:** in 2023–24 the *Mackenzie Valley* road was not late. The late openings that year were Dettah, Liard, Aklavik and the Tibbitt–Contwoyto road.
 
 ### 3.6 The long trend (climate change)
 | Fact | Source |
