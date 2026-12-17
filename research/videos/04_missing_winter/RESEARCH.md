@@ -41,7 +41,7 @@ In 2026 the Pacific produced what the World Meteorological Organization calls "t
 - **In the North, records fell.** Fort Simpson, N.W.T., had its warmest November in a record going back to 1897. Its average was −6.7 °C, against a normal of −14.5 °C. Our own ranking of ECCC data puts its 1 Oct–15 Dec period at the warmest of 118 seasons since 1897. Yellowknife's is the second-warmest in 84 years.
 - **The North runs on frozen water.** Ice roads, ice bridges and frozen lakes are how fuel, groceries, Christmas travellers and trappers move, and they're running late:
   - The Liard River ice crossing opened about a week late.
-  - The Mackenzie Valley winter road is behind its average opening, with no firm date.
+  - The Mackenzie Valley winter road is behind its average opening. Update 16–17 Dec: the Tulı́t'a–Wrigley stretch opened 16 Dec to light vehicles only; the N'Dulee crossing linking it to the south was still closed.
   - On the snowpack, the government says the snow water equivalent is "well below normal" across most of the Mackenzie basin.
   - The power utility is worried about low water behind the Snare and Bluefish hydro dams, with diesel as the expensive backup.
 - **This has happened before, in strong El Niño winters:**
@@ -94,6 +94,10 @@ Rankings use each town's spliced daily record (`data/eccc_ranking.txt`, `data/ch
 | **Mackenzie Valley winter road:** the segments between Wrigley and Fort Good Hope typically open **16–21 Dec** (5-year average); "we are already behind the average opening dates" (Henry Thompson, GNWT Infrastructure). The region **hasn't seen a start this delayed in 5–10 years** | [R] same |
 | Temperatures swinging from **−18 °C to −6 °C and back within days** make the opening impossible to predict | [R] same |
 | **Ndulee crossing closed; work on the Tulı́t'a and Délı̨nę ice crossings had not started** because river conditions are unsafe | [R] same |
+| **Update, 16 Dec (CBC, article updated 22:32 UTC):** "the department opened the winter road from Tulı́t'a and sections leading south on Wednesday, the Ndulee ice crossing remains closed" | [R] same |
+| **DriveNWT, 17 Dec:** Wrigley – Délı̨nę Junction (221.6 km) and Délı̨nę Junction – Tulita (21.1 km) open, **weight maximum 5,000 kg**; N'Dulee crossing (Hwy 1 km 552) closed; Tulita Mackenzie crossing, Tulita – Norman Wells, Norman Wells – Fort Good Hope and the Délı̨nę access road closed; Liard crossing open at 5,000 kg | [V] `sources/drivenwt-2026-12-17-*` |
+| **GNWT 5-year average openings:** Wrigley to Tulita 14 Dec; N'Dulee crossing 13 Dec; Liard crossing 2 Dec; Tulita to Norman Wells 21 Dec; Norman Wells to Fort Good Hope 20 Dec; Délı̨nę road 6 Jan (page updated 19 Nov 2025) | [V] `sources/gnwt-winter-roads-2026-12-17.html` |
+| **Dawson:** 511 Yukon lists the Yukon River Ice Bridge "Closed For Season", unchanged since 16 Apr 2026, so it hadn't opened as of 17 Dec | [V] `sources/511yukon-2026-12-17-ferryterminals.json` |
 | Tulı́t'a resident Gordon Yakeleya: open water on the Mackenzie and Great Bear rivers; Christmas travel and January bulk grocery runs on hold; snowpack ~15 cm instead of 30+ | [R] same |
 | GNWT fuel services resupply **4 Mackenzie Valley communities** by winter road, January–April. If the window is cut, missed deliveries move to the summer barge, and **airlifting is "a last resort"** | [R] same |
 | **Last time this mattered:** low water cancelled the 2024 summer barges to the Sahtu, so in early 2025 the winter road carried **9.6+ million litres** of fuel to 8 communities: 7.3M L diesel, 2.1M L gasoline, 200K L jet fuel, on **231 fuel trucks**; "more than four times the usual amount" | [R] CBC 2025 `cbc-2025-winter-road-resupply-numbers` |
@@ -206,8 +210,8 @@ Source: GNWT workbook *NWT Winter Roads, Ice Roads, and Ice Crossings – Histor
 - Dawson's 2026–27 ice bridge status is **unknown** (yukon.ca blocked; no news found). Check it the day before recording.
 
 ## 8. To verify before recording
-- [ ] The Mackenzie Valley winter road and Tulı́t'a/Délı̨nę crossing status (gnwt.ca / CBC North), on the day.
-- [ ] Dawson ice bridge 2026–27 status (yukon.ca / 511yukon / CBC Yukon).
+- [x] The Mackenzie Valley winter road and Tulı́t'a/Délı̨nę crossing status. Checked 17 Dec on DriveNWT and CBC: Tulita–Wrigley opened 16 Dec (light vehicles); N'Dulee, Tulita and Délı̨nę crossings closed. **Check again on recording day.**
+- [x] Dawson ice bridge 2026–27 status. 511 Yukon, 17 Dec: "Closed For Season" (not yet opened).
 - [ ] Re-run `data/eccc_fetch.py` and `data/eccc_analyze.py` to update the ranks through the latest date.
 - [ ] Read the GNWT December water bulletin directly (gnwt.ca is now allowed; the bulletin URL wasn't found yet).
 - [ ] Ask GNWT/StatsNWT for the 2024–25 and 2025–26 rows of the open/close workbook.

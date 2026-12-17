@@ -1,7 +1,7 @@
 # SCRIPT — Strongest El Niño on Record: Canada's North Just Broke Warm Records Going Back to 1897
 
 **Channel:** True West Canada
-**Length:** 2,603 words of narration, about **17:21 at 150 words per minute** (roughly 18–19 minutes with pauses and visuals). That's inside the 15–25 minute band that performed best in our data.
+**Length:** 2,702 words of narration, about **18:01 at 150 words per minute** (roughly 19–20 minutes with pauses and visuals). Section times below are from the first draft; sections 4 onward now run about 40 seconds later. That's inside the 15–25 minute band that performed best in our data.
 **Voice:** calm, curious, documentary pace. Pause about one second at each `/`.
 
 **Pronunciation (approximate; check before recording, and set phonetic spellings in the AI voice tool if needed):**
@@ -158,9 +158,10 @@ Further north, things are slower still. / Officials told CBC that the main stret
 
 The problem isn't just warmth. It's the swings. / Thompson described temperatures jumping from minus eighteen to minus six and back within days. / Swings like that, he said, make it impossible to predict when the road will open.
 
-**VISUAL:** Map: the crossings at Tulı́t'a and Délı̨nę, marked "NOT STARTED".
+**VISUAL:** Map: the winter road from Tulı́t'a south to Wrigley turns green, labelled "LIGHT VEHICLES ONLY". The N'Dulee crossing south of Wrigley stays red. Then the crossings at Tulı́t'a and Délı̨nę, marked "NOT STARTED".
+**ON-SCREEN:** `OPENED 16 DEC · TULÍT'A → WRIGLEY · MAX 5,000 kg` then `N'DULEE CROSSING: CLOSED (17 DEC)`
 
-In mid-December, the department told CBC that work on the ice crossings at Tulı́t'a and Délı̨nę hadn't even started, because river conditions were still unsafe.
+Then, on Wednesday, December 16th, the first stretch opened: the winter road from Tulı́t'a south to Wrigley. / That's just two days behind its five-year average. / But it opened to light vehicles only. The government's road map lists a limit of five thousand kilograms, nowhere near enough for a fuel truck. / And it doesn't connect to the south yet. The ice crossing over the Mackenzie, south of Wrigley, usually opens around December 13th. As of December 17th, it was still closed. / And the department told CBC that work on the ice crossings at Tulı́t'a and Délı̨nę hadn't even started, because river conditions were still unsafe.
 
 In Tulı́t'a, resident Gordon Yakeleya told CBC there was still open water on the Mackenzie and Great Bear rivers. / Christmas trips home were on hold. So was his January drive to buy cheaper groceries and get his truck serviced, because Tulı́t'a doesn't have a mechanic. / "Buying food in Tulı́t'a is more expensive," he said. "I don't know what we're going to do. It's going to be quite late."
 
@@ -265,7 +266,7 @@ That's one reason so many people in the Sahtu want an all-weather road. / Ottawa
 
 So what happens next? / Winter in the North can still turn hard and fast. Last winter, after all, was one of the coldest of this century in the Northwest Territories. / A long, steady cold snap is exactly what road crews are waiting for. Once the freeze takes hold, they plan to flood the ice to thicken it faster and stretch the season as far as it will go.
 
-The things to watch: the day the Mackenzie Valley winter road opens. Whether the Tulı́t'a and Délı̨nę crossings can be built. And whether the fuel trucks get their full January-to-April window.
+The things to watch: the day the crossing south of Wrigley opens, and the winter road finally joins the highway. The day the weight limit goes up, so heavy trucks can roll. Whether the Tulı́t'a and Délı̨nę crossings can be built. And whether the fuel trucks get their full January-to-April window.
 
 ---
 
@@ -297,6 +298,14 @@ Every narrated sentence was checked against `RESEARCH.md` and the saved sources.
 10. **Climate change and El Niño:** used CBC's wording: "still unclear whether climate change is making powerful El Niños more frequent or more intense."
 11. **Liard opening:** "weekend of Dec 12" (16 Dec 2026 was a Wednesday). Ranked among the 30 seasons with an opening date in GNWT's 1993–2024 workbook.
 12. "Wrigley is where the all-weather highway ends" is sourced to Wikipedia's *Mackenzie Highway* article (`sources/wp-mackenzie-highway`). It's background; the CBC piece supports "no all-weather route".
+
+
+**Road re-check, 17 Dec 2026** (sources: GNWT's live road map DriveNWT, snapshot `sources/drivenwt-2026-12-17-*`; CBC's 16 Dec article as updated 22:32 UTC; GNWT 5-year averages `sources/gnwt-winter-roads-2026-12-17.html`; 511 Yukon `sources/511yukon-2026-12-17-ferryterminals.json`):
+13. **Section 4: the first stretch opened.** The draft missed CBC's updated line: "the department opened the winter road from Tulı́t'a and sections leading south on Wednesday, the Ndulee ice crossing remains closed." DriveNWT confirms: *Wrigley – Délı̨nę Junction (221.6 km)* and *Délı̨nę Junction – Tulita (21.1 km)* are "Open (Winter Road)", "Weight Maximum: 5,000 kg", updated 16 Dec. GNWT's 5-year average for Wrigley to Tulita is 14 Dec, so it opened two days later than that. Added a paragraph saying so.
+14. **N'Dulee crossing (Highway 1, km 552, south of Wrigley):** DriveNWT shows "Ice Crossing Closed" (status last changed 17 Nov). Its 5-year average opening is 13 Dec. Narrated as "as of December 17th, it was still closed." The name isn't spoken (hard for the AI voice); it's "the ice crossing over the Mackenzie, south of Wrigley."
+15. Still closed on DriveNWT: Mackenzie River ice crossing at Tulita, Tulita – Norman Wells, Norman Wells – Fort Good Hope, Délı̨nę access road. The Liard crossing is open at 5,000 kg (updated 13 Dec), which matches "opened the weekend of December 12th".
+16. **Section 8:** "the day the Mackenzie Valley winter road opens" → the day the crossing south of Wrigley opens, and the day the weight limit goes up.
+17. **Dawson:** 511 Yukon lists the Yukon River Ice Bridge as "Closed For Season", unchanged since 16 Apr 2026. So this winter's bridge hasn't opened. The script makes no claim about this winter's Dawson bridge, so nothing changed.
 
 ## Production checklist
 - [ ] Charts from our data: Fort Simpson Novembers 1897–2026 (`data/chart_autumn_temps.csv`); the three-town table; the Liard opening dates (`data/gnwt_winter_road_dates.json`); the strong-El Niño road table (`RESEARCH.md` §3.5b).

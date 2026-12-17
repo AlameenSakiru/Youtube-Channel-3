@@ -1,0 +1,39 @@
+Weather Related Conditions | Behchokǫ̀ Access Road 647 m west of km 8, to Highway 3, to Highway 4, to Tibbitt To Contwoyto Main Stem, to 697 m north of Highway 4 (169.2 km) | [1] Poor Visibility – reduce speed, drive with caution | 2026-12-11 03:31 UTC
+Ice Crossing Closed | Dettah Ice Road from km 0 to 266 m east of km 6 (6.34 km) | Weight Maximum: 0 kg | 2026-04-24 18:56 UTC
+Open (All Season - Gravel) | Fort Liard Access Road (4.75 km) |  | 2024-08-26 19:50 UTC
+Construction | Fort Liard Access Road from km 0 to km 4 (3.98 km) | [1] Construction zone – follow posted signs, reduce speed, watch for equipment and workers, expect delays | 2025-05-30 04:00 UTC
+Caution | Highway 1 at km 720 | [9] Water overflow sections – reduce speed, drive with caution | 2026-12-16 18:49 UTC
+Caution | Highway 1 at km 890 | [9] Water overflow sections – reduce speed, drive with caution | 2026-12-16 18:47 UTC
+Caution | Highway 1 at km 926 | [3] Reduced speed – follow posted limits, drive with caution | 2026-12-16 19:21 UTC
+Weather Related Conditions | Highway 1 from km 0 to km 87 (86.7 km) | [13] Snow Covered – slippery sections, reduce speed, drive with caution | 2026-12-16 16:05 UTC
+Closed (Winter Road) | Highway 1 from km 938 to 542m northwest of km 944 (6.55 km) |  | 2026-04-09 16:07 UTC
+Caution | Highway 10 at km 106 | [2] Reduced to single lane traffic – follow posted signage, reduce speed, no passing, expect delays, drive with caution | 2026-10-22 16:28 UTC
+Caution | Highway 10 at km 70 / Highway 10 at km 72 | [9] Water overflow sections – reduce speed, drive with caution | 2026-08-20 14:52 UTC
+Open (All Season - Gravel) | Highway 1: Fort Simpson Access Road - Mackenzie River/N'Dulee Crossing (78.0 km) |  | 2026-10-24 14:42 UTC
+Open (All Season - Gravel) | Highway 1: Highway 1/7 Intersection - Liard River Ferry (45.0 km) |  | 2026-10-28 15:37 UTC
+Open (All Season - Gravel) | Highway 1: Liard River Crossing - Fort Simpson Access Road (15.5 km) |  | 2026-07-22 21:32 UTC
+Open (All Season - Gravel) | Highway 1: Ndulee Ferry - Wrigley (142.0 km) | Rough throughout. Reduce speed. | 2026-07-29 23:06 UTC
+Weather Related Conditions | Highway 4 373 m east of km 10, to Dettah Access Road, to 452 m south of km 10 (10.5 km) | [2] Icy sections – reduce speed, drive with caution | 2026-11-19 16:01 UTC
+Weather Related Conditions | Highway 6 from km 0 to km 90 (89.7 km) | [2] Icy sections – reduce speed, drive with caution | 2026-12-09 16:17 UTC
+Weather Related Conditions | Highway 6 from km 0 to km 90 (89.7 km) | [13] Snow Covered – slippery sections, reduce speed, drive with caution | 2026-12-16 16:18 UTC
+Caution | Highway 6 from km 68 to km 88 (19.9 km) | [4] Rough and/or Soft Sections – reduce speed, drive with caution | 2026-01-30 15:49 UTC
+Construction | Highway 7 from km 74 to km 76 (1.99 km) | [1] Construction zone – follow posted signs, reduce speed, watch for equipment and workers, be prepared to stop, no passing, obey flaggers, expect delays | 2025-05-29 12:56 UTC
+Open - Caution (All Season - Gravel) | Highway 7: BC/NWT Border - Fort Liard Access Road (37.6 km) |  | 2026-06-30 15:03 UTC
+Open - Caution (All Season - Gravel) | Highway 7: Fort Liard - Highway 1/7 Intersection (217.2 km) |  | 2026-08-24 15:13 UTC
+Weather Related Conditions | Highway 8 from km 86 to km 142 (56.0 km) | [13] Snow Covered – slippery sections, reduce speed, drive with caution | 2026-12-14 16:58 UTC
+Weather Related Conditions | Highway 9 from km 0 to km 96 (95.9 km) | [7] Snow Flurries - reduce speed, drive with caution | 2026-12-10 14:23 UTC
+Ice Crossing Open | Liard River Crossing (Highway 1) | Weight Maximum: 5,000 kg | 2026-12-13 19:13 UTC
+Ice Crossing Closed | Mackenzie River / N'Dulee Crossing (Highway 1) | Weight Maximum: 64,000 kg | 2026-11-17 20:12 UTC
+Ice Crossing Open | Mackenzie River Ice Crossing | Weight Maximum: 5,000 kg | 2026-12-09 23:16 UTC
+Ice Crossing Closed | Mackenzie River Ice Crossing at Tulita | Weight Maximum: 0 kg | 2026-11-17 21:30 UTC
+Open (Winter Road) | Mackenzie Valley Winter Road: Délı̨nę Junction - Tulita (21.1 km) | Weight Maximum: 5,000 kg | 2026-12-16 20:40 UTC
+Closed (Winter Road) | Mackenzie Valley Winter Road: Mackenzie River Crossing at Tulita - Norman Wells (79.1 km) |  | 2026-04-09 16:08 UTC
+Closed (Winter Road) | Mackenzie Valley Winter Road: Norman Wells - Fort Good Hope (156.5 km) |  | 2026-04-09 16:08 UTC
+Open (Winter Road) | Mackenzie Valley Winter Road: Wrigley - Délı̨nę Junction (221.6 km) | Weight Maximum: 5,000 kg | 2026-12-16 18:36 UTC
+Open (All Season - Gravel) | Nahanni Butte Access Road: Highway 7 Intersection - Liard River (11.6 km) |  | 2026-04-20 18:36 UTC
+Open (All Season - Gravel) | Nahanni Butte Access Road: Nahanni Butte - Liard River (7.68 km) |  | 2026-04-20 18:38 UTC
+Ice Crossing Closed | Nahanni Butte Ice Crossing | Weight Maximum: 55,000 kg | 2026-04-20 19:05 UTC
+Ice Crossing Open | Peel River Crossing (Highway 8) | Weight Maximum: 10,000 kg | 2026-12-11 21:10 UTC
+Ice Crossing Closed | Tsiigehtchic Main Ice Crossing | Weight Maximum: 0 kg | 2026-11-17 21:29 UTC
+Ice Crossing Open | Tsiigehtchic Temporary Ice Crossing | Weight Maximum: 15,000 kg | 2026-12-15 19:32 UTC
+Closed (Winter Road) | Wekweètì Winter Road (241.1 km) |  | 2026-04-15 15:58 UTC

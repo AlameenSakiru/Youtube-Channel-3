@@ -33,7 +33,7 @@ const sections = [
   { title: "A country built on frozen water", start: "Look at a road map",
     how: "A guide on a map. Leave a clear pause before \"stop.\" in the first paragraph, as if the road runs out under your finger. Practical and a little fascinated for the ice crossing. Read the fuel numbers slowly. After \"Everything arrived on time.\" pause, then say the last line, \"So what happens when the freeze comes late?\", quietly, as a question." },
   { title: "December, crossing by crossing", start: "Start at Fort Simpson",
-    how: "Like a news report from the road: steady and serious, one crossing at a time, with a short pause between them. Read Henry Thompson's and Gordon Yakeleya's words as quotations, with the weight of real worry, not drama. A pause before \"That's the hidden part of this story.\" Read Richard Mercredi's paragraph with respect, and end it quietly." },
+    how: "Like a news report from the road: steady and serious, one crossing at a time, with a short pause between them. Read Henry Thompson's and Gordon Yakeleya's words as quotations, with the weight of real worry, not drama. In the paragraph that starts \"Then, on Wednesday\", let \"the first stretch opened\" sound like brief good news, then turn plainly at \"But it opened to light vehicles only.\" A pause before \"That's the hidden part of this story.\" Read Richard Mercredi's paragraph with respect, and end it quietly." },
   { title: "We've been here before", start: "None of this is entirely new.",
     how: "A storyteller's pace. Pause after \"And the North remembers it.\" Read the Dawson story plainly; the facts carry it. Keep an even pace through the years and dates. Pause before \"But here's the honest part.\" and say \"It loads the dice.\" with a small weight. The last line, \"Sound familiar?\", is a quiet question to the viewer." },
   { title: "Beyond the North: the West", start: "It isn't only the territories.",
@@ -41,7 +41,7 @@ const sections = [
   { title: "The slow push underneath", start: "Here's the good news.",
     how: "Lighter at the start: \"Here's the good news.\" Then slower and more thoughtful from \"But there's a slower push underneath it.\" Careful and fair through the paragraph about what scientists don't know. Read \"double whammy\" as Phillips's own words. Pause before \"But it's still years away.\"" },
   { title: "What to watch", start: "So what happens next?",
-    how: "Forward-looking and steady, with a little hope. Read the three things to watch as a short list, with a pause after each one." },
+    how: "Forward-looking and steady, with a little hope. Read the four things to watch as a short list, with a pause after each one." },
   { title: "Winter is late", start: "A man setting nets from a kayak",
     how: "Slow, quiet and reflective, back where the story began. Pause after \"almost beautiful picture.\" Leave a long pause between \"Winter isn't cancelled.\", \"It's late.\" and \"And in the North, late has a cost.\", and say the last of the three almost softly. The last paragraph points viewers to the ice road video; make it warm and friendly." },
 ];
@@ -138,8 +138,8 @@ const body = [
   numbered("Listen to every section before you upload. If one word comes out wrong, fix it with the table below and regenerate only that paragraph."),
   numbered(`Upload the ${n} files to research/videos/04_missing_winter/voice/ in the GitHub repository.`),
 
-  h2("Record section 05 last"),
-  para([run("Section 05 (December, crossing by crossing) describes road news as of 17 December 2026. The day before you record, ask for a re-check: if the Mackenzie Valley winter road, the Tulita or Deline crossings, or Dawson's ice bridge have opened, that section will be updated first. The other sections are not affected.", { size: 22, color: INK })]),
+  h2("Record sections 05 and 09 last"),
+  para([run("Sections 05 and 09 describe road status as of 17 December 2026 (re-checked that day: the Tulita to Wrigley stretch opened on 16 December for light vehicles; the crossing south of Wrigley and the Tulita and Deline crossings were still closed). The day before you record, ask for another re-check. If any of those crossings or Dawson's ice bridge have opened, those two sections will be updated first. The other sections are not affected.", { size: 22, color: INK })]),
 
   h2("Voice settings"),
   bullet("One narrator voice for every True West Canada video (your ElevenLabs voice), with the same settings as the ice road video."),
