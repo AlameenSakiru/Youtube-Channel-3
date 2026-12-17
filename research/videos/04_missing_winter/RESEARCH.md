@@ -90,7 +90,7 @@ Rankings use each town's spliced daily record (`data/eccc_ranking.txt`, `data/ch
 ### 3.3 What it is doing on the ground (December 2026)
 | Fact | Source |
 |---|---|
-| **Liard River ice crossing** opened the weekend of 13–14 Dec, **about a week later than its usual 4 Dec** | [R] CBC 16 Dec `cbc-2026-12-16-mackenzie-winter-road-delay` |
+| **Liard River ice crossing** opened the weekend of 12–13 Dec, **about a week later than its usual 4 Dec** | [R] CBC 16 Dec `cbc-2026-12-16-mackenzie-winter-road-delay` |
 | **Mackenzie Valley winter road:** the segments between Wrigley and Fort Good Hope typically open **16–21 Dec** (5-year average); "we are already behind the average opening dates" (Henry Thompson, GNWT Infrastructure). The region **hasn't seen a start this delayed in 5–10 years** | [R] same |
 | Temperatures swinging from **−18 °C to −6 °C and back within days** make the opening impossible to predict | [R] same |
 | **Ndulee crossing closed; work on the Tulı́t'a and Délı̨nę ice crossings had not started** because river conditions are unsafe | [R] same |
@@ -149,7 +149,7 @@ Source: GNWT workbook *NWT Winter Roads, Ice Roads, and Ice Crossings – Histor
 - **Every strong El Niño winter delayed some roads, but not the same ones.**
   - In 1997–98 the Mackenzie Valley roads were 3–7 weeks late.
   - In 2023–24 the Mackenzie Valley roads opened on time, while the Liard crossing, the Dettah ice road and the diamond-mine road all set their latest openings in 31 seasons.
-- **This year's Liard crossing** opened the weekend of 13–14 Dec (CBC). That is later than 28 of the 30 seasons with a recorded opening. Only 2023–24 (29 Dec) was clearly later; 1993–94 (14 Dec) is about level.
+- **This year's Liard crossing** opened the weekend of 12–13 Dec (CBC). That is later than 28 of the 30 seasons with a recorded opening. Only two seasons opened later: 2023–24 (29 Dec) and 1993–94 (14 Dec).
   - The workbook does not include 2024–25 or 2025–26, so say "**one of the latest openings since the 1990s**", not "the latest ever".
 - CBC's "usual opening of Dec. 4" is GNWT's recent average. The 31-season median is 27 Nov.
 - **Note:** in 2023–24 the *Mackenzie Valley* road was not late. The late openings that year were Dettah, Liard, Aklavik and the Tibbitt–Contwoyto road.
