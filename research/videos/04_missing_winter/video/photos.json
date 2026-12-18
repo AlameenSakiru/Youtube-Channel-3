@@ -1,4 +1,76 @@
 {
+ "dawson_river": {
+  "file": "wm2_dawson_river.jpg",
+  "credit": "Dawson City from the Yukon River, August 2009 · Arthur Chapman, CC BY 2.0",
+  "title": "File:Dawson City from Yukon River.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dawson_City_from_Yukon_River.jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Arthur Chapman"
+ },
+ "dawson_rivers": {
+  "file": "wm2_dawson_rivers.jpg",
+  "credit": "Dawson City and the Yukon River from Midnight Dome, August 2005 · Derek Ramsey, CC BY-SA 2.5",
+  "title": "File:Dawson City Rivers Lookout 3264px.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dawson_City_Rivers_Lookout_3264px.jpg",
+  "licence": "CC BY-SA 2.5",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Derek Ramsey"
+ },
+ "dettah": {
+  "file": "wm2_dettah.jpg",
+  "credit": "Great Slave Lake looking toward Yellowknife, June 2011 · CambridgeBayWeather, CC BY-SA 3.0",
+  "title": "File:Dettah looking to Con Min in Yellowknife.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dettah_looking_to_Con_Min_in_Yellowknife.jpg",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "CambridgeBayWeather"
+ },
+ "fortchip_junction": {
+  "file": "wm2_fortchip_junction.jpg",
+  "credit": "Junction on the Fort Chipewyan winter road, Alberta, February 2020 · awmcphee, CC0",
+  "title": "File:Fort Chipewyan ice road junction 2020.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Fort_Chipewyan_ice_road_junction_2020.JPG",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "awmcphee"
+ },
+ "fortchip_south": {
+  "file": "wm2_fortchip_south.jpg",
+  "credit": "Fort Chipewyan winter road, Alberta, February 2020 (a different winter road) · awmcphee, CC0",
+  "title": "File:Fort Chipewyan ice road southern terminus 2020.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Fort_Chipewyan_ice_road_southern_terminus_2020.JPG",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "awmcphee"
+ },
+ "fs_liard": {
+  "file": "wm2_fs_liard.jpg",
+  "credit": "Liard River ferry crossing at Fort Simpson, in fall 2011 · Fort Simpson Chamber of Commerce, CC BY 2.0",
+  "title": "File:Liard River (6456294023).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liard_River_(6456294023).jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Fort Simpson Chamber of Commerce"
+ },
+ "fs_mack": {
+  "file": "wm2_fs_mack.jpg",
+  "credit": "The Mackenzie River from Fort Simpson, July 2010 · Fort Simpson Chamber of Commerce, CC BY 2.0",
+  "title": "File:Mackenzie River - so beautiful.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mackenzie_River_-_so_beautiful.jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Fort Simpson Chamber of Commerce"
+ },
+ "grouse_view": {
+  "file": "wm2_grouse_view.jpg",
+  "credit": "West Vancouver from Grouse Mountain, April 2018 · PhilipRJ 89, CC BY-SA 4.0",
+  "title": "File:Grouse Mountain View.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grouse_Mountain_View.jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "PhilipRJ 89"
+ },
  "gsl_across": {
   "file": "wm2_gsl_across.jpg",
   "credit": "Houseboats on Great Slave Lake, February 2013 · CambridgeBayWeather, CC BY-SA 3.0",
@@ -35,6 +107,15 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Madereugeneandrew"
  },
+ "iss_alberta": {
+  "file": "wm2_iss_alberta.jpg",
+  "credit": "Alberta from the International Space Station, December 2002 · NASA (public domain)",
+  "title": "File:ISS006-E-10077 - View of Alberta.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS006-E-10077_-_View_of_Alberta.jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "artist": "NASA"
+ },
  "late_april": {
   "file": "wm2_late_april.jpg",
   "credit": "Yellowknife Bay, 28 April 2012 · Sharingknowledge, CC BY-SA 3.0",
@@ -43,6 +124,87 @@
   "licence": "CC BY-SA 3.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Sharingknowledge"
+ },
+ "lethbridge_feb": {
+  "file": "wm2_lethbridge_feb.jpg",
+  "credit": "High Level Bridge, Lethbridge, Alberta, February 2013 · Tiado, CC BY-SA 3.0",
+  "title": "File:High Level Bridge at Indian Battle Park - February 2013 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:High_Level_Bridge_at_Indian_Battle_Park_-_February_2013_-_panoramio.jpg",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Tiado"
+ },
+ "mack_hwy": {
+  "file": "wm2_mack_hwy.jpg",
+  "credit": "The Mackenzie Highway (NWT Highway 1), McNallie Creek · Ymblanter, CC BY-SA 4.0",
+  "title": "File:Mackenzie Highway from the McNallie Creek parking lot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mackenzie_Highway_from_the_McNallie_Creek_parking_lot.jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ymblanter"
+ },
+ "norman_wells": {
+  "file": "wm2_norman_wells.jpg",
+  "credit": "Norman Wells, NWT, from the air, September 2019 · Quintin Soloviev, CC BY 4.0",
+  "title": "File:Norman Wells, Northwest Territories.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Norman_Wells,_Northwest_Territories.jpg",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Quintin Soloviev"
+ },
+ "pad_road": {
+  "file": "wm2_pad_road.jpg",
+  "credit": "Fort Chipewyan winter road, Alberta, February 2020 (a different winter road) · awmcphee, CC0",
+  "title": "File:Peace-Athabasca Delta road.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Peace-Athabasca_Delta_road.JPG",
+  "licence": "CC0",
+  "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "awmcphee"
+ },
+ "slaveview": {
+  "file": "wm2_slaveview.jpg",
+  "credit": "The Slave River, December 2006 · shannon, CC BY 2.0",
+  "title": "File:Slaveview (357947320).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Slaveview_(357947320).jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "shannon"
+ },
+ "smoke_nwt": {
+  "file": "wm2_smoke_nwt.jpg",
+  "credit": "Smoke from Northwest Territories forest fires, July 2014 · CambridgeBayWeather, CC BY-SA 4.0",
+  "title": "File:74 Smoke from the NWT.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:74_Smoke_from_the_NWT.JPG",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CambridgeBayWeather"
+ },
+ "sst9798": {
+  "file": "wm2_sst9798.jpg",
+  "credit": "Sea-surface temperature anomaly, 25 Dec 1997, during the 1997–98 El Niño (NASA/JPL graphic) · Charles Thompson (public domain)",
+  "title": "File:El Nino Southern Osscilation 1997-1998 Sea Surface Temperatures.png",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Nino_Southern_Osscilation_1997-1998_Sea_Surface_Temperatures.png",
+  "licence": "Public domain",
+  "licence_url": "",
+  "artist": "Charles Thompson"
+ },
+ "truckpark": {
+  "file": "wm2_truckpark.jpg",
+  "credit": "Truck park at Lockhart Lake on an ice road, March 2013 · MJ Preston, CC BY-SA 3.0",
+  "title": "File:Truck Park Lockhart Lake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Truck_Park_Lockhart_Lake.jpg",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "MJ Preston"
+ },
+ "vancouver_coast": {
+  "file": "wm2_vancouver_coast.jpg",
+  "credit": "Vancouver and the Coast Mountains, April 2014 · CanucksWhitecaps, CC BY-SA 4.0",
+  "title": "File:Aerial view of Vancouver and the Coast Mountains.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Vancouver_and_the_Coast_Mountains.JPG",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CanucksWhitecaps"
  },
  "yk_bay_march": {
   "file": "wm2_yk_bay_march.jpg",

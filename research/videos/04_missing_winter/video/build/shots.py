@@ -150,7 +150,8 @@ NWT_PINS = ["Yellowknife", "Hay River", "Fort Simpson", "Fort Providence"]
 add(P("4.0"), lambda st: Map("nwt", "light", z=(1.0, 1.0), c0=(.5, .5), c1=(.5, .5),
         layers=[{**HWY, "t": 0.6, "d": 4.0}] + pins(NWT_PINS) + pins(["Wrigley"], t=[rel(WT("4.0", "just stop"), st)], big=True, size=1.5, fs=1.3),
         lt="ALL-SEASON HIGHWAYS, NORTHWEST TERRITORIES"))
-add(P("4.1"), lambda st: Map("nwt", "light", z=(1.0, 1.45), c0=(.5, .5), c1=(.38, .38),
+add(P("4.1"), lambda st: PH("mack_hwy", z=(1.0, 1.1), c0=(.5, .55), c1=(.55, .5), lt="THE MACKENZIE HIGHWAY (NWT HIGHWAY 1)"))
+add(WT("4.1", "ends at a small"), lambda st: Map("nwt", "light", z=(1.0, 1.45), c0=(.5, .5), c1=(.38, .38),
         layers=[HWY] + pins(NWT_PINS) + pins(["Wrigley"], big=True, size=1.5, fs=1.3) +
                pins(["Tulita", "Norman Wells", "Fort Good Hope"], t=[rel(WT("4.1", "tulita"), st), rel(WT("4.1", "norman wells"), st),
                                                                     rel(WT("4.1", "fort good hope"), st)], fs=1.2),
@@ -159,7 +160,8 @@ add(P("4.2"), lambda st: Map("sahtu", "light", z=(1.0, 1.05), c0=(.5, .5), c1=(.
         layers=[HWY, {"kind": "roads", "group": "mvwr", "color": AMBER, "t": 0.5, "d": 5.0}] + pins(["Wrigley", "Tulita", "Norman Wells", "Délı̨nę"]),
         lt="THE MACKENZIE VALLEY WINTER ROAD"))
 add(WT("4.2", "where it meets a river"), lambda st: PH("mackcross", z=(1.05, 1.15), c0=(.5, .5), c1=(.5, .45), lt="AN ICE CROSSING ON THE MACKENZIE (TSIIGEHTCHIC)"))
-add(P("4.3"), lambda st: LIST("What the winter road carries", [
+add(P("4.3"), lambda st: PH("pad_road", z=(1.0, 1.1), c0=(.5, .5), c1=(.45, .5), lt="A WINTER ROAD"))
+add(WT("4.3", "deliver bulk fuel", lead=0.8), lambda st: LIST("What the winter road carries", [
         "Bulk fuel for four communities, January to April",
         "Shopping trips to Yellowknife and Hay River",
         "Students driving home for Christmas"], kicker="A lifeline", size=46,
@@ -259,7 +261,8 @@ add(WT("6.4", "on january second"), lambda st: COMPARE(("18–25 cm", "ice measu
 add(WT("6.4", "then a deep cold"), lambda st: BIG("25 Jan", "construction finally began (2024)", kicker="Dettah ice road: latest opening on record",
                                                   sub2="In the cold snap, ice-measuring instruments stopped working properly below −35 °C · CBC", size=210))
 add(P("6.5"), lambda st: CARD("31 winters of opening dates", kicker="GNWT records", sub="There's a pattern, but it isn't a simple one", tsize=100))
-add(P("6.6"), lambda st: BIG("3–7 weeks", "later than usual: Mackenzie Valley roads", kicker="Super El Niño of 1997–98", size=200))
+add(P("6.6"), lambda st: PH("sst9798", mode="fit", z=(1.0, 1.04), lt="THE SUPER EL NIÑO OF 1997–98"))
+add(WT("6.6", "the mackenzie valley roads"), lambda st: BIG("3–7 weeks", "later than usual: Mackenzie Valley roads", kicker="Super El Niño of 1997–98", size=200))
 add(WT("6.6", "in twenty twenty-three"), lambda st: LIST("2023–24: latest openings in 31 years", ["Dettah ice road", "Liard River crossing",
         "Diamond-mine ice road (Tibbitt to Contwoyto)"], kicker="Mackenzie roads were on time, but…",
         times=[rel(WT("6.6", "the dettah ice road"), st), rel(WT("6.6", "the liard crossing"), st), rel(WT("6.6", "the diamond-mine"), st)]))

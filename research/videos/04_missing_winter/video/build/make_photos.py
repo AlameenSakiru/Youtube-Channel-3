@@ -22,12 +22,12 @@ CAP = {
  "vancouver_coast": "Vancouver and the Coast Mountains, April 2014",
  "grouse_view": "West Vancouver from Grouse Mountain, April 2018",
  "norman_wells": "Norman Wells, NWT, from the air, September 2019",
- "smoke_nwt": "Smoke from Northwest Territories wildfires, July 2014",
+ "smoke_nwt": "Smoke from Northwest Territories forest fires, July 2014",
  "iss_alberta": "Alberta from the International Space Station, December 2002",
  "truckpark": "Truck park at Lockhart Lake on an ice road, March 2013",
  "mack_hwy": "The Mackenzie Highway (NWT Highway 1), McNallie Creek",
  "dettah": "Great Slave Lake looking toward Yellowknife, June 2011",
- "sst9798": "Sea-surface temperatures during the 1997–98 El Niño",
+ "sst9798": "Sea-surface temperature anomaly, 25 Dec 1997, during the 1997–98 El Niño (NASA/JPL graphic)",
 }
 ARTIST = {"dawson_rivers": "Derek Ramsey", "iss_alberta": "NASA", "fs_liard": "Fort Simpson Chamber of Commerce",
           "fs_mack": "Fort Simpson Chamber of Commerce", "dawson_river": "Arthur Chapman", "tulita_dvs": "dvs"}
