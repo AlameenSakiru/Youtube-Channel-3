@@ -46,7 +46,7 @@ def text_tile(text, fnt, fill=CREAM, maxw=None, spacing=1.18, align="center", tr
     d = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     lines = wrap(d, text, fnt, maxw) if maxw else text.split("\n")
     asc, desc = fnt.getmetrics(); lh = int((asc+desc)*spacing)
-    widths = [d.textlength(l, font=fnt) + tracking*max(0, len(l)-1) for l in lines]
+    widths = [(sum(d.textlength(ch, font=fnt) for ch in l) + tracking*max(0, len(l)-1)) if tracking else d.textlength(l, font=fnt) for l in lines]
     tw = int(max(widths)) + 16; th = lh*len(lines) + 16
     im = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
     for i, l in enumerate(lines):
@@ -283,8 +283,23 @@ def legend_tile(items, style="light"):
 # ---------------------------------------------------------------- card backgrounds
 def card_bg(kind="nwt"):
     def mk():
-        im = Image.open(f"{ASSETS}/map_{kind}_dark.png").convert("RGB").resize(PLATE, Image.LANCZOS)
-        im = Image.blend(im, Image.new("RGB", PLATE, NAVY), 0.12)
+        if kind.startswith("photo:") or kind.startswith("lmap:"):
+            if kind.startswith("photo:"):
+                _f = PHOTO[kind[6:]]["file"]; src = Image.open(_f if _f.startswith("/") else PHOTOS + "/" + _f).convert("RGB")
+                im = cover(src, (PLATE[0]//3, PLATE[1]//3)).filter(ImageFilter.GaussianBlur(4)).resize(PLATE, Image.BICUBIC)
+                lo, hi = 0.30, 0.70
+            else:
+                im = Image.open(f"{ASSETS}/map_{kind[5:]}_light.png").convert("RGB").resize(PLATE, Image.LANCZOS)
+                lo, hi = 0.62, 0.80
+            # scrim: darker behind the centred text, lighter toward the edges
+            m = Image.new("L", (64, 36), 0); dm = ImageDraw.Draw(m)
+            for i in range(18):
+                v = int(255*(lo + (hi - lo)*(i/17)**1.3)); dm.ellipse((i*1.4 - 14, i*0.85 - 6, 78 - i*1.4, 42 - i*0.85), fill=v)
+            m = m.filter(ImageFilter.GaussianBlur(4)).resize(PLATE, Image.BICUBIC)
+            return Image.composite(Image.new("RGB", PLATE, "#0A1420"), im, m)
+        else:
+            im = Image.open(f"{ASSETS}/map_{kind}_dark.png").convert("RGB").resize(PLATE, Image.LANCZOS)
+            im = Image.blend(im, Image.new("RGB", PLATE, NAVY), 0.12)
         # vignette
         v = Image.new("L", PLATE, 0); dv = ImageDraw.Draw(v)
         for i in range(40):
@@ -298,6 +313,7 @@ class Card(Visual):
     bgkind = "nwt"
     def __init__(self, lt=None, bg="nwt", z=(1.04, 1.0), c0=(.48, .52), c1=(.52, .48)):
         self.lt = lt; self.bgkind = bg; self.z = z; self.c0, self.c1 = c0, c1; self.els = []
+        if bg.startswith("photo:"): self.credit = "Background: " + PHOTO[bg[6:]]["credit"]
     def add(self, key, fn, cx, cy, t_in=0.3, t_out=None, rise=18, anchor="mm"):
         self.els.append((key, fn, cx, cy, t_in, t_out, rise, anchor)); return self
     def frame(self, t, dur):
@@ -338,7 +354,7 @@ def BIG(num, caption=None, kicker=None, lt=None, bg="nwt", color=AMBER, size=230
     return c
 
 def QUOTE(text, who, role=None, lt=None, bg="nwt", size=60, at=0.25, credit=None):
-    c = Card(lt=lt, bg=bg); c.credit = credit
+    c = Card(lt=lt, bg=bg); c.credit = credit or c.credit
     qt = lambda: text_tile("“" + text + "”", font(BOLD, size), CREAM, maxw=1420, align="center", spacing=1.22)
     h = cached(("tile", "q" + text), qt).height
     c.add(uid(), lambda: text_tile("“", font(BLACK, 200), AMBER), W/2, H/2 - h/2 - 70, at)
@@ -375,8 +391,8 @@ def LIST(title, items, kicker=None, lt=None, bg="nwt", times=None, size=50):
         c.add(uid(), (lambda s=it: text_tile(s, font(SEMI, size), CREAM, maxw=1400, align="left")), 280, y, t0, anchor="lm")
     return c
 
-def COMPARE(left, right, title=None, foot=None, lt=None, times=(0.5, 2.0)):
-    c = Card(lt=lt)
+def COMPARE(left, right, title=None, foot=None, lt=None, times=(0.5, 2.0), bg="nwt"):
+    c = Card(lt=lt, bg=bg)
     if title: c.add(uid(), lambda: text_tile(title.upper(), font(SEMI, 36), TEAL, tracking=4), W/2, 230, 0.1)
     for (big, small, kick), cx, t0 in ((left, W/2-430, times[0]), (right, W/2+430, times[1])):
         c.add(uid(), (lambda k=kick: text_tile(k.upper(), font(SEMI, 34), "#AFC0CD", tracking=3)), cx, 380, t0)
@@ -618,6 +634,9 @@ PHOTO = {
  "mackd":     {"file": V1 + "wm_Mackenzie_River_ice_road__d.jpg", "credit": "Ice road sign for Aklavik and Tuktoyaktuk, Mackenzie River, 2008 · Ian Mackenzie, CC BY 2.0"},
  "delta":     {"file": V1 + "nasa_PIA10620.jpg", "credit": "Mackenzie River Delta, NWT, from NASA's Terra satellite · NASA/GSFC/METI/ERSDAC/JAROS, U.S./Japan ASTER Science Team"},
  "aurora":    {"file": V1 + "nasa_iss072e709711.jpg", "credit": "Aurora over Canada, from the International Space Station · NASA"},
+ "endroad":   {"file": V1 + "wm_End_of_The_Road___Yellowknife__Canada__5325754204_.jpg", "credit": "End of the road, Ingraham Trail, near Yellowknife, in winter · TravelingOtter, CC BY-SA 2.0"},
+ "stroll":    {"file": V1 + "wm_Taking_a_stroll_on_the_ice_road__it_really_is_ice_.jpg", "credit": "Walking on an ice road, Northwest Territories · US Mission Canada, CC BY 2.0"},
+ "westarm":   {"file": V1 + "wm_Ice_Road_to_West_Arm_Cambridge_Bay.jpg", "credit": "Ice road to West Arm, Cambridge Bay, Nunavut · CambridgeBayWeather, CC BY-SA 3.0"},
 }
 for _k, _v in json.load(open("/home/user/Youtube-Channel-3/research/videos/03_ice_road/video/fws_photos.json")).items():
     PHOTO[_k] = {"file": V1 + _v["file"], "credit": _v["credit"]}

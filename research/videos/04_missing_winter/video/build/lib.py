@@ -22,7 +22,8 @@ def hexrgb(h, a=255):
     h = h.lstrip("#"); return (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), a)
 
 def wrap(draw, text, fnt, maxw):
-    words, lines, cur = text.split(), [], ""
+    words, lines, cur = text.replace("\n", " ").split(" "), [], ""  # split on plain spaces only, so a no-break space keeps words together
+    words = [w for w in words if w]
     for w in words:
         t = (cur + " " + w).strip()
         if draw.textlength(t, font=fnt) <= maxw or not cur: cur = t
