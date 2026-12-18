@@ -16,16 +16,18 @@
   - "In Tulita, Yakeleya" → "into lita yucca leah"
   - "Dettah set its" → "data said it's"
   - "B.C.'s south coast" → "b c's southcoast"
-  - "many of the lakes" → "me cause". **Listen to this one**: it may be a slurred phrase.
+  - "many of the lakes" → "me cause". Transcribed again on its own, it came out correctly ("many of the lakes he crosses"), so it's most likely fine.
 
 ## Listen to these spots (about 1 minute in total)
+`listen_spots.mp3` (0:44) plays these seven moments in this order, with a short gap between each.
+
 | What | Where | Heard as | Should sound like |
 |---|---|---|---|
 | Deline | 05.mp3 at 1:45 | "d'alene" | DEH-lee-neh (three syllables) |
 | Deline | 09.mp3 at 0:34 | "d'alene" | DEH-lee-neh |
 | Liard | 05.mp3 at 0:06 | "layered" | LEE-ard |
 | Liard | 06.mp3 at 1:40 | "layered" | LEE-ard |
-| "many of the lakes he crosses" | 05.mp3 at 3:39 | "me cause he crosses" | clear words |
+| "many of the lakes he crosses" | 05.mp3 at 3:39 | "me cause he crosses" (clear when re-checked) | clear words |
 | Mackenzie | 04.mp3 at 1:33 | "mckay nz" | muh-KEN-zee |
 | Yakeleya | 05.mp3 at 1:52 and 3:16 | "yea cola", "yucca leah" | our guide was yak-uh-LAY-uh (unverified) |
 
