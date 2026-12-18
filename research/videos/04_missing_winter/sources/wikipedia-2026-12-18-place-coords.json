@@ -1,0 +1,39 @@
+{
+ "_source": "en.wikipedia.org API prop=coordinates, fetched 2026-12-18 (primary coordinates of each article)",
+ "Calgary": [
+  51.0475,
+  -114.0625
+ ],
+ "Dawson City": [
+  64.06,
+  -139.43194
+ ],
+ "Edmonton": [
+  53.53444,
+  -113.49028
+ ],
+ "Faro": [
+  62.22639,
+  -133.35583
+ ],
+ "Fort Smith": [
+  60.00528,
+  -111.88278
+ ],
+ "Lethbridge": [
+  49.69361,
+  -112.84194
+ ],
+ "Mayo": [
+  63.5925,
+  -135.89778
+ ],
+ "Vancouver": [
+  49.26083,
+  -123.11389
+ ],
+ "Whitehorse": [
+  60.72417,
+  -135.05611
+ ]
+}

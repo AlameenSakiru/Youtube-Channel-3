@@ -1,0 +1,56 @@
+{
+ "gsl_across": {
+  "file": "wm2_gsl_across.jpg",
+  "credit": "Houseboats on Great Slave Lake, February 2013 · CambridgeBayWeather, CC BY-SA 3.0",
+  "title": "File:Looking across Great Slave Lake 01.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Looking_across_Great_Slave_Lake_01.JPG",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "CambridgeBayWeather"
+ },
+ "gsl_boats": {
+  "file": "wm2_gsl_boats.jpg",
+  "credit": "Boats in Yellowknife Bay, June 2015 · Daniel Case, CC BY-SA 3.0",
+  "title": "File:Boats in Yellowknife Bay from Old Town.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Yellowknife_Bay_from_Old_Town.jpg",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Daniel Case"
+ },
+ "gsl_summer": {
+  "file": "wm2_gsl_summer.jpg",
+  "credit": "Great Slave Lake at Yellowknife, June 2016 · CambridgeBayWeather, CC BY-SA 4.0",
+  "title": "File:Great Slave Lake in Yellowknife.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Slave_Lake_in_Yellowknife.jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "CambridgeBayWeather"
+ },
+ "houseboats_ice": {
+  "file": "wm2_houseboats_ice.jpg",
+  "credit": "Houseboats frozen into Yellowknife Bay, March 2012 · Madereugeneandrew, CC BY-SA 4.0",
+  "title": "File:Houseboats in ice.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Houseboats_in_ice.JPG",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Madereugeneandrew"
+ },
+ "late_april": {
+  "file": "wm2_late_april.jpg",
+  "credit": "Yellowknife Bay, 28 April 2012 · Sharingknowledge, CC BY-SA 3.0",
+  "title": "File:Late April on Yellowknife Bay, NWT, Canada..JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Late_April_on_Yellowknife_Bay,_NWT,_Canada..JPG",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sharingknowledge"
+ },
+ "yk_bay_march": {
+  "file": "wm2_yk_bay_march.jpg",
+  "credit": "Yellowknife Bay, March 2023 · incommunicado, CC BY-SA 2.0",
+  "title": "File:Yellowknife Bay, looking toward shore (52771928053).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yellowknife_Bay,_looking_toward_shore_(52771928053).jpg",
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "incommunicado"
+ }
+}
