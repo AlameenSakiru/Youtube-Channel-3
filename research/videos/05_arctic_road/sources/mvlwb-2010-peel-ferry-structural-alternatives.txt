@@ -1,0 +1,884 @@
+Structural Alternatives Study
+           DOT’s Water License
+        Peel River (G99L8-001) and
+       Mackenzie River (G99L8-002)
+
+
+
+
+   Prepared by Department of Transportation
+                 March 2003
+                                                                      Structural Alternatives Study
+                                                                         Peel and Mackenzie River
+                                                                                       March 2003
+
+1.0   GENERAL
+
+      Public Works and Government Services Canada (PWGSC) originally constructed
+      the ferry landings near Tsiigehtchic and Fort McPherson on the Dempster
+      Highway #8, during the 1970’s. Operation of the crossings began in 1978, with
+      the opening of the Dempster Highway. Since the 1980’s the Government of the
+      Northwest Territories (GNWT) Department of Transportation (DOT) has been
+      responsible for the annual operation and maintenance of the ferries and ferry
+      landings.
+
+         •   The M.V. Louis Cardinal operates on the Mackenzie River near the
+             community of Tsiigehtchic. There are a total of three landing sites for this
+             ferry; Inuvik side, Fort McPherson/Yukon access and the community of
+             Tsiigehtchic (see photos 1 and 2).
+
+         •   The C.F. Abraham Francis operates close to the community of Fort
+             McPherson on a cable system. There are two ferry landing sites associated
+             with this crossing, one on either side of the Peel River (see photos 3 and
+             4).
+
+      In the winter, when the water level in the rivers becomes too low or the ice
+      becomes too thick to operate the ferry service, the ferries are hauled out of the
+      water and stowed. The gravel used to construct each of the ferry landings is then
+      recovered and the ice crossings are constructed. Until ice break-up in the spring,
+      the ferry service is replaced by the ice-bridges.
+
+      In the spring the crossings are converted from ice crossings, back to ferry service.
+      To prepare each landing, gravel (shale) is placed at the river’s edge to provide a
+      transition from the permanent roadway, higher on the riverbank, to the ferry’s
+      ramp at the edge of the river. At ice break-up, some of this gravel is scoured
+      away, due to the heavy block ice, rafted ice and miscellaneous debris that flows
+      down the river and rapidly adjusts the water levels. This gravel must be re-
+      profiled and extended through the operating season to suit the fluctuating water
+      level. Current annual costs for landing maintenance for ferry crossings on
+      Highway 8 are $20,000 per landing. A total cost per year for the five landings is
+      $100,000.
+
+      A maximum of 500 m3 of shale is used annually at each crossing. A DOT 2001
+      annual report submitted to the Gwich’in Land and Water Board, indicated that the
+      total gravel used at the Mackenzie River crossings was 1392m3 with a 65%
+      recovery after the operational season ended. 934m3 of gravel was used at the Peel
+      River crossings, with a 58% recovery. As water levels tend to fluctuate rapidly,
+      this can make it difficult to recover much of the gravel. As a result, public
+      concern over the amount of sediment added to the rivers and DOT’s current
+      construction practices at the landings have surfaced over the years.
+
+
+
+
+                                                                                                 2
+                                                                     Structural Alternatives Study
+                                                                        Peel and Mackenzie River
+                                                                                      March 2003
+
+      As part of DOT’s overall commitment to delivering its programs and services in a
+      manner consistent with sound environmental principles, DOT must ensure that
+      construction and operation practices at ferry landings are in compliance, while
+      taking into consideration the constraints associated with climate, location, river
+      conditions and traffic volumes.
+
+
+
+
+Photo #1- Mackenzie River Landing
+
+
+
+
+                                                                                                3
+                                    Structural Alternatives Study
+                                       Peel and Mackenzie River
+                                                     March 2003
+
+
+
+
+Photo #2- Mackenzie River Landing
+
+
+
+
+Photo #3- Peel River Landing
+
+
+
+                                                               4
+                                                                        Structural Alternatives Study
+                                                                           Peel and Mackenzie River
+                                                                                         March 2003
+
+
+
+
+Photo #4- Peel River Landings
+
+
+
+2.0    BACKGROUND
+
+       In 1998, public concern over the annual construction and operation of DOT’s
+       ferry landings in the Gwich’in Settlement Area triggered a requirement for the
+       Department to apply for two Class ‘B’ Water Licenses. DOT applied to the
+       Gwichin’ Land and Water Board for licenses to operate the ferries on the Peel
+       River (G99L8-001) near Fort McPherson and the Mackenzie River (G99L8-002)
+       near Tsiigehtchic in the Northwest Territories. The water licenses were issued
+       January 1, 2000. The two water licenses are included in Appendix A.
+
+       As part of the requirements of the water licenses issued for these two sites, this
+       Structural Alternatives Study has been conducted. This study includes the
+       investigation of the following six structural alternatives to the present method of
+       using gravel in the construction of the landings:
+           a) dock structures, including the use of boulders;
+           b) cement pads for the approaches and landings;
+           c) the use of ballast tank for the approaches and landings
+           d) different landing locations;
+           e) other alternative ferry landings; and
+           f) bridges.
+
+
+
+
+                                                                                                   5
+                                                                      Structural Alternatives Study
+                                                                         Peel and Mackenzie River
+                                                                                       March 2003
+
+3.0   PURPOSE
+
+      The purpose of this Structural Alternatives Study is to investigate alternatives to
+      the current ferry landing construction practices at the ferry crossings near
+      Tsiigehtchic and Fort McPherson. The intent is to identify suitable alternatives
+      that may eliminate the need to continuously build up the ferry landing with gravel.
+
+      This study responds to the requirements of the water licenses issued by the
+      Gwich’in Land and Water Board, and specifically will:
+      • Assess the proposed options for the Peel and Mackenzie River ferry crossings;
+      • Identify and assess other viable options for the crossings;
+      • Provide any preliminary studies conducted;
+      • Include cost estimates;
+      • Conduct a cost benefit analysis on each of the possible options assessed.
+
+
+
+
+4.0   STRUCTURAL ALTERNATIVES
+
+      The DOT Marine Division hired a SHM Marine International, in June 2001, to
+      investigate and evaluate the various structures used for ferry operations in
+      Canada. The investigation concluded that most of the landing structures presently
+      used elsewhere in Canada for ferry operations are not practical at the locations on
+      the Mackenzie and Peel Rivers. These locations have unique geological and
+      hydrological features, characteristic of the harsh arctic environment, that are
+      unique to the north. These conditions, such as discontinuous permafrost, limited
+      construction access, extreme debris and ice flows, and rapidly fluctuating water
+      levels limit the feasibility of other construction options that are found elsewhere
+      in Canada.
+
+      Most of the landing construction options identified and investigated in the early
+      research stages were deemed unsuitable for the northern environment and as such,
+      did not warrant further investigation. However, SHM Marine International
+      investigated two of the alternatives in more detail. These alternatives included the
+      Stationary Ramp and Removable Ramp. Detailed information on these
+      alternatives is presented in Section 4.5. In addition, DOT investigated the
+      potential for a bridge alternative in detail. The detailed investigation of this
+      alternative is included in section 4.6 and Appendix B.
+
+
+4.1   Dock Structures
+
+      Fixed dock structures are used on the east and west coast of Canada. They are
+      expensive to build and require inspections and routine maintenance on a regular
+      basis. The estimated cost for each structure (5 required) is 4 to 5 million each.
+
+
+                                                                                                 6
+                                                                        Structural Alternatives Study
+                                                                           Peel and Mackenzie River
+                                                                                         March 2003
+
+      These are the costs associated with docks used on the west coast by British
+      Columbia Ferries. The docks commonly designed for the purpose of ferry
+      activities, are not suited to deal with the frigid cold temperatures of the north. The
+      cold temperatures will result in the formation of ice within the dock structure and
+      offset the ballast system.
+
+      Operation and Maintenance costs would be substantial, due to the requirement of
+      shore personnel to operate the dock. Special training would also be required for
+      personnel performing maintenance on the docks. The location of the docks are
+      isolated adding to the cost of mobilizing equipment and personnel for
+      maintenance or repairs
+
+      Costs associated for the construction of the five landing sites is estimated to be
+      $25-30 million dollars.
+
+      The use of fixed docks is not considered a viable option due to the damaging
+      environmental conditions of the rivers and the high cost associated with their
+      construction and operation.
+
+
+
+4.2   Cement pads for the approaches and landings
+
+      The use of cement pads for the approaches and landings was considered, however,
+      the logistics of construction is complicated and very expensive. A batching plant
+      would be required due to the quantities of cement necessary for construction,
+      however the location of the ferry sites brings about difficulties in a location for
+      the plant. The ferry locations would also result in a heavy cost for mobilization of
+      materials and equipment.
+
+      The cost of cement pads required for each landing would be around $500,000/pad,
+      based on construction costs of a cement pad ( 40ft x 60ft ) required for the
+      maintenance shop constructed in 1992. The cost of this 40ft x 60ft pad was
+      $90,000 in 1992 dollars. It is estimated that one ferry landing would cost
+      $500,000. Resulting in a total cost for all five landings to be an estimated $2.5
+      million dollars.
+
+      The use of cement pads is not a viable option due to the complications and
+      damaging effect the river may have on the structure and the high cost associated
+      with their construction and operation.
+
+4.3   Ballast tanks for the approaches and landings
+
+      If the use of ballast tanks as a form of floating dock, were considered, a number of
+      factors affecting these tanks would also have to be considered. The first factor is
+      the construction of the ballast tanks. They would require the installation of steel
+
+
+
+                                                                                                   7
+                                                                       Structural Alternatives Study
+                                                                          Peel and Mackenzie River
+                                                                                        March 2003
+
+      pipes to penetrate the river sediments to provide structural stability for the tanks.
+      These pipes would than be connected to long steel sleeves from the ballast tanks
+      which would allow the tanks to move up and down in response to the water level.
+      This type of design would allow for the up and down movement of the tanks
+      rather than any side-to-side movements. Secondly, the force of the river is a huge
+      factor limiting the use of this alternative. The ballast would have to be designed in
+      such a way to withstand the force, and continue operating in its originally
+      designed fashion. Thirdly, the extreme cold temperatures the north experiences
+      would cause the ballast tanks to freeze completely and result in the ballast tank
+      system becoming ineffective.
+
+      This docking facility arrangement would suffer the same fate as a fixed dock
+      structure. There are a few of these arrangements used on the west coast where
+      extreme tides are encountered. Costs for this type of structure are similar to fixed
+      docks. The major difference would be the removal of the ballast system after each
+      season and placement in the spring. This would cause delays in Ferry Operations
+      at the beginning and end of each season. Maintenance and operations would have
+      similar costs to the fixed docks. Part of this structure would be exposed to the ice
+      flows during spring break-up.
+
+      The use of ballast tanks is not a viable option due to the damaging environmental
+      conditions of the rivers and the high cost associated with their construction and
+      operation
+
+
+
+4.4   Different landing locations
+
+      During the initial assessment for the construction of the ferry landings, all
+      possible landing locations were considered. The current locations were chosen
+      based upon road accessibility, and crossing distance, favoring the shortest ferry
+      route.
+
+      Mr. Les Shaw, Director of Marine Services, Department of Transportation (DOT)
+      Government of the Northwest Territories, also authorized S.H.M. Marine
+      International Inc. to conduct a survey of the ferry lands on the Mackenzie and
+      Peel Rivers. The study is included in Appendix B.
+
+      The current landing locations remain the best option.
+
+
+
+4.5   Other alternative ferry landings
+
+      The report prepared by S.H.M. Marine International Inc reviewed the condition of
+      the lands with a view to developing a docking system that will eliminate the need
+
+
+
+                                                                                                  8
+                                                                 Structural Alternatives Study
+                                                                    Peel and Mackenzie River
+                                                                                  March 2003
+
+to continuously build up the ferry landing with gravel. The report identified the
+following possible alternatives.
+
+4.5.1   Stationary Ramp
+        Two versions of a stationary ramp were investigated. Stationary Ramp
+        (Version 1) is a “U” shaped configuration. The fixed part of the ramp is
+        approximately 70 feet long by 48 feet wide and 10 feet deep. This also is
+        intended as a tank type construction. This facility would be installed in a
+        hole excavated in the riverbank, with the excavation back filled after the
+        fixed part of the ramp is in place. The placement would be arranged such
+        that the top of the ramp would be about 2 feet above ground level. The
+        inshore end would have a light moveable ramp fitted to act as a transition
+        piece to get clear of the mud at the edge of the river. The fixed part of the
+        ramp is intended to remain in place all year long, while the moveable part
+        can be stowed for the winter. The total weight estimate is approximately
+        88 tons, with a costing for each ferry landing to be $2,104,860.00.
+        Stationary Ramp (Version 2) has a fixed portion of the ramp being 70 feet
+        long by 49 feet wide and 10 feet deep. This ramp is similar to Version 1,
+        but does not have the “U” shaped configuration. It does have the same
+        moveable portion. The installation and operating method would remain the
+        same as for Version 1. The fixed part of the ramp is intended to remain in
+        place all year long, while the moveable part can be stowed for the winter.
+        The total weight estimate is approximately 133 tons, costing
+        $2,978,760.00 for each landing.
+
+        A permanent ramp would require digging a hole in the riverbank that
+        would be eight feet deep. The two proposals for stationary ramps each
+        involve digging a hole in the riverbank that would be about eight feet
+        deep.
+
+        This is not a viable option because it is felt that this would not
+        environmentally acceptable and the costs of this option is substantially
+        high.
+
+4.5.2   Removable Ramp
+        The ramp is to provide access across the riverbanks to the ferries, the ramp
+        would be employed to bridge the soft muddy areas near the shoreline. The
+        ramp would be self-supporting go the soft riverbank and be long enough to
+        contend with the varying river levels through the season. The ramps would
+        be buoyant and therefore capable of being hauled out of service and towed
+        high on the riverbank during the winter.
+
+        The proposed ramp is approximately 45 feet long, 24 feet wide and 36
+        inches deep. It is capable of being floated into place as well as being
+        dragged over the riverside. The intent of operation is to push the ramp into
+        place at the time of launching the ferry after ice break up and pull the
+
+
+
+                                                                                            9
+                                                                      Structural Alternatives Study
+                                                                         Peel and Mackenzie River
+                                                                                       March 2003
+
+               ramp out when the ferry comes out of service for the winter. The ramp
+               would be designed to accommodate the seasonal variation in river water
+               level, approximately 9 feet of difference. If a greater range of operating
+               conditions is required, the ramp can be pushed or pulled farther down the
+               riverbank. The proposed ramp eliminates the requirement for the creation
+               of an earth ferry approach that extends into the river. A total cost of
+               $876,300.00 is estimated for each ramp.
+
+               The use of a stationary and/or removal ramp is not a viable option due to
+               the high cost of construction and maintenance.
+
+
+4.6   Bridge
+
+      The DOT Structures Division reviewed Bridge options for the Peel River, Arctic
+      Red River and Mackenzie River crossings based upon historical Preliminary
+      Bridge Design prepared by Public Works Canada for the ferry crossing at Peel
+      River (1987), Feasibility Studies prepared by Public Works Canada for the ferry
+      crossing at Fort Providence (1975), and GNWT Department of Transportation
+      project files for the construction of Willow Lake Bridge (1994). This review by
+      DOT is presented as a Bridge Study included in Appendix B.
+
+      The Peel River Preliminary Design (PWC 1987) was used as a basis for making
+      general assumptions for the Arctic Red River and Mackenzie River crossings.
+      The bridge conceived by Public Works in 1987 as most viable for the Peel River
+      Crossing consisted of a four hundred eighty meter, single-land, steel-decked truss
+      structure on concrete abutments, which would rest on two piers. Alternative
+      structures were also considered; each was rejected at early stages of the
+      investigation for various reasons.
+
+      Conceptual costs were estimated based upon the historical cost estimates and
+      project costs, adjusted to account for differences in structure lengths and items of
+      work, and then adjusted to reflect current value (2002 dollars). It should be noted
+      that the estimated costs are preliminary estimates only, based upon information
+      available.
+
+      Summary of Costs
+
+      Estimated conceptual costs associated with providing bridge structures at the Peel
+      River, Mackenzie River and Arctic Red River crossings are summarized as
+      follows:
+
+      Peel River              $ 50 million
+      Mackenzie River         $ 80 million
+      Arctic Red River        $ 30 million
+      Other Costs (2%)        $ 3 million
+
+
+
+                                                                                               10
+                                                                      Structural Alternatives Study
+                                                                         Peel and Mackenzie River
+                                                                                       March 2003
+
+
+
+             Total:          $ 163 million
+
+      Additional studies and investigations that would be required to provide a
+      complete design package would include the following:
+
+      Hydrology Study                        6 months (minimum)
+      Geotechnical Investigation             6 months (minimum)
+      Preliminary Design                     3 months per site (minimum)
+      Environmental Assessment               6 months (minimum)
+
+      These additional studies and investigations are interconnected. Preliminary
+      Design is dependent upon the information provided in the Hydrology Study and
+      Geotechnical Investigation, and cannot be advanced until that information is
+      finalized. Similarly, the Environmental Assessment is dependent upon the
+      Preliminary Design, and cannot take place until it has been completed.
+
+      It should be noted that if a more detailed review, along with a more accurate cost
+      estimate, is required, then additional work would be required to develop a
+      preliminary designs for the Arctic Red River and Mackenzie River locations. It is
+      estimated that a Preliminary Hydrology Study, Preliminary Geotechnical
+      Investigation, and Preliminary Designs for these two locations would cost
+      approximately $300,000, and would require approximately one year to complete.
+
+      The bridge option negates the maintenance and operation of winter bridges,
+      however, this option is not considered viable due to the extreme costs of
+      construction.
+
+
+
+4.7   Discussion
+
+      The practically of these alternatives are reduced as a result of geological and
+      hydrological factors associated with the landing sites and the adjacent rivers. The
+      water level in the rivers becomes very high and the current extremely powerful,
+      having the potential to have severe and damaging effects. Heavy block ice and
+      rafted ice, accompanied by miscellaneous debris flowing down the river could
+      result in expensive repairs. Permanent structures in the riverbanks cannot be kept
+      in place as the ice break-up reshapes the riverbed every spring. Therefore, at
+      these locations, the use of gravel in the construction of the ferry landings remains
+      the best option.
+
+
+
+
+4.7   COST SUMMARY
+
+
+
+                                                                                               11
+                                                                      Structural Alternatives Study
+                                                                         Peel and Mackenzie River
+                                                                                       March 2003
+
+Table 1. Cost estimates associated with the various options
+           Option              Cost per Landing Total Cost for the Five
+                                                            Landings
+Current use of Gravel       $20,000                 $100,000
+Fixed Dock Structure        $5-6,000,000            $25-30,000,000
+Cement Pads                 $500,000                $2,500,000
+Ballast Tanks               $5-6,000,000            $25-30,000,000
+Different Landing Locations N/A                     N/A
+Stationary Ramp             $2,978,760              $14,893,800
+Removable Ramp              $876,300                $4,381,500
+Bridge                      N/A                     $166,000,0000
+
+
+
+5.0   DISCUSSION AND CONCLUSION
+
+
+      The purpose of this Structural Alternatives Study was to investigate alternatives to
+      the current ferry landing construction practices at the ferry crossings near
+      Tsiigehtchic and Fort McPherson. The intent was to identify suitable alternatives
+      that may eliminate the need to continuously build up the ferry landing with gravel.
+
+      The results of this investigation have concluded that alternative landing structures
+      are not practical at the locations on the Mackenzie and Peel Rivers. These
+      locations have unique geological and hydrological features that are characteristic
+      of the harsh arctic environment. These conditions, such as discontinuous
+      permafrost, limited construction access, extreme debris and ice flows, rapidly
+      fluctuating water levels, and cold temperatures limit the feasibility of other
+      construction options.
+
+      DOT is aware of environmental concerns associated with the gravel landings,
+      however DOT is doing it’s best to ensure that the highest amount of gravel
+      recovery is made. It is also concluded by a two year Aquatic Effects Study for the
+      Ferry Crossings near Tsiigehthic and Fort McPherson, NT completed by
+      GeoNorth-Ross-AMEC, that the ferry operations do not have a significant effect
+      on water quality, nor on the health of the fish populations around the ferry
+      landings. In conclusion, due to reasons associated with engineering, environment,
+      function and cost, the present method of ferry landing construction remains the
+      best option, based on today’s technology.
+
+
+
+
+                                                                                               12
+                 Structural Alternatives Study
+                    Peel and Mackenzie River
+                                  March 2003
+
+
+
+
+APPENDIX A
+
+Water Licenses
+
+
+
+
+                                          13
+                                  Structural Alternatives Study
+                                     Peel and Mackenzie River
+                                                   March 2003
+
+
+
+
+       APPENDIX B
+
+
+         Bridge Study
+
+
+Proposed Mackenzie, Liard and
+Peel River Ferry Terminal Study
+
+
+
+
+                                                           14
+                                                                Structural Alternatives Study
+                                                                   Peel and Mackenzie River
+                                                                                 March 2003
+
+
+Bridge Study
+
+
+Introductory Remarks
+
+In response to the conditions of the Water Licenses (G99L8-001 and G99L8-002)
+issued in December of 1999 by the Gwich’in Land and Water Board for the
+Construction and Maintenance of the Ferry Landings at the Peel River and the
+Arctic Red/Mackenzie River crossing locations, the Structures Section of the
+Highways Division, Department of Transportation has compiled information
+pertaining to the viability of replacing ferry service at these crossings with
+permanent bridges. Because of the extensive and expensive nature of the studies
+that are required to do a full pre-engineering investigation of this possibility, as
+well as the pre-existence of applicable information, the present discussion will
+undertake to summarize and contemporize the findings of a study already
+developed by Public Works Canada with respect to a bridge at the Peel River
+Crossing site (December 1987).
+
+Due to the relative proximity of the ferry landings at the Peel River, Arctic Red
+River and Mackenzie River crossings, the hydrological and geotechnical
+conditions described in the Peel River Preliminary Design (PWC 1987) will be
+used as a basis for making general assumptions regarding existing conditions at
+the Arctic Red River and Mackenzie River crossings, for the purpose of this
+review only.
+
+Investigated Structures Descriptions
+
+The bridge conceived by Public Works in 1987 as most viable for the Peel River
+Crossing consisted of a four hundred eighty (480) meter, single-lane, steel-decked
+truss structure on concrete abutments, which would rest on two piers at a ten-
+degree skew to the channel. Such a configuration would produce a three-span
+division of this bridge into 140-200-140 meters respectively. The PWC
+conceptual drawing is attached.
+
+The design for this structure is intended for the existing crossing location, since
+building elsewhere would entail the extremely costly necessity of re-aligning the
+Dempster Highway (No. 8) as it passes through this site. Despite using this
+location, however, some re-alignment of the approaches would be necessary to
+bring the highway square to the bridge ends.
+
+Alternative structures were also considered, including a continuous steel box
+girder composite with concrete deck, a totally concrete structure, a suspension
+bridge, and a triple span cable-stayed bridge. Each was rejected at early stages of
+the investigation for the following reasons, respectively: the high cost and
+navigation constraints inherent in extra piers (four rather than two), additional and
+
+
+                                                                                         15
+                                                                Structural Alternatives Study
+                                                                   Peel and Mackenzie River
+                                                                                 March 2003
+
+highly specialized concrete handling, a lack of suitable foundation material, and,
+finally, specialized construction requirements and differential settlement issues.
+
+Hydrological Information for the Existing Crossing Location
+
+Bolter Parish Trimble Ltd. produced a Hydrological Analysis of the Peel River,
+which indicates that the conditions at the currently used crossing location are the
+most suitable for a bridge, at least in part because the river at the ferry landing
+location is the narrowest point of a thirty-five kilometer reach. At this point, the
+Peel River is 430 meters across. The firm also indicates, however, that their
+estimate of the wet-width of this river does not include the substantial flood plain
+through which both approaches must cross.
+
+In keeping with the extensive drainage area served by this river (approximately
+70,700 km2 south of Fort McPherson), a one hundred year instantaneous flood
+event of 14,500 m3/second is estimated, which could potentially produce a water
+level increase of approximately 5.4 meters. The mean velocity of the river during
+ordinary water level seasons is about 2.52 meters per second. Constrictions of the
+channel exerted by the construction of abutments would see this velocity rise to
+2.78 mps during flood conditions.
+
+The banks of the Peel River are stable and reasonably well vegetated. A bridge
+installation, however, would inevitably introduce the possibility of increased
+scour along the flood plain areas and at the piers. Riprap of substantial size would
+be required to protect any exposed fill areas.
+
+
+Geotechnical Information for the Existing Crossing Location
+
+The soils in the area of the Peel River Ferry Landing are consistent with findings
+across the region: silty clay and sand below varying depths of fine sand. The
+bedrock is similarly ubiquitous: marine sandstone and shale. Both banks are
+constituted by saturated silty clay and sand, which is not affected by permafrost,
+which is discontinuous across the floodplain. Moving away from the Ferry
+Landing location, the permafrost becomes continuous throughout the region.
+Abutments constructed on these banks would require a multi-year installation
+process to avoid the inevitable settlement of this material. Further investigation is
+required to determine pile capacities at this site.
+
+Regulatory Agencies
+
+Although the environmental impact of the current programs of construction and
+maintenance at the Ferry Landings have been raised as a potential concern during
+the Gwich’in Land and Water Board’s licensing review phase, the implementation
+of the bridge described in this report could also encounter significant
+
+
+
+
+                                                                                         16
+                                                               Structural Alternatives Study
+                                                                  Peel and Mackenzie River
+                                                                                March 2003
+
+environmental concern. This is the case particularly because of the piers that
+would need to be constructed instream to support the superstructure.
+
+The Department of Fisheries and Oceans, for instance, could have substantial
+concerns about the impact of both construction and the operation of this structure.
+The steel deck, which has been recommended for the Peel River Bridge, could in
+itself be the subject of much debate, since traffic would carry both soils and
+maintenance substances onto the deck to fall through the grating and into the
+water.
+
+Additionally, the Navigable Waters Protection Program would scrutinize the
+proposal according to its own criteria for acceptability. Such a scrutiny may
+favour the two-pier bridge option be adopted, since that configuration could
+provide greater navigational clearance for river traffic.
+
+Costs and Scheduling
+
+Conceptual costs for the bridge structures at these locations have been estimated
+based upon historical Preliminary Bridge Designs and Feasibility Studies
+prepared by Public Works Canada for bridges at the Fort Providence/Dory Point
+crossing of the Mackenzie River (1975), the Peel River Ferry Crossing (1987),
+and the record construction costs of the Willow Lake Bridge (1994).
+
+Peel River Crossing
+
+After review of the Public Works Canada Preliminary Design for the Peel River
+Bridge, it appears that the proposed design is a reasonable alternative for the
+location, and therefore will be used as the basis for estimating conceptual
+construction costs for a similar structure at the location.
+
+Estimated conceptual costs associated with a structure at this location were
+determined by reviewing the 1987 Preliminary Design by Public Works Canada,
+and updating the costs to current (2002) value. Based upon historical information
+and practices within the industry, it is reasonable to expect construction costs to
+have increased by a factor of between 50% and 100% over the past 15 years. The
+estimated construction cost of approximately $30 million (1987 dollars) would
+then be between $45 million and $60 million (2002 dollars). Therefore, an
+estimated current conceptual cost of approximately $50 million is considered
+reasonable for a suitable structure at this location.
+
+Mackenzie River Crossing
+
+The Mackenzie River crossing would require a multi-span structure
+approximately 1000 m long. There have been several studies completed in recent
+years for a structure of similar length and magnitude for the Fort Providence/Dory
+Point Crossing of the Mackenzie River, including preliminary design and cost
+
+
+
+                                                                                        17
+                                                                Structural Alternatives Study
+                                                                   Peel and Mackenzie River
+                                                                                 March 2003
+
+estimate by Public Works Canada (1975). Estimated costs associated with the
+previous preliminary designs, in current (2002) dollars, are approximately $60
+million. Due to the location and local conditions in the area, estimated costs for a
+bridge structure at this location would be significantly increased.
+
+With respect to findings from previous studies of Mackenzie River crossings near
+Fort Providence, it is expected that bridge approaches in this area will require a
+greater amount of earthworks due to the type of terrain, foundations will need to
+be more complex due to greater ice and water influences from the Mackenzie
+River in this region, and the costs associated with structural steel supply and
+erection will increase due to the remote location.
+
+Therefore, it is estimated that the conceptual cost for a reasonable bridge structure
+across the Mackenzie River in this area would be approximately $80 million.
+
+Arctic Red River Crossing
+
+The Arctic Red River crossing would require a structure approximately 300 m
+long, similar to the Willow Lake Bridge located on Highway 1 between Fort
+Simpson and Wrigley. The Willow Lake Bridge is a single lane, multi-span
+structure with fabricated steel plate girders, steel superstructure and steel grate
+deck, approximately 200 meters in length. It was constructed in 1994 at a cost of
+approximately $10 million, which in current (2002) dollars would be
+approximately $15 million.
+
+Due to the location and local conditions in the area, estimated costs for a bridge
+structure at this location would be significantly increased.
+
+With respect to the existing Willow Lake Bridge structure, the required length of
+structure at Arctic Red River would be approximately 50% longer. It is expected
+that bridge approaches in this area would require a greater amount of earthworks
+due to the type of terrain. Foundations will need to be more complex due to
+greater ice and water influences from the Mackenzie River in this region, and the
+costs associated with structural steel supply and erection will increase due to the
+remote location.
+
+Therefore, it is estimated that the conceptual cost for a reasonable bridge structure
+across the Arctic Red River in this area would be approximately $15 million.
+
+Other Costs
+
+Any engineering project requires that certain related issues be addressed. A
+project that involves crossing watercourses with structures requires a geotechnical
+investigation, to determine the stability and capability of the soils to support a
+structure, and a hydrological study, to determine the impacts of the river on the
+structure and of the structure on the river. A preliminary design needs to be
+
+
+
+                                                                                         18
+                                                                Structural Alternatives Study
+                                                                   Peel and Mackenzie River
+                                                                                 March 2003
+
+developed to determine and identify what type of structure is suitable to provide a
+safe crossing, and an environmental assessment is needed to determine the
+impacts that a structure will have on the surrounding environment in the short and
+long term. These same issues were also identified in the Public Works Canada
+Preliminary Design for the Peel River Bridge (1987), as needing additional
+investigation and work before the Preliminary Design could be advanced. These
+issues are interconnected. The Environmental Assessment cannot be undertaken
+until a Preliminary Design has been developed, and a Preliminary Design cannot
+be completed until a Geotechnical Investigation has been completed.
+
+Based upon historical information and practices within the industry, it is
+reasonable to expect costs associated in preparation of these items to be
+approximately 5% of the total estimated construction costs. However, due to the
+relative proximity of these sites, and the magnitude of the estimated conceptual
+construction costs, it is assumed that the Hydrological Studies for each location
+could be combined into a single project, at least in the preliminary stages, and the
+same approach could be applied to the Geotechnical Investigations, Preliminary
+Designs, and Environmental Assessments. Therefore, it would be reasonable to
+expect the overall costs associated with these items to be reduced to
+approximately 2% of the estimated total conceptual costs, which in this case
+would be approximately $3 million.
+
+
+
+
+Summary of Costs
+
+Estimated conceptual costs associated with providing bridge structures at the Peel
+River, Mackenzie River and Arctic Red River crossings are summarized as
+follows:
+
+Peel River            $ 50 million
+Mackenzie River       $ 80 million
+Arctic Red River      $ 30 million
+Other Costs (2%)      $ 3 million
+
+       Total:         $ 163 million
+
+Scheduling
+
+It should be noted that the Hydrological Study, Geotechnical Investigation,
+Preliminary Design work and Environmental Assessment that would be
+associated with providing bridge structures at the identified crossings, would all
+take a significant amount of time and require scheduling during certain seasons.
+The Hydrological Study requires time for fieldwork to investigate site conditions,
+research historical records, and evaluate results and findings, which is estimated
+
+
+
+                                                                                         19
+                                                               Structural Alternatives Study
+                                                                  Peel and Mackenzie River
+                                                                                March 2003
+
+to take a minimum of six months. Similarly, the Geotechnical Investigation
+requires time for fieldwork to investigate, test and sample soils on site, and time
+to evaluate results to determine soil characteristics, again estimated to take a
+minimum of six months. Preliminary Designs would require a significant amount
+of time to develop and prepare, much of it after completion of the Geotechnical
+Investigation, and it is estimated that it would require a minimum of three months
+for each of the sites. An Environmental Assessment would be required, most of it
+dependent upon the completion of the Hydrological Studies, Geotechnical
+Investigations, and Preliminary Designs, and is estimated to take a minimum of
+six months.
+
+Bridge Options Summary
+
+Review of the Bridge Options for the Peel River, Arctic Red River, and
+Mackenzie River crossings has been based upon historical Preliminary Bridge
+Design prepared by Public Works Canada for the ferry crossing at Peel River
+(1987), Feasibility Studies prepared by Public Works Canada for the ferry
+crossing at Fort Providence (1975), and GNWT Department of Transportation
+project files for the construction of Willow Lake Bridge (1994). Conceptual costs
+were estimated based upon the historical cost estimates and project costs, adjusted
+to account for differences in structure lengths and items of work, and then
+adjusted to reflect current value (2002 dollars). It should be noted that the
+estimated costs are preliminary estimates only, based upon information available.
+
+To summarize the estimated conceptual costs:
+
+Peel River            $ 50 million
+Mackenzie River       $ 80 million
+Arctic Red River      $ 30 million
+Other Costs (2%)      $ 3 million
+
+       Total:                 $ 163 million
+
+Additional studies and investigations that would be required to provide a
+complete design package would include the following:
+
+Hydrology Study                     6 months (minimum)
+Geotechnical Investigation          6 months (minimum)
+Preliminary Design                  3 months per site (minimum)
+Environmental Assessment      6 months (minimum)
+
+These additional studies and investigations are interconnected. Preliminary
+Design is dependent upon the information provided in the Hydrology Study and
+Geotechnical Investigation, and cannot be advanced until that information is
+finalized. Similarly, the Environmental Assessment is dependent upon the
+Preliminary Design, and cannot take place until it has been completed.
+
+
+
+                                                                                        20
+                                                              Structural Alternatives Study
+                                                                 Peel and Mackenzie River
+                                                                               March 2003
+
+
+
+It should be noted that if a more detailed review, along with a more accurate cost
+estimate, is required, then additional work would be required to develop a
+preliminary designs for the Arctic Red River and Mackenzie River locations. It is
+estimated that a Preliminary Hydrology Study, Preliminary Geotechnical
+Investigation, and Preliminary Designs for these two locations would cost
+approximately $300,000, and would require approximately one year to complete.
+
+
+
+
+                                                                                       21
+
