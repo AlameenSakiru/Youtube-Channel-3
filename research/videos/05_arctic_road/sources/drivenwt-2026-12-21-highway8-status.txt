@@ -1,0 +1,22 @@
+DriveNWT (drivenwt.ca), Government of the Northwest Territories live road map.
+Data file: https://drivenwt.ca/Dynamic/jsonData0-<hash>.txt, downloaded 2026-12-21 05:41 UTC, saved as drivenwt-2026-12-21-jsondata.json.
+Records for Highway 8 (Dempster), Highway 10 (Inuvik-Tuktoyaktuk) and Tsiigehtchic:
+
+spriteDiamondC | Tsiigehtchic | (67.43873, -133.65658) |  | last updated 2024-12-18 21:29 UTC
+spriteCaution | Highway 10 at km 70 | Highway 10 at km 70 | [9] Water overflow sections – reduce speed, drive with caution | last updated 2026-08-20 14:52 UTC
+spriteAllWeather | Highway 10 from km 0 to km 138 | Highway 10 from km 0 to km 138 | [13] Snow Covered – slippery sections, reduce speed, drive with caution | last updated 2026-12-20 01:45 UTC
+spriteCaution | Highway 10 from km 30 to km 38 | Highway 10 from km 30 to km 38 | [2] Reduced to single lane traffic – follow posted signage, reduce speed, no passing, expect delays, drive with caution | last updated 2026-12-20 01:48 UTC
+Ice Crossing Closed | Tsiigehtchic Main Ice Crossing | Highway 8 at km 144 | Weight Maximum: 0 kg | last updated 2026-11-17 21:29 UTC
+Ice Crossing Open | Mackenzie River Ice Crossing | Highway 8 at km 144 | Weight Maximum: 10,000 kg | last updated 2026-12-17 22:41 UTC
+Ice Crossing Open | Tsiigehtchic Temporary Ice Crossing | Highway 8 at km 144 | Weight Maximum: 15,000 kg | last updated 2026-12-15 19:32 UTC
+spriteDiamondC | Fort McPherson | Highway 8 at km 88 |  | last updated 2025-01-24 16:41 UTC
+Ice Crossing Open | Peel River Crossing (Highway 8) | Highway 8 at km74 | Weight Maximum: 45,000 kg | last updated 2026-12-17 22:38 UTC
+spriteAllWeather | Highway 8 from km 0 to km 74 | Highway 8 from km 0 to km 74 | [13] Snow Covered – slippery sections, reduce speed, drive with caution | last updated 2026-12-18 17:44 UTC
+spriteAllWeather | Highway 8 at km 146, to Airport Road, to Marine Bypass Road, to 56 m east of Industrial Road | Highway 8 from km 146 to km 260 | [13] Snow Covered – slippery sections, reduce speed, drive with caution | last updated 2026-10-06 15:47 UTC
+spriteBlankIcon | Highway 8: Inuvik Airport - Inuvik | Highway 8 from km 260 to Airport Road |  | last updated 2026-08-05 15:11 UTC
+spriteAllWeather | Highway 8 from km 76 to km 142 | Highway 8 from km 76 to km 142 | [13] Snow Covered – slippery sections, reduce speed, drive with caution | last updated 2026-12-18 17:46 UTC
+spriteBlankIcon | Highway 8: Yukon/NWT Border - Peel River | Highway 8 from km0 to km74 |  | last updated 2026-12-18 17:42 UTC
+spriteBlankIcon | Highway 8: Tsiigehtchic/Ferry - Inuvik Airport | Highway 8 from km144 to km260 |  | last updated 2026-05-22 19:20 UTC
+spriteBlankIcon | Highway 8: Peel River - Fort McPherson | Highway 8 from km74 to km86 |  | last updated 2026-12-18 17:43 UTC
+spriteBlankIcon | Highway 8: Fort McPherson - Tsiigehtchic/Ferry | Highway 8 from km86 to km142 |  | last updated 2024-10-22 21:51 UTC
+spriteBlankIcon | Highway 10: Inuvik - Tuktoyaktuk | Navy Road from Marine Bypass Road to Highway 10 |  | last updated 2026-12-20 01:41 UTC

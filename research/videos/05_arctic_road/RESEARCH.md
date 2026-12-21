@@ -1,7 +1,7 @@
-# Video 3: Dempster Highway — the road to the Arctic Ocean that closes twice a year — research dossier
+# Video 3: Dempster Highway — the road to the Arctic Ocean that is cut off twice a year — research dossier
 
 **Researched:** 20–21 Dec 2026.
-**Final title (chosen 21 Dec, 80 characters):** *Dempster Highway: Why Canada's Only Road to the Arctic Ocean Closes Twice a Year*
+**Final title (confirmed 21 Dec after script review, 84 characters):** *Dempster Highway: Why Canada's Only Road to the Arctic Ocean Is Cut Off Twice a Year*
 **Source files:** everything cited is saved in `sources/`. Our own analysis of the government's dates is in `data/`. Demand and competition evidence is in `TITLE_RESEARCH.md` and the dated JSON files beside it.
 
 **Labels in this file:**
@@ -11,7 +11,6 @@
 - **[W]** = Wikipedia only. Background; narrate with care.
 
 **Not reachable and not worked around:**
-- The live DriveNWT road-status map (its host is not allowed in this environment). The last snapshot we hold is 17 Dec 2026.
 - GNWT's 2014 and 2017 news releases on the Inuvik–Tuktoyaktuk Highway budget (one timed out, one now redirects to the newsroom index).
 - thecanadianencyclopedia.ca (redirects to a host that is not allowed).
 - Wikimedia Commons rate-limited half of the photo categories (HTTP 429). We stopped and will retry at build time.
@@ -25,10 +24,10 @@
 | **Proven demand for the road** | Top-10 long videos for *road to the arctic ocean canada*: median 300,380 views, best 1,042,269. *canada arctic highway documentary*: median 702,160, best 3,437,452. *dempster highway winter*: median 62,238, best 1,352,297 | `idea_check_2026-12-20.json` |
 | **People are typing it** | Autocomplete: *dempster highway to tuktoyaktuk · dempster highway winter · dempster highway 2026 · dempster highway to the arctic ocean · road to arctic ocean · driving to the arctic ocean · inuvik winter · inuvik grocery store* | `autocomplete_2026-12-20.json` |
 | **The angle is empty** | 13 narrated explainers about this road went up in the last month. Two passed 17,000 views; eleven are under 1,400. **None is about the two closures.** Nobody types "dempster closure" either, so the title leads with the place and the curiosity, not the mechanism | `recent_2026-12-20.json` |
-| **It is happening now** | Both ferries ran later in 2026 than in any normal year on record (7 and 12 Nov). On 17 Dec the ice crossings were open only to light vehicles (5,000 kg and 10,000 kg). A loaded freight truck is about 40,000 kg | `data/closure_gaps.csv`, `../04_missing_winter/sources/drivenwt-2026-12-17-winter-status.txt` |
+| **It is happening now** | Both ferries ran later in 2026 than in any normal year on record (7 and 12 Nov). On 21 Dec the Peel ice crossing was open to 45,000 kg but the Mackenzie only to 10,000 kg. A loaded freight truck is about 40,000 kg | `data/closure_gaps.csv`, `sources/drivenwt-2026-12-21-highway8-status.txt` |
 | **It follows our last video** | Video 2 (El Niño and the North) is our most-viewed upload. This is the same winter seen from one road | channel page, 20 Dec |
 
-**Title duplicate check (21 Dec):** closest existing title scores 0.43 and shares only place words. No duplicate. `title_dupe_check_2026-12-21.json`.
+**Title duplicate check (20 Dec, this exact wording):** closest existing title scores 0.38 and shares only place words. No duplicate. `title_dupe_check_2026-12-20_b.json`.
 
 ⚠️ **Before publishing, re-run** `scripts/recent_check.py` and `scripts/title_dupe_check.py` on the final title.
 
@@ -150,7 +149,10 @@ Method (`data/closure_analysis.py`):
 | Ice crossings open at a low weight limit and are raised as the ice thickens. Peel, 27 Nov 2025: under 5,000 kg | [R] | CBC, 28 Nov 2025 |
 | Freight normally weighs about 40,000 kg, "typically an upper limit for ice crossings" (Rob Eskens, Manitoulin Transport) | [R] | CBC, 18 Dec 2017, `sources/cbc-2017-ferry-delays-beaufort-delta.txt` |
 | **2017:** ferries stopped in the first week of November. Trucks could not carry freight across the Mackenzie until about 14 Dec, when the limits were 35,000 kg (Peel) and 19,000 kg (Mackenzie). GNWT's workbook has the same crossing "open" on 18 Nov | [R]+[V] | same; workbook |
-| **17 Dec 2026:** Mackenzie crossing open at **5,000 kg** (updated 9 Dec). Peel crossing open at **10,000 kg** (updated 11 Dec). Tsiigehtchic's main access crossing closed; a temporary one open at 15,000 kg. That is 40 days after the Mackenzie ferry stopped, and a 40,000 kg truck still could not cross | [V] | `../04_missing_winter/sources/drivenwt-2026-12-17-winter-status.txt` |
+| **17 Dec 2026, about 11:40 UTC (first snapshot):** Mackenzie River Ice Crossing (Highway 8, km 144) open at **5,000 kg**, last updated 9 Dec 23:16 UTC. Peel River Crossing (km 74) open at **10,000 kg**, last updated 11 Dec. Tsiigehtchic main ice crossing closed; Tsiigehtchic temporary crossing open at 15,000 kg | [V] | `../04_missing_winter/sources/drivenwt-2026-12-17-winter-status.txt` |
+| **17 Dec 2026, later the same day:** both limits raised. Peel to **45,000 kg** (22:38 UTC). Mackenzie to **10,000 kg** (22:41 UTC) | [V] | `sources/drivenwt-2026-12-21-highway8-status.txt` |
+| **21 Dec 2026, 05:41 UTC (live feed):** unchanged since 17 Dec. Peel 45,000 kg; **Mackenzie 10,000 kg**; Tsiigehtchic main closed, temporary 15,000 kg. That is 44 days after the Mackenzie ferry stopped, and a 40,000 kg truck can cross the Peel but not the Mackenzie | [V] | same; `sources/drivenwt-2026-12-21-jsondata.json` |
+| The Mackenzie crossing and Tsiigehtchic's access are separate things. GNWT lists "Mackenzie River Ice Crossing at Tsiigehtchic" and "Tsiigehtchic Winter Access Road" separately; CBC (18 Dec 2017) gives "access to Tsiigehtchic" and "the Mackenzie River crossing" separate weight limits | [V]+[R] | `sources/gnwt-winter-roads-2026-12-21.txt`, `sources/cbc-2017-ferry-delays-beaufort-delta.txt` |
 | GNWT's own advisory, 21 Oct 2026: ferries "typically close between October 30 and November 3"; residents should bring in essentials; winter and ice roads "will likely not open until December or early January" | [R] | My North Now, `sources/mynorthnow-2026-10-ferries-to-close.txt` |
 | How the ice is built: crews use ice augers, "ice-making and flooding machines" | [R] | CBC, 28 Nov 2025 |
 
@@ -162,7 +164,7 @@ Method (`data/closure_analysis.py`):
 - CBC adds that 121 isolated northern communities are eligible for the federal Nutrition North Canada subsidy. The article does not say in so many words that Inuvik is one of them, so do not say it.
 - ⚠️ These are March 2022 prices. Say "in 2022".
 
-### 3.6 The four years the government closed the gap, and why it stopped [R]
+### 3.6 The four years the government nearly closed the gap, and why it stopped [R]
 
 - **By 2013:** the natural gas wells near Inuvik were running short, and the town began trucking fuel up the Dempster. (CBC, 21 Nov 2013: "A shortage of natural gas being produced from wells near the town is forcing the community to truck in fuel from the south.")
 - **November 2013:** GNWT extended the ferry season. On the Peel, a backhoe kept a channel open through the ice and the ferry ran 24 hours a day. Gurdev Jagpal, regional superintendent: "There's not much choice. We have to do it because of Inuvik's gas problems." He said it "will be the new norm". `sources/cbc-2013-dempster-ferries-extend-season.txt`
@@ -225,20 +227,22 @@ Source: GNWT Department of Transportation, *Structural Alternatives Study* for t
 | 27 Nov 2025 | Peel ice crossing opens at 5,000 kg after a record-warm autumn | [R] |
 | July 2026 | Peel ferry cable breaks; crossing shut about a week in high season | [R] |
 | 7 and 12 Nov 2026 | Ferries stop: latest in any normal year on record | [D] |
-| 17 Dec 2026 | Ice crossings open, but only to 5,000 kg and 10,000 kg | [V] |
+| 9 Dec 2026 | Mackenzie ice crossing posted open at 5,000 kg | [V] |
+| 17 Dec 2026 | Peel raised to 45,000 kg; Mackenzie raised to 10,000 kg | [V] |
+| 21 Dec 2026 | Mackenzie still at 10,000 kg: no freight across it, 44 days after the ferry stopped | [V] |
 
 ---
 
 ## 5. Story outline (about 15–17 minutes)
 
-1. **Cold open (0:00–1:00).** You can drive from anywhere in Canada to the Arctic Ocean. Canada spent $299 million finishing the road. But twice a year the road has a hole in it, and this year the hole opened later than ever. **Say in the first minute exactly what closes:** two river crossings on the Dempster, not the whole highway and not the new road to Tuktoyaktuk.
+1. **Cold open (0:00–1:35).** Start with the two rivers and no bridge. Then what lies beyond them: the $299 million highway to the ocean, open all year. This year the gap came later than ever. **Say in the first minute exactly what closes:** two river crossings on the Dempster, not the whole highway and not the new road to Tuktoyaktuk.
 2. **The road (1:00–3:30).** Map: Dawson → Eagle Plains → Arctic Circle → Peel → Fort McPherson → Mackenzie → Inuvik → Tuktoyaktuk. 875 km. Gravel on permafrost. Twenty years to build. One sentence on the name.
 3. **The two rivers (3:30–5:30).** No bridges. Two free ferries: a cable ferry on the Peel, the Louis Cardinal's three-point run at Tsiigehtchic. In winter, a road built on ice.
 4. **The gap (5:30–8:00).** Why neither works in freeze-up and break-up. Our chart of 30 years of GNWT dates: a month in autumn, a month in spring. The longest (44 and 53 days) and the shortest.
 5. **Cars versus trucks (8:00–10:00).** A car needs 5,000 kg of ice. A grocery truck needs 40,000. CBC's nine weeks and six weeks. Where the food goes: Yellowknife, then a plane. The 2022 orange and the $337 basket.
-6. **The years it was fixed (10:00–12:00).** Inuvik's gas runs short, fuel comes by truck, backhoes keep the ferry channel open, the gap drops to days. Then the bill: $1 million for under a month. Dropped in the same month the $299 million highway opened.
+6. **The years it was nearly fixed (10:00–12:00).** Inuvik's gas runs short, fuel comes by truck, backhoes keep the ferry channel open, the gap drops to days. Then the bill: $1 million for under a month. Dropped in the same month the $299 million highway opened.
 7. **Why not a bridge (12:00–13:45).** The 2003 numbers. The verdict in the government's words. The Deh Cho Bridge: $55 million on paper, $202 million built.
-8. **It is moving (13:45–15:30).** Ferries stop two weeks later than in the 1980s; the ice comes two weeks later. The gap slides into December. 2026: latest ferries on record; 17 December, 5,000 kg. July 2026: even summer can break it.
+8. **It is moving (13:45–15:30).** Ferries stop two weeks later than in the 1980s; the ice comes two weeks later. The gap slides into December. 2026: latest ferries on record; 21 December, freight across the Peel but not the Mackenzie. July 2026: even summer can break it.
 9. **Close (15:30–16:30).** Canada built a road to the Arctic Ocean. Whether you can reach it still depends on two rivers and the weather. Tie back to video 2.
 
 ---
@@ -286,7 +290,9 @@ Source: GNWT Department of Transportation, *Structural Alternatives Study* for t
 - ❌ "Six to eight weeks" as our own number. Ours is about 30 days for light vehicles. The "nine weeks" and "six weeks" belong to CBC and are about grocery freight.
 - ❌ "The gap is getting longer." Our data shows it moving later, not growing. The median is 30 days across the whole record and 32 since 2017, which is too small a difference to claim.
 - ❌ "Climate change closed the road." Say what the record shows (later ferries, later ice) and quote GNWT and Environment Canada for the cause.
-- ❌ "On 17 December the Mackenzie crossing was still closed." Wrong. It was open at 5,000 kg. The closed "Tsiigehtchic main" crossing is the community's access road.
+- ❌ "On 17 December the Mackenzie crossing was still closed." Wrong. It was open at 5,000 kg that morning and raised to 10,000 kg that afternoon. The closed record is "Tsiigehtchic Main Ice Crossing", which GNWT and CBC both treat as separate from the Mackenzie crossing.
+- ❌ "On 17 December the limits were 5,000 and 10,000 kg" without the hour. They changed that day. Use the three dated steps: 9 Dec, 17 Dec, 21 Dec.
+- ❌ "The government closed the gap" in 2013–2016. It nearly did: 4, 1, 7 and 7 days remained.
 - ❌ A present-day bridge price. We have only 2002 dollars.
 - ❌ "$30 million" for the Arctic Red bridge, or the $163 million total as a hard number. The study contradicts itself there.
 - ❌ "The only road to the Arctic Ocean" worldwide. Alaska's Dalton Highway reaches Prudhoe Bay. Say "**Canada's** only public highway to the Arctic Ocean".
@@ -299,7 +305,7 @@ Source: GNWT Department of Transportation, *Structural Alternatives Study* for t
 
 ## 8. To verify before recording
 
-1. **This winter's actual opening dates and today's weight limits** for both ice crossings. We have one snapshot (17 Dec). Needs the live DriveNWT host allowed, or a fresh CBC or GNWT notice. The hook line "a freight truck still could not cross on 17 December" is safe as dated; anything about "today" is not.
+1. **The Mackenzie crossing's weight limit on recording day.** Checked live on 21 Dec: 10,000 kg. The feed is at drivenwt.ca (now allowed in this environment). The first day each crossing opened this winter is still unknown; GNWT will add it to the workbook after the season.
 2. **Spring freight:** whether weight limits are cut before the ice crossings close (likely, unsourced). Until then, credit "six weeks" to CBC.
 3. **Inuvik's gas shortage, 2012–13:** we have one CBC line. A second source would let us tell it in more detail.
 4. **Is there any newer bridge study?** We found only the 2003 one. Say "the last public estimate we could find".
@@ -321,6 +327,7 @@ Source: GNWT Department of Transportation, *Structural Alternatives Study* for t
 - Inuvik–Tuktoyaktuk Highway project page — `gnwt-ith.txt`
 - Dept. of Transportation, *Structural Alternatives Study*, March 2003 — `mvlwb-2010-peel-ferry-structural-alternatives.pdf`
 - DriveNWT status snapshot, 17 Dec 2026 — `../04_missing_winter/sources/drivenwt-2026-12-17-winter-status.txt`
+- DriveNWT live feed, 21 Dec 2026 — `drivenwt-2026-12-21-jsondata.json`, extract in `drivenwt-2026-12-21-highway8-status.txt`
 
 **CBC North**
 - 21 Nov 2013, *Dempster Highway ferries extend season* — `cbc-2013-dempster-ferries-extend-season.txt`

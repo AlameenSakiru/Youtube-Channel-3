@@ -9,7 +9,7 @@ const {
 } = require("docx");
 
 const HERE = __dirname;
-const TITLE = "Dempster Highway: Why Canada's Only Road to the Arctic Ocean Closes Twice a Year";
+const TITLE = "Dempster Highway: Why Canada's Only Road to the Arctic Ocean Is Cut Off Twice a Year";
 const FONT = "Arial";
 const BLUE = "1F5A7A", GREY = "5B6675", INK = "1F2933", BOX = "EEF3F7";
 
@@ -24,8 +24,8 @@ for (const p of paras) if (/[0-9…\/()\[\]]/.test(p)) throw new Error("Unspoken
 
 // Each section starts at the paragraph that begins with this text (matches SCRIPT.md sections 0-8).
 const sections = [
-  { title: "Two gaps in the road", start: "On the fifteenth of November",
-    how: "Quiet and close, like the first shot of a film. Let the first sentence land, then pause. Read the three short sentences about the new highway plainly, one at a time. Pause before \"But there's a catch.\" Slow down for \"you can't do either.\" Be firm and exact on \"Not the new road to the ocean. Not the Dempster itself. Two river crossings.\" End a little slower on \"and why they're moving.\"" },
+  { title: "Two gaps in the road", start: "Twice a year, Canada's only road",
+    how: "Quiet and close, like the first shot of a film. Let the first sentence land, then a full pause. Plain and simple for the two rivers. Slow down for \"you can't do either.\" Read the three short facts about the new highway one at a time, then lean on the contrast: \"That highway is open all year. The road you need to reach it is not.\" Be firm and exact on \"Two river crossings on the Dempster.\" Ask the three questions with real curiosity, and end slower on \"a road with two gaps in it.\"" },
   { title: "The road", start: "The Dempster Highway starts",
     how: "A guide with a finger on a map: easy, unhurried, a little fascinated. Short pause after \"They built up.\" Keep an even pace through the years. Read the sentence about William Dempster plainly. Leave a clear pause before the last three words, \"Most of the year.\", and say them a little lower." },
   { title: "Two rivers", start: "Seventy-four kilometres after",
@@ -34,12 +34,12 @@ const sections = [
     how: "Steady and precise, like reading results. Read the CBC words as a quotation, a little slower. Pause after \"So we counted.\" Lean on \"thirty days\" and \"twenty-nine\", then pause. Slow down for \"Roughly two months out of every twelve.\" The last paragraph is a quiet warning, not drama." },
   { title: "Cars and trucks", start: "When an ice crossing first opens",
     how: "Like a reporter explaining something practical. Clear contrast between \"five thousand\" and \"forty thousand\". Read the long CBC sentence as a quotation, evenly. Pause after \"Fifteen weeks a year.\" Name the four communities one at a time, with a short pause after each. Read the grocery prices slowly. Ruth Wright's words are dry and a little amused, not angry." },
-  { title: "The years they closed the gap", start: "Here's the strange part.",
+  { title: "The years they nearly closed the gap", start: "Here's the strange part.",
     how: "A storyteller's pace, with some surprise at the start. Read Gurdev Jagpal's words as a quotation, matter-of-fact. Count out \"four days. Then one day. Then seven. Then seven again.\" with a pause after each. Pause after \"Then it stopped.\" Slow down for \"Now look at the timing.\" The last two sentences are quiet and a little wry." },
   { title: "Why not a bridge?", start: "So why not just build two bridges?",
     how: "Calm and fair, like reading from a report. Say each price on its own, with a pause after it: \"Fifty million dollars.\" \"Eighty million dollars.\" Read the study's words as a quotation, slowly. Pause after \"But there is one clue.\" Leave a clear pause before the last line, \"The Dempster would need two.\"" },
   { title: "The gap is moving", start: "So the gap stays.",
-    how: "Thoughtful and steady. Keep the dates clear and unhurried; they are the point. Read Jason MacNeil's words as a quotation. Pause after \"Which brings us to this year.\" Lean on \"the latest ferry closings in the entire record\". Slow down for \"you could cross in a pickup. A loaded freight truck still couldn't.\" Read Allan Hamilton's words gently, almost with a shrug." },
+    how: "Thoughtful and steady. Keep the dates clear and unhurried; they are the point. Read Jason MacNeil's words as a quotation. Pause after \"Which brings us to this year.\" Lean on \"the latest ferry closings in the entire record\". Read the three dates in the paragraph that starts \"Then came the wait\" clearly, one at a time. Slow down for \"a loaded freight truck could cross the first river, but not the second.\" Read Allan Hamilton's words gently, almost with a shrug." },
   { title: "The date and the rivers", start: "Canada spent two hundred",
     how: "Slow, quiet and reflective, back where the story began. Pause after \"And it did.\" Read \"By ferry\", \"By ice\" and \"not at all\" as three beats. Leave a long pause before \"The date.\" and another before \"And the rivers.\" Then a warmer, lighter voice for the last line." },
 ];
@@ -140,7 +140,7 @@ const body = [
   numbered(`Upload the ${n} files to research/videos/05_arctic_road/voice/ in the GitHub repository.`),
 
   h2("Record sections 01 and 08 last"),
-  para([run("Sections 01 and 08 describe the ice crossings as they were on 17 December 2026 (both open, the Mackenzie limited to 5,000 kg and the Peel to 10,000 kg). Every sentence about that is dated, so it stays true whatever happens next. Even so, ask for a re-check the day before you record: if freight trucks are crossing by then, one sentence can be added to say so.", { size: 22, color: INK })], { spacing: { after: 160, line: 276 } }),
+  para([run("Sections 01 and 08 describe the ice crossings as they were on 21 December 2026 (the Peel open to 45,000 kg, the Mackenzie still limited to 10,000 kg). Every sentence about that is dated, so it stays true whatever happens next. Even so, ask for a re-check the day before you record: if the Mackenzie limit has been raised to freight weight by then, one sentence can be added to section 08 to say so.", { size: 22, color: INK })], { spacing: { after: 160, line: 276 } }),
 
   h2("Voice settings"),
   bullet("One narrator voice for every True West Canada video (your ElevenLabs voice), with the same settings as the first two videos."),

@@ -1,7 +1,7 @@
-# SCRIPT — Dempster Highway: Why Canada's Only Road to the Arctic Ocean Closes Twice a Year
+# SCRIPT — Dempster Highway: Why Canada's Only Road to the Arctic Ocean Is Cut Off Twice a Year
 
 **Channel:** True West Canada
-**Length:** 2,498 words of narration, about **16:39 at 150 words per minute** (roughly 18 minutes with pauses and visuals). That's inside the 15–25 minute band that performed best in our data. Section times are at 150 words per minute.
+**Length:** 2,544 words of narration, about **16:58 at 150 words per minute** (roughly 18 minutes with pauses and visuals). That's inside the 15–25 minute band that performed best in our data. Section times are at 150 words per minute.
 **Voice:** calm, curious, documentary pace. Pause about one second at each `/`.
 
 **Pronunciation (approximate; set phonetic spellings in the AI voice tool if needed):**
@@ -30,42 +30,44 @@
 - Narration is the plain paragraphs. Numbers are already written out in words, so the narration here and in `NARRATION.txt` is the same text.
 - `NARRATION.txt` is generated from this file (`build_narration.py`): the notes, headings and `/` marks are stripped.
 
-**⚠️ Re-check the day before recording** (`RESEARCH.md` §8): the weight limits on both ice crossings. If freight is crossing by then, section 7 stays true as written, because every statement in it is dated 17 December.
+**⚠️ Re-check the day before recording:** the weight limit on the Mackenzie River ice crossing (DriveNWT). It was 10,000 kg when last checked on 21 December. If it has been raised to freight weight by then, add one sentence to section 7 giving the date. Every statement about this winter in the script is dated, so nothing else needs to change.
 
 ---
 
-## 0. COLD OPEN (0:00–1:30)
+## 0. COLD OPEN (0:00–1:35)
 
-**VISUAL:** Slow push in on a map of northern Canada. A thin line draws itself from Inuvik to Tuktoyaktuk, ending at the Arctic Ocean. No music for the first 5 seconds; wind only.
-**ON-SCREEN:** `15 NOVEMBER 2017`
+**VISUAL:** Black, wind only. Then a map of northern Canada: one long road running north to the Arctic coast. Two red marks pulse on it, close together. No music for the first 5 seconds.
+**ON-SCREEN:** `TWO RIVERS · NO BRIDGE`
 
-On the fifteenth of November, twenty seventeen, Canada opened a highway to the Arctic Ocean. /
+Twice a year, Canada's only road to the Arctic Ocean is cut off. /
 
-A hundred and thirty-eight kilometres of gravel, from the town of Inuvik to the community of Tuktoyaktuk, on the coast. It took four years to build. It cost two hundred and ninety-nine million dollars. And it's open all year.
+The reason is two rivers. The road has to cross both of them, and neither one has a bridge.
 
-**VISUAL:** Photo: Inuvik–Tuktoyaktuk Highway or Tuktoyaktuk in winter (label place and year). Then the map pulls back south, and a second, much longer line appears: the Dempster. Two red marks pulse on it.
-**ON-SCREEN:** `DEMPSTER HIGHWAY`
+**VISUAL:** Photo: the Peel River ferry (Commons, Sept 2019). Then the ice crossing at Tsiigehtchic (Commons, Feb 2025). Labels on both.
 
-But there's a catch. / To reach that highway, you first have to drive another one: the Dempster. And in two places, the Dempster simply stops at the edge of a river. There's no bridge.
+In summer, a ferry carries you across. In winter, you drive on the ice. / And in between, for about a month each time, you can't do either.
 
-In summer, a ferry carries you across. In winter, you drive on the ice. / And twice a year, for about a month each time, you can't do either.
+**VISUAL:** The map pushes north past the two red marks to Inuvik, and a new line draws itself on to Tuktoyaktuk and the ocean.
+**ON-SCREEN:** `INUVIK–TUKTOYAKTUK HIGHWAY · OPENED 2017 · $299 MILLION`
 
-**VISUAL:** Photo: the ice crossing at Tsiigehtchic (Commons, Feb 2025), then the Peel River ferry (Commons, Sept 2019). Labels on both.
-**ON-SCREEN:** `WHAT CLOSES: TWO RIVER CROSSINGS`
+What makes that strange is what lies beyond those rivers. / In twenty seventeen, Canada opened a brand-new highway to the Arctic coast. A hundred and thirty-eight kilometres of gravel. Four years to build. Two hundred and ninety-nine million dollars. / That highway is open all year. The road you need to reach it is not.
 
-So let's be exact about what closes. Not the new road to the ocean. Not the Dempster itself. Two river crossings. / And with them, the only road between close to five thousand people and the rest of Canada.
+**VISUAL:** Zoom back to the two red marks.
+**ON-SCREEN:** `WHAT CLOSES: TWO RIVER CROSSINGS ON THE DEMPSTER HIGHWAY`
+
+So let's be exact about what closes. Not the new highway to the ocean. Not the Dempster Highway that leads to it. Two river crossings on the Dempster. / And with them, the only road between close to five thousand people and the rest of Canada.
 
 **VISUAL:** Our chart, teaser: a row of bars, one per year, the last one highlighted.
 
-In twenty twenty-six, the ferries kept running later into the autumn than in any normal year on record. And on the seventeenth of December, almost six weeks after the ferry on the Mackenzie River stopped, the ice there still couldn't carry a loaded freight truck.
+In twenty twenty-six, the ferries kept running later into the autumn than in any normal year on record. And on the twenty-first of December, more than six weeks after the ferry on the Mackenzie River stopped, the ice there still couldn't carry a loaded freight truck.
 
-This is the story of a road with two gaps in it. Why they're there, what they cost, and why they're moving.
+So why is there still no bridge? What does the gap cost? And why is it moving? / This is the story of a road with two gaps in it.
 
 **VISUAL:** Music begins, low. Title card: `THE ROAD WITH TWO GAPS`
 
 ---
 
-## 1. THE ROAD (1:30–3:45)
+## 1. THE ROAD (1:35–3:50)
 
 **VISUAL:** Route map, drawn south to north: Klondike Highway junction → Tombstone → Eagle Plains → Arctic Circle → Yukon/NWT border → Inuvik. Distance counter runs up.
 **ON-SCREEN:** `DEMPSTER HIGHWAY · ABOUT 737 KM`
@@ -94,7 +96,7 @@ It's named for William Dempster, a North-West Mounted Police officer who led a w
 
 For almost forty years, the Dempster ended at Inuvik. To go further, to Tuktoyaktuk on the coast, you flew, or you waited for winter and drove an ice road. /
 
-Then, in twenty seventeen, the new highway replaced that ice road. Like the Dempster, it was built up, not dug in. The territorial government says fabric was laid between the ground and the road along the entire route, and that most of the building was done in winter, to protect the permafrost. It calls this the first highway in Canada to reach the Arctic Ocean.
+Then, in November twenty seventeen, the new highway replaced that ice road. Like the Dempster, it was built up, not dug in. The territorial government says fabric was laid between the ground and the road along the entire route, and that most of the building was done in winter, to protect the permafrost. It calls this the first highway in Canada to reach the Arctic Ocean.
 
 **VISUAL:** Full route map, Dawson junction to the ocean, with the total.
 **ON-SCREEN:** `ABOUT 875 KM TO THE ARCTIC OCEAN`
@@ -103,7 +105,7 @@ Put the two roads together and you can drive from the Klondike Highway to the Ar
 
 ---
 
-## 2. TWO RIVERS (3:45–5:00)
+## 2. TWO RIVERS (3:50–5:05)
 
 **VISUAL:** Zoom map of the NWT section: border, Peel River at km 74, Fort McPherson, Mackenzie River at km 144, Tsiigehtchic, Inuvik.
 **ON-SCREEN:** `PEEL RIVER · KM 74` / `MACKENZIE RIVER · KM 144`
@@ -132,7 +134,7 @@ So: a ferry in summer. Ice in winter. / The trouble is the time in between.
 
 ---
 
-## 3. THE GAP (5:00–6:30)
+## 3. THE GAP (5:05–6:35)
 
 **VISUAL:** Split animation of a river in cross-section. Autumn: thin ice forming, a ferry stopped at the bank, a car waiting. Spring: rotting ice, same two waiting.
 
@@ -162,7 +164,7 @@ And those numbers are the generous ones. They count from the first day the gover
 
 ---
 
-## 4. CARS AND TRUCKS (6:30–9:25)
+## 4. CARS AND TRUCKS (6:35–9:30)
 
 **VISUAL:** Weight ladder graphic: a pickup under a 5,000 kg line; a freight truck far above it at 40,000 kg.
 **ON-SCREEN:** `OPENING LIMIT: 5,000 KG` / `LOADED FREIGHT TRUCK: ABOUT 40,000 KG`
@@ -208,7 +210,7 @@ The government knows the gap is coming. In October twenty twenty-six, the news s
 
 ---
 
-## 5. THE YEARS THEY CLOSED THE GAP (9:25–11:35)
+## 5. THE YEARS THEY NEARLY CLOSED THE GAP (9:30–11:40)
 
 **VISUAL:** The autumn-gap chart again. Four bars, 2013–2016, light up: almost zero.
 **ON-SCREEN:** `2013: 4 DAYS · 2014: 1 DAY · 2015: 7 DAYS · 2016: 7 DAYS`
@@ -239,7 +241,7 @@ The new road worked. It just led to a town that, for those weeks, the trucks cou
 
 ---
 
-## 6. WHY NOT A BRIDGE? (11:35–13:05)
+## 6. WHY NOT A BRIDGE? (11:40–13:10)
 
 **VISUAL:** Cover page of the 2003 study (our own typeset card with the real title and date, not a scan).
 **ON-SCREEN:** `GNWT DEPARTMENT OF TRANSPORTATION · STRUCTURAL ALTERNATIVES STUDY · MARCH 2003`
@@ -272,7 +274,7 @@ More than three and a half times the first number, for one bridge. / The Dempste
 
 ---
 
-## 7. THE GAP IS MOVING (13:05–15:45)
+## 7. THE GAP IS MOVING (13:10–16:00)
 
 **VISUAL:** Line chart: the Mackenzie ferry's last day each year, 1979–2026, drifting later. Period medians marked.
 **ON-SCREEN:** `MACKENZIE FERRY, TYPICAL LAST DAY — 1980s: 20 OCT · LAST TEN SEASONS: 2 NOV`
@@ -300,10 +302,12 @@ Which brings us to this year. / The autumn of twenty twenty-six came with the st
 
 On the Mackenzie, the Louis Cardinal kept sailing until the seventh of November. On the Peel, the Abraham Francis ran until the twelfth. Leave out the four extended years, and those are the latest ferry closings in the entire record, which goes back to the nineteen seventies.
 
-**VISUAL:** Status board graphic built from the 17 December data.
-**ON-SCREEN:** `17 DECEMBER 2026 — MACKENZIE RIVER ICE CROSSING: OPEN, 5,000 KG · PEEL RIVER CROSSING: OPEN, 10,000 KG (SOURCE: DRIVENWT)`
+**VISUAL:** Status board graphic, three rows building in order: 9 December, 17 December, 21 December.
+**ON-SCREEN:** `MACKENZIE RIVER ICE CROSSING — 9 DEC: 5,000 KG · 17 DEC: 10,000 KG · 21 DEC: 10,000 KG` / `PEEL RIVER CROSSING — 17 DEC: 45,000 KG` (SOURCE: DRIVENWT)
 
-Then came the wait. On the seventeenth of December, the government's road map showed both ice crossings open. But the Mackenzie was limited to five thousand kilograms, and the Peel to ten thousand. / Forty days after the Mackenzie ferry stopped, you could cross in a pickup. A loaded freight truck still couldn't.
+Then came the wait. By the ninth of December, the government's road map showed the Mackenzie ice crossing open, but only to five thousand kilograms. / On the seventeenth, the limit on the Peel was raised to forty-five thousand kilograms: enough for freight. The Mackenzie went up to ten thousand.
+
+And on the twenty-first of December, when we last checked, that's where it still stood. / Forty-four days after the Mackenzie ferry stopped, a loaded freight truck could cross the first river, but not the second.
 
 **VISUAL:** Photo: the Peel River ferry in summer (Commons, 2019; label the year). Photo: Eagle Plains Hotel (Commons, 2022).
 **ON-SCREEN:** `JULY 2026`
@@ -316,7 +320,7 @@ The ferry was back in service on the ninth of July.
 
 ---
 
-## 8. CLOSE (15:45–16:40)
+## 8. CLOSE (16:00–17:00)
 
 **VISUAL:** The full route map again, slowly. The two red marks still pulsing.
 
@@ -326,7 +330,7 @@ But the road to that road still crosses two rivers with no bridges. By ferry, wh
 
 **VISUAL:** Three cards in sequence: the 2003 study; the 2013–2016 bars; the drifting ferry line.
 
-A government study found the bridges too expensive. A four-year experiment closed the gap, and then it was dropped, because it cost about a million dollars a year. And now the whole calendar is sliding later into the winter.
+A government study found the bridges too expensive. A four-year experiment nearly eliminated the gap, and then it was dropped, because it cost about a million dollars a year. And now the whole calendar is sliding later into the winter.
 
 **VISUAL:** Photo: the ice crossing at Tsiigehtchic, held.
 
@@ -338,14 +342,14 @@ If you want to see what this same winter is doing to the rest of the North's ice
 
 ---
 
-## Fact-check log (21 Dec 2026)
+## Fact-check log (21 Dec 2026, revised the same day after review)
 
 Every narrated sentence was checked against `RESEARCH.md` and the saved sources. Notes on wording:
 1. **"Open all year"** for the Inuvik–Tuktoyaktuk Highway: GNWT calls it an "all-season highway" and says goods "can now be shipped year-round" (`sources/gnwt-ith.txt`).
 2. **"First highway in Canada to reach the Arctic Ocean"** is GNWT's wording and is narrated as theirs. "Only", in the title, is ours: no second one has been built.
 3. **$299 million** is the approved budget as reported by CBC, which rounds it to $300 million. "Four years to build" is GNWT's.
 4. **"Close to five thousand people"**: 647 + 138 + 3,137 + 937 = 4,859 (2021 census, via Wikipedia). "The only road" is true of the four communities; Inuvik also has scheduled flights, which the script says.
-5. **"Almost six weeks"**: Mackenzie ferry stopped 7 Nov 2026; DriveNWT snapshot is 17 Dec; that is 40 days. "Couldn't carry a loaded freight truck" follows from the posted 5,000 kg limit against CBC's figure of about 40,000 kg for freight.
+5. **"More than six weeks"**: the Mackenzie ferry stopped on 7 Nov 2026; the live DriveNWT feed was read on 21 Dec; that is 44 days. "Couldn't carry a loaded freight truck" follows from the posted 10,000 kg limit against CBC's figure of about 40,000 kg for freight.
 6. **Arctic Circle:** not stated in the saved Wikipedia text. Supported by Inuvik's latitude (68°18′N, `sources/wp-inuvik.txt`) against Dawson's, and by the Arctic Circle sign photos in the Commons category *Dempster Highway*.
 7. **Permafrost:** Wikipedia says the pad prevents heat transfer "so the permafrost would not melt". The first draft's "and the road would sink" was cut as unsourced.
 8. **Dempster:** kept to one sentence. Wikipedia: he led a patrol along the route in March 1911. The reason for the patrol is left out on purpose (channel rule on tragedy).
@@ -374,6 +378,15 @@ Every narrated sentence was checked against `RESEARCH.md` and the saved sources.
 31. **Inuvik–Tuktoyaktuk Highway as gravel:** CBC says it is built "on a bed of gravel that is two metres thick in some places".
 32. **Peel bridge:** the study describes a 480 m, single-lane, steel-decked truss; "approximately $50 million" and, for the Mackenzie, "approximately 1000 m" and "approximately $80 million".
 
+**Review changes, 21 Dec 2026:**
+33. **Opening reordered:** the two rivers come first, then the $299 million highway. The opening date (15 November 2017) is now given in sections 1 and 5 only.
+34. **Crossing status re-verified against the live government feed** (`sources/drivenwt-2026-12-21-jsondata.json`, read 21 Dec 05:41 UTC). The record "Mackenzie River Ice Crossing", Highway 8 at km 144, reads open, "Weight Maximum: 10,000 kg", last updated 17 Dec 22:41 UTC. "Peel River Crossing (Highway 8)", km 74, reads open, "Weight Maximum: 45,000 kg", last updated 17 Dec 22:38 UTC.
+35. **What that changed:** the first draft said that on 17 December the limits were 5,000 kg (Mackenzie) and 10,000 kg (Peel). That came from a snapshot taken at about 11:40 UTC on 17 December, and it was right at that hour: the same Mackenzie record then read 5,000 kg, last updated 9 Dec 23:16 UTC. Both limits were raised later the same day. The script now gives all three dates.
+36. **"By the ninth of December"**: the 5,000 kg status was posted on 9 December. We do not know the first day the crossing opened, so the script does not give one.
+37. **The Mackenzie crossing was never shown closed.** The closed record is "Tsiigehtchic Main Ice Crossing". GNWT lists the "Mackenzie River Ice Crossing at Tsiigehtchic" and the "Tsiigehtchic Winter Access Road" as separate things, and CBC (18 Dec 2017) reports "access to Tsiigehtchic" and "the Mackenzie River crossing" with separate limits. A temporary Tsiigehtchic crossing was open at 15,000 kg on both dates. None of the three could carry a 40,000 kg truck.
+38. **"Nearly eliminated the gap"** in the close, and "nearly closed" in the section 5 heading: the gap in 2013–2016 was 4, 1, 7 and 7 days, not zero.
+39. **Title** changed to "…Is Cut Off Twice a Year" (84 characters). Duplicate check for this exact wording was run on 20 Dec (`title_dupe_check_2026-12-20_b.json`): no match.
+
 ## Production checklist
 - [ ] Charts from `data/closure_gaps.csv`: autumn gap and spring gap by year; ferry last day by year; ice opening day by year.
 - [ ] Maps (our own, as in videos 1 and 2): full route; NWT section with both crossings; ferry three-point route; Fort Providence; the orange's route.
@@ -382,4 +395,4 @@ Every narrated sentence was checked against `RESEARCH.md` and the saved sources.
 - [ ] Quotes on screen exactly as worded here.
 - [ ] Description: cite GNWT (ferries page, winter-roads page, both date workbooks, the 2003 study, DriveNWT), CBC North, My North Now, Yukon News, Wikipedia for background.
 - [ ] Thumbnail: real photo of the ice crossing or ferry. Not "$299 MILLION / STILL CUT OFF".
-- [ ] Re-check the crossing weight limits the day before recording.
+- [ ] Re-check the Mackenzie crossing's weight limit on DriveNWT the day before recording.
