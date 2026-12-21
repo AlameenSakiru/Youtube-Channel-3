@@ -508,8 +508,8 @@ class GapChart(Chart0):
             ov, od = self.layer()
             od.line((xa, ym(13), xa, ym(16), xb, ym(16), xb, ym(13)), fill=(175, 192, 205, int(255*a)), width=3)
             im.paste(ov, (0, 0), ov)
-            tile = cached("gapaside", lambda: boxed("2013–2016: set aside", font(SEMI, 28), "#C9D6E0"))
-            paste(im, tile, ((xa + xb)/2 - tile.width/2, ym(16) - tile.height - 8), a)
+            tile = cached("gapaside", lambda: text_tile("set aside", font(SEMI, 27), "#C9D6E0"))
+            paste(im, tile, ((xa + xb)/2 - tile.width/2, ym(16) - tile.height - 6), a)
         if self.ext == "focus" and ext_on:
             a = fade(t, self.t_ext + 0.3)
             txt = "2013–2016: 4, 1, 7 and 7 days" if self.t_nums else "2013–2016: the gap almost disappeared"
@@ -526,7 +526,8 @@ class GapChart(Chart0):
 class FerryChart(Chart0):
     """Mackenzie ferry's last day each year, and (optionally) the day its ice crossing opened."""
     credit = "Data: Government of the Northwest Territories, ferry and ice-crossing open/close dates · medians (by day of year): True West Canada"
-    def __init__(self, t_dots=0.4, sweep=3.0, t_m1=None, t_m2=None, t_ice=None, t_i1=None, t_i2=None, t_2026=None, t_band=None, lt=None, title=None, sub=None, t_ext=None):
+    def __init__(self, t_dots=0.4, sweep=3.0, t_m1=None, t_m2=None, t_ice=None, t_i1=None, t_i2=None, t_2026=None, t_band=None, lt=None, title=None, sub=None, t_ext=None, river="mackenzie", m_labels=None, note=None):
+        self.river, self.m_labels, self.note = river, m_labels or ("1980s: 20 Oct", "Last ten seasons: 2 Nov"), note
         self.t_ext = t_ext; self.t_dots, self.sweep, self.t_m1, self.t_m2, self.t_ice, self.t_i1, self.t_i2, self.t_2026, self.t_band, self.lt = t_dots, sweep, t_m1, t_m2, t_ice, t_i1, t_i2, t_2026, t_band, lt
         self.title = title or "THE MACKENZIE FERRY'S LAST DAY, EVERY YEAR"
         self.sub = sub or "M.V. Louis Cardinal, 1979–2026 · hollow dots: the extended seasons of 2013–2016"
@@ -541,7 +542,7 @@ class FerryChart(Chart0):
             d.text((X0 - 18, y), lab, font=font(MED, 28), fill=AXIS, anchor="rm")
         for yr in (1980, 1990, 2000, 2010, 2020):
             d.text((xm(yr), Y0 + 36), str(yr), font=font(MED, 28), fill=AXIS, anchor="mm")
-        ferry = FERRY["mackenzie"]; ice = ICEOPEN["mackenzie"]
+        ferry = FERRY[self.river]; ice = ICEOPEN[self.river]
         # the gap band between the two dates
         if self.t_band is not None and t >= self.t_band:
             a = fade(t, self.t_band, 0.8); fd = {y: v for y, v, e in ferry}
@@ -570,10 +571,13 @@ class FerryChart(Chart0):
             if t0 is None or t < t0: return
             v = _med(series, y0, y1); p = ease((t - t0) / 0.6); xa, xb = xm(y0 - 0.5), xm(y1 + 0.5)
             d.line((xa, ym(v), xa + (xb - xa) * p, ym(v)), fill=hexrgb(col), width=7)
-            tile = cached(("fmed", key), lambda: boxed(text, font(BLACK, 38), col))
+            tile = cached(("fmed", key, text), lambda: boxed(text, font(BLACK, 38), col))
             paste(im, tile, (min(max((xa + xb)/2 - tile.width/2, X0 + 6), W - tile.width - 30), ym(v) - tile.height - 16 if above else ym(v) + 16), fade(t, t0 + 0.3))
-        median(ferry, 1980, 1989, self.t_m1, "1980s: 20 Oct", TEAL, "m1", above=False)
-        median(ferry, 2017, 2026, self.t_m2, "Last ten seasons: 2 Nov", TEAL, "m2", above=False)
+        median(ferry, 1980, 1989, self.t_m1, self.m_labels[0], TEAL, "m1", above=False)
+        median(ferry, 2017, 2026, self.t_m2, self.m_labels[1], TEAL, "m2", above=False)
+        if self.note and t >= self.note[1]:
+            tile = cached(("fnote", self.note[0]), lambda: boxed(self.note[0], font(BLACK, 50), AMBER, pad=(26, 14)))
+            paste(im, tile, (xm(1981), ym(72)), fade(t, self.note[1]))
         median(ice, 1993, 2002, self.t_i1, "1993–2002: 20 Nov", ICE, "i1")
         median(ice, 2017, 2025, self.t_i2, "2017–2025: 1 Dec", ICE, "i2")
         if self.t_ext is not None and t >= self.t_ext:
@@ -813,8 +817,10 @@ class DateTable(Chart0):
                 od.text((x, y), v, font=font(BLACK if name == "YEAR" else SEMI, 34), fill=hexrgb(AMBER if (ext and name != "YEAR") else CREAM, a), anchor="mm")
         im.paste(ov, (0, 0), ov)
         if self.t_note is not None and t >= self.t_note:
-            tile = cached("dt_note", lambda: boxed("So we counted.", font(BLACK, 64), AMBER, pad=(30, 16)))
-            paste(im, tile, (W/2 - tile.width/2, 620), fade(t, self.t_note))
+            a = fade(t, self.t_note); ov, od = self.layer()
+            od.rectangle((0, 330, W, 1010), fill=(8, 18, 32, int(190*a))); od.rectangle((0, 545, W, 735), fill=(8, 18, 32, int(250*a))); im.paste(ov, (0, 0), ov)
+            tile = cached("dt_note", lambda: text_tile("So we counted.", font(BLACK, 120), AMBER))
+            paste(im, tile, (W/2 - tile.width/2, 640 - tile.height/2), a)
         return im
 
 class Ferry3(Chart0):

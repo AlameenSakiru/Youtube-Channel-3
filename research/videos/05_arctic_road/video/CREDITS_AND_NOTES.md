@@ -1,6 +1,6 @@
 # Dempster Highway video: cut, credits and notes
 
-**File:** `dempster_1080p.mp4` (1920×1080, 30 fps, H.264 + AAC, 337 MB). It is **not committed** because it is over GitHub's 100 MB file limit. `contact_sheet.jpg` has 40 frames pulled from the finished file. Rebuild it with the scripts in `build/` (see the end of this file).
+**File:** `dempster_1080p.mp4` (1920×1080, 30 fps, H.264 + AAC, 336 MB). It is **not committed** because it is over GitHub's 100 MB file limit. `contact_sheet.jpg` has 40 frames pulled from the finished file. Rebuild it with the scripts in `build/` (see the end of this file).
 
 **Title:** Dempster Highway: Why Canada's Only Road to the Arctic Ocean Is Cut Off Twice a Year
 
@@ -35,11 +35,11 @@ It has 139 shots, each timed to the narration's words (`../voice/word_timings.js
 
 | Kind | Count | Notes |
 |---|---|---|
-| Maps (drawn by us) | 20 | Coastlines and lakes: GSHHG via Basemap. **The NWT part of the Dempster (Highway 8) and the Inuvik–Tuktoyaktuk Highway (Highway 10) are the real road geometry from the GNWT DriveNWT road map, saved on 21 Dec 2026** (`../sources/drivenwt-2026-12-21-jsondata.json`, decoded by `build/make_geo.py`). The Yukon part (Highway 5) and the rivers are from Natural Earth. The two crossing points are DriveNWT's own ferry/ice-crossing coordinates. Community points are Wikipedia coordinates. Lengths check out: our Dempster line is 731 km (published: about 737), the full route 882 km (narration: about 875). |
-| Charts and tables (our own data) | 22 | **Autumn and spring gap, year by year** (7 shots): `../data/closure_gaps.csv`, our count from GNWT's published open/close dates. **Mackenzie ferry's last day and ice crossing's first day** (6 shots): the same GNWT dates. **Timelines** (5): building the Dempster (Wikipedia), how we counted (GNWT dates for 2024), autumn 2017 twice (GNWT dates and CBC). **Weight-limit bars** (2), the **date table** (our own table of GNWT's dates, not a screenshot) and the **December 2026 status board** (DriveNWT, read 17 and 21 Dec 2026). |
+| Maps (drawn by us) | 21 | Coastlines and lakes: GSHHG via Basemap. **The NWT part of the Dempster (Highway 8) and the Inuvik–Tuktoyaktuk Highway (Highway 10) are the real road geometry from the GNWT DriveNWT road map, saved on 21 Dec 2026** (`../sources/drivenwt-2026-12-21-jsondata.json`, decoded by `build/make_geo.py`). The Yukon part (Highway 5) and the rivers are from Natural Earth. The two crossing points are DriveNWT's own ferry/ice-crossing coordinates. Community points are Wikipedia coordinates. Lengths check out: our Dempster line is 731 km (published: about 737), the full route 882 km (narration: about 875). |
+| Charts and tables (our own data) | 23 | **Autumn and spring gap, year by year** (7 shots): `../data/closure_gaps.csv`, our count from GNWT's published open/close dates. **Mackenzie ferry's last day and ice crossing's first day** (6 shots) and the **Peel ferry's last day** (1 shot): the same GNWT dates. **Timelines** (5): building the Dempster (Wikipedia), how we counted (GNWT dates for 2024), autumn 2017 twice (GNWT dates and CBC). **Weight-limit bars** (2), the **date table** (our own table of GNWT's dates, not a screenshot) and the **December 2026 status board** (DriveNWT, read 17 and 21 Dec 2026). |
 | Diagrams | 5 | Road cross-section on permafrost, the ferry's three stops, the year ring, and freeze-up / break-up. All are our own drawings, labelled "illustration" or "schematic" in the credit line. |
-| Text, number and quote cards | 48 | None sit on a plain background: 45 are over a blurred, darkened photo (credited on screen as "Background: …") and 3 over a dimmed map. Every number and quote matches the narration and `../SCRIPT.md` / `../RESEARCH.md`. Quotes are word-for-word from the saved sources. |
-| Photos | 42 photo shots, plus 45 card backgrounds, from 35 images | All Creative Commons licences that allow reuse with credit (CC BY, CC BY-SA) or CC0. No NC or ND licences. Listed below and credited on screen. |
+| Text, number and quote cards | 46 | None sit on a plain background: 44 are over a blurred, darkened photo (credited on screen as "Background: …") and 2 over a dimmed map. The 2003 bridge prices and the Peel ferry's dates, which were text cards in the first cut, are now a map and a chart. Every number and quote matches the narration and `../SCRIPT.md` / `../RESEARCH.md`. Quotes are word-for-word from the saved sources. |
+| Photos | 42 photo shots, plus 45 card and title backgrounds, from 35 images | All Creative Commons licences that allow reuse with credit (CC BY, CC BY-SA) or CC0. No NC or ND licences. Listed below and credited on screen. |
 | Title card and end card | 2 | |
 
 There is no AI imagery, no CBC image or video, and no identifiable people. One downloaded photo showed a ferry worker close up, so it was left out.
@@ -58,13 +58,13 @@ Things drawn schematically, and labelled so on screen:
 
 ## One wording to know about
 
-The narration says of the Mackenzie ice crossing's opening: **"Lately, it's the first of December."** That is the 2017–2025 median **by day of the year**, the method in `../data/closure_analysis.py`. Taken by calendar date instead, the median is **30 November**, because 2020 and 2024 were leap years. The chart label says "2017–2025: 1 Dec" and its credit line says "medians (by day of year)". The sentence is defensible as recorded. If you would rather be safe, add one line to the description: "Medians are by day of year; by calendar date the recent Mackenzie ice-crossing median is 30 November."
+The narration says of the Mackenzie ice crossing's opening: **"Lately, it's the first of December."** That is the 2017–2025 median **by day of the year**, the method in `../data/closure_analysis.py`. Taken by calendar date instead, the median is **30 November**, because 2020 and 2024 were leap years. The chart label says "2017–2025: 1 Dec" and its credit line says "medians (by day of year)". The sentence is defensible as recorded, and the description (`../DESCRIPTION.md`) carries the line "Medians are by day of year; by calendar date the recent Mackenzie ice-crossing median is 30 November."
 
 The other medians match the narration: Mackenzie ferry 20 October (1980s) and 2 November (last ten seasons) exactly; Peel ferry "about the twenty-fifth" of October (24–25 Oct) and "the sixth" of November (6–7 Nov); ice crossing 1993–2002 "around the twentieth" of November (20–21 Nov).
 
 ## Photo credits (also shown on screen)
 
-Paste this into the YouTube description:
+The description in `../DESCRIPTION.md` carries these same credits grouped by photographer, to fit YouTube's 5,000-character limit. The full list:
 
 ```
 Images (Wikimedia Commons)
@@ -112,7 +112,14 @@ The full list with Commons page links and licence URLs is in `photos.json` (30 n
 - **Crossing status is as of 21 Dec 2026.** The video says "on the twenty-first of December, when we last checked": Peel 45,000 kg, Mackenzie 10,000 kg. If the Mackenzie limit rises before you publish, say so in a pinned comment. The video itself stays true because it gives the date.
 - **Pronunciation.** The spots listed in `../voice/VOICE_CHECK.md` (Tsiigehtchic, Tuktoyaktuk, Deh Cho and the others) have not been confirmed by ear. Listen to `../voice/listen_spots.mp3` first.
 - **End screen:** the last 12 seconds leave space for two YouTube end-screen elements: a video tile on the left (link the El Niño video) and a subscribe element on the right.
-- Re-run `scripts/recent_check.py` and `scripts/title_dupe_check.py` on the day you publish.
+- Re-run `scripts/recent_check.py` and `scripts/title_dupe_check.py` on the day you publish. Last run 21 Dec 2026 (`../recent_2026-12-21.json`, `../title_dupe_check_2026-12-21_b.json`): no duplicate title; the closest shares only place words (overlap 0.38).
+- **ElevenLabs plan.** Using the voice in a monetised video needs a paid ElevenLabs plan. Only you can confirm which plan the recording was made on.
+
+## Checks run on the finished file
+
+- **Picture against words.** Speech recognition was run on the finished MP4's audio and compared word by word with the timings the shots are cut to: 2,378 words matched, median difference 0.00 s, 98% within 0.15 s, 99.9% within 0.3 s, no drift from start to end, no sentence missing. (Run on the first render; the second render uses the same audio file and the same shot start times.)
+- **Every shot looked at twice:** once at 60% through, and once 0.75 s before its end, when every animation should be finished. The second pass found eight problems the first missed (a caption over the date table, two charts cut before they finished drawing, a bar that never finished growing, a footnote under a label, a label under the lower third, a box over neighbouring bars, a footnote arriving as its shot ended). All eight are fixed in this render.
+- **Crossing limits re-read from DriveNWT** on 21 Dec 2026 at 07:24 UTC: Peel 45,000 kg, Mackenzie 10,000 kg, unchanged.
 
 ## Rebuild
 

@@ -110,7 +110,7 @@ add(WT("1.4", "and with them"), lambda st: BIG("≈ 5,000", "people whose only r
 add(P("1.5"), lambda st: FerryChart(t_dots=0.2, sweep=2.2, t_2026=rel(WT("1.5", "than in any normal year"), st)))
 add(WT("1.5", "and on the twenty-first"), lambda st: Bars("21 DECEMBER 2026", "More than six weeks after the Mackenzie ferry stopped", [
         ("Mackenzie ice crossing\nposted limit (GNWT)", 10000, "10,000 kg", TEAL, 0.4),
-        ("Loaded freight truck\ntrucking company, to CBC", 40000, "about 40,000 kg", AMBER, rel(WT("1.5", "a loaded freight truck"), st))], 50000,
+        ("Loaded freight truck\ntrucking company, to CBC", 40000, "about 40,000 kg", AMBER, rel(WT("1.5", "the ice there still"), st))], 56000,
         credit="Sources: GNWT DriveNWT road map, read 21 Dec 2026 · freight weight: CBC, 2017"))
 add(P("1.6"), lambda st: LIST("Three questions", ["Why is there still no bridge?", "What does the gap cost?", "Why is it moving?"], bg="photo:icecross", size=56,
         times=[0.3, rel(WT("1.6", "what does the gap cost"), st), rel(WT("1.6", "and why is it moving"), st)]))
@@ -217,15 +217,15 @@ add(WT("4.3", "in autumn that's", lead=0.5), lambda st: Events("HOW WE COUNTED: 
         ticks=[(DA(10, 20), "20 Oct"), (DA(11, 1), "1 Nov"), (DA(11, 15), "15 Nov"), (DA(12, 1), "1 Dec")],
         credit="Data: Government of the Northwest Territories, ferry and ice-crossing open/close dates · count: True West Canada"))
 add(WT("4.3", "in spring from the day"), lambda st: Events("HOW WE COUNTED: SPRING", "Example: spring 2024 · dates from the Government of the Northwest Territories", [
-        (DS(5, 6), "6 MAY", "Mackenzie ice crossing closes", 0.5, ICE, "up"),
-        (DS(5, 10), "10 MAY", "Peel ice crossing closes", 1.2, DIM, "down"),
-        (DS(6, 3), "3 JUNE", "Mackenzie ferry starts", rel(WT("4.3", "to the day the last ferry started"), st) - 0.2, DIM, "down"),
-        (DS(6, 4), "4 JUNE", "Peel ferry starts", rel(WT("4.3", "to the day the last ferry started"), st) + 0.5, TEAL, "up")],
-        spans=[(DS(5, 6), DS(6, 4), RED, rel(WT("4.3", "to the day the last ferry started"), st) + 1.0, "29 days", False)],
+        (DS(5, 6), "6 MAY", "Mackenzie ice crossing closes", 0.4, ICE, "up"),
+        (DS(5, 10), "10 MAY", "Peel ice crossing closes", 1.0, DIM, "down"),
+        (DS(6, 3), "3 JUNE", "Mackenzie ferry starts", rel(WT("4.3", "to the day the last ferry started"), st) - 1.1, DIM, "down"),
+        (DS(6, 4), "4 JUNE", "Peel ferry starts", rel(WT("4.3", "to the day the last ferry started"), st) - 0.5, TEAL, "up")],
+        spans=[(DS(5, 6), DS(6, 4), RED, rel(WT("4.3", "to the day the last ferry started"), st) + 0.0, "29 days", False)],
         ticks=[(DS(5, 1), "1 May"), (DS(5, 15), "15 May"), (DS(6, 1), "1 June")],
         credit="Data: Government of the Northwest Territories, ferry and ice-crossing open/close dates · count: True West Canada"))
 add(P("4.4"), lambda st: GapChart("autumn", t_bars=0.3, t_med=rel(WT("4.5", "in autumn the typical gap"), st)))
-add(WT("4.5", "in spring"), lambda st: GapChart("spring", t_bars=0.05, t_med=0.9))
+add(WT("4.5", "in spring"), lambda st: GapChart("spring", t_bars=-9, t_med=0.25))
 add(WT("4.5", "about a month twice a year"), lambda st: COMPARE(("30 days", "autumn", "Typical gap"), ("29 days", "spring", "Typical gap"),
         title="About a month, twice a year", foot="Roughly two months out of every twelve · our count from GNWT's published dates", times=(0.2, 0.5), bg="photo:peel_ice"))
 add(P("4.6"), lambda st: GapChart("autumn", t_bars=-9, t_med=0.0, hl={1997: "1997: 44 days"}, t_hl=rel(WT("4.6", "in the autumn of nineteen ninety-seven"), st)))
@@ -241,8 +241,8 @@ add(WT("5.0", "in november twenty twenty-five"), lambda st: Bars("WHAT THE ICE H
 add(WT("5.1", "so the trucks wait"), lambda st: PH("truck", z=(1.0, 1.1), c0=(.5, .5), c1=(.5, .45), lt="SO THE TRUCKS WAIT, WHILE THE ICE THICKENS"))
 D17 = lambda m, d_: ((__import__("datetime").date(2017, m, d_) - __import__("datetime").date(2017, 10, 28)).days) / 56.0
 add(P("5.2"), lambda st: Events("AUTUMN 2017: CARS, THEN TRUCKS", "Mackenzie River crossing", [
-        (D17(11, 4), "4 NOV", "Ferry's last day (GNWT record)", 0.6, TEAL, "up"),
-        (D17(11, 18), "18 NOV", "Ice crossing opens (GNWT record)", rel(WT("5.2", "opening on the eighteenth"), st), ICE, "down"),
+        (D17(11, 4), "4 NOV", "Ferry's last day (GNWT)", 0.6, TEAL, "up"),
+        (D17(11, 18), "18 NOV", "Ice crossing opens (GNWT)", rel(WT("5.2", "opening on the eighteenth"), st), ICE, "down"),
         (D17(12, 14), "MID-DECEMBER", "First freight across · limit 19,000 kg (CBC)", rel(WT("5.2", "until the middle of december"), st), AMBER, "up")],
         spans=[(D17(11, 4), D17(11, 18), RED, rel(WT("5.2", "opening on the eighteenth"), st) + 0.5, "no crossing", False),
                (D17(11, 18), D17(12, 14), AMBER, rel(WT("5.2", "until the middle of december"), st) + 0.4, "light vehicles only", True)],
@@ -337,9 +337,13 @@ def _study(st):
     c.credit = "Our own title card of the study (not a scan) · background: " + PHOTO["mack_bluff"]["credit"]
     return c
 add(WT("7.1", "in march two thousand and three"), _study)
-add(P("7.2"), lambda st: COMPARE(("$50M", "single-lane steel bridge, 480 m", "Peel River"), ("$80M", "about 1,000 m of bridge", "Mackenzie River"),
-        title="2003 study · approximate · 2002 dollars", foot="Source: GNWT Department of Transportation, Structural Alternatives Study, March 2003",
-        times=(0.3, rel(WT("7.2", "for the mackenzie"), st)), bg="lmap:nwt8"))
+add(P("7.2"), lambda st: Map("nwt8", "light", z=(1.25, 1.4), c0=CROSS_C, c1=CROSS_C,
+        layers=RIV8 + [H8] + LAB_8[2:] + pins(["Fort McPherson"], dx=-24, dy=-30, fs=0.9) + pins(["Tsiigehtchic"], dx=24, dy=-28, fs=0.9) +
+               [{"kind": "mark", "ll": PEEL_X, "live": True, "color": "#C98A12", "tcolor": NAVY, "text": "PEEL: $50 MILLION", "sub": "single-lane steel bridge, 480 m", "dx": -66, "dy": -40,
+                 "t": rel(WT("7.2", "fifty million"), st) - 0.4, "d": 0.5},
+                {"kind": "mark", "ll": MACK_X, "live": True, "color": "#C98A12", "tcolor": NAVY, "text": "MACKENZIE: $80 MILLION", "sub": "about a kilometre of bridge", "dx": 44, "dy": 44,
+                 "t": rel(WT("7.2", "eighty million"), st) - 0.4, "d": 0.5}],
+        lt="2003 GNWT STUDY · ROUGH BRIDGE PRICES · 2002 DOLLARS"))
 add(P("7.3"), lambda st: QUOTE("…is not considered viable due to the extreme costs of construction.", "GNWT Department of Transportation, Structural Alternatives Study, March 2003",
         size=70, bg="photo:mack_bluff", at=rel(WT("7.3", "is not considered viable", lead=0.5), st)))
 add(P("7.4"), lambda st: BIG("$20,000", "per ferry landing, per year, to maintain", kicker="For comparison · the same study", size=230, bg="photo:tsiig_ferry"))
@@ -368,8 +372,9 @@ add(WT("7.7", "the dempster would need two"), lambda st: Map("nwt8", "light", z=
 # ================================================================ 8 the gap is moving
 add(P("8.0"), lambda st: CARD("The gap stays.", sub="But it isn't staying where it was.", tsize=120, bg="photo:peel_ice", at=(0.2, 0.3, rel(WT("8.0", "but it isn't"), st))))
 add(P("8.1"), lambda st: FerryChart(t_dots=0.3, sweep=3.4, t_m1=rel(WT("8.1", "in the nineteen eighties"), st) + 1.2, t_m2=rel(WT("8.1", "over the last ten seasons"), st) + 0.8))
-add(WT("8.1", "on the peel the last run"), lambda st: COMPARE(("25 Oct", "1980s (about)", "Typical last day"), ("6 Nov", "last ten seasons", "Typical last day"), title="Peel River ferry",
-        foot="The ferries now run almost two weeks longer", times=(rel(WT("8.1", "from about the twenty-fifth"), st), rel(WT("8.1", "to the sixth of november"), st)), bg="photo:peel_ferry"))
+add(WT("8.1", "on the peel the last run"), lambda st: FerryChart(river="peel", t_dots=0.1, sweep=1.6, t_m1=rel(WT("8.1", "from about the twenty-fifth"), st), t_m2=rel(WT("8.1", "to the sixth of november"), st),
+        m_labels=("1980s: about 25 Oct", "Last ten seasons: 6 Nov"), note=("Almost two weeks longer", rel(WT("8.1", "the ferries now run"), st)),
+        title="THE PEEL FERRY'S LAST DAY, EVERY YEAR", sub="M.V. Abraham Francis, 1977–2026 · hollow dots: the extended seasons of 2013–2016"))
 add(P("8.2"), lambda st: FerryChart(t_dots=-9, t_m1=0.0, t_m2=0.0, t_ice=0.5, t_i1=rel(WT("8.2", "in the first ten years"), st) + 1.5, t_i2=rel(WT("8.2", "lately"), st) + 0.3,
         title="THE FERRY'S LAST DAY, AND THE ICE CROSSING'S FIRST", sub="Mackenzie River, Dempster Highway km 144 · hollow marks: the extended seasons of 2013–2016"))
 add(P("8.3"), lambda st: FerryChart(t_dots=-9, t_m1=0.0, t_m2=0.0, t_ice=-9, t_i1=0.0, t_i2=0.0, t_band=0.6,
@@ -386,10 +391,10 @@ add(WT("8.6", "on the peel the abraham francis"), lambda st: STATS("2026: the fe
         kicker="Government of the Northwest Territories dates", bg="photo:louis_cardinal", times=[0.2, 0.5],
         foot="The latest closings on record, leaving out the extended seasons of 2013–2016 · records from 1979 (Mackenzie) and 1977 (Peel)"))
 add(P("8.7"), lambda st: StatusBoard(times=(rel(WT("8.7", "by the ninth of december"), st), rel(WT("8.7", "on the seventeenth"), st), rel(WT("8.8", "and on the twenty-first"), st)),
-        t_freight=rel(WT("8.7", "enough for freight"), st), t_foot=rel(WT("8.8", "forty-four days"), st)))
+        t_freight=rel(WT("8.7", "enough for freight"), st)))
 add(WT("8.8", "forty-four days", lead=0.4), lambda st: Map("nwt8", "light", z=(1.3, 1.42), c0=CROSS_C, c1=CROSS_C,
         layers=RIV8 + [H8] + LAB_8[2:] + pins(["Fort McPherson"], dx=-24, dy=-30, fs=0.9) + pins(["Tsiigehtchic"], dx=24, dy=-28, fs=0.9) +
-               [{"kind": "mark", "ll": PEEL_X, "live": True, "color": "#1E9E78", "tcolor": "#1E7F5C", "text": "PEEL: 45,000 kg", "sub": "a loaded freight truck can cross", "dx": -44, "dy": 46,
+               [{"kind": "mark", "ll": PEEL_X, "live": True, "color": "#1E9E78", "tcolor": "#1E7F5C", "text": "PEEL: 45,000 kg", "sub": "a loaded freight truck can cross", "dx": -66, "dy": -40,
                  "t": rel(WT("8.8", "could cross the first river"), st), "d": 0.5},
                 {"kind": "mark", "ll": MACK_X, "live": True, "text": "MACKENZIE: 10,000 kg", "sub": "a loaded freight truck can't", "dx": 44, "dy": 44, "t": rel(WT("8.8", "but not the second"), st), "d": 0.5}],
         lt="21 DECEMBER 2026 · 44 DAYS AFTER THE MACKENZIE FERRY STOPPED"))
@@ -403,7 +408,7 @@ add(WT("8.10", "a territorial official"), lambda st: QUOTE("There's not much we 
 add(P("8.11"), lambda st: BIG("9 July", "the Peel ferry was back in service", kicker="2026", size=230, bg="photo:peel_ferry"))
 
 # ================================================================ 9 the date and the rivers
-add(P("9.0"), lambda st: Map("route", "light", z=(1.0, 1.1), c0=(.5, .5), c1=(.52, .42),
+add(P("9.0"), lambda st: Map("route", "light", z=(1.04, 1.0), c0=(.5, .52), c1=(.5, .5),
         layers=RIVR + LAB_R + [DEMP, ITH] + marks(size=0.8) + pins(["Dawson City"], dx=-26) + pins(["Inuvik"], dx=-26) + pins(["Tuktoyaktuk"], dx=26, big=True),
         lt="$299 MILLION TO REACH THE ARCTIC OCEAN BY ROAD"))
 add(WT("9.0", "and it did"), lambda st: PH("tuk_ocean", z=(1.0, 1.1), c0=(.55, .5), c1=(.6, .55)))

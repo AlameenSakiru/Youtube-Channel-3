@@ -20,3 +20,5 @@ spriteBlankIcon | Highway 8: Tsiigehtchic/Ferry - Inuvik Airport | Highway 8 fro
 spriteBlankIcon | Highway 8: Peel River - Fort McPherson | Highway 8 from km74 to km86 |  | last updated 2026-12-18 17:43 UTC
 spriteBlankIcon | Highway 8: Fort McPherson - Tsiigehtchic/Ferry | Highway 8 from km86 to km142 |  | last updated 2024-10-22 21:51 UTC
 spriteBlankIcon | Highway 10: Inuvik - Tuktoyaktuk | Navy Road from Marine Bypass Road to Highway 10 |  | last updated 2026-12-20 01:41 UTC
+
+Re-read 2026-12-21 07:24 UTC (same feed): Peel River Crossing (Highway 8) 45,000 kg; Mackenzie River Ice Crossing (Highway 8 at km 144) 10,000 kg; Tsiigehtchic Temporary Ice Crossing 15,000 kg; Tsiigehtchic Main Ice Crossing 0 kg. Unchanged.
