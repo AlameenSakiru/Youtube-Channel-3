@@ -120,7 +120,7 @@ Method (`data/closure_analysis.py`):
 | Longest | 44 days (1997) | 53 days (2004) |
 | 2017 onwards, median | 32 days | 31 days |
 | Mackenzie alone, median | 27 days | 27 days |
-| Peel alone, median | 17.5 days | 25.5 days |
+| Peel alone, median | 18 days | 25 days |
 | Most recent | 32 days (2025) | 29 days (2026) |
 
 **Safe narration:** "about a month in autumn and about a month in spring: roughly two months of every year."
