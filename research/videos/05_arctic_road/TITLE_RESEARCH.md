@@ -7,8 +7,12 @@ This is an independent check of a topic proposal that arrived with the working t
 
 **Go, with a corrected title and two warnings.** The angle (the through-route is cut at two rivers twice a year) is true, current and unused. The wider topic ("Canada's road to the Arctic Ocean") is in a copy flood, so the angle and our own data have to carry it.
 
-**Recommended title (84 characters):**
-**Dempster Highway: Why Canada's Only Road to the Arctic Ocean Is Cut Off Twice a Year**
+**Final title (80 characters, chosen 21 Dec):**
+**Dempster Highway: Why Canada's Only Road to the Arctic Ocean Closes Twice a Year**
+
+"Closes" is the word the territorial government and CBC use for these breaks. Duplicate check on 21 Dec: closest existing title is *This Road Takes You to the Arctic Ocean | Canada's Dempster Highway* (7,424 views, 4 years old, overlap 0.43, shared place words only); none uses the closure angle (`title_dupe_check_2026-12-21.json`). The first minute of the video must say what closes: the two river crossings, not the whole road, and not the Inuvik–Tuktoyaktuk section.
+
+*Earlier wording (84): Dempster Highway: Why Canada's Only Road to the Arctic Ocean Is Cut Off Twice a Year*
 
 **A/B backup (61):** *Why Canada's Road to the Arctic Ocean Closes Twice Every Year*
 
