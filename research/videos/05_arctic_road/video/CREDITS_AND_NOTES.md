@@ -107,6 +107,14 @@ Music: original, made for this channel.
 
 The full list with Commons page links and licence URLs is in `photos.json` (30 new photos). Five photos are reused from the ice road video; their pages are in `../../03_ice_road/video/CREDITS_AND_NOTES.md`.
 
+## Thumbnail
+
+`thumbnail.jpg` (1920×1080, 475 KB, under YouTube's 2 MB limit). Text: "CUT OFF FOR WEEKS", which is true: about four weeks for a car, longer for freight.
+
+- **Left:** the M.V. Louis Cardinal on the Mackenzie River, 2 June 2010. Murray Foubister, CC BY-SA 2.0. Commons file `Mackenzie River Ferry, Dempster Highway.jpg`, in the category "Louis Cardinal (ship)"; Flickr licence review passed on 29 Aug 2020. Checked on 21 Dec 2026 against the Commons copy: it is a tight crop of the 4,744-pixel original at about its own size, colour-adjusted, with nothing added or removed.
+- **Right:** the ice crossing and weight-limit sign on the Mackenzie at Tsiigehtchic. Ian Mackenzie, CC BY 2.0. The same photo is used in the video. Cropped and colour-adjusted.
+- Because one photo is CC BY-SA, the thumbnail itself is shared under CC BY-SA 2.0. The description says so and credits both photographers.
+
 ## Things to check before publishing
 
 - **Crossing status is as of 21 Dec 2026.** The video says "on the twenty-first of December, when we last checked": Peel 45,000 kg, Mackenzie 10,000 kg. If the Mackenzie limit rises before you publish, say so in a pinned comment. The video itself stays true because it gives the date.

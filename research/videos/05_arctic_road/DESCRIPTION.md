@@ -62,8 +62,9 @@ Images (Wikimedia Commons)
 - Ymblanter, CC BY-SA 4.0: the Deh Cho Bridge over the Mackenzie River, August 2019
 
 Maps: True West Canada. Coastlines and lakes: GSHHG. Roads: GNWT DriveNWT (21 Dec 2026) and Natural Earth. Rivers: Natural Earth.
-Data: Government of the Northwest Territories ferry and ice-crossing open/close dates; our own count of the gaps.
+Data: GNWT ferry and ice-crossing open/close dates; our own count of the gaps.
 Music: original, made for this channel.
+Thumbnail: photos by Murray Foubister (CC BY-SA 2.0) and Ian Mackenzie (CC BY 2.0), Wikimedia Commons; cropped, colour-adjusted, text and graphics added. Thumbnail licensed CC BY-SA 2.0.
 
 #DempsterHighway #NorthwestTerritories #ArcticOcean
 ```
