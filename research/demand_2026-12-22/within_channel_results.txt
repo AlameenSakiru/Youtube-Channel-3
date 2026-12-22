@@ -1,0 +1,65 @@
+461 videos 21 channels
+ALL                                n=461 chans=21 median   6,100 | >=20K  27% >=50K  11% | median x own channel 1.00
+BC+AB big/busy place               n= 62 chans=16 median   9,950 | >=20K  39% >=50K  19% | median x own channel 1.82
+BC/AB province-wide                n=109 chans=14 median   5,200 | >=20K  18% >=50K   6% | median x own channel 1.14
+SK/MB                              n= 16 chans= 9 median  10,000 | >=20K  25% >=50K  12% | median x own channel 1.70
+Ontario/Quebec                     n=116 chans=17 median   8,750 | >=20K  34% >=50K  17% | median x own channel 0.92
+Atlantic                           n= 19 chans= 7 median  12,000 | >=20K  42% >=50K  16% | median x own channel 0.97
+Far North/remote                   n= 11 chans= 5 median     584 | >=20K   9% >=50K   9% | median x own channel 0.87
+no Canadian place named            n=128 chans=16 median   2,800 | >=20K  23% >=50K   7% | median x own channel 0.79
+
+format
+Why ... Can't / Trapped / Cut Off  n=  8 chans= 2 median  37,500 | >=20K  62% >=50K  50% | median x own channel 1.04
+Why X is Odd One Out/Opposite      n= 17 chans= 4 median   4,900 | >=20K  35% >=50K  18% | median x own channel 3.31
+Hiding / Drained / no longer makes sense n= 95 chans=10 median  12,000 | >=20K  42% >=50K  16% | median x own channel 1.17
+N towns / list                     n=124 chans=10 median   4,750 | >=20K  19% >=50K   8% | median x own channel 0.98
+Why Nobody Wants to Live           n=  8 chans= 7 median  12,500 | >=20K  38% >=50K  12% | median x own channel 3.29
+The Family That Owns               n=  4 chans= 1 median  93,500 | >=20K 100% >=50K  75% | median x own channel 8.90
+Roads/bridges/tunnels/rail         n= 43 chans=10 median   5,200 | >=20K  33% >=50K  16% | median x own channel 0.97
+Dams/mines/builds                  n= 29 chans=11 median   6,500 | >=20K  31% >=50K  21% | median x own channel 0.79
+How Canada ...                     n= 17 chans= 1 median     660 | >=20K   0% >=50K   0% | median x own channel 1.00
+
+roads x place
+ 237,000    4.5x Northbound Geo     Why BC Can't Keep the Coquihalla Open
+ 168,000   33.3x WashoutLine        BC Built the Trans-Canada Around a Mountain by Hand in 1940. Then It Drowned It
+ 141,000    2.7x Northbound Geo     Why North Vancouver Is Trapped Behind Two Bridges
+ 119,000   23.6x WashoutLine        The Road From Ice Road Truckers Won't Be Built This Winter. The Diamond Mines Are Closing
+  96,000    2.9x The Hidden Provinc Why Is There No Bridge to Newfoundland? We Drained the Strait to Find Out
+  65,000    1.2x Northbound Geo     Why Vancouver Can't Replace a 67-Year-Old Tunnel
+  53,000    1.0x Northbound Geo     Why 18 Lanes Can't Fix Toronto's Highway 401
+  33,000    1.0x The Hidden Provinc Why Is There No Bridge to Vancouver Island? We Drained the Strait to Find Out
+  28,000    5.5x WashoutLine        The Big Hill: The CPR Grade Too Steep for Trains That Became the Trans-Canada
+  24,000    4.8x WashoutLine        THE FREEDOM ROAD: How Bella Coola Built the Impossible
+  22,000    7.9x British Columbia B The Highway That Killed 12 British Columbia Towns Almost Overnight
+  22,000    0.4x Northbound Geo     Why the Okanagan Is Trapped on One Highway
+  21,000    4.2x WashoutLine        Alberta's Highway 3 Runs Over Canada's Deadliest Landslide. Most of the Dead Are Still Under It
+  21,000    4.2x WashoutLine        Coquihalla Canyon: The River That Wiped Out a Railway, Then a Highway in 2021
+  19,000   28.8x Mortar & Iron      How Canada Built a 736-Kilometre Arctic Highway on Gravel So It Wouldn't Sink
+  18,000    3.6x WashoutLine        British Columbia Buried Highway 3 in 1965 With Two Bodies Still Under It
+  17,000    3.4x WashoutLine        The 1863 Wagon Road Through the Fraser Canyon, and the Railway That Destroyed It
+  11,000    0.2x Northbound Geo     Why BC Replaced a 4-Lane Bridge With Another 4-Lane Bridge
+   7,400    0.9x Unseen Canada      Why Is There No Bridge to Toronto Island? We Drained the Harbour to Find Out
+   6,700    1.3x WashoutLine        M Creek, 1981: The Sea to Sky Bridge That Vanished in the Dark
+   6,300    0.6x Forgotten Canada   The Worst Deal in Canadian History: How Ontario Sold Highway 407 for 99 Years
+   5,200    1.0x WashoutLine        The Mackenzie Highway: Canada's Road to the Arctic That Stopped in 1977
+   4,900    1.0x WashoutLine        Rogers Pass, Where Artillery Keeps the Trans-Canada Open
+   3,400    0.4x Unseen Canada      Why Is There No Bridge to Pelee Island? The Problem Is Underwater
+   3,400    0.7x WashoutLine        What Replaced the Ice Road From Ice Road Truckers Season 2
+   3,200    4.8x Mortar & Iron      How Canada Floated Six Giant Concrete Boxes Out to Sink a Highway Under a River
+   2,800    0.6x WashoutLine        Before the Trans-Canada, You Had to Drive Through America to Cross Canada
+   2,600    0.3x Unseen Canada      Ontario’s Tunnels Are Hiding Something Most Canadians Don’t Know Exists
+   2,400    3.6x Mortar & Iron      How Canada Hung a 650-Kilometre Wagon Road Off the Cliffs of Fraser Canyon
+   1,200    0.2x WashoutLine        Canada Opened a New Bridge in 2015. Weeks Later It Split the Country in Two
+     933    1.1x Everything Map     Why Canada Can't Just Build Another Bridge to Montreal
+     806    0.1x Forgotten Canada   How One Family Held Canada's Border Hostage: The Ambassador Bridge
+     764    0.2x WashoutLine        Canada Just Set Aside $3.1 Billion to Replace a Road That Melts Every Spring
+     723    0.3x British Columbia B 12 British Columbia Railways the Forest Swallowed Whole
+     660    0.1x WashoutLine        Ontario Flooded Highway 2 on July 1, 1958. The Old Road Still Drives Into the Lake
+     584    0.5x Gord’s Secret Cana The Trans-Canada Has One Weak Spot. Every Winter, Canada Shells It.
+     567    0.1x Alberta Hometowns  Why 12,000 German POWs Were Sent to Lethbridge, Alberta
+     511    0.8x Mortar & Iron      How Canada Sank a Tunnel Under the Detroit River While Ships Kept Sailing Overhead
+     481    0.1x WashoutLine        Why the Alaska Highway's Peace River Bridge Fell in 1957
+     425    0.1x WashoutLine        The US Army Pushed a Road Across the Yukon in 1943 and Left Its Trucks Behind
+     257    0.4x Mortar & Iron      How Canada Tunneled Under the Sea to Blow Up an Underwater Mountain
+     175    0.1x Gord’s Secret Cana The Dark Ontario You Won't Find From the Highway
+      44    0.1x Mortar & Iron      How Canada Built a Bridge Across Vancouver Harbour, and the 79 Men Who Fell With It
