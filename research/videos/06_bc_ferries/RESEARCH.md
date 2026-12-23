@@ -169,7 +169,9 @@ BC Ferries' website still says it wants the extra ship later. Mention that.
 
 36 usable photos: public domain, CC0, CC BY, CC BY-SA, and one attribution-only licence. All allow commercial use: `photos/shortlist.csv` (author, licence, date, required label), `photos/contact_sheet.jpg`.
 
-- The thumbnail photo is by Commons user Jimpilch, CC BY-SA 4.0, 1800 × 1200. The thumbnail must be credited in the description.
+- The thumbnail photo is by Commons user Jimpilch, "own work", CC BY-SA 4.0, 1800 × 1200. Credit it in the description.
+- ⚠️ **That is this user's only upload, so nobody can confirm from Commons that they took it.** The scan marks and the caption fit someone who was there, but that is not proof. Reverse image search first. If it appears elsewhere under another name, drop it from the video **and** the thumbnail.
+- **Backup thumbnail:** `thumbnail/backup_built_in_1964.jpg`, from Ryan Sharpe's 2018 photo (a regular Commons photographer with camera data).
 - The propeller close-ups show a **newer BC Ferries ship being built in Germany**. Label them.
 - Two fast-ferry photos carry conflicting dates. No year on screen for those.
 - No CBC pictures, no AI images.
@@ -191,12 +193,32 @@ BC Ferries' website still says it wants the extra ship later. Mention that.
 
 **Second title to test:** *Why BC Ferries Has No Spare Ship*.
 
+### Reconfirmed, 23 Dec evening (tried to beat it, could not)
+
+23 new searches, 866 videos (`../../demand_2026-12-23/recheck.py`). Recent, 5–60 minutes, news channels removed:
+
+| Topic | Best recent result | Why it loses |
+|---|---|---|
+| Coquihalla Highway | 243K in 7 days | Northbound Geo has just done it |
+| Bridge to Vancouver Island | 1.28M in a month (MegaBuilds) | Copies since got 3 to 716 views; one reached 33K |
+| Okanagan / Kelowna | 116K | Crowded: 17 recent videos |
+| Vancouver tunnel | 66K, then 16K | Four recent videos, two from the same rival |
+| Deerfoot Trail, Calgary | 49K | One good video three weeks ago; the rest got 284 to 497. No strong story |
+| **BC Ferries** | **None in 45 days** | Open, but **unproven**: no small channel has a recent hit on it |
+
+- **Honest odds.** 82 videos from the four tiny channels closest to ours (163 to 2,110 subscribers): half got under 4,700 views, 23% passed 20K, 11% passed 50K (`odds.py`). Our own three have 143, 456 and 923, so ours may do worse.
+- **Same story, two titles.** On the Vancouver tunnel: a 19-minute video with a long money-and-dates title got 809 views; a 10-minute "Why Vancouver Can't Replace a 67-Year-Old Tunnel" got 66K. One pair is not proof, but it fits our title and length.
+- **"Why" titles held up without that rival:** in the other three channels 47% of them passed 20K, against 12% of other titles (15 and 59 videos). Caution: 14 of the 15 come from one channel, Canada Recharted.
+- **Use the bridge audience.** Spend 15 seconds on "why not a bridge?" (strait up to 365 m deep, soft seabed up to 450 m thick [W]) and name Vancouver Island in the description.
+- Nobody types "why bc ferries". This video has to win on the thumbnail, not on search.
+- Northbound Geo's newest upload (about an hour before the check) is on an Ontario highway, not ferries.
+
 ---
 
 ## 11. Before publishing
 
 1. Open the live departures page: is the *Queen of Coquitlam* still sailing that day? If not, change the opening and the thumbnail.
-2. Reverse image search on the 1980 photo.
+2. **Must do:** reverse image search on the 1980 photo (see section 9). Use the backup thumbnail if there is any doubt.
 3. Check that the four ship contracts are still in place, and whether either review has reported.
 4. Re-run the title check and look for new ferry videos.
 5. Re-run `python3 data/verify_quotes.py`.

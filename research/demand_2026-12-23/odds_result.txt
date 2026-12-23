@@ -1,0 +1,16 @@
+Northbound Geo (2.11 thousand)                 n=  8 median 38,500 | 1K+ 100% | 5K+  88% | 20K+  62% | 50K+  50%
+WashoutLine (1.51 thousand)                    n= 26 median  5,050 | 1K+  81% | 5K+  50% | 20K+  23% | 50K+   8%
+Canada Recharted (1.04 thousand)               n= 27 median  1,500 | 1K+  63% | 5K+  37% | 20K+  30% | 50K+  11%
+Old Concession (163 )                          n= 21 median  3,500 | 1K+  67% | 5K+  43% | 20K+   0% | 50K+   0%
+ALL FOUR                                       n= 82 median  4,700 | 1K+  73% | 5K+  48% | 20K+  23% | 50K+  11%
+8 to 12 min                                    n= 14 median 16,500 | 1K+ 100% | 5K+  71% | 20K+  50% | 50K+  29%
+13 to 30 min                                   n= 68 median  3,250 | 1K+  68% | 5K+  43% | 20K+  18% | 50K+   7%
+title starts with Why                          n= 23 median 21,000 | 1K+  78% | 5K+  65% | 20K+  52% | 50K+  30%
+other titles                                   n= 59 median  3,400 | 1K+  71% | 5K+  41% | 20K+  12% | 50K+   3%
+Why + 8 to 12 min                              n=  8 median 38,500 | 1K+ 100% | 5K+  88% | 20K+  62% | 50K+  50%
+without Northbound Geo                         n= 74 median  3,650 | 1K+  70% | 5K+  43% | 20K+  19% | 50K+   7%
+ours: [(143, "Dempster Highway: Why Canada's Only Road to the Ar"), (923, "Strongest El Niño on Record: Canada's North Just B"), (456, "Canada's Ice Road Truckers Road Is Closed This Win")]
+
+Check: does "Why" still win without Northbound Geo?
+Why, other three channels                      n= 15 median  7,000 | 1K+  67% | 5K+  53% | 20K+  47% | 50K+  20%
+not Why, other three channels                  n= 59 median  3,400 | 1K+  71% | 5K+  41% | 20K+  12% | 50K+   3%
