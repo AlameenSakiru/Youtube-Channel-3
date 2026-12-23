@@ -7,7 +7,7 @@
 **Publish:** as soon as it is ready. Ferry news is on the air this week.
 
 **Labels**
-- **[V]** verified in a primary document saved in `sources/primary/`. `data/verify_quotes.py` checks 32 key quotes and prints the PDF page (32 of 32 found, `data/quote_locations.csv`).
+- **[V]** verified in a primary document saved in `sources/primary/`. `data/verify_quotes.py` checks 35 key quotes and prints the PDF page (35 of 35 found, `data/quote_locations.csv`).
 - **[D]** our own arithmetic on those documents (`data/build_data.py`). It reproduces both published yearly totals exactly.
 - **[R]** reported by a news outlet. Narrate as "CBC reported…".
 - **[S]** seen only in search-result excerpts, page not opened. Confirm before it goes in the script.
@@ -123,7 +123,7 @@ BC Ferries' website still says it wants the extra ship later. Mention that.
 | Four ships ordered May 2025 from China Merchants Industry Weihai: up to 2,100 people and 360 vehicles each. First in 2029, all four by 2031 | [V] company report, 24 Nov 2026 |
 | Two Canadian yards qualified, none submitted a bid | [R] CBC |
 | The price has not been disclosed. A $1 B federal-bank loan covers part of the ships and the charging equipment | [R] CBC |
-| **The new BC government ordered a review of these contracts** (mandate letter, 24 Nov 2026), plus an independent review of BC Ferries and a passenger charter | [S] **confirm wording in the letter** |
+| **The new BC government has ordered a review.** Premier Lorne Doerkson's letter to the transport minister, 24 Nov 2026: "Review current fleet renewal contracts and launch a BC Ferries Fleet Renewal Strategy to direct ferry and vessel-production work to B.C." It also orders "an independent review" of BC Ferries' costs, executive pay and governance, and a "Passenger Charter of Rights with clear standards for reliability". **It cancels nothing and does not name China. Say it that way** | [V] `mandate_letter_2026-11-24.pdf` |
 | Used ships? The company looked and found none that fit without major spending | [V] Easter release |
 
 ### Money [V, filing pp. 6–7]
@@ -197,6 +197,6 @@ BC Ferries' website still says it wants the extra ship later. Mention that.
 
 1. Open the live departures page: is the *Queen of Coquitlam* still sailing that day? If not, change the opening and the thumbnail.
 2. Reverse image search on the 1980 photo.
-3. Confirm the wording of the 24 Nov mandate letter, and that the ship contracts are still in place.
+3. Check that the four ship contracts are still in place, and whether either review has reported.
 4. Re-run the title check and look for new ferry videos.
 5. Re-run `python3 data/verify_quotes.py`.
