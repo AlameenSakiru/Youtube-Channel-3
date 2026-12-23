@@ -1,0 +1,1622 @@
+        BRITISH COLUMBIA FERRY COMMISSION
+
+REVIEW OF BC FERRIES’ APPLICATION TO ACQUIRE
+            NEW MAJOR VESSELS
+
+
+
+
+ Prepared for:                           Prepared by:
+
+ British Columbia Ferries Commissioner   MMK Consulting
+ PO Box 9279 Stn Prov Govt               3GA Marine
+ Victoria, BC V8W 9J7                    Levelton Infrastructure
+                                         Advisory
+                                         Martin Crilly
+
+ As of February 13, 2025
+ With addendum March 2025
+Contents
+
+
+Report Objectives and Scope ..................................................... 3
+
+1      Vessel Condition and Need to Replace ............................. 4
+       Vessel condition information provided by BC Ferries                             4
+       Consultants’ Assessment – Vessel condition and Need to Replace                  6
+
+
+2      New Vessel Design ............................................................. 7
+       Vessel arrangements                                                             7
+       Vessel capacity                                                                 7
+       Onboard amenities                                                               9
+       Propulsor system                                                                9
+       Propulsion system, energy source(s) and energy pathway                         10
+       Risk and reliability                                                           12
+       Route suitability                                                              13
+       Consultants’ Assessment – Vessel Design                                        14
+
+
+3      Capital Cost Estimates .................................................... 15
+       Reasons for price increases                                                    15
+       Adherence with best practices, reasonableness of assumptions                   15
+       Contingencies for vessel construction cost estimates                           16
+       Consultant’s Assessment – Capital Cost Estimates                               16
+
+
+4      Operating Costs ............................................................... 17
+       Consultant’s Assessment – Operating Cost Estimates                             17
+
+
+5      Greenhouse Gas Emissions ............................................. 19
+       Consultants’ Assessment - Emissions                                            19
+
+
+6      Replacement Options ...................................................... 21
+       Options identified in BC Ferries’ s.55 Application                             21
+       Options initially shortlisted for development and review                       21
+      Description of shortlisted options                                              23
+      Capacity increases for different traffic mixes                                  24
+      Options not shortlisted                                                         25
+      Consultants’ Assessment – Replacement Options                                   25
+
+
+7     Traffic Demand ................................................................ 26
+      Historic traffic trends on Routes 1, 2, and 30                                  26
+      CTC traffic forecasts for Routes 1, 2 and 30                                    28
+      Consultants’ Assessment – Traffic Forecast                                      30
+
+
+8     Need for additional vessel............................................... 31
+      Projected increases in traffic volumes                                          31
+      Resiliency benefits of an additional vessel                                     32
+      Financial impacts of Options 2 and 4                                            32
+      Consultant’s Assessment – Additional Vessel                                     33
+
+
+9     Financial Position, Project Affordability......................... 34
+      BC Ferries’ current financial position and outlook                              34
+      NMV program affordability options                                               34
+      Consultants’ Assessment – Financial and Program Affordability                   34
+
+
+10    Commercial Risks – Assessment and Mitigation............ 35
+      BC Ferries Program Risk Assessment                                              35
+      Consultants’ Assessment - Risk                                                  36
+
+
+11    Procurement .................................................................... 37
+      BC Ferries’ procurement process                                                 37
+      Consultants’ Assessment – Procurement                                           38
+
+
+Addendum – Review of BC Ferries’ February 2025 Supplemental
+    Submission (March 2025) ................................................ 40
+      NPV comparison of Options 4 and 5                                               40
+      Other comments                                                                  40
+      Consultants’ Assessment - Option 4 versus Option 5                              40
+Report Objectives and Scope
+
+This report reviews an application by BC Ferry Services Inc. (“BC Ferries”, “BCFS”) to the BC Ferry Commission
+(“BCFC”, “the Commission”), to retire and replace its four oldest major vessels.
+
+As required under s.55 (2) of the Province of British Columbia’s Coastal Ferry Act (“the Act”), BC Ferries has
+applied to the Commission for approval of the major capital expenditure for Phase 1 of its new major vessel
+(NMV) program. BC Ferries’ preferred option is to acquire five new major vessels (NMV’s), starting in Fiscal Year
+2029-30 (FY30), and taking delivery of additional vessels at approximately six-month intervals. These five
+additions and four retirements would increase BC Ferries’ total major vessel fleet from 11 to 12, as well as
+further increasing vehicle and passenger capacity through replacing the older vessels with larger new ones.
+
+The proposed five vessel additions and four retirements constitute Phase 1 of BC Ferries’ proposed two-phase
+NMV program. In addition, BC Ferries’ next two oldest major vessels would be life-extended, before being
+retired and replaced by FY37 in Phase 2 of the NMV program. Phase 2 replacements are not part of BC Ferries’
+current application to the Commission.
+
+BC Ferries submitted its initial application to the Commission on December 13, 2024. The Commission has
+engaged a team of multidisciplinary experts to provide assessments of various issues relating to its decision
+regarding the application. Consulting team members include MMK Consulting (review lead, financial
+assessment, traffic assessment); 3GA Marine (marine engineering); Levelton Infrastructure Associates (risk
+management, procurement); and Martin Crilly (traffic assessment)
+
+The Commission has provided a set of questions to be addressed, which are analyzed and addressed in the
+following pages. Questions have been grouped by topic area, for purposes of analysis and exposition, and are
+quoted at the beginning of each chapter.
+
+Subsequent to the initial application, BC Ferries submitted a supplemental application in February 2025, that is
+also assessed in an addendum to this report.
+
+BC Ferries has provided very significant and timely assistance in addressing the questions arising from our
+review of the s.55 application, for which the consulting team would like to express our appreciation.
+
+Note to Report Redactions: The closed square brackets [ ] indicate sections where content has been
+redacted in accordance with section 17 of the Freedom of Information and Protection of Privacy Act.
+
+
+
+
+                                                                                                                    3
+1 Vessel Condition and Need to Replace
+
+ BC Ferry Commission Question:
+ “Has BC Ferries sufficiently demonstrated that the vessels that are proposed to be replaced, need to be
+ replaced and that they need to be replaced in the time frame indicated in the Application?”
+
+
+The vessels being proposed for retirement and replacement are Queen of New Westminster, built 1964; Queen of
+Cowichan, built 1976; Queen of Coquitlam, built 1976; and Queen of Alberni, built 1976.
+
+Beyond the scope of its current s.55 application, BC Ferries is also planning to retire and replace the two next
+oldest major vessels – Queen of Surrey (“SUR”), built 1981; and Queen of Oak Bay (“OAK”), built 1981 – in the
+mid-2030’s.
+
+
+Vessel condition information provided by BC Ferries
+In support of its position that the four oldest major vessels are in need of replacement, BC Ferries has provided
+the following information:
+
+     That these oldest major vessels have already undergone a five-year life extension. While further
+      extension is stated to be theoretically achievable, to do so would “not be economical, viable or prudent
+      as the service reliability, cost and revenue loss risks associated with these vessels continue to increase as
+      they age”.
+
+     That “The aging condition of the legacy vessels results in increased technical risks due to:
+
+         Steel thickness reduction and wastage
+         Metal fatigue
+         General wear and degradation of propulsion, electrical and auxiliary machinery
+         Need for overhaul and / or equipment replacement due to failure or obsolescence
+         Customer service upgrade requirements
+         Availability of critical spares.
+
+BC Ferries’ submission included estimates of the projected costs of refitting the two legacy vessels to be life-
+extended, the Queen of Surrey and the Queen of Oak Bay, of [ ] and [ ] respectively. BC Ferries has not included
+cost estimates for further life extensions of the four older legacy vessels.
+
+BC Ferries’ submission did not include an estimate of the possible costs of a legacy vessel suffering a major or
+terminal failure, resulting in a long-term out-of-service period or early vessel retirement.
+
+
+
+
+                                                                                                                      4
+The Commission’s consulting team subsequently met with BC Ferries to further explore the rationale for retiring
+the four older legacy vessels, instead of further life extending them. BC Ferries has provided the consulting team
+an overview of the vessel availability, along with the risks associated with continued operation. BC Ferries’
+position is that:
+
+         As the legacy vessels continue to be operated, the likelihood of a critical failure increases with time.
+          Certain critical failures carry the risk that a vessel must be withdrawn from service permanently due to a
+          lack of available parts.
+
+         Other failures may result in long out of service periods (as exemplified by the September 2024 Queen of
+          New Westminster shaft failure).
+
+         Thus, it is in BC Ferries’ (and the public’s) interest to plan to replace old vessels that are near the end of
+          their useful lives, before critical failures occur.
+
+BC Ferries provided a report 1 summarizing the history, condition and maintenance issues of the legacy vessels.
+This report describes a wide range of issues they are experiencing on these vessels and challenges with
+maintaining and repairing these vessels. Examples of maintenance issues include:
+
+         Most of the major propulsion equipment is no longer manufactured. Obtaining certain critical
+          replacement parts (e.g. crankshafts) in the event of a failure could have lead times of 6-12 months, and
+          costs of over [ ] once custom machining, inspection, certification, testing, transportation and
+          installation are included.
+
+         Some parts have over 500,000 running hours on them. Harvesting critical parts from one vessel to install
+          in another vessel may not be possible or may not gain approval from Classification Society or Transport
+          Canada. For example, if the part is worn, it may not function properly, or it may not pass inspection and
+          approval for reuse.
+
+         Some critical parts are known to be showing signs of imminent failure, such as cracks in engine
+          entablature (cylinder block), microscopic cracks in engine cylinders and liners, and microscopic cracks
+          in main gear teeth. These issues cannot be economically repaired, and can only be monitored and
+          controlled. As a result, the maximum operating loads of the engines and propulsion system have been
+          reduced to reduce strain and wear on these components.
+
+         Certain critical parts may not be transferrable from one vessel to another (e.g. where engine variants
+          may be different between vessels). This is a particularly notable difference between the four older
+          legacy vessels and the two younger legacy vessels, which have different engine and propulsion systems.
+          Engine and driveline parts cannot be harvested from the four older vessels to support the younger ones.
+
+Other cost and risk factors identified by BC Ferries with continued operation of the legacy vessels include:
+
+         That the ‘technical availability’ data (a measure of reliability) for the legacy vessels are beginning to
+          decline, and are already below target levels for all six vessels. The corporate target availability for
+          vessels is 99.8% (5 missed trips per year) for Fiscal 2025 (FY25), and 99.9% (2.5 missed trips per year) in
+          FY26. BC Ferries further states that that the de-facto target is 99.99% for major vessels, about one in
+          10,000 missed trips (1 missed trip every 4 years).
+
+
+
+1
+    Written Response 91
+
+
+
+                                                                                                                           5
+     That the legacy vessels present a growing out-of-service risk due to failure of aging steel structure and
+      equipment. The older legacy vessels are regularly failing to meet the minimum 99.8% target.
+
+     That BC Ferries has previously undertaken life-extension upgrades for all of the four retiring legacy
+      vessels, and continues operating those ships in 2025 along with the associated risks. Life extensions of
+      SUR and OAK, and replacing the remaining legacy vessels with NMV’s, could therefore be considered to
+      have less risk exposure than BCFS currently has, since only two life-extended legacy vessels would
+      remain in operation.
+
+     That life-extension activities are not a guarantee of availability, as old vessels are at increased risk of
+      irreparable failures, with the Queen of Burnaby being a notable example.
+
+
+Consultants’ Assessment – Vessel condition and Need to Replace
+The initial submission by BC Ferries stated that the four older legacy vessels need to be retired at the conclusion
+of their current five-year life extension periods, and that the two younger legacy vessels could be life extended
+for 5 years before being retired. The submission supports this decision from a risk and availability perspective.
+Further discussing the need for retirement, BC Ferries clearly demonstrated that replacing the four older legacy
+vessels is necessary in the near term, with further life extension not being possible within an acceptable level of
+risk. BC Ferries provided additional documentation to further substantiate this need.
+
+BC Ferries has noted that life extensions inherently carry an increased risk of failure. This risk is already being
+experienced by BC Ferries for the four existing older legacy vessels that have been life extended. Further
+extending the life of these vessels carries with it continually increasing risk for each of these vessels.
+
+In addition, the two younger legacy vessels would also be life extended at the same time, carrying with them the
+increased levels of risk that the older legacy vessels are already carrying.
+
+Replacing the four oldest vessels with new vessels reduces the overall levels of risk substantially, as only the two
+youngest of the six legacy vessels would remain operating with these increasing risk levels. There is significantly
+less operational risk for BC Ferries to replace the four legacy vessels now, versus attempting to gain further life
+from them.
+
+Costs associated with the risks of operating legacy vessels are difficult to quantify. The cost of a refit to
+notionally extend the life of a vessel for five years is easier to quantify, and BC Ferries has provided estimates of [
+] and [ ] for the SUR and OAK respectively. However, refits only achieve limited reliability improvements and do
+not eliminate the risk of a catastrophic failure. Predicting the cost of a critical failure, from new parts costs,
+repairs, out of service revenue loss, loss of a redundant spare vessel, reputational impact, and other impacts are
+harder to quantify. In addition, all of these potential costs may be on top of the cost of a new vessel – new
+vessels must be procured at some point, whether done in accordance with the proposed timing in the s.55
+submission or several years later. Investing in further life extensions is deferring the inevitable capital
+expenditure at the expense of increased operational risk.
+
+In the opinion of the Commission’s consulting team, BC Ferries has demonstrated that there is a need to replace
+the four oldest legacy vessels as proposed. In our view, the operational risks associated with attempting to
+further extend the life of these four vessels, beyond the FY30-32 replacement timing being proposed by BC
+Ferries, would not be prudent.
+
+
+
+
+                                                                                                                      6
+2 New Vessel Design
+
+  BC Ferry Commission Questions:
+  “Has BC Ferries considered all reasonable options for replacing aging vessels and is the identified preferred
+  option, in the opinion of the consultant, the best option?”
+  “Will the new major vessels provide flexibility to accommodate future changes in the mix of traffic (i.e., more
+  foot passengers, fewer cars)?”
+  “In choosing diesel/electric propulsion technology, in the opinion of the consultant, has BC Ferries
+  demonstrated that they have undertaken a robust analysis that considered a wide range of factors (i.e.
+  greenhouse gas emission reduction, costs and reliability) in arriving at the preferred option? Did they
+  consider other options?
+  Have all potential risks (related to the selection of the propulsion system), both in construction and
+  operations, been identified?
+  Does the overall design of the new major vessels make sense for the specified routes they will operate on?
+
+
+BC Ferries has provided details of the design options and analysis in a variety of supporting documents.
+
+
+Vessel arrangements
+In developing the NMV program, BC Ferries considered three principal parent arrangements, with a variety of
+sub-options. In making decisions, consideration was given to factors such as windage, maneuverability,
+stability, weight, bridge visibility, berth compatibility, and onboard amenities. Consideration was also given to
+vessel length, passenger capacity, potential of live aboard cabins, and evacuation assembly areas & escape
+routes.
+
+BC Ferries has selected a design that utilizes a proportionally more compact superstructure arrangement than
+that of the Coastal Class vessels, but retains the dual bridge configuration. Seating is provided for up to 1650
+persons indoors and 240 persons outdoors, with a total capacity of [ ] passengers plus up to [ ] crew.
+
+BC Ferries and their industry consultants have conducted a thorough examination of the vessel arrangement
+and configuration options. We agree with the processes, rationale and conclusions presented.
+
+
+Vessel capacity
+For the purposes of this section, vehicle and passenger capacity are inputs to drive the vessel design. This
+section does not seek to verify what the ‘right size’ is, but only to verify that various vessel size options have
+been investigated and to identify the impact of these variables on the design.
+
+
+
+
+                                                                                                                     7
+BC Ferries has investigated a range of options to determine how capacity influences the design. Sizing of the
+vessel capacity is similar to the Spirit Class ferries, with capacity for 360 automobile equivalents (AEQ) and 2,100
+passengers and crew. Sub-options were developed with 280-360 AEQ in 20 AEQ increments, plus a 480 AEQ
+variant that could offer the same route capacity with fewer crossings. A lower capacity variant may be selected
+for use on route 3 in a future phase of the project; however, that is outside the scope of this application. A 480
+AEQ variant was examined, in combination with a reduction in round trips from four to three. BC Ferries has
+noted this would result in energy savings and reduced emissions, but it is expected to present service challenges
+due to reduced departure frequency. This option is not investigated further.
+
+Exhibit 2a summarizes the capacities of the current major vessels. As shown, the NMV will have one of the
+highest passengers and crew to AEQ ratios, demonstrating that the NMV has the flexibility to support variations
+in future demand. The selected vessel size allows for increased fleet and route capacity without increasing the
+number of vessels, as well as an increased passenger to AEQ ratio, allowing for an increased mix of passengers in
+relation to cars.
+
+The increased capacity comes with the penalty of increased vessel displacement, and thus increased energy
+(fuel) consumption compared to the legacy vessels. However, it should be noted that the Coastal Class vessels
+are significantly larger than the legacy vessels (+52% displacement) with no appreciable change in AEQ capacity
+and only a modest increase in passenger capacity. In contrast, the NMV offers a significant increase in AEQ
+capacity (+16%) and passenger capacity (+ 30%) over the Coastal Class and legacy vessels, with only a modest
+increase in displacement (+18%). Despite these increases, the NMV has a lower projected propulsion energy
+demand (-10%) compared to the Coastal Class, reflecting the efficiency of the design.
+
+Exhibit 2a – Key Vessel Characteristics
+
+                           Passengers                               Ratio of Passengers
+                                                     AEQ                                       Displacement
+                            and crew                                 and Crew to AEQ
+ Legacy vessels           1,200 to 1,494          254 to 316             4.72 to 4.93          6,122t to 6,550t
+
+ Coastal Class                1,604                   310                    5.17                  10,035t
+
+ Spirit Class                 2,100                   358                    5.87                  11,640t
+
+ New Major Vessels            2,100                   360                    5.83                  11,800t
+
+
+BC Ferries has not considered in depth the option of using smaller vessels that would be similar in size to the
+legacy vessels they are replacing. Doing so would not provide any increase in capacity, but would reduce
+operating costs. The capital cost of the vessels would be reduced, but not in proportion to the displacement or
+capacity. Larger vessels have generally lower costs per unit of capacity than smaller vessels. In addition, if
+increased route capacity is required, additional vessels would be required which would substantially increase
+the capital costs, operating costs (fuel and labour) and maintenance costs beyond those of the NMVs proposed.
+Thus, the BC Ferries decision to acquire larger vessels is assessed as reasonable.
+
+Based on the consultants’ review of current traffic patterns and the future outlook, the consultants agree with
+the per-vessel vehicle and passenger capacities selected for the new major vessels.
+
+
+
+
+                                                                                                                   8
+Onboard amenities
+Consideration was given to primary (restaurant) and secondary (café/coffee bar and/or lounge) food service
+options. Forty-one different configurations were examined. Options were evaluated in terms of energy
+consumption, revenue, expenses, and customer experience.
+
+The proposed onboard amenities are comparable to the current offerings onboard the Spirit Class and Coastal
+Class vessels.
+
+Two parties of external consultants have been utilized to investigate amenity arrangements. The amenity
+arrangements are important in driving the superstructure design, as many of the requirements influence the
+space and layout allocations. The analysis by BC Ferries has indicated that smaller superstructure variant is
+preferred, based on the review of a wide range of parameters. While this selection may not be to the preference
+of all passengers, the full passenger seating capacity is rarely required, and the year-round performance and
+efficiency benefits of a smaller superstructure outweigh the need for 100% passenger seating capacity.
+
+The consultants’ opinion is that BC Ferries has investigated the onboard amenities options in sufficient detail for
+the stage of design development.
+
+
+Propulsor system
+BC Ferries has examined a wide range of propulsor (propeller systems) options. Nine different types of
+propulsors were modelled, to optimize for lowest energy consumption.
+
+At this stage, BC Ferries’ preferred propulsor configuration features four azimuthing thrusters.
+
+The options evaluated appear to include all reasonable and practical propulsor options. The Commission’s
+consultants are not aware of any additional options that would be reasonable or practical options for this type
+and size of vessel.
+
+BC Ferries has evaluated all these propulsion options using one variant of the vessel for consistency, and has
+compared them to each other. The vessel hull was modified as required to accommodate the different
+propulsors. This approach is assessed as appropriate for comparing the different propulsor options.
+
+The configurations with four pods or thrusters are generally more efficient than the two pod/thruster
+configurations at the lighter draft examined. To reach these conclusions, BC Ferries has conducted both self
+propulsion CFD as well as self-propelled scale model testing. This is the industry standard approach to
+conducting such an assessment.
+
+BC Ferries has compared the capital costs of each propulsor option. The 4x thruster option is least expensive,
+followed by the pod options.
+
+BC Ferries has also compared the operating costs of each option (excluding fuel costs). There do not appear to
+be significant differences among propulsor options in terms of operating costs.
+
+The use of four propulsors provides improved resiliency for the vessels. A vessel with four propulsors may be
+able to remain in service in the event of a single propulsor failure. Replacement of a failed azimuthing propulsor
+may also be something that can be carried out afloat, rather than requiring a drydock.
+
+
+
+
+                                                                                                                  9
+A four-propulsor configuration using azimuthing propulsors also provides improved manoeuvring when docking
+– something BC Ferries has experience with on some of their smaller vessels (such as the Queen of Capilano,
+Quinsam, and Quinitsa), but has not to date used on their major vessels. Improved manoeuvring capability is
+expected to improve the docking capability in adverse weather conditions.
+
+Based on the data provided, 4x thrusters or pods off CL is the logical choice. The consultants agree with the
+decision to use 4 propulsors.
+
+
+Propulsion system, energy source(s) and energy pathway
+The propulsion system (how energy is used for propulsion) selection, energy sources (how energy is stored
+onboard), and energy pathway (path to future electrification) for the NMV is arguably the single most important
+decision for the design and operation of the NMV. This selection has a significant impact on future operating and
+maintenance costs, as well the design of the vessel and the GHG emissions profile of the vessel. The decisions
+related to the above topics are inextricable linked, and these topics need to be considered in conjunction with
+one another.
+
+BC Ferries has stated that their ultimate goal is to operate the vessels in all-electric mode with shore charging, as
+this is the preferred solution to meeting the Company’s future GHG targets. In the interim period, BC Ferries
+target is to reduce emissions by 27% compared to 2008 levels by 2030, prior to NMVs entering service.
+
+Energy sources
+All known and foreseeable future energy carriers potentially available to the BC market were reviewed in terms
+of commodity pricing, lifecycle emissions (well-to-wake), energy-use (tank-to-wake) emissions, and BC Ferries
+bunkering needs, including:
+
+     Diesel: including Ultra-low sulfur Diesel (ULSD), Bio-Diesel (BD), and Renewable Diesel (RD).
+
+     Liquid Natural Gas (LNG): including Renewable Natural Gas (RNG).
+
+     Methanol: including grey, blue and green energy production methods.
+
+     Ammonia: including grey, blue and green energy production methods.
+
+     Hydrogen: including grey, blue and green energy production methods.
+
+     BC Hydro Grid Electricity.
+
+Based on market research, BC Ferries concluded that ammonia, hydrogen, and methanol are not yet
+commercially viable in BC. In addition, BC Ferries concluded that traditional fuels such as ULSD and LNG, while
+readily available in BC, do not permit the level of GHG emissions reduction required to meet federal, provincial
+and corporate targets. This leaves only biofuels (RD, RNG and biodiesel) and electricity as feasible energy source
+options for the vessel. The consultant agrees with this assessment.
+
+
+
+
+                                                                                                                  10
+LNG, while a cleaner burning fuel than diesel, still contributes to GHG emissions. In addition, LNG engines suffer
+from methane slip which significantly increases their impact on the environment. BC Ferries has determined
+that renewable natural gas can help them meet their emissions targets, which has challenging availability and
+significantly increased cost compared to non-renewable LNG. LNG/RNG also requires a small amount
+(approximately 1%) of diesel fuel to be involved in the combustion process.
+
+It is not currently possible to meet a zero well to wake GHG emissions goal using commercially available fuel
+technologies in the marine sector. Near net-zero well to wake solutions do exist, including renewable LNG,
+renewable diesel, and biodiesel. While their use may allow BC Ferries to report reductions in GHG emissions,
+they do result in exhaust emissions. These emissions are offset by the source carbon for the fuel being extracted
+from the atmosphere, hence why they are considered ‘net-zero’ emission fuels. How close they come to net-zero
+depends on the carbon intensity rating of the fuel used.
+
+Electrification, on the other hand, does offer a real and effective way to reduce well-to-wake GHG emissions and
+eliminate all tank-to-wake GHG emissions. The use of electricity for propulsion results in zero emissions from the
+vessel, with the only emissions being associated with electricity generation and transmission.
+
+The design requirements require GHG emissions to be reduced by 75% during normal operations. In addition,
+the energy source must be projected to be available in BC in 2030. Thus, only RD, BD, RNG, and grid electricity
+were identified as the feasible options.
+
+The consultants agree that BC Ferries has conducted a thorough review of the available energy sources for the
+NMV program. In addition, it has conducted GHG emissions analyses to help inform decision making. The
+analyses conducted appear to align with industry standard practices.
+
+Energy pathway
+BC Ferries has identified the only feasible pathway to zero tank to wake emissions as all-electric propulsion. All-
+electric propulsion is assessed as not immediately available due to infrastructure upgrade requirements. Thus,
+a pathway to electrification via fuel-based propulsion is necessary.
+
+BC Ferries has evaluated two potential pathways to electrification:
+
+     Single fuel (RD/BD) hybrid  Refit  All Electric Propulsion
+
+     Dual fuel (RNG with ULSD/RD/BD) hybrid  Refit  All electric propulsion
+
+Both pathways would have approximately 10MWh of batteries initially in hybrid mode, and would have an
+additional 50MWh of batteries fitted (60 MWh total) at the electrification refit.
+
+BC Ferries elected to eliminate LNG/RNG as a fuel source and energy pathway option. Key factors in this decision
+are the prohibitive cost and relative scarcity of RNG, and the additional costs associated with the conversion to
+electric operation. The consultants agree with this decision.
+
+
+
+
+                                                                                                                  11
+Propulsion system
+Four principal propulsion system arrangements were developed and analyzed in detail. These include (1) Diesel-
+Hybrid, (2) Dual Fuel Diesel-LNG Hybrid, (3) Dual Fuel Diesel-Methanol Hybrid, and (4) All-Electric. Other
+propulsion systems were investigated but deemed not feasible. As noted previously, BC Ferries has elected to
+proceed with a diesel hybrid design.
+
+BC Ferries has settled on an arrangement with four diesel gensets, 18 battery rooms, and 4 main switchboard
+rooms. This configuration allows for the installation of 10MWh of batteries initially, and provides space for
+60+MWh in total. The use of four gensets provides a high degree of reliability and redundancy.
+
+Fuel storage is provided in two main fuel tanks, plus fuel service and settling tanks and urea tanks. SCRs are
+provided in the exhaust casing to reduce the NOx emissions. All that is required to achieve electrification is the
+installation of additional batteries and the shore charging connections.
+
+Propulsion-assisting systems were investigated to understand the potential to integrate them on NMV, but
+ultimately not selected due to lack of technical maturity, operational challenges, or lack of benefit vs costs.
+
+A diesel electric propulsion system is a system that BC Ferries is familiar with, as the Coastal Class vessels have
+such propulsion. BC Ferries is also familiar with hybrid propulsion, as the new Island Class vessels have a diesel
+electric hybrid configuration. Other vessels in the fleet (e.g. Salish Class) also utilize electric motors for
+propulsion.
+
+The combination of a diesel electric hybrid propulsion system with four gensets and four independent
+azimuthing thrusters will provide high level of reliability. The vessel will be able to operate with one or more
+gensets out of service, or one thruster out of service, or perhaps even both, and will likely still be able to
+maintain service schedules. This configuration also allows some maintenance to be carried out with the vessel
+still in service.
+
+BC Ferries conducted detailed propulsion analyses for the selected options, including assessing different engine
+types and sizes, different battery sizes, and different shore charging options for plug-in hybrid & all-electric
+operation.
+
+The consultants agree that BC Ferries did undertake a robust analysis considering a wide range of factors in the
+selection of the diesel electric hybrid propulsion system for the NMV. All reasonable and feasible options were
+considered in this analysis. In addition, the consultants agree that the chosen propulsion system represents the
+best option for the propulsion of the NMV.
+
+
+Risk and reliability
+BC Ferries indicates that it has considered the following risks when selecting the diesel electric hybrid
+propulsion system:
+
+     General project risks that be impacted by the selection of diesel-electric propulsion:
+            Material/equipment availability
+            Readiness for vessel introduction (training)
+            []
+            Training package availability
+
+
+
+                                                                                                                     12
+          Class and regulatory approvals.
+
+     Risks specific to diesel-electric propulsion:
+          []
+
+Diesel electric propulsion is a well proven propulsion system design and is assessed as low risk.
+
+Hybrid propulsion is an incremental improvement to diesel electric propulsion, whereby the diesel generators
+can be run at constant load and at their most efficient operating point, regardless of the stage of a crossing the
+ferry is at and the power demand of the vessel. Excess power can be stored in the batteries and can be drawn on
+demand from the batteries. Hybrid propulsion systems are now a mature and low-risk technology, with proven
+environmental benefits.
+
+BC Ferries has not discussed explicitly how the reliability of a diesel electric hybrid propulsion system compares
+to other propulsion configurations. However, the use of a diesel electric hybrid propulsion system does allow for
+improved reliability in other areas as noted below:
+
+ “BC Ferries designed the NMVs to improve overall resiliency – and hence reliability – which helps to ensure service
+ delivery and the financial returns necessary to keep the balance of the ferry system affordable. For example:
+
+    −   The four propulsors will provide a stepped level of redundancy not typically seen in major vessels, allowing
+        the potential for operations to continue even if a single propulsor failed; and,
+
+    −   The NMV Project has written requirements and selected notations that will improve vessel reliability by
+        identifying critical components, developing maintenance plans, selecting appropriate quantities of
+        spares, and training BC Ferries employees on the maintenance needs.”
+
+BC Ferries indicates that it plans to incorporate condition-based maintenance into the maintenance planning
+for the NMV’s. This approach is a change from the long term planned maintenance that is typically carried out on
+existing vessels, and will result in maintenance being carried out when it is needed rather than when it is
+scheduled. This is the modern approach to maintenance, and all the major classification societies have
+rules/standards/guides in this respect. This approach should result in improved vessel reliability, at least in
+theory.
+
+The selection of a diesel electric hybrid design represents a low-risk solution for BC Ferries.
+
+
+Route suitability
+BC Ferries proposes to use the NMV design presented on Routes 1, 2 and 30.
+
+BC Ferries has proposed a large vessel design that is comparable to the Spirit class vessels in displacement, AEQ
+capacity, and passenger capacity. The vessel is designed to fit into BC Ferries’ major berth standard. In addition,
+the double ended design avoids the need to turn the vessel around at each end of the crossing. Thus, the vessel
+design is inherently suitable for operation on Route 1 where the Spirit class vessels currently operate. The
+improved manoeuvrability will also be an asset when navigating active pass and berthing at both ends of the
+route, particularly in adverse weather. For Route 30, the vessel design represents an increase in size and
+capacity. However, BC Ferries indicates that the berth configuration is suitable for this vessel design, and the
+larger vessel will provide increased capacity on this route.
+
+
+
+                                                                                                                  13
+BC Ferries has demonstrated that the NMV will be operating and be operable on Routes 1 and 30 as intended.
+The Commission’s consultants can see no impediment to this and concur that the vessel design is suitable for
+the intended routes.
+
+
+Consultants’ Assessment – Vessel Design
+The process of elimination has resulted in BC Ferries determining that a diesel electric hybrid vessel design, with
+battery space for future full electrification, is the only feasible and practical solution available for the propulsion
+of these vessels with a practical pathway available to full electric operation. The design utilizes an energy
+efficient hull form with 4 independent azimuthing thrusters, and passenger and vehicle capacities in line with
+those of the largest existing vessels operated by BC Ferries, the Spirit class vessels.
+
+The BCFC consultants agree with the design that BC Ferries has developed for the NMV and support the
+conclusions made during the design process.
+
+
+
+
+                                                                                                                     14
+3 Capital Cost Estimates
+
+ BC Ferry Commission Questions:
+ “The estimated capital cost for the Project is different from what was included in the performance term 6
+ submission. Has BC Ferries clearly demonstrated the reason for the revised capital cost? Has BC Ferries
+ made sufficient efforts to mitigate cost increases?”
+ “Is the Project capital expenditure estimate based on best practices for estimating major capital projects
+ and based on reasonable assumptions?”
+ “Does the project include reasonable contingencies?”
+
+
+
+
+Reasons for price increases
+[]
+
+Mitigation of cost increases
+With regard to whether costs were considered as part of the design, BC Ferries has advised that:
+
+     “The principle approach to achieving affordability in the Project is through procurement design rather than
+     through changes to physical design. BC Ferries expects to achieve cost savings through a competitive
+     procurement process. The Company is currently seeking a wide range of proposals for the NMVs from a number
+     of leading shipyards. By providing a consistent basic design package as the basis for proposals, BC Ferries
+     intends that the shipyards will be compelled to offer the best price as they are in competition with each other.”
+
+BC Ferries has also engaged external consultants to conduct and evaluate the amenities design. The review of
+on-board amenities sought to find the appropriate balance between affordability, profitability, customer service
+and environmental sustainability. BC Ferries evaluated options and amenities based upon: net revenues and
+margin; labour positions required; number of passengers able to be served and accommodated; energy demand
+to deliver the service; and anticipated customer satisfaction.
+
+In the shipbuilding RFP, BC Ferries has provided the shipyards with flexibility to suggest modifications to the
+basic design that would reduce the cost of the vessels.
+
+
+Adherence with best practices, reasonableness of assumptions
+[]
+
+Sensitivity analysis was conducted to demonstrate how changes in assumptions would affect forecasted costs
+and the net present value (“NPV”). [ ]
+
+[]
+
+
+
+
+                                                                                                                    15
+Inflation was addressed through the shipbroker and third-party shipyard consultancy estimates for the NMV
+shipyard contract costs at the time of the anticipated contract signing. (Refer to Chapter 10, Risk Assessment, for
+further discussion.)
+
+Extensive sensitivity testing of the simulation model was conducted, which resulted in a capital project
+contingency (not including foreign exchange contract contingency) for the most likely outcome that was similar
+to the output of the BC Ferries’ internal contingency calculator.
+
+[]
+
+
+Contingencies for vessel construction cost estimates
+[]
+
+An initial [ ] was derived using BC Ferries’ internal contingency calculator. An independent consultant was
+retained to review the initial contingency calculation and explore alternative methods. A simulation model
+included consideration of the following key components:
+
+      []
+
+The resulting contingencies included:
+
+      []
+
+
+Consultant’s Assessment – Capital Cost Estimates
+[]
+
+In the consultants’ view, BC Ferries has taken reasonable measures to mitigate shipbuilding cost increases
+where possible. These measures included assessing the affordability and profitability of the amenities provided,
+and providing the shipyard with the option to propose cost reduction measures.
+
+[]
+
+The contingencies included in the budget are assessed as being generally reasonable and methodologies used
+to estimate contingencies are consistent with best practice, with some exceptions as discussed in Chapter 10.
+
+[]
+
+
+
+
+                                                                                                                16
+4 Operating Costs
+
+ BC Ferry Commission Questions:
+ “Has BC Ferries sufficiently considered all operating costs and other impacts of operating a larger ferry with
+ Diesel/electric propulsion? Are those estimates reasonable?”
+
+
+BC Ferries has developed a detailed financial forecast of its operating costs (OPEX) and capital upgrade
+requirements for the proposed NMV program (Option 2), including:
+
+      []
+
+      []
+
+[]
+
+BC Ferries has accounted for operating diesel electric hybrid vessels through the design of the vessel. As noted
+previously, the implementation of hybrid propulsion system will allow the vessels to use smaller more efficient
+engines, and to operate them continuously at their most efficient load point. Peaks and troughs in demand will
+be accommodated by the battery pack, providing additional power when needed, and recharging from the
+gensets (engines) when the demand is low. This feature will make fuel consumption easier to predict and
+manage.
+
+BC Ferries plans to operate the new major vessels using a variety of fuel sources, including electricity. [ ]
+
+[]
+
+[]
+
+BC Ferries has performed and submitted a detailed financial analysis for various vessel configurations,
+deployments and fuels. This analysis includes account for all aspects of OPEX discussed above. This financial
+analysis compares various options such as building 7 vessels, 6 vessels, 5 vessels (preferred) and 4 vessels, as
+well as differing fuel sources (ULSD, B100, RD100, RNG, plus electrification).
+
+
+Consultant’s Assessment – Operating Cost Estimates
+[]
+
+Based on our review of the materials provided, the consultants’ assessment is that BC Ferries has considered the
+major aspects of building and operating diesel electric hybrid vessels in its submission. The estimates and
+analyses appear reasonable, and provide a comprehensive comparative analysis of the relative operating cost
+outlook for the various options.
+
+
+
+
+                                                                                                                   17
+At the same time these analyses are based on projected future price levels for vessel operating, maintenance
+and repair services, which have escalated significantly in recent years. Future increases in price levels are likely
+to differ in absolute terms from those assumed by BC Ferries, and thus the analyses should be considered
+mainly for the purposes of comparing vessel replacement options, rather than as indicators of future price
+levels.
+
+
+
+
+                                                                                                                   18
+5 Greenhouse Gas Emissions
+
+ BC Ferry Commission Questions:
+ “Has BC Ferries demonstrated what the reduction in greenhouse gas emissions is expected to be if the
+ vessels are operated on diesel (before electric infrastructure is in place) and what the reduction will be once
+ the vessels operate on electricity? Are the estimates based on sound assumptions?”
+ “Does the consultant agree that the proposed technology is the best option for BC Ferries to reduce GHG
+ emissions?”
+
+
+
+In its s.55 Application, BC Ferries has evaluated the emissions of its existing major vessel fleet of 11 vessels
+operating on fossil-based diesel and LNG, versus a fleet of nine NMV’s operating on B100 and three Coastal class
+vessels operating on fossil-based diesel in FY2050. [ ]
+
+As illustrated in Exhibit 5a, the target is for well to wake emissions to be reduced from 330,000 tCO2e in 2025 to
+39,000 tCO2e in 2050.
+
+Exhibit 5a – Greenhouse gas emissions – current and target emissions
+
+                                                                                 New 12 Vessel Fleet in 2050
+                                       Existing 11 Vessel Fleet in 2025
+                                                                                    (Pre-electrification)
+
+ Major Vessel Fleet                      6x C-/V- Class vessels (ULSD)                         []
+                                             2x Spirit Class (LNG)                             []
+                                            3x Coastal Class (ULSD)
+ GHG Emissions (tCO2e/year)
+  • Tank to Wake                                   261,000                                   46,000
+  • Well to Wake                                   330,000                                   39,000
+
+
+
+These reductions include a credit against the GHG emissions generated from combusting biodiesel, based on
+the CO2 captured from the atmosphere in producing the feedstock to produce the fuel. This credit is aligned
+with the standards employed by ISO 14040 and IMO MEPC.391(81).
+
+
+Consultants’ Assessment - Emissions
+BC Ferries’ assessment is that using B100 biodiesel as the fuel for the NMVs will result in a reduction in tank to
+wake GHG emissions of up to 90% compared to fossil-based diesel fuel. This calculation is carried out in
+accordance with industry standard practice.
+
+
+
+
+                                                                                                                     19
+The actual emissions reduction achieved when operating on bio-diesel or renewable diesel will depend on the
+fuel blend used. The emissions factors used by BC Ferries for biofuels may be somewhat optimistic. However,
+even considering more conservative emissions factors, the emissions savings of B100 biodiesel or RD 100
+renewable diesel over conventional ULSD will be significant. These emissions savings will be reduced as the
+percentage of biodiesel or renewable diesel in the fuel blend is reduced.
+
+BC Ferries states that all-electric operation will reduce tank to wake GHG emissions to zero. The well to tank
+GHG emissions for all-electric operation are not calculated by BC Ferries, but Exhibit 5b summarizes the
+consultants’ estimates of this. Note that more conservative emissions factors are used for biodiesel.
+
+Exhibit 5b – Estimated annual well to wake emissions for the major vessel fleet, before and after
+electrification
+
+                                                                  CO2 emissions (tCO2e/year)
+ Energy sources
+                                                   Before Electrification (2030)     After Electrification (2032)
+ ULSD & LNG                                                  341,000                           184,000
+ B100, LNG & electricity                                     112,000                           73,000
+
+BC Ferries proposes to use hybrid power plants on board the new vessels. This approach will enable these
+vessels to use smaller diesel engines, which in turn will reduce the fuel consumption in comparison to direct
+drive diesel engines or non-hybrid diesel electric installations.
+
+The NMV program will ease pressure on fuel (i.e. energy) consumption (and thus achieve GHG emissions
+reductions) by implementing the following technologies:
+
+     Advanced, highly efficient hull design.
+
+     Highly efficient four-propulsor design.
+
+     Highly redundant and efficient propulsion plant design.
+
+     Highly efficient heating and cooling system design.
+
+BC Ferries has concluded these measures will substantially contribute to reduced GHG emissions. These findings
+and conclusions are in line with industry experience, and the Commission’s consultants agree with them.
+
+
+
+
+                                                                                                                    20
+6 Replacement Options
+
+ BC Ferry Commission Questions:
+ “Has BC Ferries considered all reasonable options for replacing aging vessels and is the identified preferred
+ option, in the opinion of the consultant, the best option?”
+ “Will the new major vessels provide flexibility to accommodate future changes in the mix of traffic (i.e., more
+ foot passengers, fewer cars)?”
+
+
+
+
+Options identified in BC Ferries’ s.55 Application
+BC Ferries’ s.55 Application of December 13, 2024 (the Application) proposes program to replace the six oldest
+legacy vessels in its 11-vessel Major Routes fleet, between fiscal year 2030 (FY30) and FY37. The Application
+initially identified four options for Phase 1 of the proposed new major vessel (NMV) program:
+
+     Option 1 – “Build 7”. This option would replace all six vessels, also procuring an additional seventh
+      vessel, increasing the fleet size to 12 vessels in a one-phased program. The new vessels would be
+      received at six-month intervals starting in Spring 2029 (early FY30).
+
+     Option 2 – “Build 5”. This option, preferred by BC Ferries, would replace the oldest four legacy vessels
+      with five new ones in Phase 1 of the NMV program, increasing the fleet size to 12. The two other legacy
+      vessels would subsequently be proposed for replacement in Phase 2.
+
+     Option 3 – “Build 6”. This option would replace five legacy vessels with six new vessels in Phase 1 of the
+      of the NMV Program, and replace the sixth legacy vessel in a one-vessel Phase 2.
+
+     Option 4 – “Build 4.” This option would replace four legacy vessels in Phase 1, before replacing the
+      remaining two legacy vessels with three new vessels in Phase 2.
+
+All of the four options submitted envisage replacing the existing six legacy vessels with seven NMV’s by the end
+of Phase 2, increasing the major vessel fleet size from 11 to 12. Thus, the four options as initially submitted on
+December 13 vary mainly in terms of the proposed timing of the vessel retirements and additions, i.e. during
+either Phase 1 or Phase 2.
+
+
+Options initially shortlisted for development and review
+In its Application, BC Ferries withdrew Options 1 and 3 from consideration indicating that it had decided to life-
+extend the two newest of the six legacy vessels (Queen of Surrey and Queen of Oak Bay, both built in 1981). In its
+Application, BC Ferries indicated its preference for Option 2 (Build five now, two later) over Option 4 (Build four
+now, three later.)
+
+
+
+
+                                                                                                                   21
+At the Commissioner’s direction, another option, Option 4b, was developed by BC Ferries. Under Option 4b,
+Phase 1 of the NMV program would be the same as for Option 4, with four vessel replacements. However, in
+Phase 2, the two legacy vessels would be replaced by two new vessels rather than three, keeping the fleet size at
+11.
+
+BC Ferries also developed an additional option, Option 2b, in which Phase 1 of the NMV program would be the
+same as for Option 2, temporarily increasing the fleet size to 12. However, in Phase 2 the other two remaining
+legacy vessels would be replaced by only one new vessel, returning the fleet size to 11.
+
+Exhibit 6a illustrates the timing and level of increased capacity for Options 2, 4, and 4b, during the peak season
+when all vessels are available for service. Option 2b, not illustrated, would follow the blue line through FY36,
+before dropping in FY37 to follow the green line.
+
+Exhibit 6a – Major Vessel Fleet – Peak Season AEQ Capacity – Options 2, 4, and 4b
+
+
+
+
+                                                                                                                 22
+Description of shortlisted options
+Option 2 – “Build 5” in Phase 1, two in Phase 2 (12-vessel major fleet)
+Under its preferred Option 2, BC Ferries would retire and replace its four oldest major vessels with larger new
+ones, also adding a fifth new major vessel to permanently increase its major vessel fleet size to 12. The new
+vessels would each have an AEQ capacity of 360, replacing vessels with AEQ capacities of between 254 and 316.
+Each new vessel would have a potential passenger and crew capacity of up to 2,100, representing an
+approximately 40% increase over the capacities of the vessels being replaced.
+
+The first new vessel would be targeted for delivery in early FY30 (Spring 2029), with subsequent deliveries being
+received at approximately six-month intervals. To achieve the 12-vessel complement by the Summer (Q2) of
+FY30, the first vessel retirement would not be undertaken until the second new vessel entered service. The
+fourth and final vessel retirement in Phase 1 would be undertaken after the fifth new vessel entered service. As
+illustrated in Exhibit 6a (blue line), Option 2 is projected to achieve an approximately 19% increase in the AEQ
+capacity of the major vessel fleet during Phase 1 of the NMV Program. Approximately 8% of the capacity
+increase would be due to the larger size of the replacement vessels, and 11% due to the additional vessel.
+
+The additional new vessel would be stationed at Tsawwassen, at a new lay-by (not part of the Application), and
+would be used to (1) provide peak-period services, (2) relieve vessels being taken out of service for maintenance
+upgrades, and (3) provide available spare capacity in the event of a vessel breakdown.
+
+Beyond the scope of its current Section 55 application, BC Ferries would also plan to retire and replace two
+other major vessels in FY36 and FY37, in Phase 2 of its NMV program – further increasing the AEQ capacity of the
+major vessel fleet to 22% above 2025 levels.
+
+Option 4 – “Build 4” in Phase 1, three in Phase 2 (12-vessel major fleet)
+Under Option 4, BC Ferries would put four new vessels into service on the same schedule as Option 2, but would
+not procure a fifth vessel in Phase 1. Older vessel retirements would be undertaken upon putting a new vessel
+into service, and the major vessel fleet size would remain at 11. As illustrated in Exhibit 6a (green line), total
+AEQ capacity would increase by approximately 8% in Phase 1, reflecting the larger capacity of the replacement
+vessels.
+
+BC Ferries would replace the remaining two legacy vessels with three NMVs in Phase 2, increasing the fleet size
+to 12, and achieving the same 22% peak season AEQ capacity as Option 2.
+
+The main difference between Options 2 and 4, is in the timing of the increase in fleet size from 11 to 12. Option 2
+increases the fleet size and achieves most of the AEQ increase in Phase 1, while Option 4 achieves most of the
+AEQ increase in Phase 2.
+
+Options 4b – “Build 4 plus 2” (11-vessel major fleet)
+At the Commission’s request, BC Ferries has also analyzed the financial outlook for a variation of Option 4 that
+leaves the fleet size at 11. Under Option 4b, BC Ferries would still replace the four legacy vessels with four new
+larger ones in Phase 1 (as in Option 4), but in Phase 2 would only replace the two remaining legacy vessels, not
+adding a third vessel. Option 4b would achieve the same 8% capacity increase in Phase 1 as Option 4, but a
+much smaller 3% increase in Phase 2, bringing the total capacity increase to 11% above current levels.
+
+
+
+                                                                                                                  23
+Option 2b – “Build five” in Phase 1, one in Phase 2 (temporary 12-vessel fleet)
+BC Ferries has also developed Option 2b, under which five new vessels would be added to replace the four
+legacy vessels during Phase 1 of the NMV program, temporarily increasing the vessel fleet size to 12, and
+providing capacity as indicated in Exhibit 6a (blue line) during Phase 1. If BC Ferries traffic increases do not
+materialize when Phase 2 is commenced, only one new vessel would be procured to replace the two retiring
+vessels in Phase 2, returning the fleet size to 11, with an AEQ capacity 11% higher than current levels.
+
+
+Capacity increases for different traffic mixes
+Exhibit 6b presents a summary of the peak period capacity increases under each option, if all vessels are
+available for service, by type of traffic. In summary:
+
+     Vehicle (AEQ) capacity increases by 8% to 19% (depending on fleet size) over current levels in Phase 1,
+      and by 11% to 22% over current levels in Phase 2.
+
+     Passenger and crew capacity increases are significantly higher, increasing by 16% to 28% in Phase 1,
+      and by 23% to 35% over current levels in Phase 2.
+
+     Commercial vehicle capacity increases are even higher, increasing by 22% to 35% in Phase 1, and by
+      38% to 51% over current levels in Phase 2.
+
+Exhibit 6b – Impact of NMV Program Options on Major Vessel Fleet Carrying Capacity
+
+                                  2025               End of NMV Phase 1                 End of NMV Phase 2
+                                Current        Options 2/2b      Options 4/4b      Options 2/4      Options 2b/4b
+                               Situation          “Build 5”        “Build 4”         (twelve)          (eleven)
+
+ Fleet Size                        11                12                11                12               11
+
+
+ AEQ (automobile
+                                  3,422             4,060            3,700             4,166             3,806
+ equivalent) Capacity
+ % increase from 2025                               +19%              +8%              +22%              +11%
+
+ Passenger & Crew
+                                 17,520            22,500            20,400           23,712            21,612
+ Capacity
+ % increase from 2025                               +28%             +16%              +35%              +23%
+
+
+ Commercial Vehicle
+                                   266               358              324               402               368
+ (Semis) Capacity
+ % increase from 2025                               +35%             +22%              +51%              +38%
+
+
+
+
+                                                                                                                   24
+Options not shortlisted
+Consulting team members from 3GA Marine have also further explored the potential to identify options with BC
+Ferries that include further life-extensions of the legacy vessels. As discussed in Chapter 1, we agree with BC
+Ferries that significant further vessel life extensions are impractical, given the legacy vessels’ age and condition.
+
+We also discussed with BC Ferries a number of sub-options –[ ] These decisions will be made in conjunction
+with vessel delivery and retirement timing issues, and are unlikely to significantly impact the analysis of the four
+main options.
+
+
+Consultants’ Assessment – Replacement Options
+The s.55 Application initially considered only options that would increase the major vessel fleet to 12. At the
+request of the Commissioner, BC Ferries also provided information for Option 4b, to replace existing vessels with
+the NMVs, but to keep the fleet size at 11 for now.
+
+With regard to potential future changes in traffic mix, all of the options are assessed as providing sufficient
+additional capacity for increasing passenger and/or commercial goods traffic.
+
+The consultants’ initial assessment, based on information provided through January 2025, was that the four
+shortlisted NMV options (Options 2, 2b, 4, and 4b) represent the most promising options for BC Ferries’ NMV
+program.
+
+[]
+
+
+
+
+                                                                                                                   25
+7 Traffic Demand
+
+    BC Ferry Commission Questions:
+    “Has BC Ferries provided a reasonable long-term forecast of demand on the routes that the NMV program
+    vessels will serve? Does the forecast support the proposed option of the Project? Is the increase in capacity
+    from the additional vessel warranted?”
+
+
+BC Ferries’ fleet of 11 major vessels serves four routes - Routes 1, 2, 3 and 30. This traffic analysis focusses on the
+three routes (1, 2, and 30) that link Metro Vancouver to Vancouver Island, and which accounted for
+approximately 81% of the automobile-equivalent (AEQ) traffic carried by the major vessel fleet in 2024.
+
+Route 3, serving the Sunshine Coast, accounts for 19% of major vessel AEQ traffic count, but is on a much shorter
+route. It serves a very different mix of traffic than Routes 1/2/30, including a significant daily commuter
+component, and will likely not be served by the vessels built in Phase 1 of the NMV program.
+
+
+Historic traffic trends on Routes 1, 2, and 30
+As illustrated in Exhibit 7a, between 2004 and 2024, total AEQ traffic on the three major routes 1, 2 and 30
+combined grew at an average of 0.50% 1 per year – with very significant fluctuations on a year-to-year basis, even
+before considering the pandemic years of FY21 and FY22.
+
+Historic traffic growth rates, relative to fare increases
+As illustrated in Exhibit 7a, the annual AEQ traffic growth rate of 0.5% between 2004 and 2024 has occurred
+during a time when vehicle fares (revenues in constant dollars, per AEQ) have increased by more than 40% in
+“real” terms (net of CPI) – approximately 2% per year. Increases in real fare levels tended to be steeper during
+the first ten years than during the second half of the period, with real fare levels peaking during the pandemic.
+
+Unsurprisingly, AEQ growth rates appears to have reflected the real rates of change in fare levels – with lower
+AEQ growth during periods of higher fare increases (first 10 years), and with higher traffic growth during periods
+of lower fare increases (second 10 years). While the 20-year AEQ growth trend line is only 0.5% per year, the 10-
+year (2014-2024) AEQ trend line (again disregarding the pandemic years) was 1.8% per year. 2
+
+
+
+
+1
+  Linear regression trendlines of the respective indices are used to compare growth rates in the indices. Here, unless explicitly identified as a growth rate at a
+    specific year, the growth rate of a given index over a date range is expressed as the percent per year change at the midpoint (of the date range) of the linear
+    trendline.
+2
+  BC Ferries has also identified several additional important economic factors affecting AEQ volumes during the period. The 2008 financial crisis and subsequent
+    slow economic recovery; the Canadian dollar was at or near parity (well above historical norms) with the US dollar from 2007-2015 - the high Canadian dollar
+    significantly impacted tourism as Canada became much more expensive to American and international tourists, and Canadian tourists had much more
+    purchasing power abroad; gasoline prices rose significantly and stayed high from 2007 - 2015. While these gas prices are the norm today, they were a
+    considerable increase at the time and resulted in a shift from private vehicle passengers to foot passengers. The introduction of TransLink’s Canada Line in
+    2009 shifted a significant amount of Route 1 traffic from vehicle passengers to foot passengers. While this did not affect passenger numbers, it did impact
+    AEQ.
+
+
+
+                                                                                                                                                                26
+Exhibit 7a – Historic traffic, fares, capacity, and utilization trends on Routes 1, 2 and 30
+
+
+
+
+Annual capacity utilization
+BC Ferries has generally deployed its major vessels to deliver service levels and round-trip sailings in accordance
+with the Coastal Ferry Services Contract. BC Ferries reported annual capacity utilization (annual AEQs carried,
+as a percentage of annual AEQ capacity) in the 60% to 70% range between 2004 and 2016.
+
+
+
+                                                                                                                27
+(As illustrated in Exhibit 7a, until 2017 BC Ferries calculated AEQ capacity of the vehicle decks of its vessels based
+on 1 AEQ=5.34 lane metres. However, having identified an underlying trend of customers driving longer
+vehicles, BC Ferries has raised this metric to 1 AEQ=6.1 lane metres from 2017 onwards. This definitional change
+has increased the apparent/calculated utilization by 12.5%.
+
+Whatever the metric, annual AEQ capacity utilization on Routes 1, 2 and 30 has been increasing in recent years,
+reaching approximately 81% in 2024 under the new metric.
+
+BC Ferries’ achievement of increased capacity utilization has been due in part to its pricing and reservations
+strategies to divert more price-sensitive customers away from busy peak-demand sailings, towards less full
+sailings. BC Ferries reports efficiency gains, improved customer experience, reduced customer waiting times,
+and fewer sailing-waits at terminals as a result.
+
+
+CTC traffic forecasts for Routes 1, 2 and 30
+In developing its s. 55 Application, BC Ferries has adopted an AEQ demand forecast generated by a traffic model
+developed in conjunction with its recent Charting the Course (CTC) visioning program. The CTC forecast uses BC
+Stats’ regional population and employment history and projections as key inputs to its forecasts.
+
+The CTC forecast of annual AEQ demand on Routes 1, 2 and 30 combined (red line in Exhibit 7b) equates to a
+growth rate of 1.17% per year in 2025, declining to 1.00% in 2050. This growth rate is much higher than the 20-
+year 0.50% growth rate of AEQs carried of 0.50% per year (black dashed line), but is lower than the trend line
+over the past 10 years (blue dashed line), which has risen at 1.83% per year during a period of generally lower
+real (net of CPI) fare levels.
+
+BC Ferries indicates that “the CTC forecast is ‘Unconstrained’ meaning removing the constraint due to physical
+capacity in the base model year. The model was developed, calibrated and tested for the 2022 base year. The base
+year is unconstrained to reflect what demand would have existed without capacity constraints.” The CTC forecast
+also assumes no major financial crisis or recessions; Canadian dollar to be near current and historical norms,
+leading to strong tourism; no major shocks to gasoline prices; and no major transit infrastructure changes that
+result in a significant modal shift away from passenger vehicles and towards cars. The CTC forecast includes a
+10% latent demand materializing in the peak period. 1
+
+
+
+
+1
+    BC Ferries explains that “unconstraining is only done in the peak period where capacity utilization is highest. To unconstrain the traffic, the 10% latent demand is
+     proportionately applied to each month in the peak period. This means that in total, the peak period has 10 percent latent demand but the latent demand in
+     individual months is weighted by the capacity utilization in a given month. More of the latent demand is concentrated around peak months where capacity
+     utilization is highest.”
+
+
+
+                                                                                                                                                                       28
+Exhibit 7b – Annual AEQ forecasts for Routes 1, 2, and 30
+
+
+
+
+                                                            29
+Consultants’ Assessment – Traffic Forecast
+Traffic forecasts are by their nature speculative, and no forecast can be considered to be absolutely correct or
+incorrect.
+
+Based on our review of BC Ferries long-run traffic growth trends in relation to fare prices, our assessment is that
+BC Ferries actual future traffic levels are likely to be less than those in the “Charting the Course” forecasts. This
+assessment is based on the following considerations:
+
+     The CTC traffic growth forecasts are much higher than BC Ferries’ actual 20-year trends.
+
+     While the CTC forecasts are somewhat lower than 10-year trends, this growth has occurred during a
+      period of relatively modest (and in some years negative) fare increases, net of consumer price inflation
+      CPI). After adjusting for CPI, customer fare levels in 2024 were approximately equal to those in 2014.
+
+     []
+
+     They are also before considering possible future initiatives by BC Ferries, TransLink, and other agencies
+      to further shape passenger vehicle traffic demand to and from Vancouver Island – including for example
+      transit improvements to encourage modal shifts, plus other initiatives to reduce the share of ferry
+      travellers requiring roll-on passenger vehicle service.
+
+
+
+
+                                                                                                                   30
+8 Need for additional vessel
+
+  BC Ferry Commission Questions:
+  “Has BC Ferries demonstrated that there is a net benefit to adding an additional major vessel to the fleet?
+  Has BC Ferries considered all reasonable options for providing resiliency and is the identified option of one
+  additional vessel, in the opinion of the consultant, the best option?” Has BC Ferries provided a reasonable
+  long-term forecast of demand on these routes? Does the forecast support the proposed option of the
+  Project? Is the increase in capacity warranted? Is the increase [in] capacity from the additional vessels
+  warranted?”
+  “Has BC Ferries demonstrated what the net financial cost or benefit is of the additional vessel? Are the
+  assumptions reasonable?” “Is the cost-benefit analysis based on sound assumptions, and are the NPV
+  calculations correct and reasonable?”
+
+
+
+Projected increases in traffic volumes
+Exhibit 8a illustrates BC Ferries’ projected traffic impacts under Options 2/2b and Options 4/4b in FY34:
+
+       Under Options 4/4b, the AEQ capacity is projected to increase by 8.1% during Phase 1, while annual
+        throughputs are projected to increase by 1.8%.
+
+       Under Options 2/2b, the AEQ capacity is projected to increase by 18.6% during Phase 1, while annual
+        throughputs are projected to increase by 2.7%.
+
+These projected impacts reflect the seasonal nature of peak-period traffic demand, and also the intended role
+and deployment of the additional major vessel under Options 2/2b.
+
+Exhibit 8a – BC Ferries’ projected FY34 capacity and traffic volumes, under NMV Options 2 and 4
+
+                                                    No NMV Option 2 - Option 4 -   Option 2
+                                                    Program "Build 5" "Build 4"    versus 4   Notes
+Impact on Fleet Size and Capacity
+  Major Vessels in FY34                                   11        12        11
+  AEQ Capacity with all vessels in service            3,422     4,060      3,700
+     Increase in AEQ capacity                                     638        278        360
+        percentage increase                                     18.6%      8.1%       10.5%
+
+Impact on Vehicle Traffic Levels (AEQ 000's)
+  Projected AEQ in FY2034, no NMV (000's)              7,300                                Supplmentary BCFS inform
+      Projected AEQ raffic increase (000's)                       198       129          69 S.55 application, p. 74, Ta
+        percentage increase                                      2.7%      1.8%        0.9%
+Source: s.55 application, especially pages 74-77.
+
+
+
+
+                                                                                                                   31
+Resiliency benefits of an additional vessel
+Under Option 2, Build 5, BC Ferries is proposing to station the additional NMV at Tsawwassen. In addition to
+having additional peak-season capacity, BC Ferries sees two important resiliency benefits from having the
+additional vessel:
+
+      Scheduled vessel maintenance during the off-seasons – BC Ferries proposes to deploy the additional
+       vessel to provide relief service when other vessels are undergoing scheduled maintenance. BC Ferries
+       indicates that, even during the off-season, it needs to have most of its 11 major vessels in service, and
+       that scheduling the fleet’s annual maintenance/repair/refit requirements is a significant challenge.
+       Having an additional vessel to provided relief service would greatly improve BC Ferries’ operational
+       flexibility in this respect
+
+      Unscheduled outages, especially during peak season – The other major resiliency benefit for BC
+       Ferries is to have a spare vessel available for immediate use, in the event of unscheduled outages of any
+       of its other 11 major vessels. BC Ferries points to two examples of significant vessel outages in recent
+       years, both of which fortunately occurred outside of the peak season.
+
+Under Option 4, Build 4, BC Ferries will also achieve some resiliency gains, in terms of the lower likelihood of an
+unscheduled vessel breakdown within the 11-vessel fleet. The four NMV’s will replace four vessels built between
+1964 and 1976 – including the Queen of New Westminster, built in 1964, which was in recent years out of service
+for many months to repair a broken propeller shaft. (Fortunately, the event did not occur during peak season.)
+
+
+Financial impacts of Options 2 and 4
+The incremental financial impacts of Options 2 and 4, including the impact of the additional fifth NMV vessel,
+have been assessed through three lenses:
+
+      Incremental Impacts on financial performance in FY34 – An incremental assessment of the financial
+       impacts of NMV Options 2 and 4 on BC Ferries’s cash flows and net income in FY34, based on
+       information contained in the S.55 Application.
+
+      55-year NPV comparison– A comparison of the long-run NPV differences among the four options, as
+       submitted by BC Ferries in its s.55 Application (Options 2 and 4) and in supplementary information
+       (Options 2b and 4b).
+
+      Impact on equity and debt position in FY32 – An initial comparison of BC Ferries’ net equity and long-
+       term debt, under Options 2/2b and Options 4/4b,
+
+Incremental impacts on FY34 financial performance
+[]
+
+NPV Comparison of Options
+BC Ferries has also developed an NPV comparison of the four options, as illustrated in Exhibit 8c. The cash flow
+comparison is based on a 53-year planning horizon (2025-77), using a risk-adjusted annual discount rate of 7%.
+
+
+
+
+                                                                                                                 32
+The results indicate that, in relation to BC Ferries’ preferred Option 2:
+
+      []
+
+      []
+
+      []
+
+Equity and debt position in FY32, under Options 2 and 4
+BC Ferries’ projection of its financial position in fiscal FY32, at the end of Performance Term 7 and after
+completion of Phase 1 of the NMV, for Options 2/2b and 4/4b, is as follows:
+
+      []
+
+      []
+
+BC Ferries’ financial position with respect to Options 2 and 4 is addressed in the next chapter.
+
+
+Consultant’s Assessment – Additional Vessel
+The consultants’ assessment of the need for a fifth new vessel, as part of its NMV program, is summarized as
+follows:
+
+      Traffic capacity and volumes – Under Option 4/4b, replacing the first four legacy vessels with larger
+       ones will increase AEQ capacity by 8.1%, and is projected to increase annual AEQ traffic by 1.8% - mostly
+       on Route 1 during the peak season.
+
+         Under Option 2/2b, the fifth vessel would increase AEQ capacity by another 10.5%, and increase annual
+         AEQ throughputs by 0.9%.
+
+      Resiliency benefits – The ability to maintain full sailing levels during unscheduled outages represents a
+       valuable “insurance policy” for BC Ferries and its customers – especially during the peak season, when
+       BC Ferries’ major vessel fleet is already operating at or near capacity.
+
+         The increased flexibility in scheduling of off-season maintenance and refits is another potentially
+         significant operational benefit.
+
+      Incremental costs – [ ]
+
+[]
+
+[]
+
+
+
+
+                                                                                                               33
+9 Financial Position, Project Affordability
+
+ BC Ferry Commission Questions:
+ “Based on BC Ferries’ current financial situation and forecast, have they sufficiently demonstrated how the
+ Project will be paid for? Is it affordable?”
+ “What is the impact of the Project on price caps in PT7? Is the impact of the Project on price caps in PT7
+ calculated correctly?”
+
+
+
+BC Ferries’ current financial position and outlook
+[]
+
+
+NMV program affordability options
+[]
+
+
+Consultants’ Assessment – Financial and Program Affordability
+[]
+
+
+
+
+                                                                                                               34
+10 Commercial Risks – Assessment and Mitigation
+
+     BC Ferry Commission Questions:
+     “Have all major risks been identified and quantified? Is there an adequate risk mitigation plan in place to
+     address unexpected cost escalation or delays to ensure a successful implementation of the project and to
+     ensure it is completed on budget?”
+
+
+
+
+BC Ferries Program Risk Assessment
+[ ] The risk assessment appears to have been robust in terms of process involving facilitation of risk workshops,
+engaging a broad spectrum of staff and consultants to provide input and documenting/analysing the outcomes.
+
+Risk Estimation
+[]
+
+Two suggestions regarding the risk assessment methodology:
+
+         Good practice during the risk assessment process is to estimate the cost of mitigating or otherwise
+          managing risk. This then provides a basis for determining whether the cost of mitigation is reasonable
+          given the cost impact of the risk. This can also be used to develop the risk mitigation budget.
+
+         BC Ferries initially used the Method of Moments methodology to assess risks while CJI used a
+          Quantitative Risk Analysis (QRA) methodology in their review of the risk assessment process. 1 CJI
+          commented that the QRA methodology is best practice and recommended that BC Ferries adopt QRA
+          for all projects over $25 million. QRA is better structured to deal with the impacts of skewness in
+          probability distributions. Given that in large projects, the range of potential outcomes tends to skew
+          towards higher negative outcomes, it is recommended that BC Ferries adopt the QRA methodology as
+          their primary risk assessment tool.
+
+Contingencies and Risks
+[]
+
+Comments on Specific Risks
+In general terms the risk register appears to be reasonably complete with appropriate examination,
+categorization and treatment of risks. That being said, there are a few comments on some of the individuals and
+groupings of risk
+
+
+
+
+1
+    BC Ferries | New Major Vessels Business Case – Review of Risk Assessment Process, Collings Johnston, September 2024
+
+
+
+                                                                                                                          35
+Shipbuilding Market
+
+[]
+
+Associated Infrastructure
+
+[]
+
+Program Management
+[]
+
+
+Consultants’ Assessment - Risk
+The risk assessment process used by BC Ferries is assessed as robust, in terms of the process and capture of
+risks in each of the major steps in the lifespan of the NMV program. [ ]:
+
+      []
+
+      []
+
+      []
+
+      []
+
+
+
+
+                                                                                                               36
+11 Procurement
+
+ BC Ferry Commission Questions:
+ “Is the proposed procurement process based on best practice and will it result in good value?”
+ “Is the governance structure appropriate?”
+
+
+
+
+BC Ferries’ procurement process
+Choice of procurement process model
+On previous ferry procurements, BC Ferries has typically used a design-build procurement model. Under this
+model BC Ferries has provided proponent shipyards with its minimum functional and technical requirements,
+operating performance targets, and amenities to be provided in the final design and construction of the vessels -
+requiring the shipyard to develop a concept design as a part of its proposal.
+
+For the NMV Project, BC Ferries has been more actively involved in the design process, prior to procurement,
+shipyard selection, and contract award. Under this model BC Ferries has provided the basic design and detailed
+technical specifications for the NMV as part of the procurement process. Bidders have been required to provide
+final design and a cost estimate. The NMV contract is structured more as it would be under a traditional design-
+build-deliver contract model. This approach results in more of the key risks, including vessel design and
+performance, being fully assumed contractually by the selected shipyard.
+
+The rationale for the choice of model is based on two related considerations:
+
+      []
+
+      []
+
+[]
+
+Comparison with other vessel procurement models
+Other procurement options that could have been used by BC Ferries include design-bid-build and design-build.
+
+In design-bid-build, the owner commissions the design which is completed prior to the procurement for the
+construction of the vessel. Bidders provide their proposals/bids on the basis of this design. Design-bid-build
+has been recently used in the procurement of vessels for both Washington State Ferries (WSF) and
+Newfoundland Labrador Department of Transportation and Infrastructure (NLDTI):
+
+      WSF is procuring five new ferries in a similar timeframe as BC Ferries. The procurement process was
+       structured with WSF having the design completed by a naval architect and then going out with a tender
+       for construction with the lowest cost bidder(s) being selected to build the vessels. WSF will assume the
+       design and specification risk in this process.
+
+
+
+                                                                                                                 37
+         A similar design-bid-build procurement process was used for two new ferries by the Newfoundland and
+          Labrador Department of Transportation and Infrastructure (NLDTI) for the service between
+          Newfoundland and local coastal/island communities. Both vessels were completed and delivered in
+          2015.
+
+              The Newfoundland and Labrador Auditor General noted in a report 1 on the new vessels that noted that
+              several issues were encountered with respect to training, commissioning, warranties, vessel/dock
+              compatibility, design checks and construction checks. NLDTI is responsible for many of these problems
+              which largely arose as a result of the lack of an effective project management process during the
+              construction phase. This was likely exacerbated due to the lack of potential interplay between a design
+              team and the constructor.
+
+A design-build procurement process can often result in lower costs, due to the synergy between the design and
+construction teams, where much of the risk is transferred to the shipyard/designer that would otherwise remain
+with the owner/operator of the vessel.
+
+A design-build procurement process was recently used by Marine Atlantic (MAI) to acquire a new ferry for the
+constitutionally mandated passenger and commercial marine transportation system between Newfoundland
+and Nova Scotia. MAI developed the detailed technical specification for the vessel, but left the design to the
+chosen shipyard.
+
+This procurement process was chosen largely due to MAI’s intent to charter the vessel for an initial 5 years and
+then make a decision to continue to charter the vessel, purchase the vessel or seek a different vessel. Thus,
+while needing to meet MAI’s requirements, the shipyards needed to ensure that the vessel could be used in
+another market if MAI chose to acquire a different vessel.
+
+Governance of the Procurement Process
+[]
+
+Procurement implementation
+[]
+
+Other procurement considerations
+[]
+
+
+Consultants’ Assessment – Procurement
+The procurement model selected by BC Ferries for this procurement is somewhere between a design-bid-build
+and a design-build model. This approach is assessed as appropriate, given the current tight state of the
+shipbuilding market. Having a partial design in hand and then allowing the shipyards to develop the final design
+is assessed as attractive to potential bidders.
+
+
+
+
+1
+    MV Veteran and MV Legionnaire Department of Transportation and Infrastructure Independent Auditor’s Report, Office of the Auditor General, 2019.
+
+
+
+                                                                                                                                                       38
+BC Ferries has adopted a systematic approach to contract management for the procurement process. [ ]
+
+Overall, the procurement process that BC Ferries has selected, and the RFP it has developed, has been generally
+well thought through, with only a few potential issues. It also reflects previous BC Ferries procurement
+experience and aligns well with the realities of the tight shipbuilding market conditions in early 2025.
+
+The BCFC consultants agree with the process that BC Ferries has employed for the shipbuilding procurement
+and are of the view that it is likely to result in BC Ferries receiving good value for money.
+
+[]
+
+[]
+
+
+
+
+                                                                                                             39
+Addendum – Review of BC Ferries’ February 2025
+  Supplemental Submission (March 2025)
+
+[]
+
+
+NPV comparison of Options 4 and 5
+[]
+
+BC Ferries’ sensitivity analysis
+
+[]
+
+Consultants’ sensitivity analysis
+
+[]
+
+
+Other comments
+Other comments with respect to BC Ferries’ February 21 supplemental submission include:
+
+      []
+
+      []
+
+      []
+
+      []
+
+      []
+
+
+Consultants’ Assessment - Option 4 versus Option 5
+[]
+
+On balance, the consultants’ assessment is that BC Ferries’ most prudent course of action is to undertake Option
+4 in Phase 1 of the NMV program, life-extending two legacy vessels as initially proposed, [ ]
+
+
+
+
+                                                                                                             40
+

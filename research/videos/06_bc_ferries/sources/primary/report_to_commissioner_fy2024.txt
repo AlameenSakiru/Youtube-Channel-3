@@ -1,0 +1,2304 @@
+       Fiscal Year 2024 – 2025
+
+
+
+
+Performance &
+Sustainability
+Report
+
+
+
+
+BC Ferries acknowledges the enduring ancestral connections
+of the coastal First Nations, on whose beautiful lands and
+waters
+BC Ferrieswe are privileged to operate every day.
+  Forward-looking                                                     A number of factors could cause actual events or results to
+                                                                      differ materially from the results discussed in the forward-
+
+  statements
+                                                                      looking statements. In evaluating these statements, prospective
+                                                                      investors should specifically consider various factors including,
+                                                                      but not limited to, the risks and uncertainties associated
+  This Performance and Sustainability Report contains certain         with: impact of economic recession, impact of fare increases
+  forward-looking statements. All statements other than               or unforeseen events on customer demand, reliability of
+  statements of historical fact are forward-looking statements.       aging assets, vendor non-performance, constraints on
+  Statements that include the words believe, expect, may,             operations or necessary capital expenditures imposed by
+  will, should, potential, estimate, anticipate, aim, goal, target,   the Ferry Commissioner, capital market access, interest rate
+  plan, predict or other comparable terminology and similar           fluctuations, foreign currency fluctuations, rising fuel prices,
+  statements of a future or forward-looking nature identify           traffic fluctuations, the potential for delays in completion
+  forward-looking statements.                                         of major capital projects, inflation of capital and operating
+                                                                      costs, security, safety, or environmental incidents, confidential
+  Forward-looking statements relate to future events or future
+                                                                      or sensitive information breaches (including cyber security
+  performance and reflect management’s expectations, beliefs
+                                                                      incidents), changes in laws, vessel repair facility limitations,
+  and internal projections regarding our growth, financial and
+                                                                      regulatory changes, changes to taxes, tariffs or duties impacting
+  business risks, results of operations, performance, business
+                                                                      the company or its suppliers, impacts of sanctions and other
+  prospects and opportunities, and industry performance and
+                                                                      compliance legislation on the company or its suppliers, climate
+  trends. These statements are based on information currently
+                                                                      change, risk of global pandemics in the future and the assertion
+  available to management. Some of the market conditions
+                                                                      of Indigenous rights over land use in the province.
+  and factors that have been considered in formulating the
+  assumptions upon which forward-looking statements are               Actual results may differ materially from any forward-looking
+  based include expected global and regional economic activity,       statement. Although management believes that the forward-
+  demographic and ferry traffic trends, Canadian currency             looking statements contained in this Performance and
+  fluctuations, inflation rates, financing rates, fuel costs,         Sustainability Report are based upon reasonable assumptions,
+  construction costs, and the requirements of the Coastal             investors cannot be assured that actual results will be consistent
+  Ferry Act and the Coastal Ferry Services Contract.                  with these forward-looking statements. These forward-looking
+                                                                      statements are made as of the date of this Performance and
+  Examples of forward-looking statements in this document
+                                                                      Sustainability Report, and British Columbia Ferry Services Inc.
+  include, but are not limited to, statements with respect to:
+                                                                      assumes no obligation to update or revise them to reflect
+  fare and reservation models, future traffic volumes, future
+                                                                      new events or circumstances except as may be required by
+  economic conditions and their impact on our financial
+                                                                      applicable law.
+  performance and future investments, anticipated customer
+  demand, expected capacity constraints, anticipated outcomes
+  of the Charting the Course engagement, expected outcomes of
+                                                                      Non-IFRS measures
+  investments in employees and related technologies to improve        In addition to providing measures prepared in accordance with
+  employee experience and service reliability, expected staffing      IFRS, we present certain financial measures that do not have
+  requirements and the impact of retention strategies, expected       any standardized meanings prescribed by IFRS and therefore
+  fuel prices and fuel sources, impacts of vessel electrification     are unlikely to be comparable to similar measures presented
+  on operating costs, the timing and success of transition to         by other companies.
+  alternative energy sources, GHG emission reduction strategies,
+                                                                      These include, but are not limited to, EBITDA (net earnings
+  vessel replacement, repair and planning strategies (including
+                                                                      adjusted for the impact of regulatory assets and regulatory
+  the expected role that BC-based shipyards will continue to play
+                                                                      liabilities (or “rate regulation”) and before interest, taxes,
+  in the ongoing maintenance, engineering, and logistics of our
+                                                                      depreciation and amortization), and average tariff revenue
+  vessels), anticipated impacts of vessel standardization efforts
+                                                                      per vehicle and per passenger. These supplemental financial
+  on costs, reliability and capital plans, expected completion
+                                                                      measures are provided to assist readers in determining our
+  dates of major capital initiatives including the Island Class and
+                                                                      ability to generate cash from operations and improve the
+  New Major Vessel programs, the impact of inflation on capital
+                                                                      comparability of our results from one period to another.
+  investment costs, expected reduction of vehicle space during
+                                                                      We believe these measures are useful in assessing operating
+  upcoming construction at our Horseshoe Bay terminal, expected
+                                                                      performance of our ongoing business on an overall basis.
+  outcomes of Performance Term (PT) 7 review, and future
+  investment strategies, among other statements.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                   BRITISH COLUMBIA FERRY SERVICES INC.
+                                                    Contents
+                                                    Message fromthe Chair & CEO                                       2
+                                                    Introduction                                                      4
+                                                    About BC Ferries                                                  6
+                                                    Our purpose – connecting people & places                          8
+                                                    Our strategic goals                                               11
+                                                    Our service delivery & operations                             12
+                                                    Renewal & modernization                                       22
+                                                    Investing in our team                                         31
+                                                    Achieving financial stability                                 33
+                                                    Engaging with customers & communities                         36
+                                                    Performance against strategic targets fiscal 2025            40
+                                                    Our routes                                                    42
+                                                    Our fleet                                                     43
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                              BRITISH COLUMBIA FERRY SERVICES INC.        1
+      LEADERSHIP
+      MESSAGES
+
+
+
+
+   Message from
+   the Chair & CEO
+
+
+
+
+                                                                              Salish Heron
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT   BRITISH COLUMBIA FERRY SERVICES INC.     2
+      LEADERSHIP
+      MESSAGES
+
+
+
+  As one of the largest ferry systems in the world and an essential     • Introduction of Let’s Connect, our new community
+  public service, we’re proud to connect people, communities and          engagement framework that strengthens how we listen to
+  economies along the BC Coast every day. Last year, we carried           and work with the communities we serve.
+  a record 22.7 million passengers and 9.7 million vehicles, and
+                                                                        • Expansion of Saver fares and other demand-management
+  transported an estimated $8 billion in cargo. For our customers,
+                                                                          tools designed to improve travel certainty and spread traffic
+  our routes are lifelines that enable daily commutes, vital medical
+                                                                          more evenly.
+  travel, tourism, and the movement of goods.
+                                                                        • Significant workforce gains, including a 71 percent drop in
+  This growing demand is welcome but it comes at a time                   crew-related cancellations, through improved planning,
+  when our assets and finances are under real pressure.                   scheduling, and training.
+  Much of our fleet and terminal infrastructure is aging, with
+  some vessels and facilities reaching end of life. This is driving     Looking ahead, our strategic goals will guide us:
+  higher maintenance costs and putting reliability at risk. At the      • Deliver safe, affordable, and reliable service every day as an
+  same time, inflationary pressures on operating costs – fuel and         essential public service for coastal BC.
+  labour in particular – are increasing route losses across much
+                                                                        • Renew and modernize our fleet, terminals, systems and
+  of the network. Of our 25 routes, only one recovers its full cost
+                                                                          tools to meet today’s needs and prepare for future demand.
+  of service from fares; the rest depend on cross-subsidization,
+  provincial service fees, and other government funding.                • Invest in our people to recruit, develop, and retain a
+                                                                          highly engaged workforce while developing a strong
+  The release of this year’s Performance and Sustainability               workplace culture.
+  report coincides with the release of Charting the Course,
+                                                                        • Achieve financial sustainability through partnership with
+  a 25-year vision document created in partnership between the
+                                                                          the provincial government and effective cost management.
+  BC Ferry Authority Board and BC Ferry Services Board. This vision
+  defines the key interests of the public for both BC Ferries and       • Build trust with our people, customers and communities,
+  the broader BC ferry coastal network. It helps to identify both         and advance reconciliation.
+  current and future system needs, with a particular focus on BC’s
+                                                                        • Strengthen customer experience by focusing on affordability,
+  growing population. Investments in future service must be built
+                                                                          simplifying trip planning, enhancing transit integration, and
+  on a strong financial foundation that requires a resolution of
+                                                                          using customer insights and feedback to guide improvements.
+  funding gaps within the existing ferry service system. In coming
+  years, BC Ferries must partner with all levels of government          We know our customers expect and deserve a ferry service that
+  – provincial, federal and local – to determine new sources of         is safe, reliable and affordable. This report shows the progress
+  revenue that will ensure long-term fiscal sustainability of the       we are making, the challenges we face, and the steps we are
+  existing ferry network, keep fares affordable for customers and       taking to ensure BC Ferries continues to support the customers
+  advance the broader public interest.                                  and communities we serve for decades to come.
+
+  In the meantime, we have been making strategic choices to
+  maximize the resources we have. These include delivering
+  $30 million in savings through efficiencies, deferring some capital
+  projects, and focusing investment where it matters most for
+  safety, reliability, and customer experience. At the same time, we
+  are preparing for Performance Term 7 (PT7) – our submission to
+  the BC Ferry Commissioner in 2026 that will outline the funding,
+  fleet renewal, and service plan for the next four-year cycle.
+  Without a sustainable long-term funding model, the pressures on
+  our system will only grow, with our customers facing potential
+  fare increases well in excess of 30% starting in 2028.
+
+  This past fiscal year saw important progress:
+  • Approval of four New Major Vessels to serve our busiest routes,
+    which is a key step in replacing aging ships and adding capacity.
+  • Launch of our Horseshoe Bay Infrastructure Renewal                  Joy MacPhail                       Nicolas Jimenez
+    Program, with major construction scheduled to begin in 2025         Board Chair                        President & CEO
+    to improve safety, efficiency, and on-time performance.             CM, O.B.C.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                     BRITISH COLUMBIA FERRY SERVICES INC.   3
+      INTRODUCTION
+
+
+
+
+              Introduction
+                                                                       Rising maintenance, fuel and labour costs have
+                                                                       challenged our financial performance and have
+                                                                       increased estimates for our planned investments in
+              This Performance and Sustainability Report               terminals and vessels.
+              summarizes our achievements from April 1, 2024 to
+                                                                       We are working both to mitigate some of these
+              March 31, 2025 (fiscal 2025) and outlines key areas
+                                                                       financial pressures and make strategic investments
+              of focus in our plans for the year ahead. While we
+                                                                       in our aging assets. Through it all, we remain
+              have more to do, the report highlights the progress
+                                                                       committed to:
+              we have made when it comes to the service we
+              provide our customers, the workplace we create for       • Delivering a safe and reliable ferry service to
+              our employees, and our social and environmental            our customers – today and for the future.
+              impacts. Our goal with this report is to transparently   • Listening to the feedback provided.
+              share how we are performing, and how we intend to
+              align with our business and sustainability objectives    • Engaging and working with the communities
+              for the year.                                              we serve, including First Nations communities.
+                                                                       • Caring for the environment and reducing our
+              In fiscal 2025, we saw a continuing trend of increased
+                                                                         carbon footprint.
+              ferry traffic with more people choosing to travel
+              with us through the essential public service that we     Our goal is to continue to build a ferry service we can all
+              provide. Like others in the transportation industry,     be proud of.
+              we continued to experience rising costs.
+
+
+
+
+                                                                                                                               Island Discovery
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                       BRITISH COLUMBIA FERRY SERVICES INC.      4
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT   BRITISH COLUMBIA FERRY SERVICES INC.   5
+      ABOUT BC FERRIES
+
+
+
+
+   About
+   BC Ferries
+   For more than six decades, BC Ferries
+   has been serving customers, connecting
+
+
+                                                    37
+   communities, moving essential goods,
+   supporting tourism and strengthening
+   the economy.
+   From our early beginnings with just two          vessels
+   vessels operating on a single route, today we
+   have grown to be one of the largest and most
+   complex ferry systems in the world, with
+   37 vessels supporting 25 routes along 1,600
+   kilometres of coastline.
+
+
+
+                                                    25
+   During fiscal 2025, we transported more
+   people, vehicles and goods than ever before –
+   and those numbers continue to grow.
+   As we look to the future, we are focused on
+                                                    ferry
+   creating a resilient, reliable and affordable
+                                                    routes
+   ferry service.
+
+
+
+
+                                                    47
+                                                    terminals spread
+                                                    over 1,600
+                                                    kilometres
+                                                    of coastline
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT      BRITISH COLUMBIA FERRY SERVICES INC.   6
+      ABOUT BC FERRIES
+
+
+
+
+                                                                         Transporting in 2024-25
+
+
+
+
+       Over
+
+
+       5,500
+       employees deliver
+                                                       22.7
+                                                        million
+                                                                                                     9.7
+                                                                                                     million
+       196,465 sailings –                               travellers                                   vehicles
+       about 538 each day
+
+
+
+
+  Learn more about us…                                                 • The B.C. Ferry Authority is established and governed
+                                                                         by the Coastal Ferry Act. The Authority is responsible
+  BC Ferries is an independent, regulated ferry service contractor
+                                                                         for overseeing the strategic direction of BC Ferries in support
+  that serves the public interest according to the Coastal Ferry
+                                                                         of the public interest, appointing the Board of Directors of
+  Services Contract, the Coastal Ferry Act, and the oversight of the
+                                                                         BC Ferries and for establishing compensation plans for the
+  British Columbia Ferry Commission.
+                                                                         Directors and Executives of BC Ferries. Learn more.
+  • Our Executive Team provides leadership over the operation          • The British Columbia Ferry Commission is an independent
+    of the ferry service. Collectively, they ensure ferry services       regulator that oversees BC’s coastal ferry operators, including
+    continue to provide an essential transportation link for British     BC Ferries. The regulator’s role is to balance the interests of
+    Columbia, connecting communities and supporting the                  ferry users and taxpayers with the financial sustainability
+    movement of vital goods and services. Read their bios.               of the ferry operator. Its primary responsibility is to regulate
+  • Our Board of Directors are stewards of BC Ferries and set the        fares by setting the price cap and to approve major capital
+    strategic direction of the company. The Board of Directors           expenditures.
+    exercises its fiduciary responsibilities by overseeing the         • Our governance structure - Learn more.
+    conduct of the business, supervising management responsible
+    for the day-to-day conduct of the business and endeavouring        • BC Ferries by the numbers - Learn more.
+    to ensure that mitigation plans are in place to address all
+    major risks affecting the business and affairs of the company.
+    Learn more.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                    BRITISH COLUMBIA FERRY SERVICES INC.   7
+      OUR PURPOSE
+
+
+
+
+  Our purpose                                       Our Vision
+                                                    Trusted, Valued
+
+  – connecting
+  people &                                          Our Mission
+
+  places
+                                                    To connect communities and customers to
+                                                    people and places important in their lives.
+
+  We are more than a marine
+  transportation company – we are
+  British Columbia’s marine highway.
+                                                    Our Values
+  It is our vision to be trusted and                Safe
+  valued, as we deliver our mission                 Safety is our highest value.
+  of connecting communities and
+                                                    Caring
+  customers to the people and
+                                                    We operate from a position of kindness
+  places important in their lives.                  and empathy for those who travel and
+  We do this by focusing our                        work with us.
+  core operations on delivering                     Honest
+  safe, reliable, efficient, and                    We conduct business with integrity,
+  affordable service.                               honesty and accountability.
+
+                                                    Collaborative
+                                                    We collaborate with others to enhance
+                                                    the customer experience.
+
+                                                    Respectful
+                                                    Respect is paramount in our
+                                                    interactions with others.
+
+                                                    Sustainable
+                                                    Our environmental, social and economic
+                                                    impacts are central to business decisions.
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                  BRITISH COLUMBIA FERRY SERVICES INC.   8
+      OUR PURPOSE
+
+
+
+
+  Charting the Course
+  The B.C. Ferry Authority supports BC Ferries by overseeing its
+  strategic direction in support of the public interest; however,
+  a formal vision for the interests of the broader ferry system
+  in coastal BC has never been established. In 2023, the boards
+  of BC Ferries Services Inc. and the B.C. Ferry Authority began
+  collaborating on the development of Charting the Course.
+
+  The coastal transportation network is made up of a number
+  of companies that together provide service to coastal BC.
+  Charting the Course will establish a vision for a sustainable,
+  resilient and forward-thinking broader ferry system that not
+  only addresses today’s challenges but is also prepared for
+  the future.
+
+  As the largest service provider in the coastal transportation
+  network, BC Ferries supported this multi-year process to frame
+  its role in delivering on the expectations of ferry users and
+  ferry-dependent communities. This process involved
+  understanding and integrating community insights to shape
+  services and policies that reflect the evolving needs of
+  customers, people and the communities served.
+
+  Through a series of engagement efforts, including workshops
+  and public surveys, feedback was gathered on the goals and
+  priorities of diverse communities for the coastal ferry service.
+  This feedback was used to create the Charting the Course vision
+  and define what is needed to keep people, goods and services
+  in coastal communities connected and moving through to 2050
+  and beyond. Recognizing the challenges and opportunities
+  posed by long-term trends in population growth, affordability,
+  technological advances and climate change impacts, the vision
+  aims to establish a framework for a ferry system that’s
+  sustainable and resilient.
+
+  To support the new long-term planning framework, public
+  feedback helped define the public interest by establishing five
+  broad goals to guide future planning and investment for the
+  coastal ferry system:
+  • Reliable and available.
+  • Safe and comfortable.
+  • Convenient and integrated.
+  • Affordable and efficient.
+  • Environmentally sensitive.
+  In addition to a vision for the ferry system, Charting the Course
+  also includes insights on BC Ferries’ prospective actions to
+  deliver that vision. Our corporate goals and priorities have
+  been established to support achieving the vision set by
+  Charting the Course.
+
+  Learn more about Charting the Course.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                     BRITISH COLUMBIA FERRY SERVICES INC.   9
+      OUR STRATEGIC GOALS
+
+
+
+
+      We are committed to delivering a safe,
+      comfortable and reliable service every day
+      as an essential transportation link
+      for coastal communities.
+      We’re focused on improving the reliability
+      and capacity of our service while keeping
+      costs as affordable as possible.
+      It’s a complex task, but our aim
+      is clear: meet the growing demand
+      on many of our routes, particularly the
+      major routes, provide reliable service,
+      and ensure financial stability through
+      careful planning.
+      To meet our commitments, and the
+      needs of customers and diverse coastal
+      communities we serve, we have adopted
+      six new strategic goals to guide our
+      plans and decisions. These goals reflect
+      our current operating climate and the
+      key priorities of our organization,
+      all while aligning with the Charting
+      the Course vision.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT   BRITISH COLUMBIA FERRY SERVICES INC.   10
+  Our strategic goals
+  Our strategic goals set the direction for all activities at BC Ferries.
+
+
+  Safety | Affordability | Reliability
+  Deliver safe, affordable, and reliable service every day as an essential public
+  service for coastal BC.
+
+
+
+                                                    Renew and modernize our fleet, terminals,
+                      Renew and
+                                                    systems and tools to meet today’s needs and
+                      modernize                     prepare for future demand.
+
+
+
+                                                    Invest in our people to recruit, develop,
+                      Invest in                     and retain a highly engaged workforce while
+                      our people                    developing a strong workplace culture.
+
+
+
+                      Achieve                       Achieve financial sustainability through
+                      financial                     partnership with the provincial government
+                      sustainability                and effective cost management.
+
+
+
+
+                                                    Build trust with our people, customers and
+                      Build trust                   communities, and advance reconciliation.
+
+
+
+                                                    Strengthen customer experience by:
+                      Strengthen                    • Focusing on affordability.
+                      customer                      • Simplifying trip planning.
+                      experience                    • Enhancing transit integration.
+                                                    • Using customer insights and feedback to guide improvements.
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                            BRITISH COLUMBIA FERRY SERVICES INC.   11
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+  Our service
+  delivery
+  & operations
+  Year in review summary (2024-25)
+  Earning the trust of our customers
+  and the communities we serve is a
+
+
+
+                                                    22.7
+  key priority and we’re taking steps
+  toward restoring trust through our
+  commitment to making investments
+  in our fleet, terminal and technology
+  systems to support service delivery
+  and ensure a consistent and                       million passengers
+                                                    up from 22.6 million
+  enjoyable customer experience.                    the year prior.
+  In fiscal 2025, we remained focused
+  on our commitments while carrying
+  more passengers and vehicles,
+  on more sailings, with a higher
+
+
+
+
+                                                    9.7
+  percentage of sailings leaving on-time,
+  while balancing the challenges of an
+  aging fleet and terminal assets.
+
+
+                                                     million vehicles carried
+                                                     up from 9.6 million
+                                                     the year prior.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                      BRITISH COLUMBIA FERRY SERVICES INC.   12
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+196,465 66.6
+         number of sailings                             capacity utilization
+                                                                                   %
+         up from 195,731                                system wide
+         the year prior.                                up from 66.1%
+                                                        the year prior.
+
+
+
+
+ 84                    %
+         on-time performance
+                                                    $
+                                                        8
+                                                        billion cargo carried
+         percentage of sailings departing               (estimated).
+         within 10 mins of scheduled departure
+         time, up from 83.2% the year prior.
+
+
+
+
+$
+   73.3  million in food and retail
+                                                    90,685
+                                                        round trips
+         revenue (after costs)                          2,101 more than the annual
+         up from $70.1 million                          number contractually required
+         the year prior.                                and 205 more than year prior.
+
+
+
+
+2024 – 2025 PERFORMANCE
+  Northern   Adventure  AND SUSTAINABILITY REPORT                         BRITISH COLUMBIA FERRY SERVICES INC.   13
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+      Supporting record
+      traffic in fiscal 2025
+      In fiscal 2025, we travelled with record
+      numbers of passengers and vehicles for
+      the second year in a row, particularly on
+      routes between the Lower Mainland and
+      Vancouver Island – this increase in traffic
+      is part of an ongoing trend in higher
+      demand on BC’s ferry system.
+      Last year, we offered 196,465 sailings,
+      carrying 22.7 million passengers and
+      9.7 million vehicles. This represents an
+      increase from the 22.6 million passengers
+      and 9.6 million vehicles we carried in
+      fiscal 2024.
+      Key areas of focus in enabling this
+      record traffic included supporting fare
+      affordability and incentivizing off-peak
+      travel through discounted fares, offering
+      more reservable spaces enabling more
+      customers to book in advance and
+      travel with certainty, and ensuring
+      system reliability through improved
+      on-time sailings, and scheduling and
+      loading adjustments.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT   BRITISH COLUMBIA FERRY SERVICES INC.   14
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+  System traffic for fiscals 2015 to 2025
+  Vehicles
+
+                                                                                                                       9.7m
+                                                                                                          9.6m
+                                                                                             9.4m
+
+                                                    8.9m       8.9m
+                                            8.8m
+                                                                                   8.5m
+                               8.4m
+                   8.1m
+
+      7.7m
+
+
+
+                                                                           6.8m
+
+
+
+
+      2015         2016         2017        2018    2019        2020       2021    2022      2023         2024         2025
+                                                            Fiscal years
+
+  Passengers
+
+
+
+
+                                                    22.3m                                                22.6m         22.7m
+                                           22.0m              21.7m                         21.6m
+                               21.0m
+                  20.7m
+      19.8m
+
+                                                                                   17.9m
+
+
+
+
+                                                                           13.1m
+
+
+
+
+      2015         2016         2017        2018    2019        2020       2021    2022      2023         2024         2025
+                                                            Fiscal years
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                          BRITISH COLUMBIA FERRY SERVICES INC.   15
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+                                                    Supporting affordability
+                                                    with Saver fares
+                                                    In fiscal 2025, we increased Saver fare spaces by 30% – that’s
+                                                    an addition of 350,000 Saver fares. These discounted fares
+                                                    encourage vehicle-based customers to book ahead and
+                                                    travel during off-peak times including early morning and late
+                                                    evening sailings or midday sailings during the week, improving
+                                                    availability on popular sailings and making better use of fleet
+                                                    capacity. While offering customers discounts on select sailings,
+                                                    these offers also support reducing congestion and wait times by
+                                                    spreading out demand and distributing traffic across sailings on
+                                                    our major routes. While we face challenges with maintaining an
+                                                    aging fleet, we will continue to use every tool we have available
+                                                    to offer a broad range of fare options to better accommodate
+                                                    demand and meet customer expectations.
+
+                                                    While discounted fares and incentives have successfully shifted
+                                                    some demand, peak-season sailings on the routes connecting
+                                                    Vancouver Island and Metro Vancouver still averaged 92% full
+                                                    last year, leaving little flexibility to redistribute travellers. Even
+                                                    with an expansion of Saver fares, demand growth has been
+                                                    outpacing our ability to encourage customers to choose less
+                                                    busy sailings and create available vehicle capacity on our major
+                                                    routes, and we expect it will continue to do so in the future.
+
+                                                    Service reliability
+                                                    In fiscal 2025, 84.0% of sailings departed within 10 minutes
+                                                    of their scheduled departure, which is higher than our result
+                                                    of 83.2% last year. A key driver of our improved on-time
+                                                    performance was adjusted sailing times on many of our inter-
+                                                    island routes, including routes serving Comox, Powell River, and
+                                                    Texada, Gabriola, Thetis, Penelakut, Quadra and Cortes Islands.
+
+                                                    Our on-time performance last fiscal year improved despite
+                                                    moving record traffic. Our ability to sail on-time is impacted
+                                                    by a number of factors, including longer loading/unloading
+                                                    times to accommodate more traffic or customer delays, tighter
+                                                    turnaround schedules and reliability of aging vessel and terminal
+                                                    infrastructure. As maintenance and repair work is performed on
+                                                    berths, this work can also impact on-time performance.
+
+                                                    While on-time sailings improved, sailing cancellations were up
+                                                    21% over the previous year, due to a significantly higher number
+                                                    of severe weather events and mechanical issues resulting from
+                                                    aging vessel and terminal infrastructure. With a higher number
+                                                    of mechanical cancellations, on average, our fleet was available
+                                                    99.34% of the time, down from 99.65% the year prior and the
+                                                    lowest result over the last five years (see Performance Against
+                                                    Strategic Targets Fiscal 2025, page 40). Cancellations due to
+                                                    vessel or terminal availability almost doubled to 1,235 in fiscal
+                                                    2025 from 660 in fiscal 2024.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                   BRITISH COLUMBIA FERRY SERVICES INC.     16
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+  What’s ahead in fiscal 2026                                        Maximizing what we have: managing
+  We are committed to making the investments and changes             demand and optimizing schedules
+  necessary to maintain a reliable and safe ferry system. Over       To meet expected growth in demand for ferry services on
+  the coming year, as we expect to carry even more passengers        our major routes, BC Ferries is taking steps to ensure the
+  and vehicles connecting coastal communities near and far,          system operates as efficiently and reliably as possible.
+  our focus will remain on maintaining and investing in a            Since 2021, we have focused on demand management
+  ferry system that meets the needs of the customers and the         – finding ways to better balance traffic across peak and
+  diverse communities we serve. Examples of service delivery         off-peak periods and optimize the use of existing vessels
+  improvements coming in fiscal 2026 include:                        and infrastructure.
+  • We will increase the passenger capacity on select sailings       A key tool has been the expansion of Saver fares, which
+    between Horseshoe Bay and Bowen Island. This added               offer lower prices for customers who can travel during
+    capacity should help ease demand during peak periods, keep       less busy times. This has helped shift demand away from
+    foot traffic flowing more smoothly through the terminal,         peak sailings, improving overall utilization and reducing
+    and provide greater flexibility for customers.                   pressure when capacity is limited. As a result, on routes
+  • We are adding more travel options for customers travelling       between Lower Mainland and Vancouver Island, BC Ferries
+    between the Lower Mainland and Nanaimo.                          has been able to carry 7% more vehicles with 25% less
+                                                                     customers experiencing sailing waits, and 2,000 fewer
+  • We will introduce a pre-booking only model for all vehicles      sailings going less than 50% full.
+    travelling from Horseshoe Bay to Departure Bay to support
+    our Infrastructure Renewal Program at Horseshoe Bay.             Enhancements to the reservation system and current
+    Drive-up fare options will no longer be available. This change   conditions page on the website have also made travel
+    is designed to prevent traffic congestion, keep customers        more predictable and efficient for customers, while
+    and staff safe, support better traffic flow through the          helping operational teams better plan and allocate
+    terminal during construction, and provide customers with         resources, and improving the overall customer experience.
+    greater predictability.
+                                                                     BC Ferries will continue to refine its demand management
+  As we begin preparing for our upcoming submission for
+                                                                     tools as part of a broader strategy to deliver safe,
+  Performance Term 7 (PT7) to the BC Ferries Commission, which
+                                                                     affordable, and sustainable service – making the most of
+  outlines our investment plans for the four-period from April
+                                                                     every sailing, every day.
+  1, 2028 to March 31, 2032, we are focused on working with the
+  Province to secure a sustainable funding model to address the
+  financial challenges of operating a diverse and geographically
+  spread ferry system in a reliable and adaptable way for
+  our customers.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                           BRITISH COLUMBIA FERRY SERVICES INC.   17
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+  Safe sailing in                                   Employee Safety Index
+  fiscal 2025                                       Employee injury frequency rate times severity
+  At BC Ferries, safety is our highest              rate divided by 1,000 full-time equivalents
+  priority. Our safety practices and
+                                                     1.60
+  programs ensure we continue to deliver
+  safe and reliable service to coastal
+                                                     1.40
+  communities. Over the past 18 years,
+  our internationally recognized and
+                                                     1.20
+  award-winning safety program, SailSafe,
+  has been underlining our commitment
+                                                     1.00
+  to safety as an essential part of our
+  business and daily work.
+                                                     0.80
+
+  In the past year, we conducted:
+                                                    0.60
+
+
+
+  87       bridge simulation training
+  events, up from 77 the year prior.
+                                                     0.40
+
+
+                                                     0.20
+
+
+
+  179
+                                                                                                                                                                ESI F2024 YTD
+                                                                                                                                                                ESI F2025 YTD
+                                                    0.00
+              rescue boat training
+                                                              APR      MAY        JUN       JUL       AUG       SEP       OCT       NOV       DEC       JAN        FEB      MAR
+  simulation events, with an average of
+  four training runs per event in the first         Employee time loss due to injuries decreased 10%, when compared to fiscal 2023. A total of 176 employees were impacted
+                                                    compared to 181 employees the previous year. Between fiscal 2023 and fiscal 2024, the cumulative days lost due to
+  year of operation.                                employee injury claims has decreased from 10,473 to 10,239 days away from work (a 2% decrease). As a result,
+
+
+
+
+  +31k
+                                                    our performance on the Employee Safety Index improved in the past year.
+
+
+
+                    days of safety and
+  operational training for our crews, down
+  slightly from 32,215 days the year prior.
+                                                    Passenger Safety Index
+  In the past year, we achieved a 9.6%
+                                                    Number of injuries per one million passengers
+  improvement in our Employee Safety
+  Index compared to the prior year.                  2.00
+  Our Passenger Safety Index remained
+                                                     1.80
+  low and at the same level as last year,
+  with less than one injury per                      1.60
+  1,000,000 passengers.
+                                                     1.40
+  Our crews also supported emergency
+                                                     1.20
+  responses at sea:
+
+
+
+  +1k
+                                                     1.00
+
+
+                                                     0.80
+                  responded to customer
+  injuries or illnesses.                            0.60
+
+
+
+
+  15     assisted marineemergencies
+  in partnership with the Canadian
+                                                     0.40
+
+
+                                                     0.20                                                                                                       PSI F2024 YTD
+                                                                                                                                                                PSI F2025 YTD
+  Coast Guard.                                      0.00
+                                                              APR       MAY       JUN       JUL       AUG       SEP       OCT       NOV       DEC        JAN       FEB      MAR
+
+
+
+  82     sailings to accommodate
+  BC Ambulance Service or other
+                                                    Passenger injuries in fiscal 2024 were nearly half as frequent as the year prior, decreasing by 46%. A total of 19 passengers
+                                                    were impacted compared to 34 the previous year. Per every one million passengers the above figures combine to make up
+                                                    our Passenger Safety Index (PSI), which has significantly improved this year to 0.84 from 1.58 the previous fiscal. We safely
+                                                    transported higher volumes of passengers with no increase in injuries, resulting in a favorable PSI.
+  emergency services.
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                                         BRITISH COLUMBIA FERRY SERVICES INC.                      18
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+  What’s ahead in fiscal 2026
+  Over the coming year, our focus will remain on supporting
+  a strong safety culture at BC Ferries, by listening closely
+  to the feedback our employees provide and evolving
+  our practices as needed. We will continue to explore
+  opportunities to enhance processes, technology and
+  education programs that support leading safety practices.
+  This includes modernizing our Safety Management System
+  to support ongoing innovation, adaptability and system
+  sustainability into the future. We also will be strengthening
+  and streamlining our return-to-work process to provide
+  compassionate, consistent support for injured employees as
+  they recover and reintegrate into the workforce.
+
+
+
+
+  BC Ferries recognized as
+  ‘vital guardian of the waters’
+  by Life Saving Society
+  BC Ferries has been honoured by the Life Saving Society of
+  BC & Yukon for its sustained commitment to water safety,
+  for the many life-saving interventions carried out annually
+  by our staff and crew.
+
+  In April 2025, the Annual Commonwealth Awards for
+  Honour and Rescue recognized the dedicated efforts of
+  volunteers and celebrated the heroic acts of those who
+  put their lives on the line during water rescues. BC Ferries
+  was presented with the Water Safety Excellence Award for
+  maintaining high standards of safety on the water.
+
+  “BC Ferries is a vital guardian of the waters,” the award
+  citation indicated. “Their rigorous training and commitment
+  to safety prioritizes the well-being of the more than 22
+  million passengers it transfers annually across its fleet.”
+
+  BC Ferries crews and terminal staff undergo extensive
+  marine safety and emergency response training to ensure
+  they can respond quickly and efficiently to incidents. In the
+  past year, BC Ferries was involved in 15 marine
+  rescue incidents.
+
+  We are grateful for the professionalism and selfless actions
+  of our teams and crews who are committed to delivering
+  exceptional service — day in and day out.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                 BRITISH COLUMBIA FERRY SERVICES INC.   19
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+  Connecting with our                                                  Customer service metrics
+                                                                       Our Customer Service Centre
+  customers and customer                                               responded to
+
+  satisfaction and
+  communities
+                                                                       419,065
+                                                                       calls — down from 459,685 in
+                                                                       fiscal 2024. During our peak
+  Over the past year our customer satisfaction scores have
+                                                                       operating season (June to August)
+  improved, coinciding with growth and positive sentiment from
+                                                                       each call was answered within an
+  those interacting with us virtually, through social media and our
+                                                                       average of 75 seconds.
+  customer service centre. Some highlights from this past year of
+
+
+
+                                                                       93%
+  putting customer feedback into action include:
+  • Enhancing the current conditions webpage with a beta
+    experience to provide real-time access to sailing and terminal
+    updates for our major routes.                                      of those surveyed are satisfied
+  • Offering more pet-friendly areas on our outer decks of 17 of our   with their Customer Service Centre
+    vessels serving our busiest routes.                                experience — up from 91% in the
+                                                                       previous year.
+  • Updating our wayfinding signage to improve customer
+
+
+                                                                       84%
+    experience at our major terminals maps to show all washroom
+    and terminal amenity locations. Maps are available on terminal
+    amenities pages on bcferries.com (major routes only) and allow
+    passengers to better preplan their experience.                     customer satisfaction, up from
+                                                                       82% in the previous year.
+
+
+
+                                                                       4.10
+     Social metrics
+
+                                                                       customer satisfaction score,
+                                                                       up from 4.03 in the previous year.
+
+          7% follower growth
+          across all social
+          media channels.
+                                           53% more video views
+                                           across all channels.        5.9
+                                                                       customer complaints per 10,000
+                                                                       passengers, up from 5.6 in the
+                                                                       previous year.
+
+
+
+                                                                       What’s ahead
+                                                                       In the coming year, we will be reviewing
+                                                                       the customer experience. This review
+                                                                       will result in a long-term roadmap
+                                                                       for shaping the vessel and terminal
+                                                                       amenities we offer as well as how
+                                                                       customers interact with the ferry system.
+                                                                       The resulting plan will inform our PT7
+                                                                       submission and support future
+                                                                       funding discussions.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                            BRITISH COLUMBIA FERRY SERVICES INC.   20
+      OUR SERVICE DELIVERY
+      AND OPERATIONS
+
+
+
+
+  Pet experience:                                                   Improving our
+  Customer feedback in action                                       Current Conditions experience
+  Our customers told us that their pets need a better way to        As an essential public service, hearing directly from passengers,
+  travel, and we took steps to make that a reality.                 local businesses and municipal governments better enables us
+                                                                    to provide reliable, efficient connections across the coast.
+  As of this summer, we have outer deck pet areas on 17 of our
+  vessels serving our busiest routes.                               Through a series of in-person and virtual feedback sessions
+                                                                    from community members and interest holders, we heard that
+  What we heard? Since their introduction, the new pet areas        key sailing information was missing in the details we shared on
+  continue to receive high engagement across all social channels    our website.
+  and “pawsitive” feedback from pet owners and their furry
+  friends. Customer satisfaction scores for pet areas have been     What’s new: To address this gap, we’re testing a new and
+  increasing each quarter since the first pilot launched in 2022.   improved Current Conditions beta site, which incorporates
+  The last score reported an overall 9% increase in satisfaction.   customer feedback and offers a more intuitive way to access
+                                                                    real-time sailing and terminal updates for our major routes.
+  What’s next? With the major routes now complete, 2025
+  will see the expansion of an outer pet area to all Salish Class   A test version of this site was launched publicly last fall and
+  vessels serving the Southern Gulf Islands. The Northern           provides more details around the percentage of reservations
+  Expedition and Northern Adventure will also include an            that have been redeemed or those that are still pending and
+  outdoor pet area, available at select times only due to the       may be released after the cut-off time.
+  length of sailings and operational procedures. In total,
+  17 vessels this summer will feature the optional outer deck       Together, these updates aim to give travellers enhanced visibility
+  areas for both pets and their people to enjoy.                    to better plan their journeys.
+
+  Did you know? The number of passengers travelling on              What’s next: While the page is still undergoing testing and being
+  BC Ferries with pets doubled between 2018 and 2024,               refined, we’re inviting customer input through surveys. An initial
+  from 5.5% to 10.5%.                                               survey was completed last year and incorporated minor changes,
+                                                                    including the addition of oversize vehicle space information.
+  Visit our website for pet travel tips.                            A survey over peak season was conducted to validate the
+                                                                    changes made and help determine the timeline for making
+                                                                    Current Conditions enhancements permanent across all routes.
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                 BRITISH COLUMBIA FERRY SERVICES INC.   21
+      RENEWAL AND
+      MODERNIZATION
+
+
+
+
+  Renewal &
+  modernization
+  BC Ferries is a capital asset-intensive
+  business, and we recognize the
+  importance of our vessels and
+  terminals in providing service in an
+  environmentally, financially and socially
+  sustainable manner.
+  We are revitalizing our terminals
+  and expanding our fleet capacity to
+  deliver service availability and address
+  expected future customer demand as
+  our financial capacity allows.
+  This includes investing in improvements
+  to our fleet and terminal infrastructure
+  through repairs and maintenance and
+  purchasing and constructing
+  new vessels.
+
+
+
+
+  What drives our
+  investment decisions?
+  Keeping customers and crew safe and moving, as well
+  as trying to maintain a ferry system that is affordable
+  and sustainable in the long term.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT           BRITISH COLUMBIA FERRY SERVICES INC.   22
+      RENEWAL AND
+      MODERNIZATION
+
+
+
+
+   To support the ferry system, in fiscal 2025,
+   we invested approximately:
+
+
+
+
+          $277
+          million in capital expenditures, including:
+                                                        $153
+                                                        million in annual maintenance expense
+                                                        relating primarily to our vessel and
+          $135 &million in vessel major overhauls
+                 inspection, upgrades and new
+                                                        terminal assets.
+
+                         vessel construction.
+
+
+           $131 million in terminal and fleet
+                maintenance facility-related
+                         improvements.
+
+
+             $11 and
+                 million in information technology
+                      operations systems related
+                         improvements.
+
+
+
+
+                                                                              Island Gwawis and island Kwigwis
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                          BRITISH COLUMBIA FERRY SERVICES INC.   23
+      RENEWAL AND
+      MODERNIZATION
+
+
+
+
+  Fleet Maintenance Unit
+
+
+
+
+  Maintaining and                                                    key component of our commitment to increasing our system
+                                                                     capacity, enhancing our service capabilities and reducing our
+  modernizing our fleet                                              environmental impact. The new Island Class vessels will serve
+  Regular repairs and maintenance are a key part of ensuring         Routes 19 (Nanaimo Harbour – Gabriola Island) and 23 (Campbell
+  our fleet’s longevity and reliability. Passenger ferries need to   River – Quadra Island), with plans for fleet redeployment to
+  be inspected and refitted regularly to ensure they are safe to     address capacity constraints on Routes 6 (Crofton – Vesuvius),
+  transport passengers and cargo, as well as ensure vessels pose     24 (Quadra – Cortes), and 22 (Denman – Hornby). We expect
+  no issue to other marine traffic.                                  that these new vessels will provide both significant capacity
+                                                                     increases and improved travel certainty, particularly during refit
+  To support a growing and aging fleet, we continued our
+                                                                     periods. The new vessels will be in operation by 2027.
+  multi-year, multi-million-dollar investment to rebuild and
+  modernize our ship repair facilities at our Fleet Maintenance      In fiscal 2025, BC Ferries spent approximately $140 million on
+  Unit (FMU) in Richmond. We expect these upgrades to be             vessel repairs, maintenance and upgrades in British Columbia for
+  completed in 2027.                                                 our existing fleet of 37 vessels. These investments help to ensure
+                                                                     our fleet reliability and support the local economy.
+  In fiscal 2025, our teams completed 19 refits of our vessels
+  and performed quarter-life upgrades on the Coastal                 As new vessels are introduced into service, BC Ferries will
+  Renaissance, Coastal Celebration and the Queen of Capilano.        continue to invest locally for their ongoing maintenance,
+  Through carefully scheduling our refits and vessel updates         engineering, logistics and warranty work. In their first ten years
+  and coordinating hundreds of staff, our teams worked               of service, we anticipate investing over $230 million locally
+  creativelyto minimize service impacts to customers,                for refits and scheduled maintenance on the four currently
+  particularly during busy seasons.                                  approved New Major Vessels, and over one billion dollars in their
+                                                                     45-year lifespan. This estimate doesn’t include maintenance
+  We also continued to advance our fleet renewal efforts
+                                                                     and refits for the rest of our fleet, which will continue to drive
+  with contracting for the procurement of four new battery-
+                                                                     additional work and economic benefits for BC’s shipbuilding
+  electric hybrid Island Class vessels. These new vessels are a
+                                                                     and maritime sectors.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                  BRITISH COLUMBIA FERRY SERVICES INC.   24
+      RENEWAL AND
+      MODERNIZATION
+
+
+
+
+  Investing in our ship repair capabilities                                   Investing in BC’s
+  This year, we began the multi-year, multi-million-dollar                    ship repair industry
+  redevelopment of our Fleet Maintenance Unit (FMU). FMU is our               We understand the importance of making
+  primary vessel maintenance and refit facility located at Deas               investments in BC’s marine services, repair
+  Basin in Richmond, near the George Massey Tunnel. This major                and maintenance industry. As the largest
+  redevelopment project will position the facility to provide increased       non-military consumer of ship repair services
+  fleet support into the future. Access to ship repair services is            in the province, we have spent over $1 billion
+  strategically important to our operational stability and financial          in the last 10 years at local shipyards on
+  sustainability. As we modernize and expand our fleet and introduce          dry-dockings and refits, capital upgrades,
+  standardized vessels, we need to maintain our internal ship repair          repairs, and maintenance. Our vessel work
+  capability to support fleet resiliency, flexibility and interoperability,   generates jobs and economic benefits in the
+  while reducing reliance on external ship repair facilities. This            province by regularly engaging other local
+  significant investment will:                                                repair and maintenance services for ship
+                                                                              repair and refit work, including Vancouver
+  • Replace aging infrastructure and modernize the facility to meet
+                                                                              Drydock, Vancouver Shipyard, Victoria
+    the repair and maintenance requirements of contemporary
+                                                                              Shipyard, Esquimalt Drydock Company, Allied
+    equipment and vessels.
+                                                                              Shipbuilders and Point Hope Maritime Ltd.
+  • Correct the existing site layout to make the design more                  BC Ferries has also taken steps to develop
+    productive and efficient.                                                 partnerships to enable other shipyards in
+                                                                              British Columbia to advance their services
+  • Improve employee satisfaction by providing more comfortable and
+                                                                              and expertise. BC Ferries continues to build a
+    modern workspaces and removing frustrating inefficiencies.
+                                                                              network of local marine suppliers to support
+  • Offer new opportunities to employees for further technical growth         its fleet renewal plans and is introducing
+    and specialization helping to recruit and retain the best candidates      local marine manufacturers to international
+    for the facility.                                                         shipyards, enhancing their international trade
+  • Reflect BC Ferries’ commitment to environmental stewardship               and the lifecycle support opportunities for
+    with energy-efficient lighting, heating and cooling systems,              BC Ferries vessels.
+    upgraded site-wide stormwater collection and discharge systems,
+    and remedial environmental compensation of the foreshore and
+    supplement perimeter lands.
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                        BRITISH COLUMBIA FERRY SERVICES INC.   25
+      RENEWAL AND
+      MODERNIZATION
+
+
+
+
+  Coastal class propulsion                                               With the success of the upgrades on the Coastal Renaissance, the
+                                                                         VFD upgrades, which cost approximately $14 million per vessel,
+  system improvements                                                    were completed on the Coastal Inspiration and work on the
+  In the fall of 2024, the Coastal Renaissance was equipped with         Coastal Celebration will be completed next year.
+  two Variable Frequency Drives (VFD) as part of the Coastal Class
+  Quarter Life Upgrade Program. The upgrades were triggered by a         Tackling the challenges of aging vessels:
+  rotor failure in the drive motor on the vessel in the fall of 2023.
+                                                                         a strategic path forward for BC Ferries
+  • The goal of this program is to:                                      BC Ferries faces ongoing challenges with our aging fleet, with 13
+  • Enhance the operational reliability of the Coastal Class vessels,    of our 37 vessels in operation that are more than 40 years old.
+    particularly in confined waters.                                     These vessels create significant operational strain — impacting
+                                                                         everything from maintenance costs and crew resources to
+  • Improve customer and crew comfort by reducing vibrations.            scheduling efficiency and customer experience.
+  • Reduce fuel consumption.
+                                                                         A prime example is the over 60-year-old Queen of New
+  • Decrease stresses on the drive motor rotors.                         Westminster, which had a mechanical failure with the propeller
+  • Reduce noise in the dock and underwater areas.                       and was out of service for almost 200 days last fiscal year. The
+                                                                         need for custom-made parts, combined with complex repairs,
+  These improvements support our efforts to improve fleet
+                                                                         not only increased costs but also disrupted revenue and reduced
+  reliability, safety and sustainability at BC Ferries. At the time of
+                                                                         capacity – highlighting the mounting challenges of an aging fleet.
+  construction of the Coastal Class, high power VFD technology
+  was relatively new and was only about 85% efficient. With the          At the same time, customer demand continues to grow on
+  power electronics now installed, the efficiency on the Coastal         many of our routes. Vehicle traffic increased by 2.0%, and
+  Renaissance has improved to about 97% efficient.                       passenger volumes rose 0.6%, while foot passenger volumes
+                                                                         dropped by 3.3% over the past year. With growing volumes come
+  The new VFD units along with a new set of optimized propeller
+                                                                         longer loading/unloading times, tighter turnaround schedules,
+  blades allow the vessel’s drive motors to operate over a range
+                                                                         and added pressure on terminals and crews. Aging vessels
+  of speeds and blade angles, replacing the legacy system, which
+                                                                         compound these challenges, contributing to mechanical delays
+  had a fixed speed of 140 RPM. This flexibility enables reduced
+                                                                         and service disruptions.
+  RPM, which results in lower fuel consumption by approximately
+  8%, as well as less vibration and noise. A new “quiet” or “whale”      To meet these pressures head-on, BC Ferries is moving ahead
+  mode has been configured, so the propeller can operate with            with our planned fleet renewal program. We expect that our
+  minimal underwater radiated noise when whales are nearby.              newer vessels will be more reliable, offer greater capacity, and
+  This allows for a more comfortable journey for passengers, crew        improve on-time performance. They will also be designed to
+  — and marine life.                                                     withstand higher wave heights – reducing weather-related
+                                                                         cancellations and enhancing safety. Additionally, investments in
+  As part of the project, we’ve also built in additional backup
+                                                                         scheduling optimization and terminal flow improvements will
+  systems, which allow us to start and run the drive motor, even
+                                                                         soon be underway to help BC Ferries serve more customers with
+  on a single generator, in the event of a generator failure. This is
+                                                                         greater consistency.
+  particularly important when navigating tight waters like
+  Active Pass.
+
+
+
+
+  Terminal renewal and electrification                                   planning, regulatory approvals and execution. In fiscal 2025, we:
+  In fiscal 2025, we had over 60 projects underway at various            • Completed upgrades at Swartz Bay terminal to make
+  stages of planning and delivery at 28 of our 47 terminals.               room for Salish Class vessels that travel to the Southern
+  These terminal investment projects range from overhauls and              Gulf Islands.
+  repairs to our marine infrastructure and utilities to full berth
+                                                                         • Replaced the berth at Shearwater Terminal on Denny Island to
+  replacements to support new vessel introductions, including
+                                                                           enable safe and reliable service to resume.
+  preparations for Island Class and New Major Vessel service.
+  Most of our terminal projects span multiple years between              • Made preparations for work at several terminals to support
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                      BRITISH COLUMBIA FERRY SERVICES INC.   26
+      RENEWAL AND
+      MODERNIZATION
+
+
+
+
+     the new battery electric Island Class vessels that will serve                                At Heriot Bay and Whaletown, we have commenced work to
+     the routes between Campbell River and Quadra Island and                                      replace the marine infrastructure to accommodate a higher
+     Nanaimo Harbour and Gabriola Island.                                                         capacity Island Class vessel, and reduce roadway congestion
+                                                                                                  to create safer, easier access to the terminals for vehicles and
+  • Prepared for upcoming berth replacements at Heriot Bay
+                                                                                                  walk-on passengers.
+    and Whaletown to support the introduction of the
+    Island Class and a significant increase in capacity to the                                    We will commence detailed design of our four New Major
+    communities served.                                                                           Vessels — this new build program will be the largest capital
+  • Started a multi-year investment in renewing critical                                          project in BC Ferries’ history. The project plans to deliver new
+    infrastructure at Horseshoe Bay.                                                              vessels to service the busiest routes, addressing the urgent
+                                                                                                  need to replace aging ships, increase capacity on major
+  • Commenced significant maintenance work on our marine                                          routes, prepare for future growth, and improve overall system
+    structures at Langdale, Departure Bay, Tsawwassen, Mill Bay,                                  resilience. The first of these new vessels are expected to enter
+    Brentwood Bay, Denman Island, and Long Harbour.                                               service in 2029, with four operational by 2031.
+
+  What’s ahead                                                                                    We are also upgrading existing vessels, including life-extending
+  We are commencing a significant infrastructure renewal                                          the Queen of Surrey in two phases, with the first phase
+  program at Horseshoe Bay that we expect will span the next                                      commencing in fiscal 2026.
+  five years. Procurement and planning are underway, and
+  dedicated teams will be in place soon to get ready to scale                                     In fiscal 2025, we submitted a request for capital funding to the
+  up work at the terminal.                                                                        BC Ferry Commission seeking approval for the purchase of five
+                                                                                                  New Major Vessels, an investment that we consider to be crucial,
+  Starting fall 2025, major construction activities are planned                                   both to support future demand on our busiest routes as well as
+  to commence at the terminal, including the deconstruction of                                    to take advantage of advantageous pricing that comes with a
+  the elevated concrete holding area and the relocation of the                                    larger vessel procurement program. This request was ultimately
+  terminal’s traffic operations centre. During this phase of work,                                granted for only four of the five requested vessels. We will
+  vehicle space inside the terminal is expected to be reduced by                                  continue to advance the argument for the need for a fifth vessel
+  approximately 25%, with overall vehicle space to remain below                                   and seek opportunities to address this capacity need in a fiscally
+  current levels for several years as construction progresses.                                    responsible manner.
+  We’ll be making changes that are designed to help traffic flow
+  more smoothly in peak times.                                                                    Fleet renewal is not just about replacing vessels — it’s about
+                                                                                                  building resiliency in the system to better enable us to deliver safe,
+                                                                                                  dependable service to coastal communities for years to come.
+
+
+
+
+  Our fleet renewal journey (2016 – 2031)
+                                                                                                                                                  2x new
+                                                                                                                                                Major Vessels
+
+
+                                                                                                                                                   Queen                     Queen
+              Salish Eagle            Island Aurora           Island Gwawis                                                                       of Alberni              of Cowichan
+              Salish Raven          Island Discovery          Island Kwigwis                                                                     retirement                retirement
+
+
+
+      2016                   2018                      2020                    2022               2024             2026                  2028                     2030
+
+                  2017                   2019                     2021                     2023           2025                  2027               2029                        2031
+
+
+    Salish Orca                                                           Salish Heron                              4x new                                       2x new
+                                                                         Island Nagalis                          Island Class                                  Major Vessels
+                                                                         Island K’ulut’a                                                                        in service
+
+                                                                                                                                                             Queen of
+                                                                                                                                                           Coquitlam, &
+                                                                                                                                                           Queen of New
+                                                                                                                                                           Westminster
+                                                                                                                                                            retirement
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                                                      BRITISH COLUMBIA FERRY SERVICES INC.             27
+      RENEWAL AND
+      MODERNIZATION
+
+
+
+
+                                                                  Reducing our impact
+                                                                  on the environment
+                                                                  Delivering one of the largest ferry services in the world, we are
+                                                                  focused on operating responsibly and reducing the impact of
+                                                                  our operations on the environment. Our commitment to the
+                                                                  environment is centered on three areas: climate change,
+                                                                  Green Marine and underwater radiated noise.
+
+                                                                  Climate change
+                                                                  We believe that reducing our carbon footprint is a critical
+                                                                  responsibility across the transportation industry. We are
+                                                                  committed to meeting the CleanBC 2030 target for the
+                                                                  transportation sector, by reducing greenhouse gas emissions
+                                                                  by at least 27% by 2030, from 2008 levels.
+  Horseshoe Bay terminal renewal:
+                                                                  One strategy is to transition from fossil to non-fossil fuels,
+  a strategic investment in the future                            produced through renewable or zero-carbon energy sources.
+  BC Ferries is advancing critical infrastructure renewal at      We are using available biofuels, including renewable diesel
+  the Horseshoe Bay terminal aimed at improving safety            and biodiesel, which result in vessels producing very low or no
+  and operational efficiency at one of our busiest terminals.     greenhouse gas (GHG) emissions. Work is already underway on
+  With construction activity set to ramp up in fall 2025,         electrification of two routes targeted for completion by end of
+  the renewal is part of a broader plan to improve safety,        2027 which will reduce emissions by 8,000 to 9,000 tonnes of
+  efficiency, and reliability at one of BC Ferries’ busiest and   CO2 equivalent – that’s about 3% of our total emissions and
+  most operationally complex terminals — a site challenged        will help get us closer to meeting our 2030 greenhouse gas
+  by its small footprint, limited vehicle space, and lack of      reduction targets.
+  flexibility to accommodate growing demand.
+                                                                  Green Marine
+  What’s changing                                                 Green Marine is the leading environmental certification
+  The renewal work is designed to address long-standing           program in North America’s maritime industry. This voluntary
+  challenges, including the terminal’s limited footprint,         initiative helps us benchmark our environmental performance.
+  constrained holding areas, and capacity limitations.            Our continued participation with this program is helping
+                                                                  create a culture of continuous improvement that exceed
+  The first phase, starting in the fall, will focus on
+                                                                  environmental regulatory compliance standards. We are
+  deconstructing the elevated holding area with the
+                                                                  Green Marine certified and have been a member for the last
+  goal of improving traffic flow and reducing highway
+                                                                  10 years. To receive certification, applicants must assess their
+  congestion. This is a vital first step toward replacing aging
+                                                                  environmental performance annually, submit to an external
+  infrastructure and enhancing the terminal’s ability to
+                                                                  verification process, agree to publish results, and commit to a
+  process high volumes of passengers and vehicles.
+                                                                  process of continual improvement. Green Marine targets key
+  To minimize disruption, careful planning is already             environmental issues related to emissions, waste management
+  underway, with proactive measures to support smoother           water and community relations. BC Ferries is Green Marine
+  travel this summer, including increased capacity on the         certified as a shipyard, ship owner and terminal operator.
+  Queen of Capilano and a pre-booking system for vehicles
+  travelling from Horseshoe Bay to Departure Bay starting         Underwater radiated noise
+  in October 2025.                                                We are committed to reducing underwater radiated noise, while
+                                                                  maintaining safe, reliable and sustainable operations. Our New
+  The Horseshoe Bay terminal renewal is a strategic               Major Vessels are designed to help reduce underwater noise —
+  investment that is designed to strengthen our ability           one of the key threats to at-risk whale populations, such as the
+  to provide safe, reliable service for years to come.            Southern Resident Killer Whales — through quieter propellers
+  As work ramps up, the focus remains clear:                      and improved hull designs that reduce wake.
+  deliver essential infrastructure renewal while minimizing
+  disruptions for customers and surrounding communities.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                               BRITISH COLUMBIA FERRY SERVICES INC.   28
+       RENEWAL AND
+       MODERNIZATION
+
+
+
+
+  Fiscal 2025 achievements                                                       Last year, BC Ferries started to characterize stormwater
+                                                                                 discharging from its properties to align with best practices.
+  We are proud to receive the following recognition for improving
+                                                                                 A total of 17 discharges were sampled across six terminals,
+  the environmental performance of our operations at sea:
+                                                                                 with analysis performed for water clarity and metals and
+  • 2024 Blue Circle Award for the EcoAction Program – For the                   hydrocarbon content.
+    8th consecutive year, the Vancouver Fraser Port Authority
+    recognized BC Ferries as an operator that has invested                       Reducing our emissions
+    in technologies and practices that support a healthy
+                                                                                 Greenhouse gas emissions were approximately 286,000 tonnes
+    environment across our fleet, including reducing emissions
+                                                                                 CO2e for fiscal 2025, a decrease of over 11,000 tonnes of CO2e
+    and carbon footprint. We qualified for the program’s platinum
+                                                                                 from the previous year. Fiscal 2025 is approximately 16 percent
+    award level – the highest level awarded.
+                                                                                 less GHG emissions compared to fiscal 2008.
+  • 2024 Prince Rupert Port Authority Green Wave Program –
+    We were recognized for our continued investment in                           In fiscal 2025, we successfully transitioned one of our oldest
+    sustainable transportation and proactively reducing our                      vessels from using fossil fuel-based diesel to 100% biodiesel.
+    environmental footprint.                                                     We continue to investigate the use of available biofuels to
+                                                                                 reduce our GHG emissions, because of their ability to potentially
+  In fiscal 2025, 11 of our 47 terminals, one of our 37 vessels, and             be used as a “drop-in” fuel, meaning that these biofuels are
+  our ship-repair facility were audited to ensure compliance with                similar to conventional fossil fuels and can be used to power
+  environmental regulations and best management practices.                       engines on some of our existing vessels and vehicles. We
+  We also completed waste audits at three sites and are working                  currently use ultra-low sulphur diesel as our main fuel source
+  towards developing a waste reduction plan with achievable                      and are carefully evaluating biofuels on a case-base basis
+  targets and actions to increase the materials we are diverting                 to make sure that the fuel is compatible with our existing
+  from the landfill.                                                             operations machinery.
+
+
+
+
+      Total GHG Emissions                                                                                     What’s ahead
+                                                                                                              In fiscal 2026, we remain focused on
+   400,000                                                                                                    reducing GHG emissions resulting from
+                                                                                                              our operations. We will continue to
+   350,000                                                                                                    work with our diesel fuel supplier to trial
+                                                                                                              available biofuels. Our ability to displace
+                     2008 Baseline                                               2025 286,000 t CO2e
+   300,000                                                                       Fiscal 2025: 16% reduction   conventional fossil fuels with biofuels
+                                                                                 compared to fiscal 2008      will depend on our success on a case-
+   250,000                                                                                                    base basis to make sure that the fuel is
+                                                                                      2030 Target             compatible with the existing machinery.
+   200,000                                                                                                    We also plan to continue transitioning our
+                                                                                                              Commercial Services fleet to renewable
+    150,000                                                                                                   diesel as our fleet itself is renewed.
+
+   100,000                                                                                                    Work is underway to develop a
+                                                                                                              waste reduction plan to increase our
+    50,000                                                                                                    waste diversion, an invasive species
+                                                                                                              management strategy, and site-specific
+         0                                                                                                    stormwater management plans.
+              2008        2010       2012   2014   2016   2018   2020   2024   2026      2028       2030
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                                   BRITISH COLUMBIA FERRY SERVICES INC.    29
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT   BRITISH COLUMBIA FERRY SERVICES INC.   30
+      INVESTING IN OUR
+      TEAM
+
+
+
+
+  Investing                                                          Recruitment & retention
+                                                                     In prior years, BC Ferries experienced challenges in delivering
+
+
+  in our team
+                                                                     our target sailings and on-time sailing performance, due to
+                                                                     cancellations tied to insufficient crew. Over the past two years,
+                                                                     we have made substantial investments in wages, staffing levels,
+                                                                     and training to support employee experience and workforce
+  At BC Ferries, we aim to be an employer                            sustainability. Changes made to build and retain our
+  of choice in BC by offering competitive                            workforce include:
+
+  compensation, supportive health benefits,                          • A one-year general wage adjustment of 1.65% for our
+                                                                       unionized team members following last year’s significant
+  a safe and inclusive workplace, and long-                            one-year general wage increase of 7.75%, alongside additional
+  term career development.                                             adjustments for many positions.
+
+  Enhancing the employee experience is a priority for us. We learn   • Guaranteed hours and shifts for casual employees during
+  what is most important to our employees by engaging directly         both our peak and shoulder seasons. With the backfill
+  with them throughout the year. Informed by our employee              capacity available, this has resulted in an increase in approved
+  engagement efforts, we are prioritizing improvements in career       leave requests, more training and development opportunities
+  and leadership development programs, onboarding, employee            across our teams, higher retention levels, and greater work-
+  digital experience, health and well-being, work-life balance,        life balance.
+  scheduling, and clearer internal communications.                   • New employee orientation for our frontline teams that has
+                                                                       expanded from 1 day to 2 days, supporting a stronger start to
+  Our efforts to stabilize our workforce have resulted in a
+                                                                       our team members’ career journeys.
+  significantly more reliable ferry service for our passengers.
+                                                                     • Investments into changing schedules and shift patterns to
+  • 71% reduction in crew-related cancellations compared to
+                                                                       improve our people’s work-life balance and well-being.
+    the prior year.
+                                                                     • We’ve increased the housing subsidy where accommodations
+  • 866 new hires, including nearly 670 for the peak season
+                                                                       are difficult to find.
+    (summer 2024).
+                                                                     In fiscal 2025, we achieved a significant drop in crew-related
+  • 31,831 personal training days, down slightly from 32,215 days
+                                                                     sailing cancellations, with an overall reduction of 71% compared
+    the year prior.
+                                                                     to fiscal 2024 — and no cancellations on our major routes in
+  • 17.9% decrease in turnover compared to the prior year.           fiscal 2025 due to lack of crew availability. Thanks to the efforts
+  • 0.3% increase in the number of licenced employees compared       of our teams, we were able to advance recruitment strategies
+    to the prior year.                                               and capabilities to support additional hires. This ensured
+                                                                     sufficient staffing volumes, guaranteed shifts for casual
+  For 2025, we were once again recognized as one of                  workers, and provided greater supports to staff working in
+  BC’s Top Employers. Reasons for our selection included our         remote locations.
+  ongoing employee development including apprenticeships,
+  formal mentoring and in-house training initiatives, as well        These initiatives have significantly improved crew availability
+  as our health and retirement benefits offerings. Learn more.       and will support further workforce retention strategies.
+                                                                     We recruited nearly 670 new crew members to support
+                                                                     customers during the peak operating season, offering
+                                                                     improved work-life balance through more regular schedules
+                                                                     and guaranteed hours.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                   BRITISH COLUMBIA FERRY SERVICES INC.   31
+      INVESTING IN OUR
+      TEAM
+
+
+
+
+  Diversity, equity and inclusion                                        most up-to-date content, were built around adult learning
+                                                                         principles, and were more easily accessible by the diverse
+  We are dedicated to fostering a respectful, inclusive and diverse
+                                                                         needs of our employees. Further, this year saw renewed focus
+  workplace, free from bullying, harassment and discrimination.
+                                                                         on the 4th phase of our in-house, job-specific SEA training
+  Our Respectful Workplace Policy underlines our commitment to
+                                                                         program. While Phase 4 previously existed, it was not widely
+  a space where our workers are included, valued, and respected
+                                                                         used. This year, we provided the tools needed to make it easier
+  and where they can connect, belong, and grow.
+                                                                         to implement. Finally, we have expanded our focus on learning
+  In accordance with BC’s Pay Transparency Act, we posted our            and development to include leadership and talent development.
+  first pay transparency report on November 1, 2024. Collecting          This year, we kicked off the design work for a suite of leadership
+  gender data is a crucial step in our journey toward greater equity.    development programs aimed at leaders of all levels with
+  It allows us to identify and better address any pay disparities        implementation planned for next year.
+  within our organization and to develop strategies that ensure
+  fairness and inclusivity for all employees. Looking at the findings,   What’s ahead
+  much of the pay gap is driven by the fact that women have been         Looking ahead, we continue to look for opportunities to
+  historically underrepresented in higher-paying technical and           support our employees’ overall wellbeing and growth, and we
+  trade unionized positions in the marine sector.                        plan to further expand our learning and development programs
+                                                                         and offerings.
+  Earlier this year, we launched our first Employee Resource Group,
+  Women in Industry, which centres the needs of women at                 Later this year, BC Ferries and the BC Ferry & Marine Workers’
+  BC Ferries in deck, engineering, and trade roles and is open to all    Union (BCFMWU) will enter negotiations for a new collective
+  employees who share the group’s interests, values, and goals.          agreement for our unionized team members.
+
+  Training and development                                               To enhance our recruitment and retention strategies, we
+                                                                         are significantly upgrading our HR systems and identifying
+  Training and developing our people is critical to delivering a
+                                                                         opportunities to improve our processes to support our people.
+  safe and reliable service. Ensuring our people have the
+                                                                         This modernization will improve employee interactions from
+  competencies to fully and safely perform in their role, as well as
+                                                                         onboarding through to retirement, so we can more quickly
+  opportunities to develop into new roles, is an essential element
+                                                                         adapt to what they need and be more responsive to changing
+  of our People Strategy. Most of the learning and development
+                                                                         market conditions. These initiatives have also been flagged as
+  that we offer is conducted in-house, with over 750 employees
+                                                                         key opportunity areas by our employees — and are central to
+  working as part-time trainers. The future will see an expansion
+                                                                         improving employee experience.
+  of our learning and development offerings, more online and
+  blended learning opportunities, alongside improvements to our          To support our diversity, equity and inclusion efforts, we will
+  learning management system.                                            be introducing formal, in-person training for all employees to
+                                                                         further embed and reinforce our Respectful Workplace Policy.
+  In fiscal 2025, over 31,500 days of training activities were
+                                                                         We will be developing a comprehensive strategy and action
+  completed by Operational Training and the Standardized
+                                                                         plan that supports equitable opportunities and outcomes for all
+  Education and Assessment (“SEA”) Program. These programs
+                                                                         employees across our organization. We’re also hoping to grow
+  not only maintain BC Ferries’ compliance with all regulatory
+                                                                         the number of employee resource groups that will help to create
+  and legislative requirements but also play a pivotal role in
+                                                                         a culture of connection within the organization and encourage
+  maintaining the safety of our staff. This year, a significant
+                                                                         greater understanding and inclusion.
+  amount of work went into ensuring our courses contained the
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                      BRITISH COLUMBIA FERRY SERVICES INC.   32
+      ACHIEVING FINANICAL
+      STABILITY
+
+
+
+
+  Achieving
+                                                                         and higher net retail revenue, partially offset by lower fuel
+                                                                         surcharges and lower carbon credit sales. In fiscal 2025, our
+                                                                         operating expenses increased $95.6 million or 9% compared to
+
+
+  financial                                                              the prior year, primarily due to inflationary pressures, including
+                                                                         higher wage rates, higher maintenance expenses, increased fuel
+                                                                         prices, and higher depreciation expenses.
+
+  stability                                                              We continue to forecast expenses exceeding revenues through
+                                                                         the remainder of this performance term. This trajectory requires
+                                                                         on-going partnership and support between BC Ferries and the
+  BC Ferries operates on a cycle of                                      Province to determine an acceptable service level plan and
+  four-year performance terms, providing                                 fiscally sustainable, long-term funding solution.
+  ferry services under the Coastal Ferry                                 In the interim, to help address the escalating cost pressures,
+  Services Contract with the Provincial                                  we’ve taken steps to improve efficiency and protect against risk:
+  Government. In each performance term,
+                                                                         • Substantively reduced spend in certain areas through
+  fares are maintained under an average                                    administrative and operational efficiencies, with targeted cost
+  fare cap set by the BC Ferry Commission.                                 reductions of $30 million across the business for
+                                                                           fiscal 2026.
+  In the current performance term (April 1, 2024 through
+  March 31, 2028), based on operating and capital costs a sizeable       • Revisited the scope and scale of our capital investments to
+  increase in fares was needed. In support of the ferry system, a          prioritize safety and reliability, making strategic decisions to
+  one-time financial contribution by the Province has temporarily          defer more than $900 million in planned project spending
+  offset the required fare increases to ferry ridership in the current     past PT6. These deferrals reflect our commitment to living
+  performance term.                                                        within our fiscal capacity by advancing the most critical
+                                                                           projects now, extending the life of existing assets where
+  During PT6, the Province provided a $500 million contribution            appropriate, and balancing other investments over time.
+  (“Fare Affordability Funding”) to support fare increases
+                                                                         • Increased our level of contingency planning to address known
+  capped at 3.2%, helping maintain affordability despite the
+                                                                           risks (traffic, unexpected maintenance, and external cost
+  rising costs to serve a very diverse ferry network that includes
+                                                                           pressures).
+  both highly populated/high growth communities, as well
+  as remote communities with small populations. As financial             On the revenue side, we introduced fare, parking, and food
+  pressures continue to grow, particularly with the aging fleet          pricing adjustments effective April 1, 2025 to better align with
+  and expanding service demands, it will be essential to carefully       demand patterns and help offset rising operational costs. At the
+  consider the investments needed to support a sustainable and           same time, we expanded savings opportunities by increasing the
+  reliable ferry system for the long term.                               number of Saver fares to give customers more choice and value,
+                                                                         while also helping to manage peak-period congestion and make
+  In fiscal 2025, our revenues increased $60.5 million or 5%             better use of available capacity across the system.
+  compared to the prior year, primarily the result of Fare
+  Affordability Funding from the Province, fare increases, higher        These changes are aimed at supporting long-term financial
+  vehicle and passenger traffic volumes on the major routes              sustainability by ensuring continued investment in safe, reliable,
+                                                                         and affordable service.
+
+
+
+
+  Performance terms
+  Every four years, BC Ferries sets its four-year business plan – known as a performance term – with the BC Ferry Commission,
+  its independent regulator. BC Ferries is currently in Performance Term 6 (PT6) from April 1, 2024 through March 31, 2028.
+  For each performance term, the regulator sets a price cap for BC Ferries routes, taking into consideration revenues,
+  operating, capital and administrative costs, as well as the service fees and service levels set by the Province.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                       BRITISH COLUMBIA FERRY SERVICES INC.   33
+      ACHIEVING FINANICAL
+      STABILITY
+
+
+
+
+  Did you know?
+  Currently, 24 of our 25 routes are not in a
+  break-even position, requiring subsidies
+  to compensate for the fact that revenue
+  from customers alone does not support the
+  cost of service. More specifically, our major
+  routes (routes 1, 2, 3 and 30) generate 83.7%
+  of our tariff revenue. In dollar figures,
+  of the $759.0 million tariff revenue
+  collected in fiscal 2025, $635.3 million
+  was generated by our major routes.
+
+  We provide essential services for families,
+  students commuting to school, workers
+  going to their jobs, and people traveling
+  for medical appointments. For many, these
+  routes represent a lifeline connecting
+  remote and coastal communities to vital           What’s ahead
+  services. In fact, BC Ferries offers more         Looking ahead, BC Ferries is preparing for its submission for
+  service than is required by the Coastal           PT7, a critical step in ensuring the continued success of our
+  Ferry Services Contract, underscoring its         ferry services across the coast. We face significant financial
+  commitment to meeting the needs of                pressures, driven by requirements to serve a large number of
+  these communities.                                routes (particularly in remote communities) where revenues do
+                                                    not currently cover costs, higher maintenance costs associated
+                                                    with aging vessels and terminal infrastructure, rising demand
+                                                    on major routes that are already at capacity during peak periods,
+                                                    inflationary costs, and limited revenue sources. These challenges
+                                                    are further compounded by the need to balance long-term
+                                                    strategic investments with the affordability of fares for
+                                                    our customers.
+
+                                                    This means that in many cases we’re challenged to meet
+                                                    what our customers tell us they expect. Our forecast when
+                                                    the Commission determined the price caps for PT6 showed
+                                                    an approximate 30% fare increase across all routes would be
+                                                    needed starting in fiscal 2028 to simply keep up and manage our
+                                                    operating and capital costs. Since that time, inflation and costs
+                                                    have increased even faster across many aspects of our business
+                                                    and we are facing a growing funding gap as demands on our
+  Fighting Against Forced                           system increase.
+  Labour and Child Labour
+                                                    By the end of 2026, BC Ferries will submit a comprehensive,
+  in Supply Chains                                  evidence-based case for the investments needed in PT7 to
+  As part of our ongoing commitment                 sustain and enhance ferry services. This submission will outline
+  to responsible governance and ethical             the resources required to meet increasing demand as part of our
+  business practices, the Board of Directors        fleet renewal strategy. As coastal demand continues to grow,
+  has approved a report in accordance with          we believe that right-sizing and expanding the fleet is essential
+  the Fighting Against Forced Labour and            — not only to replace aging assets, but to ensure we have the
+  Child Labour in Supply Chains Act. This           capacity and flexibility needed to meet the evolving needs of
+  report outlines the measures we are taking        the communities we serve.
+  to ensure that our supply chains are free
+  from forced and child labour.                     Our goal is to secure the long-term sustainability of the ferry
+  Link to F2025 report.                             system while continuing to deliver safe, reliable and affordable
+                                                    transportation for British Columbians.
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                      BRITISH COLUMBIA FERRY SERVICES INC.   34
+      ACHIEVING FINANICAL
+      STABILITY
+
+
+
+
+  New Major Vessel render
+
+
+
+
+  Preparing for the upcoming                                        In September 2022, BC Ferries filed a 163-page submission that
+                                                                    reflected the rising costs of operations seen throughout the
+  performance term                                                  industry and globally in the post-COVID environment. Notably,
+  BC Ferries operates on a cycle of 4-year terms known as           this submission included increased service to a few inter-island
+  performance terms, as defined in the Coastal Ferry Services       routes that were experiencing vehicle capacity constraints
+  Contract (CFSC). BC Ferries operates under regulated tariff       due to high demand, and a capital plan reflective of our fleet
+  price caps set by the BC Ferry Commission each term. Ahead        renewal program, including New Major Vessels and new Island
+  of the next performance term, BC Ferries submits to the           Class vessels. This submission projected the need for a 9.2% fare
+  British Columbia Ferries Commissioner (the Commissioner)          increase to address these costs and investments. Ultimately the
+  information to assist in establishing the price cap. The fares    Commissioner approved a 3.2% increase, based on confirmation
+  BC Ferries charges for core ferry services are regulated by the   from the Province that it had committed to provide the $500
+  Commissioner, in accordance with the Coastal Ferry Act (the       million one-period supplemental Fare Affordability Funding to
+  Act). Every four years, the Commissioner establishes a price      help address the resulting deficit in PT6.
+  cap - specified in the CFSC between BC Ferries and the Province
+  of British Columbia (the Province) for the ensuing four-year      In PT7, the $500 million Fare Affordability Funding from the
+  performance term. The price cap is the maximum permitted          Province will cease. As a result, the previously forecast increase
+  ceiling of average ferry fares for each route group in that       in costs, which has accelerated in the period since, will need to
+  performance term.                                                 be addressed as part of the submission and regulated price cap
+                                                                    determination process. This submission, due September 2026,
+  Eighteen months before the start of the next performance          will incorporate the challenges of growing operating costs,
+  term, BC Ferries submits a comprehensive package to the           the requirement for extensive asset renewal, the public desire
+  Commissioner that includes: projections of a 12-year capital      for expanded availability and improved experience, with the
+  investment plan, traffic volumes, and expected operating          cessation of the one-time PT6 Provincial funding support.
+  and capital costs needed to deliver the contracted service.
+  Taking into consideration any negotiated amendments to
+  the CFSC, the Commissioner evaluates this submission and
+  determines the allowable fare increases for that term.
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                  BRITISH COLUMBIA FERRY SERVICES INC.   35
+      ENGAGING WITH
+      CUSTOMERS AND
+      COMMUNITIES
+
+
+
+
+  Engaging with                                     Connecting with communities
+                                                    Our community engagement framework is a system that helps
+
+
+  customers &
+                                                    communities, partners, customers, interest holders, and staff
+                                                    understand when and how BC Ferries engages externally and
+                                                    what to expect throughout the process.
+
+
+  communities                                       Community engagement
+                                                    by the numbers
+  BC Ferries recognizes the important               • 13 community events hosted, up from 12 the previous year.
+
+  role we play in the livelihood of coastal         • 31 Ferry Advisory meetings held, up from 29 the previous year.
+  communities. We strive to build                   • 19 interest holder meetings held, down from 34 the
+  long-lasting relationships with the                 previous year.
+
+  customers and communities we serve                • 84 terminal and vessel pop ups (new in fiscal 2025 for
+                                                      Let’s Connect: Shaping Future Engagement).
+  by involving, listening, and responding
+  to them whenever possible.                        • 20 workshops for Let’s Connect: Shaping Future Engagement.
+                                                    • 2,752 participants in the Let’s Connect: Shaping Future
+                                                      Engagement survey.
+                                                    • 40,283 visitors to online community and project pages
+                                                      (up by 121% from last year).
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                 BRITISH COLUMBIA FERRY SERVICES INC.   36
+      ENGAGING WITH
+      CUSTOMERS AND
+      COMMUNITIES
+
+
+
+
+  New engagement framework                                                 What’s ahead
+  BC Ferries has implemented a new collaborative and inclusive             Moving forward we will use the framework to support how we
+  engagement framework designed to strengthen trust,                       consult communities during terminal projects, schedule and
+  incorporate diverse perspectives, and enhance relationships              program development and other practices where community
+  with coastal communities.                                                input can be used to inform the final path forward. BC Ferries
+                                                                           will continue to evaluate the effectiveness of the framework,
+  The new framework was developed with community input                     learning from experience, and updating it regularly to reflect
+  through the Let’s Connect: Shaping Future Engagement process             what’s working and what isn’t:
+  and replaced the Ferry Advisory Committee (FAC) model that
+                                                                           • We will measure its success through participation and
+  was established more than 30 years ago.
+                                                                             satisfaction rates, as well as diversity of voices.
+  Community feedback was gathered through small group                      • We will gather post-engagement feedback to refine practices
+  workshops, in-community events, meetings, and online tools                 in real-time.
+  from elected officials and other government representatives,
+  First Nations, business leaders, FAC members, and other interest         • We will review the framework two years after
+  holders. In addition to the public feedback, best practice                 implementation, and every five years after to identify gaps
+  research was conducted with public sector organizations,                   and ensure the framework can evolve to meet the changing
+  and an internal assessment process gathered feedback from                  needs of coastal communities.
+  staff to inform ongoing work to examine internal improvements            Our commitment is to approach engagement in a transparent,
+  to community feedback processes.                                         responsive, and continually evolving – so that, over time,
+                                                                           engagement at BC Ferries remains inclusive, consistent,
+  We are committed to seeking and incorporating local feedback
+                                                                           and impactful.
+  in changes that impact communities and making space for more
+  direct connections with the diverse communities we serve using
+  up-to-date tools and methods.
+
+
+
+
+                                                    Creating coastal                             There were many meaningful moments
+                                                                                                 in communities throughout the ferry
+                                                    connections                                  system and these heartfelt conversations
+                                                    The BC Ferries’ External Engagement          reflected the deep connection between
+                                                    team hit the road – and waters – earlier     BC Ferries and the communities we serve.
+                                                    this year to gather feedback and hear
+                                                    from voices along the coast as part          One weekday morning in February,
+                                                    of the Let’s Connect: Shaping Future         while travelling on the ferry from Quadra
+                                                    Engagement process.                          Island to Campbell River, about three
+                                                                                                 dozen students on their way to high
+                                                    The team hosted pop-up consultations         school expressed interest in the online
+                                                    on over 60 ferry sailings and at 24          survey, an encouraging sign of youth
+                                                    terminals, engaging in over 850 in-          engagement in ferry service planning.
+                                                    community conversations. This was in
+                                                    addition to community panel surveys,         Several students, who are daily
+                                                    online surveys, quick polls and small        passengers, used their cell phones to
+                                                    group workshops that took place.             connect to the survey and complete it
+                                                                                                 during the sailing. Their participation
+                                                    Visiting the different communities and       resulted in a higher overall response
+                                                    hearing from a broad range of voices         rate from people under 18 than people
+                                                    – including local First Nations and          in the 18-24 age demographic. Reaching
+                                                    governments, community leaders and           younger demographics can be a
+                                                    the general public – was key to              challenge through traditional methods,
+                                                    shaping our new community                    so their interest underscored the
+                                                    engagement framework.                        importance of digital tools, in addition to
+                                                                                                 face-to-face engagement, in supporting
+                                                                                                 future-focused conversations.
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                       BRITISH COLUMBIA FERRY SERVICES INC.   37
+      ENGAGING WITH
+      CUSTOMERS AND
+      COMMUNITIES
+
+
+
+
+                                                    Building strong relationships
+                                                    with First Nations
+                                                    BC Ferries engages with First Nations on whose lands and waters
+                                                    we operate. BC Ferries negotiated three Relationship Protocols
+                                                    with First Nations in 2022, including with Snuneymuxw First
+                                                    Nation and WJOŁEŁP (Tsartlip First Nation). Last fiscal year, we
+                                                    worked with 19 First Nations in the following areas: project
+                                                    engagement, community investment travel, sailing schedules,
+                                                    vessel refits, vessel naming, archaeology and environmental
+                                                    studies, flag raising, and whale strikes.
+
+                                                    BC Ferries holds formal relationships and project-level
+                                                    consultation with coastal First Nations Communities and
+                                                    Section 35 Aboriginal rights and title holders, who are both
+                                                    served and impacted by our ferry operations. We recognize that
+                                                    our 30 vessel routes travel through coastal territories, and 47
+                                                    terminals and berth infrastructure sit on land and marine areas
+                                                    that have been inhabited by coastal First Nations for thousands
+                                                    of years. Additionally, we also engage with other Indigenous
+                                                    partners that call BC home and are served by some of our
+                                                    operational areas.
+
+                                                    What’s ahead
+                                                    BC Ferries is committed to advancing meaningful
+                                                    reconciliation efforts. As part of this work, we’re developing
+                                                    an Indigenous relations framework. The framework will include
+                                                    a collection of policies, guidelines and strategies to provide
+                                                    strong foundations of our reconciliation efforts. It will ensure
+                                                    that BC Ferries’ approach is equitable and replicable to improve
+                                                    relationships with coastal First Nations in whose territories we
+                                                    operate. It will also provide clear guidance for our internal teams
+                                                    working on BC Ferries projects.
+
+
+
+
+                                                    Flag raising in Haida Gwaii
+                                                    On March 2025, the Skidegate Band Council, the Council of
+                                                    Haida Nation, the Mayor of Daajing Giids, elders and community
+                                                    members, and BC Ferries President and CEO Nicolas Jimenez and
+                                                    other BC Ferries employees joined to raise the Council of Haida
+                                                    Nation flag at GuuhlGa the Skidegate BC Ferries Terminal. This
+                                                    ceremony follows the Nation’s historic signing of the Haida Title
+                                                    Lands Agreement with the federal government in late February
+                                                    2025. The agreement was decades in the making and recognizes
+                                                    Haida Aboriginal title to the lands of Haida Gwaii.
+
+                                                    The ceremony marked an opportunity for the Nation and
+                                                    BC Ferries to build a stronger partnership and was followed by
+                                                    meetings with community leaders to discuss issues important
+                                                    to the Nation.
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                               BRITISH COLUMBIA FERRY SERVICES INC.   38
+      ENGAGING WITH
+      CUSTOMERS AND
+      COMMUNITIES
+
+
+
+
+  Supporting our communities                                           Sponsorship of annual events and organizations:
+  BC Ferries supports non-profit groups and community                  • viaSport – BC Ferries Sports Experience Grant.
+  organizations with the intention to generate a beneficial
+                                                                       • PRISMA music festival – presenting sponsor.
+  social and environmental impact. BC Ferries engages
+  coastal communities and employees to identify community              • Nicholas Sonntag Tide Pools.
+  and social investment opportunities in one of three                  • Powell River Kings.
+  categories: environmental education, health and sport,
+  and vibrant communities.                                             • BC Bike Race.
+                                                                       • Cops for Cancer.
+  Depending on the initiative, BC Ferries may provide in-kind
+  travel, partner with non-profit organizations on the delivery of     In-kind travel was offered for several First Nations
+  programs and services or encourage employees to volunteer            and Indigenous events, including youth conferences:
+  and participate.                                                     Tears to Hope, Hope & Health 10-year celebration at
+                                                                       BC Place, Nuxalk and the 42nd annual Tlell Fall Fair in
+  In fiscal 2025, the BC Ferries Community Investment team:            Haida Gwaii.
+  • Received over 633 requests for community giving – a 17%
+    increase over the previous year.                                   We will be reviewing our community investment
+                                                                       program in the coming year to ensure equitable
+  • Offered $65,545 of in-kind travel support to 236 community         and beneficial support is provided to the coastal
+    events, fundraisers and environmental initiatives that were        communities we serve.
+    received through an online application process and qualified
+    under the pillars of support, while the total in-kind travel was
+    down from $74,000 the year prior, we supported a greater
+    number of community events, fundraisers and initiatives up
+    from 213 the year prior.
+                                                                       BC Ferries partners
+  Several individual events of note the Community Investment
+  program supported in fiscal 2025:                                    with Invictus Games
+                                                                       BC Ferries partnered with Invictus Games Vancouver/
+  • Persephone Boat Restoration project.
+                                                                       Whistler 2025 to become a Friend of the Games,
+  • Seaspan Women in Marine Industry.                                  providing in-kind advertising and travel support
+                                                                       for competitors, their families, and volunteers.
+  • Travel Grant for First Nation Elders.
+                                                                       The seventh Invictus Games took place in Vancouver
+  • Canadian Blood Services – Vancouver Island.                        and Whistler from February 8 to 16, 2025. This global
+                                                                       event brought together up to 550 competitors from up
+  • Ocean Falls Veterans Headstone Restoration – Prize Package.
+                                                                       to 25 nations to participate in adaptive sports, inspiring
+  • AVICC AGM & Convention – Prize Package.                            recovery and resilience among Veterans, active service
+                                                                       members, and their families.
+  • Salt Spring Arts Council.
+  • Haida Gwaii Museum Society.                                        Through this partnership, BC Ferries reinforced its
+                                                                       commitment to supporting the diverse needs of BC’s
+  • 2024 Business Excellence Awards – Port Hardy Chamber.
+                                                                       coastal communities, honouring the dedication and
+  • Victoria Jazz Society.                                             sacrifices of those who have served their country,
+                                                                       including many of BC Ferries’ own employees who have
+  • BC Law Enforcement & Firefighters Memorials.
+                                                                       a history of military service.
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                           BRITISH COLUMBIA FERRY SERVICES INC.    39
+       PERFORMANCE AGAINST
+       STRATIGIC TARGETS
+
+
+
+
+  Performance against strategic
+  targets fiscal 2025
+                                                                          Fiscal              Fiscal             Fiscal             Fiscal              Fiscal             Fiscal             Fiscal
+                                                                          2021                2022               2023               2024                2025               2025               2026
+                                                                                                                                                        Results            Targets            Targets
+  Employee Safety Index                                 TARGET            0.62                0.60               0.70               0.90
+                                                                                                                                                        0.85               0.88               0.85
+  (frequency x severity) / 1,000                        RESULT            0.52                0.95               1.15               0.94
+  Passenger Safety Index                                TARGET            6.95                6.90               3.50               2.50
+  # passenger injury incidents /                                                                                                                        0.84               1.30               1.13
+  1,000,000 passengers
+                                                        RESULT            3.07                1.79               1.58               0.84
+
+  Technical Availability
+  scheduled # trips less technical cancellations /      RESULT            99.57%              99.57%             99.64%             99.65%              99.34%             99.7%              99.7%
+  scheduled # of trips
+
+  On-time Performance                                   TARGET            88.0%               88.0%              88.0%              86.0%
+  departures within 10 minutes of                                                                                                                       84%                85%                83.5%
+  scheduled departure time
+                                                        RESULT            89.1%               85.6%              85.0%              83.2%
+
+                                                        TARGET            4.12                4.05               4.12               4.05
+  Customer Satisfaction                                                                                                                                 4.10               4.05               4.08
+                                                        RESULT            3.97                4.07               4.00               4.03
+  Financial Targets
+  net of regulatory adjustments
+
+  EBITDA                                                TARGET            269.9               257.1              256.2              181.5
+                                                                                                                                                        180.2              152.8              183.6
+  including subsidiaries ($ millions)                   RESULT            267.5               283.9              231.8              174.8
+
+  Net Earnings                                          TARGET            26.1                24.4               7.7                -56.8
+                                                                                                                                                        -81.6              -88.6              -69.0
+  ($ millions)                                          RESULT            21.6                47.2               -2.7               -65.4
+
+
+
+  Employee Safety Index – Employee injury frequency rate times severity rate divided by 1,000 full-time equivalents
+  Passenger Safety Index – Number of passenger injuries per one million passengers.
+  Technical Availability – Scheduled trips less technical cancellations divided by the scheduled number of trips. Beginning in fiscal 2025, the Technical Availability metric replaced the previously reported
+  Reliability Index. Technical Availability was introduced to more accurately reflect the reliability of the ferry system by distinguishing cancellations that are within BC Ferries control. The Technical
+  Availability metric specifies cancellations due to technical reasons (vessel or terminal).
+  Customer Satisfaction – Rating on a scale of 1 to 5, based on three surveys performed during the year
+  EBITDA -- Net earnings adjusted for the impact of regulatory assets and liabilities and before interest, taxes, depreciation and amortization.
+  Regulatory Net Earnings – Net earnings adjusted for the impact of regulatory assets and liabilities.
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                                                                         BRITISH COLUMBIA FERRY SERVICES INC.                   40
+                                                                   Horseshoe Bay Terminal
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT   BRITISH COLUMBIA FERRY SERVICES INC.    41
+      OUR ROUTES + FLEET
+
+
+
+
+     Our                                                                                                  Legend
+                                                                                                          1       Tsawwassen – Swartz Bay
+
+
+     routes
+                                                                                                          2       Horseshoe Bay – Departure Bay
+                                                                                                          3       Horseshoe Bay – Langdale
+                                                                                                          4       Fulford Harbour – Swartz Bay
+                                                                                                          5       Swartz Bay – Southern Gulf Islands
+                                                                                                          6       Vesuvius Bay – Crofton
+                                                                                                          7       Earls Cove – Saltery Bay
+                                                                                                          8       Horseshoe Bay – Bowen Island
+                                                                                                          9       Tsawwassen – Southern Gulf Islands
+                                                                                                          10      Port Hardy – Prince Rupert
+                                                                                                          11      Prince Rupert – Haida Gwaii
+                                                                                                          12      Brentwood Bay – Mill Bay
+                                                                                                          13      Langdale – Gambier Island – Keats Island
+                                                                                                          17      Comox – Powell River
+                                                                                                          18      Powell River – Texada Island
+                                           HAIDA                                                          19      Nanaimo Harbour – Gabriola Island
+                                           GWAI I                                FIORDLAND                20      Chemainus – Thetis Island – Penelakut Island
+                                                                                 RECREATION
+                                                                                    AREA                  21      Buckley Bay – Denman Island
+                                                                                                          22      Denman Island – Hornby Island
+                                                                                                          23      Campbell River – Quadra Island
+                                                                                                28a       24      Quadra Island – Cortes Island
+                                                                McLoughlin Bay
+                                                                                                          25      Port McNeill – Sointula – Alert Bay
+                                                                                 Denny Island
+                                                                                                          26      Skidegate – Alliford Bay
+                                                                                     28
+                                                                                                          28      Port Hardy – Bella Coola
+                                                                                                          28a     Bella Bella – Ocean Falls – Shearwater – Bella Coola
+                                                               BRITISH COLUMBIA                           30      Tsawwassen – Duke Point
+
+
+
+
+                   Southern Gulf Island Routes
+
+
+
+                     NANAIMO
+                                                                                                VA N CO U V E R
+                                 19                      VANCOUVER
+                                                                                                  ISLAND
+                                20
+
+                                                                                                                                           VANCOUVER
+                                                                                                                                                          CANADA
+                                                                                                                     NANAIMO                    U.S.A.
+
+
+
+
+                                                                                                                                   VICTORIA
+
+
+                     VA N CO U V E R
+                       ISLAND                                                                                       WA SH I NGTO N
+                                       VICTORIA
+
+
+                   ROUTE 9 = TSAWWASSEN SERVICE FOR PENDER,
+                   SATURNA, MAYNE, GALIANO, SALT SPRING
+                   ROUTE 5 = SWARTZ BAY SERVICE FOR PENDER,
+                   SATURNA, MAYNE, GALIANO
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                                        BRITISH COLUMBIA FERRY SERVICES INC.   42
+       OUR ROUTES + FLEET
+
+
+
+
+  Our fleet
+                                                                   MA XIMUM CAPACIT Y                                                                                        MA XIMUM CAPACIT Y
+                                                     Year                                                                                                     Year
+                      Vessel                                                                                                   Vessel
+                                                     Built                         AEQ*                                                                       Built                      AEQ*
+
+                         Spirit of British                                                                                        Queen of
+                                                      1993          2,100               358                                                                    1992           462         112
+                         Columbia                                                                                                 Cumberland
+                         Spirit of                                                                                                Queen of
+                         Vancouver                   1994           2,100               358                                                                    1991           457         87
+                         Island                                                                                                   Capilano
+                         Coastal
+                                                     2008           1,604               310                                       Skeena Queen                 1997           450         91
+                         Celebration
+                         Coastal                                                                                                  Island
+                                                     2008           1,604               310                                                                    2019           399         47
+                         Inspiration                                                                                              Aurora
+                         Coastal                                                                                                  Island
+                                                     2007           1,604               310                                                                    2019           399         47
+                         Renaissance                                                                                              Discovery
+                         Queen of
+                                                      1976          1,494               316                                       Island Gwawis                2021           399         47
+                         Coquitlam
+                         Queen of                                                                                                 Island
+                                                      1976          1,494                312                                                                   2021           399         47
+                         Cowichan                                                                                                 K’ulut’a
+                         Queen of
+                                                      1981          1,494               307                                       Island Kwigwis               2021           399         47
+                         Oak Bay
+                         Queen of                                                                                                 Island
+                                                      1981          1,494               307                                                                    2021           399         47
+                         Surrey                                                                                                   Nagalis
+                         Queen of New
+                                                     1964            1,332              254                                       Quinsam                      1982           400         63
+                         Westminster
+                         Queen of                                                                                                 Baynes Sound
+                                                      1976          1,200               280                                                                    2015           150         45
+                         Alberni                                                                                                  Connector
+                         Northern
+                                                     2004            500                 87                                       Quinitsa                     1977           300         44
+                         Adventure
+                         Northern
+                                                     2009            638                 115                                      Pune’luxutth                 2006           269         26
+                         Expedition
+                         Northern                                                                                                 Quadra
+                                                     2001            200                 35                                                                    1969           200         26
+                         Sea Wolf                                                                                                 Queen II
+                         Salish
+                                                      2016           600                138                                       Tachek                       1969           150         26
+                         Orca
+                         Salish
+                                                      2017           600                138                                       Kahloke                      1973           200         21
+                         Eagle
+                         Salish
+                                                      2017           600                138                                       Klitsa                       1972           150         19
+                         Raven
+                         Salish
+                                                      2021           600                138                                       Kwuna                        1975           150         16
+                         Heron
+                         Malaspina
+                                                     2008            462                 112
+                         Sky
+
+
+
+
+  ^ There are multiple passenger licences for our fleet, the passenger and crew licence listed are the maximum
+   * Automobile Equivalent (AEQ) is used to determine vessel capacity based on a standard vehicle measure of 6.1 x 2.6 metres, roughly equal to a full-size family vehicle
+   Vessels are not to scale
+
+
+
+
+2024 – 2025 PERFORMANCE AND SUSTAINABILITY REPORT                                                                                                        BRITISH COLUMBIA FERRY SERVICES INC.     43
+

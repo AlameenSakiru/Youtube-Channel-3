@@ -1,0 +1,353 @@
+MV Queen of Coquitlam - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Statistics
+2
+See also
+3
+References
+4
+External links
+Toggle the table of contents
+MV Queen of Coquitlam
+Add languages
+Add links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+1976 Canadian ferry
+{{cite web|url=http://www.wellandcanal.ca/salties/q/queenofcoquitlam/coquitlam.htm|title=Queen of Coquitlam|accessdate=2010-01-27|last=Cameron|first=Jeff}}</ref>\n |awarded=\n |builder= [[Burrard Dry Dock|Burrard Yarrows Corp.]], [[North Vancouver (city)|North Vancouver]]<ref name=\"bcfs_profile\"/>\n |original_cost={{ShipCost|CAN|20|m|year=1974|r=0|ref=<ref name=\"hammersmark\">{{cite web|url=http://www.westcoastferries.ca/ferries/bcferries/queenofcoquitlam.html|title=Queen of Coquitlam - BC Ferries |first=John |last=Hammersmark|accessdate=2010-01-27}}</ref>}}\n |way_number=\n |laid_down=\n |launched=December 1975<ref name=\"cameron\"/>\n |sponsor=\n |christened=\n |completed=July 1976\n |acquired=\n |commissioned=\n |recommissioned=\n |decommissioned=\n |maiden_voyage=\n |in_service=1976\n |out_of_service=\n |renamed=\n |reclassified=\n |refit=2003\n |struck=\n |reinstated=\n |homeport=Vancouver, British Columbia\n |identification=*Official No: 0370060<ref name=\"hammersmark\"/><ref name=\"cta\">{{cite web|url=http://forms.cta-otc.gc.ca/sins-cvis/navire-ship_eng.cfm?ShipID=370060|title=CTA - Vessel: Queen Of Coquitlam|publisher=[[Canadian Transportation Agency]]|accessdate=2010-01-27|archive-url=https://web.archive.org/web/20110113190754/https://forms.cta-otc.gc.ca/sins-cvis/navire-ship_eng.cfm?ShipID=370060|archive-date=2011-01-13|url-status=dead}}</ref>\n *{{IMO Number|7411155}}<ref name=\"cameron\"/>\n *{{MMSI Number|316001249}}\n *[[Call sign]]: CZ8058<ref name=\"cameron\"/><ref name=\"sailwx\">{{cite web|url=http://www.sailwx.info/shiptrack/shipposition.phtml?call=CZ8058|title=Queen Of Coquitlam — CZ8058|accessdate=2010-01-27}}</ref>\n |motto=\n |nickname=\n |honours=\n |honors=\n |captured=\n |fate=\n |status=ship in active service\n |notes=\n |badge=\n }}"},"section3":{"wt":"{{Infobox ship/characteristics\n |hide_header=\n |header_caption=\n |class={{sclass2|C|ferry|0}} [[RORO]] [[ferry]]\n<ref name=\"bcfs_profile\"/>\n |tonnage=6,503\n |displacement= \n |length={{convert|139|m|ft|abbr=on}}\n |beam={{convert|27.08|m|ft|abbr=on}}\n |height=\n |draught=\n |draft={{convert|5.331|m|ft|abbr=on}}<ref name=\"cameron\"/>\n |depth=\n |hold_depth=\n |decks=3 car decks, 1 passenger deck, 1 sun deck\n |deck_clearance=\n |ramps=\n |ice_class=\n |power= {{convert|11860|hp|kW|abbr=on}}\n |propulsion= Two [[Maschinenbau Kiel|MaK]] 12M551AK\n |speed={{convert|20.5|kn|lk=in}}\n |range=\n |endurance=\n |boats=\n |capacity=*1,470 passengers\n *362 cars<ref name=\"cta\"/>\n *345.0 tonnes diesel fuel\n |complement=\n |crew= 30\n |time_to_activate=\n |sensors=\n |notes=\n }}"}},"i":0}}]}'>
+BC Ferries MV Queen of Coquitlam, arriving at Horseshoe Bay
+History
+Canada
+Name Queen of Coquitlam
+Namesake Coquitlam , British Columbia
+Owner BC Ferries
+Operator BC Ferries
+Route Departure Bay - Horseshoe Bay Horseshoe Bay - Langdale
+Ordered March 1974 [ 1 ]
+Builder Burrard Yarrows Corp. , North Vancouver [ 2 ]
+Cost CA$ 20 million (1974) [ 3 ] (equivalent to CA$ 125 million in 2025) [ 4 ]
+Launched December 1975 [ 1 ]
+Completed July 1976
+In service 1976
+Refit 2003
+Home port Vancouver, British Columbia
+Identification
+Official No: 0370060 [ 3 ] [ 5 ]
+IMO number : 7411155 [ 1 ]
+MMSI number : 316001249
+Call sign : CZ8058 [ 1 ] [ 6 ]
+Status ship in active service
+General characteristics
+Class & type C-class RORO ferry
+[ 2 ]
+Tonnage 6,503
+Length 139 m (456 ft)
+Beam 27.08 m (88.8 ft)
+Draft 5.331 m (17.49 ft) [ 1 ]
+Decks 3 car decks, 1 passenger deck, 1 sun deck
+Installed power 11,860 hp (8,840 kW)
+Propulsion Two MaK 12M551AK
+Speed 20.5 knots (38.0 km/h; 23.6 mph)
+Capacity
+1,470 passengers
+362 cars [ 5 ]
+345.0 tonnes diesel fuel
+Crew 30
+Ferry tipped over in 1980 due to leak in dry dock.
+MV Queen of Coquitlam is a C-class ferry in the BC Ferries fleet, launched in 1976. She first operated on BC Ferries' Horseshoe Bay to Departure Bay route. For most of her life, she has been a replacement/relief vessel on all the major routes serving Metro Vancouver . She is named for the city of Coquitlam .
+This ship has the distinction of being the only BC Ferries vessel to have issued a mayday from dry dock when, during a 1980 maintenance layover, she tipped in the Burrard Shipyards drydock , causing approximately CAD $3 million in damage. [ 7 ] In November 2002, she started a major rehabilitation that would extend her service life by another 20 years. The refurbishment, costing CAD $18 million, improved her passenger services with some minor work to her engineering. Additionally, over 100 tonnes of steel was either added or replaced, and four evacuation stations were installed. [ 2 ] [ 8 ] She returned to service by June 2003. [ 9 ]
+Upon return, Queen of Coquitlam started regular service on Horseshoe Bay-Departure Bay route. Queen of Oak Bay , which had a similar refit to Queen of Coquitlam , displaced her from her route in the early Summer 2005. She currently operates as a secondary vessel on Langdale - Horseshoe Bay in the summer, as well as a replacement vessel for any of the other C class or Super C-class vessels when they are sent for refitting.
+Statistics
+[ edit ]
+Length: 139.29 m (457 ft)
+Beam (width): 27 m (89 ft)
+Decks ASL: 6
+Draught (depth): 6 m (20 ft)
+Tonnage: 6,551.18
+Engines: 2 × MaK 12M551AK 6,000 hp (4.5 MW) each maximum
+Power 11,860 hp (8.84 MW)
+Service Speed: 19 to 22 knots (35 to 41 km/h)
+Cars: 362
+Passengers: 1,466
+Crew: 34
+Route: Langdale-Horseshoe Bay (summer)
+See also
+[ edit ]
+Queen of Cowichan
+Queen of Alberni
+Queen of Surrey
+References
+[ edit ]
+1 2 3 4 5 Cameron, Jeff. "Queen of Coquitlam" . Retrieved 2010-01-27 .
+1 2 3 BC Ferries: Queen of Coquitlam Archived 2008-05-13 at the Wayback Machine Retrieved on 9 February 2009.
+1 2 Hammersmark, John. "Queen of Coquitlam - BC Ferries" . Retrieved 2010-01-27 .
+↑ 1688 to 1923 : Geloso, Vincent, A Price Index for Canada, 1688 to 1850 (December 6, 2016). Afterwards, Canadian inflation numbers based on Statistics Canada table 18-10-0005-01 (formerly CANSIM 326-0021) "Consumer Price Index, annual average, not seasonally adjusted" . Statistics Canada . Retrieved April 17, 2021 . , table 18-10-0004-13 "Consumer Price Index by product group, monthly, percentage change, not seasonally adjusted, Canada, provinces, Whitehorse, Yellowknife and Iqaluit" . Statistics Canada . Retrieved 2024-05-08 . and table 18-10-0005-01 "Consumer Price Index, annual average, not seasonally adjusted" . Statistics Canada . Retrieved February 14, 2026 .
+1 2 "CTA - Vessel: Queen Of Coquitlam" . Canadian Transportation Agency . Archived from the original on 2011-01-13 . Retrieved 2010-01-27 .
+↑ "Queen Of Coquitlam — CZ8058" . Retrieved 2010-01-27 .
+↑ "Prince George Citizen" . www.pgnewspapers.pgpl.ca . 20 Oct 1980. p. 2.
+↑ "More than a new look" . BC Ferries . Retrieved 2010-01-26 .
+↑ "Vancouver Drydock to refit Queen of Coquitlam for BC Ferries" . Retrieved 2010-01-27 .
+External links
+[ edit ]
+BC Ferries: Queen of Coquitlam
+West Coast Ferries: Queen of Coquitlam
+YouTube video of the Queen of Coquitlam
+C-class ferry
+Coquitlam subclass
+Queen of Coquitlam
+Queen of Cowichan
+Queen of Oak Bay
+Queen of Surrey
+Alberni subclass
+Queen of Alberni
+BC Ferries
+v
+t
+e
+BC Ferries
+Ferry terminals
+Mainland – Vancouver Island
+Departure Bay
+Duke Point
+Horseshoe Bay
+Swartz Bay
+Tsawwassen
+Sunshine Coast
+Earls Cove
+Gambier Island
+Keats Island
+Langdale
+Saltery Bay
+Snug Cove
+Northern Gulf Islands / Powell River
+Alert Bay
+Blubber Bay
+Buckley Bay
+Campbell River
+Cortes Island
+Denman Island (2)
+Hornby Island
+Little River
+Port McNeill
+Quadra Island (2)
+Sointula
+Westview (Powell River)
+Southern Gulf Islands
+Brentwood
+Chemainus
+Crofton
+Fulford Harbour
+Gabriola Island
+Long Harbour
+Lyall Harbour
+Mill Bay
+Nanaimo Harbour
+Otter Bay
+Penelakut Island
+Sturdies Bay
+Thetis Island
+Vesuvius
+Village Bay
+Mid-coast / Northern Route
+Alliford Bay
+Bear Cove
+Bella Coola
+Klemtu
+McLoughlin Bay
+Ocean Falls
+Prince Rupert
+Shearwater
+Skidegate
+Current fleet
+S class
+Spirit of British Columbia
+Spirit of Vancouver Island
+Coastal class
+Coastal Celebration
+Coastal Inspiration
+Coastal Renaissance
+C class
+Queen of Alberni
+Queen of Coquitlam
+Queen of Cowichan
+Queen of Oak Bay
+Queen of Surrey
+Salish class
+Salish Eagle
+Salish Heron
+Salish Orca
+Salish Raven
+I class
+Malaspina Sky
+Queen of Capilano
+Queen of Cumberland
+Century class Skeena Queen
+Island class
+Island Aurora
+Island Discovery
+Island G̲wawis
+Island Kwigwis
+Island K’ulut’a
+Island Nagalis
+Island sarlequun
+Island xwsaĺux̌ul
+K class
+Kahloke
+Klitsa
+Kwuna
+Pune'luxutth
+Unclassed
+Baynes Sound Connector
+Northern Adventure
+Northern Expedition
+Northern Sea Wolf
+Queen of New Westminster
+Quinitsa
+Quinsam
+v
+t
+e
+Ships designed by Philip F. Spaulding
+Alaska Marine Highway
+Malaspina class
+Malaspina
+Matanuska
+Taku
+LeConte class
+LeConte
+Aurora
+Tustumena
+EL Bartlett
+Columbia
+BC Ferries
+Sidney class
+Queen of Sidney
+Queen of Tsawwassen
+V class
+Queen of Victoria
+Queen of Vancouver
+Queen of Saanich
+Queen of Esquimalt
+Burnaby class
+Queen of Burnaby
+Queen of Nanaimo
+New Westminster class
+Queen of New Westminster
+C class
+Queen of Coquitlam
+Queen of Cowichan
+Queen of Oak Bay
+Queen of Surrey
+Queen of Alberni
+Black Ball Line
+Coho
+Golden Gate Ferry
+Marin
+Sausalito
+San Francisco
+NOAA
+Miller Freeman
+San Diego & Coronado
+Crown City
+Washington State
+Jumbo class
+Walla Walla
+Spokane
+Whatcom County
+Whatcom Chief
+Young Life
+Malibu Princess
+Retrieved from " https://en.wikipedia.org/w/index.php?title=MV_Queen_of_Coquitlam&oldid=1384578214 "
+Categories : IMO numbers
+C-class ferries
+Ships built in North Vancouver
+1976 ships
+Hidden categories: Articles with short description
+Short description is different from Wikidata
+Webarchive template wayback links
+This page was last edited on 8 November 2026, at 23:45 (UTC) .
+Page was rendered with Parsoid .
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License ;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy . Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc. , a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+MV Queen of Coquitlam
+Add languages
+Add topic

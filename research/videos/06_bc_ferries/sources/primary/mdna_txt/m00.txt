@@ -1,0 +1,1183 @@
+Management’s Discussion &
+Analysis
+of Financial Condition and
+Financial Performance
+
+
+
+For the three and six months ended
+September 30, 2026
+
+
+
+
+Dated November 24, 2026
+Table of Contents
+
+BUSINESS OVERVIEW ............................................................................................ 3
+  Traffic and Service .............................................................................................. 4
+  General ............................................................................................................... 4
+  Capital Assets ..................................................................................................... 5
+FINANCIAL AND OPERATIONAL OVERVIEW ........................................................... 6
+  Operational Statistics ......................................................................................... 7
+  Revenue .............................................................................................................. 9
+  Expenses........................................................................................................... 13
+INVESTING IN OUR CAPITAL ASSETS ................................................................... 15
+LIQUIDITY AND CAPITAL RESOURCES ................................................................. 19
+SUMMARY OF QUARTERLY RESULTS ..................................................................... 21
+OUTLOOK ............................................................................................................. 22
+ Financial ........................................................................................................... 22
+ Risks and Uncertainties .................................................................................... 23
+ACCOUNTING PRACTICES ..................................................................................... 23
+  Critical Accounting Policies and Estimates ........................................................ 23
+  Adoption of New Accounting Standards ............................................................ 23
+FORWARD LOOKING INFORMATION ..................................................................... 24
+  Non-IFRS Measures .......................................................................................... 25
+Management’s Discussion & Analysis
+of Financial Condition and Financial Performance
+For the three and six months ended September 30, 2026
+Dated November 24, 2026
+
+The following is Management’s discussion and analysis (“MD&A”) of the financial condition
+and financial performance for British Columbia Ferry Services Inc. (“BC Ferries”, the
+“Company” or “we”) for the three and six months ended September 30, 2026, that has been
+prepared with information available as of November 24, 2026. This MD&A should be read in
+conjunction with our unaudited condensed interim consolidated financial statements and
+related notes for the three and six month periods ended September 30, 2026 and 2025, our
+audited consolidated financial statements and related notes for the years ended March 31
+(“fiscal”), 2026 and fiscal 2025, and our MD&A for fiscal 2026. These documents are
+available on the System for Document Analysis and Retrieval (“SEDAR+”) at
+www.sedarplus.ca and on our investor webpage at
+http://www.bcferries.com/investors/financial_reports.html.
+
+Except where indicated, all financial information herein is expressed in Canadian dollars and
+determined on the basis of IFRS Accounting Standards (“IFRS”) as issued by the
+International Accounting Standards Board.
+
+
+BUSINESS OVERVIEW
+
+
+BC Ferries provides passenger and vehicle ferry services on the west coast of British
+Columbia. We operate one of the largest and most complex ferry systems in the world. Our
+ferry services are operated under a regulatory framework established by the Coastal Ferry
+Act (the “Act”), and under the terms set out in the Coastal Ferry Services Contract (“CFSC”)
+between BC Ferries and the provincial government of British Columbia (the “Province”). The
+British Columbia Ferry Commissioner (“Commissioner”) regulates ferry operators under the
+Act.
+
+We provide frequent year-round transportation services, with 37 vessels operating on 25
+routes, out of 47 terminals spread over 1,600 kilometres of coastline. We also administer
+ferry transportation services on other routes, on behalf of the Province through contracts
+with independent operators.
+
+Our Major Routes, which are our four busiest routes, consist of three routes connecting Metro
+Vancouver with Vancouver Island and one route connecting West Vancouver with the
+Sunshine Coast. Our Northern Routes consist of three routes operating on the British
+Columbia coast north of Port Hardy on Vancouver Island. Our Minor Routes primarily serve
+the northern and southern Gulf Islands, and the northern Sunshine Coast.
+
+Our service is an integral part of British Columbia’s coastal transportation system and has
+been designated by the Province as an essential service for the purposes of the provincial
+Labour Relations Code. This designation means our services are considered necessary for the
+protection of the health, safety and welfare of the residents of British Columbia.
+
+Our principal business of ferry transportation requires sufficient earnings and ongoing access
+to capital to fund operations, satisfy outstanding long-term debt obligations and fulfill future
+capital asset investment needs.
+
+
+
+
+                                                                                                3
+Significant events during or subsequent to the second quarter of fiscal 2027 include the
+following:
+
+Traffic and Service
+
+•   In the three months ended September 30, 2026, BC Ferries carried 8.2 million
+    passengers, a 1% increase compared to the same period in the prior year, and 3.2 million
+    vehicles, a less than 1% decrease compared to the same period in the prior year. Year-
+    to-date we have carried 14.2 million passengers and 5.8 million vehicles compared to
+    14.1 million passengers and 5.8 million vehicles in the same period in the prior year.
+
+•   In the three months ended September 30, 2026, we delivered 24,618 round trips, which
+    is the highest number of round trips ever delivered in a second quarter period. This
+    represented 122 (or less than 1%) additional round trips compared with the same period
+    in the prior year, primarily on Major Routes. We delivered 47,510 round trips year-to-
+    date, an increase of 140 or less than 1% compared to the same six-month period in the
+    prior year.
+
+•   On September 30, 2026, BC Ferries filed its regulatory submission with the Commissioner
+    for performance term (“PT”) 7, the period April 1, 2028, through March 31, 2032. The
+    submission begins the regulatory process under the Act which ultimately leads to the
+    setting of price cap(s) by the Commissioner for PT7. As part of this process, BC Ferries
+    may enter into discussions with the Province for potential amendments to the Coastal
+    Ferry Services Contract. The submission document can be found at:
+    www.bcferries.com/news-releases/bc-ferries-files-performance-term-seven-submission.
+
+General
+
+•   On April 8, 2026, BC Ferries implemented average tariffs designed to enable 3.2%
+    increase in the Price Cap Index by the end of fiscal 2027 in accordance with the
+    Commissioner Order 23-04 dated September 30, 2023.
+
+•   On June 1, 2026, the Commissioner released Order 26-01, Establishment of the Criteria
+    for a Major Capital Expenditure, requiring ferry operators to include, when estimating the
+    amount of a planned capital expenditure, all costs necessarily incurred to bring the asset
+    to the condition and location necessary for its intended use.
+
+•   Effective June 16, 2026, a temporary surcharge of 5% was implemented on all routes due
+    to increases in global fuel prices and ongoing volatility in energy markets driven by
+    geopolitical conflict overseas. The temporary surcharge will help manage significant
+    fluctuations in fuel costs over time and its application on Northern Routes was authorized
+    by the Commissioner (see “Operational Revenues” for more detail).
+
+•   On June 26, 2026, the terms of board of directors (“Board”) Chair Joy MacPhail and fellow
+    directors Eric Denhoff and Dennis Blatchford concluded. Effective June 27, 2026, the B.C.
+    Ferry Authority (“Authority”) appointed Jessica Bowering and Marlene Kowalski as
+    directors of the Board. On July 13, 2026, Catherine McLay was elected Chair of the Board.
+
+•   On September 9, 2026, the Commissioner issued Memorandum 49, granting BC Ferries
+    the authority to transfer its price cap overage balance as of September 30, 2026, to its
+    fuel deferral account (see Note 18 of our September 30, 2026 condensed interim
+    consolidated financial statements for details).
+
+•   On October 21, 2026, S&P Global Ratings (“S&P”) maintained BC Ferries’ long-term issuer
+    credit and senior secured debt ratings of “A+” with a Stable outlook (see “Liquidity and
+    Capital Resources” for more detail).
+
+
+                                                                                               4
+•   On October 26, 2026, the Board of Directors initiated a leadership transition and launched
+    a Revitalization Review to prioritize efficient and creative solutions within BC Ferries to
+    address growing demands on the ferry system. The Board appointed BC Ferries’ Vice-
+    President of Strategy and Planning, Brian Anderson, as Interim Chief Executive Officer to
+    replace outgoing CEO Nicolas Jimenez.
+
+Capital Assets
+
+•   On May 25, 2026, BC Ferries announced the naming of its new major class vessels. The
+    four vessels will be named: Summit Arbutus, Summit Cedar, Summit Maple and Summit
+    Spruce (collectively, “Summit Class”). These four new vessels are planned to enter
+    service starting in 2029 at approximately six-month intervals and, as they are built, will
+    be incorporated into the Major Routes fleet. Each of the four vessels are designed to have
+    a capacity of up to 2,100 passengers and crew, and carry 360 standard sized vehicles. As
+    the Summit Class are introduced, BC Ferries plans to retire four of its oldest major
+    vessels that are smaller, approaching end of life and for which further life extensions are
+    not reasonable (see “Investing in Our Capital Assets” for more detail).
+
+•   On June 20, 2026, the Island xwsaĺux̌ul entered service on the route connecting Nanaimo
+    to Gabriola Island. The Island xwsaĺux̌ul is the first of four plug-in hybrid Island Class
+    vessels that will be able to operate exclusively in battery-electric mode, in addition to
+    electrical upgrades for rapid charging from ashore. On September 14, the Island
+    sarlequun entered service in on the same route. On November 15, the Island Gwa’yam
+    entered service on the route between Campbell River and Quadra Island. The final vessel,
+    the Island K’asa, is expected to enter service by the end of fiscal 2027 on the same route
+    (see “Investing in Our Capital Assets” for more detail).
+
+•   On September 25, 2026, the Commissioner approved two applications for capital
+    expenditure approval, in accordance with section 55 of the Act, for certain phases of our
+    Human Resources Transformation Program and our Asset Management Information
+    Program (Orders 26-02 and 26-03, respectively).
+
+
+
+
+                                                                                                5
+FINANCIAL AND OPERATIONAL OVERVIEW
+
+
+This section provides an overview of our financial and operational performance for the three
+and six months ended September 30, 2026, compared to the same period in fiscal 2026.
+
+                                     Three months ended September 30     Six months ended September 30
+ ($ millions)
+                                        2026        2025     Variance    2026         2025        Variance
+ Total revenue                           457.0      411.7        45.3      808.8        738.9            69.9
+ Operating expenses                      337.2      292.9        44.3      666.8        594.1            72.7
+ Operating profit                        119.8      118.8         1.0      142.0        144.8            (2.8)
+ Net finance and other expenses           17.7        9.7         8.0       32.3         25.3             7.0
+ Net earnings                           102.1       109.1        (7.0)    109.7        119.5         (9.8)
+
+ Other comprehensive income (loss)         1.1        1.1         0.0           1.1      (1.1)            2.2
+ Total comprehensive income             103.2       110.2        (7.0)    110.8        118.4         (7.6)
+
+
+
+Historically, BC Ferries’ business is seasonal in nature, with the highest activity in the
+summer (second quarter) and the lowest activity in the winter (fourth quarter), due to the
+high number of leisure travellers and their preference for travel during the summer months.
+The second quarter normally experiences the highest traffic levels and the highest net
+earnings.
+
+In the three months ended September 30, 2026, revenues increased from $411.7 million to
+$457.0 million, a $45.3 million or 11% ($69.9 million or 9% year-to-date) increase compared
+to the same period in the prior year. This increase is primarily a result of higher tariff rates
+and higher Fare Affordability Funding, partially offset by slightly lower traffic volumes
+compared to the same period in the prior year (see “Revenue” for more detail).
+
+In the three months ended September 30, 2026, operating expenses increased from $292.9
+million to $337.2 million, a $44.3 million or 15% increase ($72.7 million or 12% year-to-
+date) compared to the same period in the prior year. This increase is mainly due to higher
+diesel prices resulting in higher fuel costs and higher labour costs (see “Expenses” for more
+detail).
+
+In the three months ended September 30, 2026, net earnings were $102.1 million, a $7.0
+million or 6% decrease compared to the same period in the prior year, primarily as a result
+of higher operating expenses and net finance and other expenses, partially offset by higher
+revenue. In the six months ended September 30, 2026, net earnings were $109.7 million,
+$9.8 million or 8% lower compared to the same period in the prior year, primarily as a result
+of higher operating expenses and net finance and other expenses, partially offset by higher
+revenue (see “Summary of Quarterly Results” for more detail).
+
+In the three months ended September 30, 2026, total comprehensive income was $103.2
+million compared to a total comprehensive income of $110.2 million in the same period in the
+prior year. This decrease of $7.0 million comprised of a $7.0 million decrease in net earnings.
+
+In the six months ended September 30, 2026, total comprehensive income was $110.8
+million compared to total comprehensive income of $118.4 million in the same period in the
+prior year. This decrease of $7.6 million comprised of a $9.8 million decrease in net earnings,
+partially offset by an increase in other comprehensive income (“OCI”) of $2.2 million (OCI of
+$1.1 million compared to a loss in OCI of $1.1 million in the same period in the prior year).
+The increase in OCI reflects an increase in the change in the fair value of our foreign
+exchange forward contracts and fuel swap contracts.
+
+
+
+
+                                                                                                                6
+Operational Statistics
+
+Select operational statistics for the three and six months ended September 30, 2026 and
+2025 are shown in the tables below.
+  Operational Statistics             Three months ended September 30                     Six months ended September 30
+                                                               Increase                                            Increase
+  Vehicle Traffic                      2026          2025    (Decrease)      %           2026           2025     (Decrease)     %
+  Major Routes                     1,831,375    1,835,202         (3,827) (0%)       3,294,712      3,314,167       (19,455) (1%)
+  Northern Routes                     18,930       19,994         (1,064) (5%)          29,618         31,389        (1,771) (6%)
+  Minor Routes                     1,317,216    1,321,803         (4,587) (0%)       2,444,645      2,455,623       (10,978) (0%)
+  Total Vehicle Traffic            3,167,521    3,176,999         (9,478) (0%)       5,768,975      5,801,179       (32,204) (1%)
+
+  Passenger Traffic
+  Major Routes                     5,203,703    5,116,359         87,344    2%       8,964,893      8,901,744        63,149    1%
+  Northern Routes                     48,312       49,423         (1,111) (2%)          72,795         75,245        (2,450) (3%)
+  Minor Routes                     2,898,180    2,871,568         26,612    1%       5,166,540      5,133,583        32,957    1%
+  Total Passenger Traffic          8,150,195    8,037,350       112,845      1%     14,204,228     14,110,572        93,656      1%
+
+  Round Trips
+  Major Routes                         4,148         4,080            68    2%            7,741         7,555            186    2%
+  Northern Routes                        162           167            (5) (3%)              250           255             (5) (2%)
+  Minor Routes                        20,308        20,249            59    0%           39,519        39,560            (41) (0%)
+  Total Round Trips                   24,618       24,496            122     0%         47,510         47,370            140     0%
+
+  Capacity Provided (AEQs)*
+  Major Routes                     2,592,346    2,552,194         40,152    2%       4,841,170      4,735,787       105,383    2%
+  Northern Routes                     26,576       26,999           (423) (2%)          41,549         42,111          (562) (1%)
+  Minor Routes                     2,187,783    2,191,176         (3,393) (0%)       4,192,185      4,259,904       (67,719) (2%)
+  Total Capacity Provided          4,806,705    4,770,369         36,336     1%      9,074,904      9,037,802        37,102      0%
+
+  AEQs Carried *
+  Major Routes                     2,133,964    2,137,890         (3,926) (0%)       3,879,783      3,897,754       (17,971) (0%)
+  Northern Routes                     22,396       23,796         (1,400) (6%)          35,415         37,665        (2,250) (6%)
+  Minor Routes                     1,413,716    1,421,494         (7,778) (1%)       2,631,657      2,644,533       (12,876) (0%)
+  Total AEQs Carried               3,570,076    3,583,180        (13,104) (0%)       6,546,855      6,579,952       (33,097) (1%)
+
+  Capacity Utilization
+  Major Routes                          82.3%        83.8%        (1.5%)                  80.1%          82.3%        (2.2%)
+  Northern Routes                       84.3%        88.1%        (3.8%)                  85.2%          89.4%        (4.2%)
+  Minor Routes                          64.6%        64.9%        (0.3%)                  62.8%          62.1%          0.7%
+  Total Capacity Utilization            74.3%        75.1%        (0.8%)                  72.1%          72.8%        (0.7%)
+
+  On-Time Performance **
+  Major Routes                          73.8%        78.2%        (4.4%)                  74.6%          75.0%        (0.4%)
+  Northern Routes                       92.2%        73.6%         18.6%                  86.8%          71.4%         15.4%
+  Minor Routes                          81.1%        81.3%        (0.2%)                  83.4%          83.5%        (0.1%)
+                                        80.1%        80.8%        (0.7%)                  82.1%          82.1%          0.0%
+
+*An automobile equivalent (“AEQ”) is our standard unit of measure for an approximation of one car length. AEQs are calculated by
+using a conversion factor for each vehicle type. For example, a standard passenger vehicle is one AEQ while a bus is three AEQs. The
+change in AEQs from one period to the next may not be proportionate to the change in vehicle traffic, due to variations in the mix of
+vehicle types (the relative number of buses, commercial vehicles and passenger vehicles) and the actual size of vehicles carried.
+Capacity utilization in a period is calculated by dividing the AEQs carried during the period by the AEQ capacity provided on the
+vessels in the same period.
+**The on-time performance % is a weighted average calculation based on the number of sailings (in the three months ended
+September 30, 2026, 83.5% of sailings are on the Minor Routes, 15.6% on the Major Routes and 0.9% on the Northern Routes.
+Year-to date 84.2% of sailings are on the Minor Routes, 15.1% on the Major Routes and 0.7% on the Northern Routes.)
+
+
+
+Vehicle capacity provided, measured in AEQs, is the available vehicle deck space on a vessel
+multiplied by the number of trips. The year-over-year change in the number of round trips
+provided can be impacted by cancellations and changes in demand or the number of trips
+stipulated by the CFSC between BC Ferries and the Province.
+
+
+
+
+                                                                                                                                    7
+In the three months ended September 30, 2026, we delivered 24,618 round trips,
+representing 122 additional round trips, compared to 24,496 round trips in the same period
+in the prior year. Round trips increased on the Major and Minor Routes, partially offset by
+reduced round trips on the Northern Routes. Year-to-date we delivered 47,510 round trips,
+representing an increase of 140 trips compared to the same period in the prior year, with
+additional trips on the Major Routes, partially offset by reduced round trips on Minor and
+Northern routes.
+
+Capacity utilization is impacted by the number of vehicles carried, the mix of vehicle types,
+the size of the vessels utilized and the number of round trips in each period. Typically,
+capacity utilization is highest when traffic levels peak during the summer months and lowest
+during the winter months. Capacity utilization on the Minor Routes is significantly lower than
+the capacity utilization on the Major and Northern Routes, due to the traffic demand being
+directional based on the time of day or the day of the week. In the three months ended
+September 30, 2026, overall capacity utilization was 74.3%, a decrease of 0.8% compared to
+a capacity utilization of 75.1% during the same period in the prior year. The decrease in
+capacity utilization is primarily a result of a lower number of AEQs carried combined with an
+increase in the capacity provided from additional round trips put into service in anticipation of
+greater demand resulting from the FIFA world cup tournament. This additional capacity was
+temporary and above CFSC minimum round trip levels.
+
+On-time performance on the Major and the Minor Routes is defined as the percentage of our
+sailings departing within 10 minutes of the scheduled departure time. On-time performance
+on the Northern Routes is defined as the percentage of our sailings arriving no later than 10
+minutes after the scheduled arrival time.
+
+In the three months ended September 30, 2026, 0.6% (0.4% in the same period in the prior
+year) of our scheduled sailings were cancelled, primarily due to mechanical challenges of
+operating an aging fleet. Year-to-date we cancelled 1.2% of our scheduled sailings compared
+to 0.3% in the same period in the prior year. The increase was primarily due to a limited
+number of isolated mechanical issues, the majority of which occurred in the first quarter of
+the fiscal year.
+
+ Sailing Cancellations                       Three months ended September 30                  Six months ended September 30
+                                                 2026         2025      Change                   2026          2025      Change
+ Sailings                                       53,136       52,886          250               102,710       102,427        283
+ Cancelled Sailings by type:
+  Weather                                           15               16            (1)              29              20             9
+  Mechanical                                       253               94           159            1,073             193           880
+  Crew                                              15               27           (12)              23              47           (24)
+  Other *                                           24               51           (27)              85              80             5
+ Total Cancelled Sailings                          307              188           119            1,210             340           870
+
+ Cancellations as % of Sailings                    0.6%            0.4%          0.2%             1.2%             0.3%          0.9%
+ Crew Cancellations as % of Sailings               0.0%            0.1%        (0.1%)             0.0%             0.0%          0.0%
+* The other category includes cancellations such as: incidents to vessels or the terminal, a traffic accident where the crew cannot get
+to the terminal, no demand for the sailing, or other procedural/operational reasons.
+
+
+
+
+                                                                                                                                     8
+Revenue
+The following discussions of revenue are based on IFRS results, with reference to the impacts
+of rate regulation (a discussion of the effect of rate regulation can be found on page 50 of
+our fiscal 2026 MD&A).
+
+Operational revenues for the six months ended September 30, 2026 are shown in the graph
+below.
+
+
+
+
+Fuel rebates and surcharges are not included in the above total revenue by source. Rebates and surcharges are recorded in our fuel
+deferral accounts for rate regulatory purposes as they are implemented as a direct result of rising and declining fuel prices.
+
+
+
+
+                                                                                                                                     9
+                                   Three months ended September 30                            Six months ended September 30
+ Revenue
+ ($ millions)                                                Increase (Decrease)                                       Increase (Decrease)
+                                  2026           2025                $           %          2026          2025               $             %
+ Direct Route Revenue              342.5          309.8            32.7          11%         594.9         546.3             48.6           9%
+
+ Vehicle tariff revenue
+  Major Routes                     163.4          151.9            11.5               8%     293.9         272.9             21.0              8%
+  Northern Routes                    6.0            6.3              (0.3)           (5%)      9.3           9.6             (0.3)         (3%)
+  Minor Routes                      25.3           24.1              1.2              5%      45.4          43.5              1.9              4%
+ Total vehicle tariff revenue      194.7          182.3            12.4               7%     348.6         326.0             22.6              7%
+
+ Passenger tariff revenue
+  Major Routes                      77.9           74.0              3.9              5%     133.3         127.8              5.5              4%
+  Northern Routes                    4.8            4.7              0.1              2%       6.9           6.8              0.1              2%
+  Minor Routes                      14.8           14.0              0.8              6%      25.3          24.1              1.2              5%
+ Total passenger tariff revenue     97.5           92.7              4.8              5%     165.5         158.7              6.8              4%
+
+ Net retail revenue
+  Major Routes                      23.1           22.0              1.1              5%      40.1          38.2              1.9              5%
+  Northern Routes                    2.6            2.5              0.1              4%       3.8           3.7              0.1              3%
+  Minor Routes                       2.4            2.2              0.2              9%       3.9           3.7              0.2              5%
+ Total net retail revenue           28.1           26.7              1.4              5%      47.8          45.6              2.2              5%
+
+ Social program fees                 3.9            3.5              0.4             11%       8.5           7.6              0.9           12%
+ Other revenue                       5.1            4.6              0.5             11%       9.7           8.4              1.3           16%
+ Fuel surcharge                     13.2                -          13.2          100%         14.8               -           14.8          100%
+
+ Indirect Route Revenue            114.0          101.2            12.8          13%         213.1         189.9             23.2          12%
+ Fare Affordability Funding         47.5           37.3            10.2              27%      84.9          66.9             18.0           27%
+ Ferry transportation fees          56.9           54.5              2.4              4%     108.9         104.1              4.8              5%
+ Federal-Provincial subsidy          9.6            9.4              0.2              2%      19.3          18.9              0.4              2%
+
+ Total Route Revenue               456.5          411.0            45.5          11%         808.0         736.2             71.8          10%
+ Other general revenue               0.5            0.7              (0.2)       (29%)         0.8           2.7             (1.9)         (70%)
+ Total Revenue                     457.0          411.7            45.3          11%         808.8         738.9             69.9          10%
+
+
+
+Vehicle tariffs and passenger tariffs account for the largest share of our revenues. Our year-
+over-year tariff revenues are impacted by factors such as changes in overall traffic levels,
+traffic types and tariff rates. On April 8, 2026, BC Ferries implemented average tariff
+designed to enable a 3.2% increase in the Price Cap Index by the end of fiscal 2027 in
+accordance with the Commissioner’s Order 23-04 dated September 30, 2023.
+
+During the three months ended September 30, 2026, total direct route revenue increased
+$32.7 million or 11% ($48.6 million or 9% year-to-date) compared to the same period in the
+prior year, primarily as a result of an increase in vehicle and passenger tariff rates, and fuel
+surcharge, partially offset by a decrease of vehicle traffic levels during the period.
+
+ Average Tariff                    Three months ended September 30                          Six months ended September 30
+                                                                             Increase                                            Increase
+                                         2026               2025              $     %         2026               2025             $     %
+ Average vehicle tariff
+ Major Routes                            89.22               82.77            6.45     8%      89.20                 82.34          6.86    8%
+ Northern Routes                      316.96                315.09            1.87     1%     314.00             305.84             8.16    3%
+ Minor Routes                            19.21               18.23            0.98     5%      18.57                 17.71          0.86    5%
+ Average vehicle tariff                  61.47              57.38             4.09     7%      60.43                 56.20          4.23    8%
+
+ Average passenger tariff
+ Major Routes                            14.97               14.46            0.51     4%      14.87                 14.36          0.51    4%
+ Northern Routes                         99.35               95.10            4.25     4%      94.79                 90.37          4.42    5%
+ Minor Routes                              5.11               4.88            0.23     5%          4.90               4.69          0.21    4%
+ Average passenger tariff                11.96              11.53             0.43     4%      11.65                 11.25          0.40    4%
+
+
+
+
+                                                                                                                                               10
+During the three months ended September 30, 2026, average tariff revenue per vehicle
+(vehicle tariff revenue divided by vehicle traffic volume) increased $4.09 or 7% ($4.23 or 8%
+year-to-date) compared to the same period in the prior year, primarily as a result of tariff
+rate increases and less discounted vehicle fares sold when compared to the same period in
+the prior year. In the three months ended September 30, 2026, average tariff revenue per
+passenger (passenger tariff revenue divided by passenger traffic volume) increased $0.43 or
+4% ($0.40 or 4% year-to-date) compared to the same period in the prior year primarily as a
+result of tariff rate increases, partially offset by more discounted passenger fares sold. The
+increase in average vehicle and passenger tariffs during the three months ended September
+30, 2026, resulted in a total tariff revenue increase of $17.2 million or 6% (an increase in
+vehicle tariff revenue of $12.4 million, and an increase in passenger tariff revenue of $4.8
+million), compared to the same period in the prior year. Year-to-date, the increase in
+average vehicle and passenger tariffs resulted in a total tariff revenue increase of $29.4
+million or 6% (an increase in vehicle tariff revenue of $22.6 million, and an increase in
+passenger tariff revenue of $6.8 million), compared to the same period in the prior year.
+
+Net retail sales is a significant source of revenue from customers, which contributes
+favourably to our net earnings and helps to minimize fare increases. Catering, retail and
+other on-board services are impacted by traffic levels, price, service quality and product
+offerings. In the three months ended September 30, 2026, net retail revenue increased by
+$1.4 million or 5% ($2.2 million or 5% year-to-date) compared to the same period in the
+prior year, primarily due to increase in spend per passenger and an increase in passenger
+traffic.
+
+Social program fees are reimbursements from the Province for discounted fares provided to
+students travelling to and from school, persons with disabilities and persons travelling under
+the Ministry of Health Medical Travel Assistance Program (“MTAP”). Social program fees for
+the three months ended September 30, 2026, increased $0.4 million or 11% ($0.9 million or
+12% year-to-date) compared to the same period in the prior year, due to higher rates and an
+increase in the usage of the MTAP.
+
+In the three months ended September 30, 2026, other revenue increased $0.5 million or
+11% ($1.3 million or 16% year-to-date) compared to the same period in the prior year,
+primarily from higher hostling revenue.
+
+From time to time, we implement fuel surcharges as a result of rising fuel prices or fuel
+rebates as a result of falling fuel prices. Effective June 16, 2026, a temporary surcharge of
+5% was implemented on all routes due to increases in global fuel prices and ongoing
+volatility in energy markets driven by geopolitical conflict overseas. The temporary surcharge
+will help manage significant fluctuations in fuel costs over time and was authorized by the
+Commissioner. For the purpose of rate regulation and regulatory reporting, surcharges and
+rebates are applied to our deferred fuel cost accounts.
+
+In the three months ended September 30, 2026, total indirect route revenue increased by
+$12.8 million or 13% ($23.2 million or 12% year-to-date) compared to the same period in
+the prior year, mainly as a result of an increase in Fare Affordability Funding (see below).
+
+
+
+
+                                                                                               11
+Fare Affordability Funding of $500 million, provided by the Province to support the fare
+affordability initiative of keeping fare increases around 3% and GHG emissions reduction
+initiatives during performance term (“PT”) 6, is recognized on a systematic basis in
+accordance with the terms of the contribution agreement with the Province. To date, three
+installment payments totalling $300 million have been received, with the third installment
+payment of $150 million received on September 29, 2026. In the three months ended
+September 30, 2026, $47.5 million ($84.9 million year-to-date) of Fare Affordability Funding
+was recognized in revenue, an increase of $10.2 million ($18.0 million year-to-date)
+compared to the same period in the prior year. At September 30, 2026, $35.5 million of Fare
+Affordability Funding received from the Province has not been recognized in revenue,
+compared to a $29.6 million receivable from the Province at March 31, 2026.
+
+The April 1, 2003 CFSC is a 60-year services contract stipulating, among other things, the
+number of round trips that must be provided for each regulated ferry service route in
+exchange for specified ferry transportation fees. On June 30, 2023, the CFSC was amended
+to establish PT6 ferry transportation fees of $194 million per contract year, consistent with
+PT5. In the three months ended September 30, 2026, ferry transportation fees increased
+$2.4 million ($4.8 million increase year-to-date) compared to the same period in the prior
+year, primarily related to a higher fuel price on the Northern Routes.
+
+Under the terms of the CFSC, we receive an annual amount from the Province based on the
+Province’s agreement with the Government of Canada to fulfill the obligation of providing
+ferry services to coastal British Columbia. This Federal-Provincial subsidy increases April 1 of
+each year based on the percentage increase in the annual Consumer Price Index “CPI”
+(Vancouver).
+
+In the three months ended September 30, 2026, total other general revenue decreased by
+$0.2 million or 29% (decrease of $1.9 million or 70% year-to-date) compared to the same
+period in the prior year, primarily due to a decrease in carbon credit sales. BC Ferries
+generates carbon credits under the BC Low Carbon Fuel Standard (BCLCFS) and the Federal
+Clean Fuel Regulation (CFR), through operating activities that displace higher carbon
+transportation fuels. Proceeds received from the sale of carbon credits are recognized as
+other general revenue and, for regulatory purposes, are recorded in the Carbon Reduction
+Investment Account (CRIA) established by Commissioner Order 22-01 on April 21, 2022.
+
+
+
+
+                                                                                              12
+Expenses
+Expenses for the three and six months ended September 30, 2026 and 2025 are summarized
+in the table below:
+
+ Operating expenses               Three months ended September 30   Six months ended September 30
+($ millions)                                          Increase                         Increase
+                                   2026    2025        $     %      2026    2025        $     %
+
+  Operations                       239.0    204.3    34.7    17%    464.9   400.8     64.1     16%
+  Maintenance                       29.4     22.9     6.5    28%     66.2    61.4      4.8      8%
+  Administration                    16.0     15.0     1.0     7%     32.1    30.3      1.8      6%
+ Total operations, maintenance
+  & administration                 284.4   242.2    42.2     17%    563.2   492.5    70.7      14%
+
+  Depreciation and amortization     52.8     50.7     2.1     4%    103.6   101.6      2.0      2%
+
+ Total operating expenses          337.2   292.9    44.3     15%    666.8   594.1    72.7     12%
+
+
+During the three months ended September 30, 2026, total operating expenses increased
+$44.3 million or 15% ($72.7 million or 12% year-to-date) compared to the same period in
+the prior year.
+
+Wages, benefits and fuel are our largest expenses, representing approximately 78% of our
+total operations, maintenance and administration costs. The $42.2 million or 17%
+($70.7 million or 14% year-to-date) increase in total operations, maintenance and
+administration costs is primarily driven by fuel expenses and labour costs. We continue our
+strong focus on operating as effectively and efficiently as possible, to maintain financial
+resiliency, while delivering on our customer service and safety objectives.
+
+Approximately 80% of BC Ferries’ workforce are members of the BC Ferry & Marine Workers’
+Union (the “Union”). The Collective Bargaining Agreement (“CBA”) between BC Ferries and
+the Union expired in October 2025 and remains in effect while the parties continue collective
+bargaining. Under wage re-opener provisions in the CBA, Union employees received a 7.75%
+general wage increase with retrospective application to October 1, 2023, with certain
+positions receiving additional special increases of up to 10.0%, and a further 1.65% general
+wage increase effective April 1, 2025, including limited additional special increases for certain
+positions. BC Ferries has included a provision for anticipated wage and benefit increases in
+the results for the six months ended September 30, 2026.
+
+Wage rates for employees not covered by the Collective Agreement were increased by 2.25%
+for eligible employees, effective April 1, 2026.
+
+The $34.7 million or 17% ($64.1 million or 16% year-to-date) increase in operations
+expenses in the three months ended September 30, 2026, compared to the same period in
+the prior year, includes:
+    • $20.0 million ($39.9 million year-to-date) increase in fuel expense, of which $19.5
+        million ($38.4 million year-to-date) is the result of higher fuel prices and $0.5 million
+        ($1.5 million year-to-date) is the result of an increase in fuel consumption;
+    • $7.9 million ($16.4 million year-to-date) increase in labour costs, mainly due to
+        incremental crew costs for additional sailings, wage rate increases, higher benefit and
+        overtime costs;
+    • $6.8 million ($7.7 million year-to-date) increase in contracted services, travel, and
+        other expenses.
+
+
+
+
+                                                                                                  13
+Maintenance costs increased by $6.5 million or 28% ($4.8 million or 8% year-to-date) in the
+three months ended September 30, 2026, compared to the same period in the prior year,
+primarily as a result of the cyclical nature of vessel refit activity, and inflationary cost
+increases.
+
+Administration costs increased $1.0 million or 7% ($1.8 million or 6% year-to-date) in the
+three months ended September 30, 2026, compared to the same period in the prior year,
+primarily from increased labour and benefit costs, investing in our administrative functions
+and other expenses.
+
+Net finance and other expenses                 Three months ended September 30    Six months ended September 30
+($ millions)                                                         Variance                          Variance
+                                                 2026      2025       $     %      2026      2025      $     %
+Finance expense                                   19.6     16.0     3.6     23%     37.4     32.9     4.5     14%
+  Less: finance income                            (3.4)     (2.2)   (1.2)           (6.8)     (3.5)   (3.3)
+Net finance expense                              16.2      13.8     2.4     17%    30.6      29.4     1.2         4%
+  Net loss (gain) on disposal and impairment
+     of property, plant and equipment,
+     intangible assets and other charges           1.5      (4.1)   5.6              1.7      (4.1)   5.8
+Total net finance and other expenses             17.7       9.7     8.0     83%    32.3      25.3     7.0     28%
+
+
+
+In the three months ended September 30, 2026, net finance and other expenses increased
+by $8.0 million or 83% ($7.0 million or 28% increase year-to-date) compared to the same
+period in the prior year, primarily a result of a gain on disposal recognized in the same period
+in the prior year. Also contributing to the increase in net finance and other expenses was
+higher interest on bonds, due to an increase in long term debt. This increase was partially
+offset by higher capitalized interest during construction, higher interest earned, and higher
+net gain on foreign exchange.
+
+
+
+
+                                                                                                                  14
+INVESTING IN OUR CAPITAL ASSETS
+
+
+Our capital plan includes building new vessels, upgrades and modifications to existing
+vessels, improvements at our Fleet Maintenance Unit located at Deas Basin in Richmond, BC
+(“FMU”), modifications to terminal infrastructure in anticipation of vessel electrification
+(shore-side power source to enable charging vessel batteries), upgrades at our terminals and
+renewal of our information technology systems.
+
+In the six months ending September 30, 2026, additions to our capital assets totalled
+$137.6 million in capital expenditures net of funding and $2.2 million decrease for an asset
+decommissioning provision.
+
+In the six months ended September 30, 2026, capital expenditures (net of funding)
+comprised the following:
+
+
+
+
+Prior to fiscal 2026, BC Ferries received $14 million in funding as part of the Natural Gas for
+Transportation incentive funding from FortisBC Energy Inc. (included in deferred grants and
+other current and long-term liabilities) to help offset incremental capital costs for the Salish
+Class and Spirit Class vessels associated with the ability to utilize LNG. During the six months
+ended September 30, 2026, we applied $0.8 million ($0.8 million during the same period in
+fiscal 2026) of the funding to reduce the capital cost of the Salish Class and Spirit Class
+vessels.
+
+On March 27, 2024, BC Ferries received $75 million of net proceeds from issuing Series 24-1
+bonds to Canada Infrastructure Bank (“CIB”). The fair market value of the bonds as of
+issuance date was $47.4 million. The difference between the net proceeds and fair market
+value of the bonds of $27.6 million was classified as government funding to be recognized as
+an offset to the project costs of the Island Class Phase 3 project and the Island Class
+terminal electrification project. During the six months ended September 30, 2026, $1.1
+million ($2.3 million during the same period in fiscal 2026) of this funding was recognized as
+a reduction to capital expenditures, consisting of $1.1 million for the terminal electrification
+project and less than $0.1 million for the Island Class Phase 3 project.
+                                                                                               15
+On May 22, 2025, BC Ferries received $133 million of net proceeds from issuing Series 25-1
+bonds to CIB. The fair market value of the bonds as of issuance date was $76.6 million. The
+difference between the proceeds and fair market value of the bonds of $56.4 million was
+classified as government funding to be recognized as an offset to the project costs of the
+Summit Class vessels project. During the six months ended September 30, 2026, $nil ($56.4
+million during the same period in fiscal 2026) of this funding was recognized as a reduction
+to capital expenditures for the Summit Class vessels project.
+
+
+ Capital Expenditures                                                       Six months ended
+ ($ millions)                                                              September 30, 2026
+
+
+ Island Class phase 3                                                                    46.0
+ FMU redevelopment                                                                       21.8
+ Crofton - New lay-by berth and life extension of trestle and berth                       7.8
+ Major overhauls and inspections                                                          6.6
+ Horseshoe Bay and Langdale infrastructure program                                        5.5
+ Summit Class vessels                                                                     4.5
+ Horseshoe Bay elevated structures                                                        4.1
+ Texada Island berth life extension                                                       2.9
+ Heriot Bay berth replacement                                                             2.1
+ Island Class terminal electrification                                                    2.0
+ Tsawwassen - Berth 3 - new upper apron and lower ramp life extension                     1.8
+ Otter Bay berth life extension                                                           1.5
+ C-Class turbochargers renewal                                                            1.3
+ Whaletown berth replacement                                                              1.1
+ Coastal Celebration quarter-life upgrade                                                 1.1
+ Horseshoe Bay transfer deck life extension                                               1.0
+ Various other projects                                                                  26.5
+                                                                                        137.6
+
+
+
+                                   Island Class phase 3
+The Island xwsaĺux̌ul (meaning Grassy Place) entered service on June 20, 2026 on the route
+connecting Nanaimo to Gabriola Island. The Island sarlequun (honouring the revered first
+peoples of Snuneymuxw) entered service on September 14, 2026 on the same route.
+
+The Island Gwa’yam (meaning Whale) and the Island K’asa (meaning Otter) are named in
+the Kwak’wala language as gifts by the We Wai Kai and Wei Wai Kum Nations. The Island
+Gwa’yam entered service on November 17, 2026 on the route between Campbell River and
+Quadra Island. The Island K’asa is expected to enter service by the end of fiscal 2027.
+
+These four new hybrid electric vessels, with capacity to carry approximately 47 vehicles and
+390 passengers, will further standardize BC Ferries’ fleet, both increasing capacity, and
+improving our flexibility to move ships across routes. With the addition of these Island Class
+vessels, BC Ferries plans to redeploy other vessels to improve service on other routes and
+retire two of our older vessels.
+
+                                       FMU redevelopment
+This project is redeveloping the site to increase efficiencies and the capacity of the site,
+building a new machine shop and upgrading existing buildings at the site. Civil works such as
+watermain, paving, earthworks were completed in June 2026. Construction of the new
+machine shop is expected to be completed in the third quarter of fiscal 2027, and other site
+upgrades are expected to finish by fiscal 2028.
+
+
+
+
+                                                                                               16
+                               Major overhauls and inspections
+In the six months ended September 30, 2026, we incurred capital expenditures of
+$9.4 million in respect of major overhauls and inspections of components of hull, propulsion
+and generators for three vessels that were completed or underway.
+
+               Crofton - New lay-by berth and life extension of trestle and berth
+A project to build a new lay-by berth to accommodate the Island Class vessel deployment on
+route and extend the life of the existing trestle and berth structure, is expected to be
+completed in the first quarter of fiscal 2028.
+
+                     Horseshoe Bay and Langdale infrastructure program
+The Horseshoe Bay and Langdale Infrastructure Program consists of several interconnected
+projects to improve berth interoperability and to replace aging infrastructure. The program
+will improve safety, efficiency, and the reliability of the terminals and allow for redeployment
+of Coastal Class vessels. The program is expected to be completed in fiscal 2034.
+
+                                        Summit Class vessels
+On March 14, 2025, the Commissioner issued Order 25-01 which approved a major capital
+expenditure for four Summit Class vessels to replace four existing end-of-life vessels. On
+May 7, 2025, BC Ferries awarded four contracts for design, build and delivery of the Summit
+Class vessels to China Merchants Industry Weihai Shipyard Co., Ltd. These four vessels will
+be diesel-battery hybrid ships designed for future full electric operation and capability of
+carrying 360 vehicles and 2,100 passengers. These vessels are planned to enter service
+starting in 2029 at approximately six-month intervals. As these vessels are introduced, BC
+Ferries plans to retire four of its oldest major vessels: the Queen of Alberni, Queen of New
+Westminster, Queen of Coquitlam and Queen of Cowichan.
+
+On May 25, 2026, BC Ferries announced the naming of its new major class vessels. The four
+vessels will be named: Summit Arbutus, Summit Cedar, Summit Maple and Summit Spruce.
+
+                              Horseshoe Bay elevated structures
+A project to demolish the existing control tower, elevated holding area and elevated infill
+area, remove the pedestrian footbridge, install a temporary control tower and modify the
+transfer deck was completed in the second quarter of fiscal 2027. The work was performed in
+several phases to minimize impacts to terminal operations. Removal and replacement of the
+remaining elevated structures will be completed as part of the Horseshoe Bay and Langdale
+infrastructure program.
+
+                              Texada Island berth life extension
+A project to conduct condition-based life extension work on the berth including abutment,
+ramp, pontoon, dolphin, floating lead and hydraulic power unit is underway and is expected
+to be completed in the final quarter of fiscal 2028.
+
+                                 Heriot Bay berth replacement
+A project to replace the marine structures at Heriot Bay to accommodate Island Class
+vessels, including the pontoon, ramp and floating lead, was completed in the first quarter of
+fiscal 2027.
+
+                             Island Class terminal electrification
+A project to upgrade four terminals to support electrification is currently underway and is
+expected to be completed in the final quarter of fiscal 2028.
+
+            Tsawwassen - Berth 3 - new upper apron and lower ramp life extension
+A project to replace the upper apron and extend the life of the lower ramp for berth 3 was
+completed in April 2026.
+
+
+
+                                                                                              17
+                                 Otter Bay berth life extension
+A project to life extend the marine structures including the vehicle ramp, apron, ramp towers
+and wingwalls was completed in May 2026.
+
+                               C-Class turbochargers renewal
+A project to replace turbocharger components for five C-Class vessels is currently underway
+and is expected to be completed in the final quarter of fiscal 2027.
+
+                                Whaletown berth replacement
+A project to demolish the deteriorated marine structures and construct a new berth to
+support the deployment of the Island Class vessels was completed in the first quarter of
+fiscal 2027.
+
+                           Coastal Celebration quarter-life upgrade
+The quarter-life upgrade of the Coastal Celebration, including upgrades to its propulsion,
+electrical, communication systems, and catering and safety equipment was completed in May
+2026.
+
+                           Horseshoe Bay transfer deck life extension
+A project to extend the life of the transfer deck structure at Horseshoe Bay terminal is
+expected to be completed in the third quarter of fiscal 2027.
+
+                                    Various other projects
+Various other project expenditures of $26.5 million include, among others, upgrades to
+various vessel’s navigational and catering equipment, upgrades to marine structures at
+certain terminals and various software upgrades.
+
+
+
+
+                                                                                           18
+LIQUIDITY AND CAPITAL RESOURCES
+
+
+We fund our operations and capital acquisitions with cash flow generated from operations,
+as well as bank financing and debt issuance to third parties and government funding. Our
+financial position could be adversely affected if we fail to arrange sufficient and cost-effective
+financing to fund, among other things, capital expenditures and debt servicing. Our ability to
+arrange such financing is subject to numerous factors, including the results of our operations,
+our financial position, conditions in the capital and bank credit markets, credit ratings
+assigned by rating agencies, and general economic conditions.
+
+We expect our cash requirements will be met through operating cash flows, accessing our
+credit facility, debt issuances, government contributions and other external funding
+opportunities.
+
+Fare Affordability Funding of $500 million, provided by the Province to support the fare
+affordability initiative of keeping fare increases around 3% and GHG emissions reduction
+initiatives during PT6, is recognized on a systematic basis in accordance with the terms of the
+contribution agreement with the Province. To date, three installment payments totalling $300
+million have been received, with the third installment payment of $150 million received on
+September 29, 2026. In the three months ended September 30, 2026, $47.5 million ($84.9
+million year-to-date) of Fare Affordability Funding was recognized in revenue, an increase of
+$10.2 ($18.0 million year-to-date) million compared to the same period in the prior year. At
+September 30, 2026, $35.5 million of Fare Affordability Funding received from the Province
+has not yet been recognized in revenue, compared to a $29.6 million receivable from the
+Province at March 31, 2026. Additional information about the contribution agreement can be
+found on page 25 of our fiscal 2026 MD&A.
+
+At September 30, 2026, our unrestricted cash and cash equivalents and other short-term
+investments totalled $406 million and $98 million, respectively, compared to unrestricted
+cash and cash equivalents and other short-term investments of $364 million and $88 million,
+respectively, as at March 31, 2026.
+
+Our $105 million credit facility (the “Credit Facility”) was renewed on March 19, 2026, to
+extend the maturity date from April 20, 2029, to April 20, 2030. The Credit Facility is
+available to fund capital expenditures and for other general corporate purposes. At
+September 30, 2026, there were no draws on the Credit Facility.
+
+We target maintaining a strong investment-grade credit rating to allow capital market access
+at cost effective interest rates. On October 21, 2026, S&P maintained BC Ferries’ long-term
+issuer credit and senior secured debt ratings of “A+” with a Stable outlook. On December 5,
+2025, DBRS confirmed BC Ferries’ issuer rating and senior secured bonds credit rating at “A
+(high)” with a Negative outlook and subsequently assigned the same rating to our February
+19, 2026, bond issuance.
+
+Under the Master Trust Indenture (“MTI”), an agreement that in part secures and governs
+the Company’s borrowings, we are subject to an indebtedness test that prohibits new
+borrowing if our debt service coverage ratio (earnings before interest, taxes, depreciation,
+amortization and rent or EBITDAR divided by debt service cost) is less than 1.50x. At
+September 30, 2026, we achieved a debt service coverage ratio of 2.98 and were in
+compliance with all of covenants under the MTI and the Credit Facility. Additional information
+about the MTI can be found on page 26 of our fiscal 2026 MD&A.
+
+The Company’s operational performance for the six months ended September 30, 2026,
+resulted in a $109.0 million increase in equity before reserves, from $574.7 million as at
+March 31, 2026, to $684.4 million as at September 30, 2026. Correspondingly, BC Ferries’
+leverage ratio decreased by 3% to 75% as at September 30, 2026, compared to a leverage
+ratio of 78% as at March 31, 2026.
+                                                                                           19
+                                                              September 30, 2026                       March 31, 2026
+   ($ thousands)                                                   $         %                           $          %
+
+   Aggregate borrowings
+                                 *
+                                                                 2,061,811            75%              2,069,341         78%
+   Total equity before reserves                                     684,445           25%                574,672         22%
+
+   Total                                                          2,746,256          100%              2,644,013        100%
+* Includes long-term debt, including current portion, Credit Facility (drawn and undrawn) and short-term borrowings.
+
+
+
+
+Sources & Uses of Cash
+Our liquidity needs are met through a variety of sources, including cash generated from
+operations, the issuance of bonds, external funding and borrowings under the Credit Facility.
+Our primary uses of funds are operational expenses, capital asset acquisitions and upgrades,
+and payments on our long-term debt. Sources and uses of cash and cash equivalents for the
+first six months of fiscal 2027 and 2026 are summarized in the table below:
+
+
+                                                                                  Six months ended September 30
+                                                                                                         Increase
+  ($ millions)                                                                    2026         2025     (Decrease)
+  Cash and cash equivalents, beginning of the period                                 364.0             204.7           159.3
+  Cash generated from operating activities:
+      Net earnings                                                                   109.8             119.5             (9.7)
+      Items not affecting cash                                                       134.0             127.0              7.0
+      Changes in non-cash operating working capital                                     0.2            (11.5)            11.7
+      Net interest paid                                                              (35.8)            (26.5)            (9.3)
+  Cash generated from operating activities                                           208.2             208.5             (0.3)
+  Cash (used in) generated from financing activities                                   (7.6)           125.0           (132.6)
+  Cash used in investing activities                                                 (158.1)           (288.8)          130.7
+  Net increase in cash and cash equivalents                                           42.5               44.7            (2.2)
+  Cash and cash equivalents, end of the period                                       406.5             249.4           157.1
+
+
+For the six months ended September 30, 2026, cash generated from operating activities
+decreased by $0.3 million compared to the same period in the prior year, primarily due to a
+decrease in net earnings and an increase in net interest paid, partially offset by an increase
+in non-cash operating working capital.
+
+Cash used in financing activities in the six months ended September 30, 2026, was
+$7.6 million, a $132.6 million increase compared to same period in the prior year. The
+$7.6 million consisted of $5.6 million in repayment of our loans from KfW, and $1.9 million in
+repayment of lease obligations. The increase in cash used in financing activities is due to the
+net proceeds of $132.6 million from our May 2025 bond issuance and no net proceeds were
+obtained in the six months ended September 30, 2026.
+
+Cash used in investing activities for the six months ended September 30, 2026, decreased by
+$130.7 million compared to the same period in the prior year, mainly due to a decrease of
+$157.9 million in capital asset purchases, a $5.5 million increase in net change in restricted
+short-term investments, and a $5.2 increase in proceeds from disposal of property, plant and
+equipment, partially offset by a decrease of $37.9 million in net change in short-term
+investments. The decrease in capital asset purchases is due to timing of milestone payments
+for Summit Class vessels.
+
+
+
+
+                                                                                                                                20
+SUMMARY OF QUARTERLY RESULTS
+The table below compares earnings by quarter for the most recent 8 quarters:
+
+                                      Quarter Ended (unaudited)
+
+ ($ millions)              Dec 24   Mar 25   Jun 25   Sep 25   Dec 25   Mar 26   Jun 26   Sep 26
+
+
+ Total revenue               257      228      327      412      273      248      352      457
+
+
+ Operating expenses          279      306      301      293      288      306      330      337
+
+
+ Operating profit (loss)     (22)     (78)      26      119      (15)     (58)      22      120
+
+
+ Net (loss) earnings         (38)     (96)      10      109      (27)     (86)       8      102
+
+
+Quarterly results are normally affected by the seasonality of leisure travel patterns. The
+second quarter, covering the summer period, normally experiences the highest traffic levels
+and the highest net earnings. In the third and fourth quarters, when leisure traffic is lower,
+we perform upgrades and major maintenance and refit programs, as well as undertaking
+mandatory inspections on the majority of our vessels.
+
+The following graph demonstrates the seasonality of our tariff revenue and shows the
+relationship of passenger traffic volume and tariff revenue over the most recent 8 quarters:
+
+
+
+
+                                                                                              21
+OUTLOOK
+
+
+We continue to pursue strategies to create an affordable, reliable, sustainable and safe ferry
+system that meets the needs of our customers and the communities we serve for generations
+to come.
+
+Financial
+During fiscal 2026, BC Ferries carried its highest ever vehicle and passenger traffic. In the six
+months ended September 30, 2026, BC Ferries continued to experience consistent vehicle
+and passenger traffic levels, with a slight decrease compared to the same period in the prior
+year.
+
+While we are cautiously optimistic that traffic will continue to be strong, BC Ferries cannot
+predict with certainty future traffic volumes. Traffic levels can be affected by a variety of
+factors, such as weather, competition, transportation costs (including vehicle gasoline prices
+and ferry fares), economic conditions, political instability, risk of recession, fluctuations in
+disposable personal income and vessel mechanical issues causing cancellations.
+
+BC Ferries is experiencing upward pressure on operating costs, including fuel, and capital
+costs and we continue to pursue efficiencies and opportunities to minimize costs. Continued
+global conflict and supply disruptions have resulted in sustained price escalation impacting
+ultra low sulphur marine diesel and refined products. Fuel market uncertainty is expected to
+continue and escalated market prices are forecasted as geopolitical conflicts persist. Future
+increases in inflation, projected higher long-term interest rates and weakening economic
+conditions may impact customer demand, future profitability and future cost-effective
+funding opportunities.
+
+On September 30, 2023, the Commissioner issued Order 23-04 which established final price
+cap increases of 3.2% for each of the four years of PT6, commencing April 1, 2024 and
+ending on March 31, 2028. The Commissioner’s final price cap decision factored in the impact
+of $500 million in Fare Affordability Funding from the Province. In the near term, the higher
+costs we are experiencing may reduce our operating results despite the fare increase of 3.2%
+and the Fare Affordability Funding from the Province for PT6.
+
+PT6 incorporates significant capital investments to support growth and replacement of aging
+assets. BC Ferries’ vessel planning strategies, which include the Island Class vessels and the
+Summit Class program, will provide additional capacity and are expected to allow us to
+respond to increases in customer demand. Based on current levels of capital asset inflation, it
+is possible that capital investment costs will be higher than anticipated in PT6.
+
+Escalating costs and planned investments in PT6 and PT7 will rely upon a level of funding for
+PT7 (from April 1, 2028 to March 31, 2032) that is currently uncommitted, either in the form
+of regulatory allowable price cap increases, or funding from the Province or other sources.
+The regulatory submission for PT7, submitted on September 30, 2026, began the process of
+price cap determination by the Commission and may further facilitate negotiations with the
+Province on service and related transportation fees for PT7. Absent price cap increases or
+additional funding, current financial projections indicate that the Company will face significant
+annual funding shortfalls in PT7. Addressing these shortfalls would require revenue growth of
+greater than 40% by fiscal 2029. Failure to receive the necessary price cap increases,
+funding from the Province or otherwise achieve significant alternative revenues could have a
+material adverse effect on our financial condition and results of operations. The Company
+continues to engage with relevant parties in an effort to secure long term funding that
+ensures ferry services continue to support the people, communities and economies of coastal
+British Columbia.
+
+
+
+
+                                                                                              22
+Risks and Uncertainties
+Understanding and managing operational and financial risk is an important part of our
+business. We have processes in place to manage risks that inevitably arise in the normal
+course of business. A discussion of enterprise-wide risk management can be found on pages
+37 through 46 of our fiscal 2026 MD&A, which is available on SEDAR+ at www.sedarplus.ca
+and on our investor webpage at https://www.bcferries.com/our-company/investor-relations.
+Our risk profile is substantially unchanged during the six months ended September 30, 2026.
+
+
+ACCOUNTING PRACTICES
+
+
+Critical Accounting Policies and Estimates
+Our discussion and analysis of our financial condition and financial performance is based
+upon our condensed interim consolidated financial statements, which have been prepared in
+accordance with IFRS.
+
+Our material accounting policies are contained in Note 1 to our March 31, 2026 audited
+consolidated financial statements. Certain of these policies involve critical accounting estimates
+because they require us to make particularly subjective or complex judgements about matters
+that are inherently uncertain and because of the likelihood that materially different amounts
+could be reported under different conditions or using different assumptions. These judgements,
+estimates and assumptions are subject to change as new events occur, as more experience is
+acquired, as additional information is obtained, and as the general operating environment
+changes.
+
+Discussion of the most critical accounting policies and estimates that we have used in the
+preparation of our consolidated financial statements can be found on pages 47 through 51
+of our fiscal 2026 Management’s Discussion & Analysis.
+
+Adoption of New Accounting Standards
+The Group adopted Amendments to IFRS 9 and IFRS 7 (Amendments to the Classification and
+Measurement of Financial Instruments), clarifying the derecognition of financial liabilities,
+including those settled through electronic payment systems, and introducing additional
+disclosure requirements for certain financial instruments. The new standard was effective for
+annual reporting periods beginning on or after January 1, 2026, and early adoption was
+permitted. The Group’s existing practices were compliant with the amendments.
+
+
+
+
+                                                                                             23
+FORWARD LOOKING INFORMATION
+
+This MD&A contains certain forward-looking statements and other information (collectively,
+“forward-looking information”) about the Company’s current expectations, estimates and
+projections, made in light of our experience and perception of historical trends. Although we
+believe that the expectations represented by this forward-looking information are reasonable,
+there can be no assurance that such expectations will prove to be correct.
+
+Forward-looking information is identified by words such as "anticipate," "believe," "could,"
+"expect," "may," "target," "plan," "predict," "will" or similar expressions and includes
+suggestions of future outcomes, including but not limited to, statements about: customer
+demand; vehicle and passenger fares; future traffic volumes; seasonal traffic patterns and
+their impact on operations; capacity constraints; the objectives or implied outcomes of the
+Revitalization Review; cash requirements and sources of cash flows; the target of
+maintaining a strong investment-grade rating; future economic conditions and their impact
+on our financial performance and future investments; Province funding, including
+continuation of Fare Affordability Funding, and our anticipated use of any such funding;
+outcomes of our PT7 regulatory application, including the pending price-cap determination,
+uncommitted PT7 funding and significant annual funding shortfalls projected for PT7 absent
+price-cap increases or additional funding; fuel prices; impact of hedging strategies; fuel
+surcharges; fuel sources; timing of implementation of vessel electrification capability; vessel
+replacement, including timing of new vessel construction for the Island Class and Summit
+Class and planned vessel redeployments and retirements; repair strategies; capital plans and
+major capital initiatives; impact of capital asset inflation on capital investment costs;
+provisions for asset decommissioning and restoration obligations that use our best estimate
+of the future cash flows required to settle the present obligations; timing of completion of
+capital projects; reduction of vehicle space during upcoming construction at our Horseshoe
+Bay terminal; length of delays to completion of capital projects due to obligations to consult
+with Indigenous communities and/or processing times to obtain archaeological permits; and
+the Company’s outlook for the Canadian dollar, the factors that affect such outlook and the
+influences and effects on BC Ferries.
+
+Readers are cautioned not to place undue reliance on forward-looking information as the
+Company’s actual results may differ materially from those expressed or implied. Developing
+forward-looking information involves reliance on a number of assumptions and consideration
+of certain risks and uncertainties, some of which are specific to the Company and others that
+apply to operations in this industry more generally.
+
+The factors or assumptions on which the forward-looking information is based include, but
+are not limited to: ferry traffic trends; climate conditions; fuel costs; construction costs;
+projected capital investment levels; the flexibility of current capital spending plans and
+associated sources of funding; the absence of price-cap increases or additional funding in the
+PT7 shortfall projections; our ability to access capital; existing credit facilities; interest rates;
+foreign exchange rates; the CPI (Vancouver); the Company’s ability to obtain and retain
+qualified staff and equipment in a timely and cost-efficient manner; the absence of significant
+adverse changes to government policies, legislation and regulations; the political, economic
+and social stability of jurisdictions in which the Company operates; the absence of significant
+disruption of operations, including as a result of harsh weather, natural disaster, accident,
+third party actions, civil unrest or other similar events; provincial demographics; no adverse
+tax changes; and the requirements of the Act and the CFSC.
+
+
+
+
+                                                                                                  24
+The risks and uncertainties that could cause the Company’s actual results to differ materially
+from the forward-looking information primarily include those associated with operating and
+maintaining a large fleet of aging vessels and terminals, including, without limitation: the
+impact of an economic recession; the impact of fare increases or unforeseen events on
+customer demand; the outcome of collective bargaining and uncertainty about wage and
+benefit costs; the reliability of aging assets; vendor non-performance; constraints on
+operations or necessary capital expenditures imposed by the Commissioner; the outcome of
+the PT7 price-cap determination and the risk that price-cap increases, funding from the
+Province or other sources, or alternative revenues are insufficient to avoid significant annual
+funding shortfalls; the Company’s ability to maintain desirable financial ratios; the
+Company’s ability to access various sources of debt and capital generally and on acceptable
+terms; interest rate fluctuations; foreign currency fluctuations; rising fuel prices; traffic
+fluctuations; the potential for delays in completion of major capital projects; inflation of
+capital and operating costs; security, safety or environmental incidents; confidential or
+sensitive information breaches (including cyber security incidents); changes in the regulatory
+framework or any applicable laws; vessel repair facility limitations; changes to taxes, tariffs
+or duties impacting the Company or its suppliers; impacts of sanctions and other compliance
+legislation on the Company or its suppliers; climate change; the occurrence of unexpected
+events such as protests, pandemics, war, terrorist threats and the instability resulting
+therefrom; the assertion of Indigenous rights over land use in the province; and the status of
+the Company’s relationships with the communities in which it operates, including with
+Indigenous communities.
+
+The forward-looking information is made as of the date of this MD&A and we do not
+undertake to update forward-looking information, whether as a result of new information,
+future events or otherwise, except as required by applicable securities laws.
+
+Non-IFRS Measures
+In addition to providing measures prepared in accordance with IFRS, we present certain
+financial measures that do not have any standardized meanings prescribed by IFRS and
+therefore are unlikely to be comparable to similar measures presented by other companies.
+These include, but are not limited to, net earnings adjusted for the effect of rate regulation
+and average tariff revenue per vehicle and per passenger. These supplemental financial
+measures are provided to assist readers in determining our ability to generate cash from
+operations and improve the comparability of our results from one period to another. We
+believe these measures are useful in assessing operating performance of our ongoing
+business on an overall basis.
+
+
+
+
+                                                                                             25
+

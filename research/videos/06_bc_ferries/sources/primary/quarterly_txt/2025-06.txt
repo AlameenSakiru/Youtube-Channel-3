@@ -1,0 +1,1356 @@
+        Average Fare Index Summary
+                            PT5   PT6
+                                          Mar-2024 Mar-2024 Jun-2024 Sep-2024 Dec-2024                            Mar-2025        Jun-2025
+       System
+                         Cap               109.52        100.00         100.83        101.91        102.59         103.20          104.04
+                         Actual            109.18         99.69         100.08        101.35        102.47         103.10          104.22
+
+- Price cap and price compliance indices are calculated in accordance with Commission orders 05-01, 11-03, 15-03, 19-04A, and 23-04.
+
+-The annual price cap increase for each fiscal year is phased in over four quarters. The amount phased in will vary from quarter to quarter
+as it is based on proportions of revenue received in the previous year for that quarter. The amount of the phase in for a particular quarter
+can vary from year to year due to variations in prior year revenue. Such variations can be caused, for example, by the timing of
+promotions and changes in the timing of Easter. (Easter occurs in either Quarter 1 or Quarter 4)
+
+-Note that the price compliance index calculation may require restatement depending on the outcome of a challenge of a recent CRA
+audit finding. A CRA audit concluded that reservation fee revenue is a separate supply from ferry travel and is subject to GST. In
+adherence to accounting principles, BC Ferries has recorded the GST payable in its financial statements. However, BC Ferries strongly
+disagrees with the finding and anticipates that it will be reversed, and as a result has not included this amount in the actual tariff
+revenue used in regulated reporting. If it is not successful with its challenge, the price compliance index will be recalculated to reflect the
+GST payment and lower tariff revenue.
+- Results from Jun-21 onwards reflect the inclusion of Fare Increase Relief from the Province as per the letter from the Commissioner
+dated May 3rd, 2021
+- Results in Mar-2022 reflect the transfer of $2.7M from the Price Cap Overage to the Fuel Deferral Account as per Memorandum 47 dated
+February 25th, 2022
+- Results in Jun-2022 reflect the transfer of $6.3M from the Price Cap Overage to the Fuel Deferral Account as per Memorandum 48 dated
+July 25th, 2022
+View By route Group
+
+APPENDIX
+      Average Fare Index Summary
+                             PT5                        PT6
+      Route Group                         Mar-2024 Mar-2024 Jun-2024          Sep-2024     Dec-2024     Mar-2025     Jun-2025
+      New Majors
+                    Cap                    109.52      100.00     100.84       101.89       102.59      103.20       104.04
+                    Actual                 110.92      101.28     101.56       102.87       104.07      104.69       105.81
+      Northern
+                    Cap                    109.52      100.00     100.76       102.38       102.80      103.20       103.99
+                    Actual                  84.82       77.44      77.78       78.24        78.74       79.08        80.35
+      Minors
+                    Cap                    109.52      100.00     100.82       101.90       102.58      103.20       104.05
+                    Actual                 105.45       96.28      97.30       98.47        99.33       100.12       101.22
+
+-Price cap and weighted average fare indices are calculated in accordance with Commission orders 05-01, 11-03, 15-03,
+19-04A, and 23-04.
+
+-Annual price cap increases are the same for all route groups but may differ on a quarterly basis as they are phased in
+based on seasonality of traffic flows and revenues for each route group.
+
+-Note that the price compliance index calculation may require restatement depending on the outcome of a challenge of a
+recent CRA audit finding. A CRA audit concluded that reservation fee revenue is a separate supply from ferry travel and is
+subject to GST. In adherence to accounting principles, BC Ferries has recorded the GST payable in its financial
+statements. However, BC Ferries strongly disagrees with the finding and anticipates that it will be reversed, and as a
+result has not included this amount in the actual tariff revenue used in regulated reporting. If it is not successful with its
+challenge, the price compliance index will be recalculated to reflect the GST payment and lower tariff revenue.
+
+- Results from Jun-21 onwards reflect the inclusion of Fare Increase Relief from the Province as per the letter from the
+Commissioner dated May 3rd, 2021
+
+- Results in Mar-2022 reflect the transfer of $2.7M from the Price Cap Overage to the Fuel Deferral Account as per
+Memorandum 47 dated February 25th, 2022
+
+- Results in Jun-2022 reflect the transfer of $6.3M from the Price Cap Overage to the Fuel Deferral Account as per
+Memorandum 48 dated July 25th, 2022
+                              Power BI Desktop
+
+
+
+
+Operations Reports
+
+Quarter Ended June 30, 2025
+Contents
+                                                                                            Power BI Desktop
+
+
+
+
+ The Operations Reports provide details on the coastal ferry services delivered by BC Ferries during the reporting period, including the overall number of sailings provided by BC Ferries and its
+ performance against CFSC minimums. (Please see the glossary at Section 6B for a further explanation of terms used in this document.)
+
+ For an understanding of key themes that emerged during the reporting period and the actions taken by BC Ferries in response, please refer to the Feedback and Engagement Report, available at
+ https://www.bcferries.com/in-the-community/resources.
+
+
+
+
+  Section 1: Operations Summary
+ This report shows the total number of round trips BC Ferries delivered on each of the Designated Ferry Routes, inclusive of AEQs and passengers carried, vessel capacity utilization, tariff
+ revenue and OTP.
+
+
+  Section 2: Performance Against CFSC Minimums
+  This report includes the following:
+
+  (a) A graphical representation of the number of actual and cancelled round trips in comparison to CFSC minimums, by route;
+  (b) A summary of cancelled CFSC minimum round trips, inclusive of the number of cancellations of minimum required round trips for reasons permitted by the CFSC as well as any others
+      that were not allowable under the CFSC;
+  (c) An overview of the number of actual round trips provided in comparison to CFSC minimums, by route;
+  (d) A fiscal year to date summary of all cancelled round trips, inclusive of cancellations that are above the daily minimums;
+  (e) A fiscal year to date number of actual round trips provided in comparison to the estimated (budgeted) proportion of round trips required to meet annual CFSC minimums;
+  (f) A summary noting the cumulative and consecutive number of days for which CFSC minimum round trips were missed; and
+  (g) The number of round trips provided by alternative service (water taxi, tug & barge, etc.), typically used to mitigate the impacts of service reduced below CFSC minimums
+
+
+
+
+  Section 3: Performance Against Scheduled Sailings
+  This report includes the following:
+
+  (a)   A summary of the number of scheduled sailings by route in comparison to the number of actual sailings provided;
+  (b)   A summary of the reasons for cancelled scheduled sailings, by route, for the reporting period; and
+  (c)   A fiscal year to date summary of the reasons for cancelled scheduled sailings, by route.
+Contents
+                                                                                            Power BI Desktop
+
+
+
+
+  Section 4: On-time Performance and Overloads
+  This report includes the following:
+  (a)   A table and charts reviewing OTP, for the quarter;
+  (b)   A table and charts reviewing OTP, year to date; and
+  (c)   A summary of the number of overloaded sailings by route, by quarter and fiscal year to date.
+
+
+  Section 5: Financials
+  This report includes the following:
+  (a)   The total number of senior passengers carried on each Designated Ferry Route and the associated foregone revenues resulting from the Senior Discount;
+  (b)   The amount of ferry transportation fees paid by the Province for the reporting period, and a calculation of any amounts owing by the Province to BC Ferries for Goods and Services Tax on
+        Route 13; and
+  (c)   An accounting of any penalties under the CFSC.
+
+
+  Section 6: Notes and Glossary
+  Notes to the operations reports and a glossary of terms, abbreviations and acronyms used in this document.
+Introduction
+                                                                                    Power BI Desktop
+
+
+
+
+ 1    In Q1 of Fiscal 2026 (F26), BC Ferries delivered 300 more sailings than the same period last year. This enabled almost 95,000 more vehicle equivalents and approximately
+      226,000 more customers to travel compared with the first quarter in F25.
+ 2
+ 3    Along with this significant growth, on time performance improved (83.6%, +1.7%) and sailings were cancelled less frequently (0.3%, -0.5%). When sailings were
+      cancelled (152), more than half the time it was because of vessel mechanical issues, including 38 sailings on major routes and 41 on minor routes. This is to be expected
+      as the fleet ages, with more than 10 vessels now over 40 years old.
+ 4
+ 5    Despite all the additional customers that were able to be transported during this peak period, the frequency that people were left behind at the terminal also grew. Almost
+      one-in-five sailings (18.8%) were overloaded, including more than 40% of major route sailings.
+ 6
+ 7    This increased demand combined with the growing number of customers who had to wait for a sailing continues to reflect BC Ferries’ need to renew and grow its fleet with
+      new, larger vessels.
+ 8
+ 9    Four New Major Vessels are currently being built and expected to arrive starting in 2029, but they won’t enable the company to even keep pace with projected demand
+      growth over the coming years.
+ 10
+ 11   BC Ferries continues to work on plans to propose additional new vessels to the independent BC Ferry Commission to attempt to keep pace with the expectations of the
+      customers and communities we serve.
+ 12
+ 13
+                     Power BI Desktop
+
+
+
+
+Section 1
+
+Operations Summary
+Section 1A - Quarter Ended June 30, 2025
+                                                                                          Power BI Desktop
+
+
+
+                                                                             Q1 Operations Summary Report
+                                              Actual Round   AEQ Capacity   AEQ Carried   Capacity       AEQ Carried       Capacity      AEQ Growth     AEQ Tariff       AEQ Tariff        AEQ Tariff
+                                                  Trips        Provided       (FY26)      Utilization      (FY25)          Utilization                Revenue (FY26)   Revenue (FY25)   Revenue Growth
+                                                                                           (FY26)                           (FY25)
+
+ Majors                                        3,475.0      2,183,593      1,759,865      80.6%             1,718,399      79.2%         41,465      $120,159,789     $112,038,093      $8,121,696
+     01 Tsawwassen - Swartz Bay                 1,227.0       806,676        710,000       88.0%              684,153       85.1%         25,847      $55,912,861      $51,778,466       $4,134,395
+     02 Horseshoe Bay - Nanaimo                  737.5        457,356        360,841       78.9%              363,744       79.1%         -2,903      $26,667,904      $25,082,224       $1,585,680
+     03 Horseshoe Bay - Langdale                 804.5        500,021        362,402       72.5%              354,878       73.0%          7,524      $10,805,133      $10,266,853        $538,280
+     30 Nanaimo - Tsawwassen                     706.0        419,540        326,622       77.9%              315,624       75.4%         10,998      $26,773,891      $24,910,550       $1,863,341
+   Minors                                     19,311.0      2,068,728      1,223,039      59.1%             1,170,835      57.3%         52,204      $19,251,615      $17,543,276       $1,708,339
+     04 Swartz Bay - Fulford Harbour             721.0         131,222       100,217        76.4%              96,231       72.8%          3,987       $1,393,483       $1,196,938        $196,545
+     05 Swartz Bay - Southern Gulf Islands       883.0         226,444        95,510        42.2%              93,060       41.6%          2,450       $1,361,125       $1,282,957         $78,168
+     06 Crofton - Vesuvius                      1,172.0        147,672        94,809        64.2%              85,098       57.1%          9,711       $1,292,642       $1,124,344        $168,298
+     07 Earls Cove - Saltery Bay                 721.0         161,504        65,304        40.4%              61,625       38.1%          3,679       $1,627,672       $1,477,281        $150,391
+     08 Horseshoe Bay - Snug Cove               1,386.0        241,164       162,276        67.3%             157,505       66.7%          4,771       $2,030,450       $1,901,977        $128,473
+     09 Tsawwassen - Southern Gulf Islands       264.0          85,560        62,727        73.3%              59,262       75.1%          3,465       $3,305,923       $3,004,747        $301,176
+     12 Brentwood Bay - Mill Bay                 803.0          30,514        28,517        93.5%              28,326       87.9%           191         $357,329         $356,424           $905
+     13 Langdale - Gambier Island - Keats       1,372.0           0                                                                                      ($189)           ($314)            $125
+     17 Little River - Powell River              363.0         100,188        62,419       62.3%               59,678       59.4%          2,741       $2,759,319       $2,487,635        $271,684
+     18 Powell River - Blubber Bay               737.0          69,278        31,790       45.9%               31,664       47.1%           126         $289,478         $275,409          $14,069
+     19 Nanaimo Harbour - Gabriola              2,066.0        194,204       135,045       69.5%              127,234       65.9%          7,811       $1,294,297       $1,157,052        $137,245
+     20 Chemainus - Thetis - Penelakut           923.0          47,996        29,262       61.0%               28,544       59.7%           718         $264,191         $238,857          $25,334
+     21 Buckley Bay - Denman West               1,598.0        140,412        92,501       65.9%               89,428       63.9%          3,073        $756,216         $705,099          $51,117
+     22 Denman East - Hornby Island             1,100.0         96,800        42,712       44.1%               40,777       45.6%          1,936        $375,056         $334,979          $40,077
+     23 Campbell River - Quathiaski Cove        2,534.0        238,196       145,722       61.2%              140,576       59.7%          5,147       $1,281,473       $1,223,362         $58,111
+     24 Heriot Bay - Whaletown                   559.5          29,094        21,816       75.0%               21,447       75.4%           370         $258,672         $240,726          $17,946
+     25 Port McNeill - Alert Bay - Sointula      984.0          92,496        34,489       37.3%               33,007       35.5%          1,483        $426,097         $372,271          $53,826
+     26 Skidegate - Alliford Bay                1,124.5         35,984        17,926       49.8%               17,377       48.2%           549         $178,381         $163,532          $14,849
+   North                                        88.0          15,112        13,869        91.8%              12,776        84.2%          1,093       $3,319,012       $2,888,453        $430,559
+     10 Port Hardy - Prince Rupert               28.0          5,712          5,423        94.9%               4,722        82.7%          701         $1,781,193       $1,509,709         $271,484
+     11 Prince Rupert - Skidegate                50.0          8,700          7,971        91.6%               7,680        88.3%          291         $1,415,204       $1,296,646         $118,558
+     28 Port Hardy - Central Coast               10.0           700            476         67.9%                374         48.6%          102          $122,615          $82,098           $40,517
+    Total                                      22,874.0      4,267,433      2,996,772      70.2%             2,902,010      68.6%         94,762      $142,730,416     $132,469,822      $10,260,594
+
+
+
+                                                                                                               Obligation Deferred (Settled)             $966,021            $0
+
+                                                                                                               Total Vehicle Fare Revenue
+                                                                                                                                                       $143,696,437     $132,469,822
+Section 1A - Quarter Ended June 30, 2025
+                                                                                             Power BI Desktop
+
+
+
+                                                         Q1 Operations Summary Report                                                                         % Sailings Within 10 Minutes
+                                                    Passengers      Passengers   Passenger     Passenger Tariff      Passenger Tariff      Passenger Tariff                Q1
+                                                      (FY26)          (FY25)      Growth       Revenue (FY26)        Revenue (FY25)        Revenue Growth       FY24        FY25       FY26
+
+ Majors                                            3,785,181      3,665,327     119,854           Majors
+                                                                                                $53,451,065          $50,946,491             $2,504,574        69.7%       67.8%      71.2%
+     01 Tsawwassen - Swartz Bay                     1,748,729      1,682,282      66,447               01 Tsawwassen $27,354,117
+                                                                                                $28,855,633           - Swartz Bay            $1,501,516       77.7%       86.2%      82.4%
+     02 Horseshoe Bay - Nanaimo                      807,708        804,326        3,382               02 Horseshoe Bay
+                                                                                                $12,770,032              - Nanaimo
+                                                                                                                     $12,497,388               $272,644        68.5%       60.2%      72.0%
+     03 Horseshoe Bay - Langdale                     710,621        687,567       23,054               03 Horseshoe Bay
+                                                                                                 $3,922,985              - Langdale
+                                                                                                                      $3,669,735               $253,250        60.1%       57.3%      60.0%
+     30 Nanaimo - Tsawwassen                         518,123        491,152       26,971               30 Nanaimo - Tsawwassen
+                                                                                                 $7,902,415           $7,425,251               $477,164        68.8%       55.3%      63.7%
+   Minors                                          2,261,635      2,156,367     105,268           Minors
+                                                                                                $10,016,775           $9,180,319              $836,456         82.9%       84.3%      85.7%
+     04 Swartz Bay - Fulford Harbour                 171,855         169,305       2,550               04 Swartz Bay - Fulford
+                                                                                                  $792,470                $746,124 Harbour        $46,346       91.6%      91.9%      86.8%
+     05 Swartz Bay - Southern Gulf Islands           146,262         142,605       3,657               05 Swartz Bay - Southern
+                                                                                                  $612,667                $583,619Gulf Islands $29,048          64.3%      64.6%      62.8%
+     06 Crofton - Vesuvius                           157,032         142,036      14,996               06 Crofton - Vesuvius
+                                                                                                  $595,006                $521,971                $73,035       87.5%      83.7%      65.3%
+     07 Earls Cove - Saltery Bay                     102,545          96,109       6,436               07 Earls Cove - Saltery
+                                                                                                  $588,885                $531,681Bay             $57,204       86.3%      87.5%      78.1%
+     08 Horseshoe Bay - Snug Cove                    374,200         349,338      24,862               08 Horseshoe Bay
+                                                                                                 $1,364,006                 - Snug Cove
+                                                                                                                         $1,195,460              $168,546       59.5%      59.9%      77.0%
+     09 Tsawwassen - Southern Gulf Islands           147,296         138,494       8,802               09 Tsawwassen -$1,551,741
+                                                                                                 $1,714,486               Southern Gulf Islands $162,745        64.5%      65.8%      60.8%
+     12 Brentwood Bay - Mill Bay                      55,533          54,048       1,485               12 Brentwood Bay$243,577
+                                                                                                  $254,479                  - Mill Bay            $10,902       79.4%      89.9%      87.4%
+     13 Langdale - Gambier Island - Keats Landing     13,914          13,342        572                13 Langdale - Gambier
+                                                                                                   $53,809                       Island - Keats Landing
+                                                                                                                           $50,428                 $3,381      100.0%      99.4%      99.2%
+     17 Little River - Powell River                  114,721         110,145       4,576               17 Little River - Powell
+                                                                                                 $1,243,101                      River
+                                                                                                                         $1,162,805               $80,296       83.4%      83.5%      93.7%
+     18 Powell River - Blubber Bay                    48,419          48,201        218                18 Powell River - $140,060
+                                                                                                  $143,071                Blubber Bay              $3,011       89.4%      93.7%      97.7%
+     19 Nanaimo Harbour - Gabriola                   242,712         226,909      15,803               19 Nanaimo Harbour
+                                                                                                  $707,112                     - Gabriola
+                                                                                                                          $641,002                $66,110       84.6%      82.4%      81.4%
+     20 Chemainus - Thetis - Penelakut                70,271          68,571       1,700               20 Chemainus - Thetis
+                                                                                                  $157,439                       - Penelakut
+                                                                                                                          $148,153                 $9,286       60.6%      81.4%      91.2%
+     21 Buckley Bay - Denman West                    152,259         147,827       4,432               21 Buckley Bay - $389,195
+                                                                                                  $410,448                Denman West             $21,253       95.3%      96.9%      97.7%
+     22 Denman East - Hornby Island                   71,219          67,619       3,600               22 Denman East -$204,012
+                                                                                                  $226,820                  Hornby Island         $22,808       92.8%      94.6%      94.0%
+     23 Campbell River - Quathiaski Cove             259,318         252,022       7,296               23 Campbell River$641,297
+                                                                                                  $689,134                  - Quathiaski Cove     $47,837       87.1%      86.1%      94.9%
+     24 Heriot Bay - Whaletown                        32,151          32,020        131                24 Heriot Bay - Whaletown
+                                                                                                  $122,429                $114,743                 $7,686       78.3%      81.7%      88.2%
+     25 Port McNeill - Alert Bay - Sointula           70,885          66,880       4,005               25 Port McNeill - Alert
+                                                                                                  $249,844                      Bay - Sointula
+                                                                                                                          $226,993                $22,851       88.3%      79.8%      85.8%
+     26 Skidegate - Alliford Bay                      31,043          30,896        147                26 Skidegate - Alliford
+                                                                                                   $91,569                       Bay
+                                                                                                                           $87,458                 $4,111       97.6%      97.6%      95.3%
+   North                                            25,646          24,378       1,268            North
+                                                                                                 $2,087,110             $1,853,773               $233,337      81.1%       72.8%      67.7%
+     10 Port Hardy - Prince Rupert                    11,062         10,361        701                 10 Port Hardy - Prince
+                                                                                                 $1,471,839                    Rupert
+                                                                                                                       $1,296,684             $175,155         80.5%       66.9%      63.1%
+     11 Prince Rupert - Skidegate                     13,613         13,152        461                 11 Prince Rupert -$484,358
+                                                                                                  $516,703                 Skidegate           $32,345         84.8%       80.0%      82.0%
+     28 Port Hardy - Central Coast                     971            865          106                 28 Port Hardy - Central
+                                                                                                   $98,568                      Coast
+                                                                                                                          $72,731              $25,837         70.8%       73.7%      51.9%
+    Total                                           6,072,462      5,846,072     226,390             Total
+                                                                                                $65,554,950           $61,980,583            $3,574,367        81.1%       81.9%      83.6%
+
+
+
+                                           Obligation Deferred (Settled)                          $431,038                  $0
+                                           Total Passenger Fare Revenue                          $65,985,988            $61,980,583
+                                           Total Vehicle & Passenger Fare
+                                           Revenue per Financial Statements                     $209,682,425           $194,450,405
+                           Power BI Desktop
+
+
+
+
+Section 2
+
+Performance Against CFSC
+Minimums
+Section 2A - Quarter Ended June 30, 2025
+                                                                                    Power BI Desktop
+
+
+
+        Q1 Actual Round Trips                      Q1 Cancelled Round Trips                            Q1 Scheduled Round Trips                  Q1 Scheduled Round Trips Cancelled
+
+             22.9K
+             FY25: 22.7K
+                                                           61.5
+                                                           FY25: 197.0
+                                                                                                                 22.9K
+                                                                                                                    FY25: 22.9K
+                                                                                                                                                             0.3%
+                                                                                                                                                             FY25: 0.9%
+
+
+                                         Q1 Actual & Cancelled Round Trips versus Minimum (Daily) Core Service Levels
+                                                               Actual Round Trips   Cancelled Round Trips   Sum of Daily Min
+
+3,000
+
+
+
+
+2,500
+
+
+
+
+2,000
+
+
+
+
+1,500
+
+
+
+
+1,000
+
+
+
+
+ 500
+
+
+
+
+   0
+         1     2            3   30   4   5     6       7      8       9       12      13       17      18      19       20        21   22   23   24   25    26    10       11     28
+                   Majors                                                                        Minors                                                                   North
+Section 2B - Quarter Ended June 30, 2025
+                                                                                        Power BI Desktop
+
+
+
+         Q1 Actual Round Trips                      Q1 Cancelled Round Trips                               Q1 Scheduled Round Trips                   Q1 Scheduled Round Trips Cancelled
+
+                22.9K
+                 FY25: 22.7K
+                                                               61.5
+                                                               FY25: 197.0
+                                                                                                                     22.9K
+                                                                                                                     FY25: 22.9K
+                                                                                                                                                                     0.3%
+                                                                                                                                                                     FY25: 0.9%
+
+
+                                                      Q1 Cancellations of Minimum (Daily) Round Trips by Route
+                                                                                                  Allowable                                                   Not Allowable            Total
+                                                      Emergency    Safety    Terminal       Terminal        Vessel     Vessel      Weather   Total   Crew   Traffic    Other   Total
+                                                                              (Dock)         (Mech)         (Mtce)     (Mech)
+
+ Majors                                                 0.0        0.0        0.0            0.0            0.0        1.0          0.0     1.0     0.0     0.0       0.0     0.0     1.0
+     01 Tsawwassen - Swartz Bay                          0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0      0.0
+     02 Horseshoe Bay - Nanaimo                          0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0      0.0
+     03 Horseshoe Bay - Langdale                         0.0        0.0        0.0            0.0            0.0        1.0          0.0     1.0     0.0     0.0       0.0     0.0      1.0
+     30 Nanaimo - Tsawwassen                             0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0      0.0
+   Minors                                               1.0        1.0        0.0            0.0            1.0        9.0          0.0     12.0    2.0     0.0       0.0     2.0     14.0
+     04 Swartz Bay - Fulford Harbour                     0.0        0.0        0.0            0.0            0.0        2.0          0.0     2.0     0.0     0.0       0.0     0.0     2.0
+     05 Swartz Bay - Southern Gulf Islands               0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     1.0     0.0       0.0     1.0     1.0
+     06 Crofton - Vesuvius                               0.0        0.0        0.0            0.0            0.0        5.0          0.0     5.0     0.0     0.0       0.0     0.0     5.0
+     07 Earls Cove - Saltery Bay                         0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     08 Horseshoe Bay - Snug Cove                        0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     09 Tsawwassen - Southern Gulf Islands               0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     1.0     0.0       0.0     1.0     1.0
+     12 Brentwood Bay - Mill Bay                         0.0        1.0        0.0            0.0            0.0        0.0          0.0     1.0     0.0     0.0       0.0     0.0     1.0
+     13 Langdale - Gambier Island - Keats Landing        0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     17 Little River - Powell River                      1.0        0.0        0.0            0.0            0.0        0.0          0.0     1.0     0.0     0.0       0.0     0.0     1.0
+     18 Powell River - Blubber Bay                       0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     19 Nanaimo Harbour - Gabriola                       0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     20 Chemainus - Thetis - Penelakut                   0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     21 Buckley Bay - Denman West                        0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     22 Denman East - Hornby Island                      0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     23 Campbell River - Quathiaski Cove                 0.0        0.0        0.0            0.0            0.0        1.0          0.0     1.0     0.0     0.0       0.0     0.0     1.0
+     24 Heriot Bay - Whaletown                           0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+     25 Port McNeill - Alert Bay - Sointula              0.0        0.0        0.0            0.0            1.0        1.0          0.0     2.0     0.0     0.0       0.0     0.0     2.0
+     26 Skidegate - Alliford Bay                         0.0        0.0        0.0            0.0            0.0        0.0          0.0     0.0     0.0     0.0       0.0     0.0     0.0
+   North                                                0.0        0.0        0.0            0.0            0.5        0.0          0.0     0.5     0.0     0.0       0.0     0.0     0.5
+     10 Port Hardy - Prince Rupert                       0.0        0.0        0.0            0.0            0.0         0.0         0.0     0.0     0.0     0.0       0.0     0.0      0.0
+     11 Prince Rupert - Skidegate                        0.0        0.0        0.0            0.0            0.0         0.0         0.0     0.0     0.0     0.0       0.0     0.0      0.0
+     28 Port Hardy - Central Coast                       0.0        0.0        0.0            0.0            0.5         0.0         0.0     0.5     0.0     0.0       0.0     0.0      0.5
+    Total                                                1.0        1.0        0.0            0.0            1.5        10.0         0.0     13.5    2.0     0.0       0.0     2.0     15.5
+Section 2C - Quarter Ended June 30, 2025
+                                                                                  Power BI Desktop
+
+
+
+
+                                     Q1 Actual Round Trips                                                                                Q1 Actual Round Trips
+
+                                            22.9K
+                                     CFSC (Daily) Minimum: 19.9K
+                                                                                                                                                 22.9K
+                                                                                                                           Estimated Proportion of (Annual) Minimums: 22.0K
+
+
+                          Q1 Actual Round Trips & Variance Against Minimum (Daily) Core Service Levels by Route                                                         Q1 Allowable Cancellations
+                                                                                                                   Q1             Quarter                                             Q1
+                                                                                        FY25                                                FY26                                     FY26
+                                                                   Actual Round Trips   CFSC Min   CFSC Variance     Actual Round Trips     CFSC Min    CFSC Variance             Allowable
+
+ Majors                                                               3,468.5          2,526.0     Majors
+                                                                                                      942.5             3,475.0             2,536.0          939.0                  1.0
+     01 Tsawwassen - Swartz Bay                                         1,233.0          652.0          01 Tsawwassen - 1,227.0
+                                                                                                        581.0           Swartz Bay           655.0            572.0                  0.0
+     02 Horseshoe Bay - Nanaimo                                          742.0           642.0          02 Horseshoe Bay 737.5
+                                                                                                        100.0            - Nanaimo           643.0             94.5                  0.0
+     03 Horseshoe Bay - Langdale                                         787.5           652.0          03 Horseshoe Bay 804.5
+                                                                                                        135.5            - Langdale          655.0            149.5                  1.0
+     30 Nanaimo - Tsawwassen                                             706.0           580.0          30 Nanaimo - Tsawwassen
+                                                                                                        126.0            706.0               583.0            123.0                  0.0
+   Minors                                                             19,177.5         17,208.0      Minors
+                                                                                                       1,969.5         19,311.0             17,221.0         2,090.0                12.0
+     04 Swartz Bay - Fulford Harbour                                     726.0           634.0          04
+                                                                                                         92.0Swartz Bay - Fulford
+                                                                                                                              721.0 Harbour 636.0              85.0                 2.0
+     05 Swartz Bay - Southern Gulf Islands                               881.0           866.0          05
+                                                                                                         15.0Swartz Bay - Southern
+                                                                                                                              883.0 Gulf Islands866.0          17.0                 0.0
+     06 Crofton - Vesuvius                                              1,182.0         1,092.0         06
+                                                                                                         90.0Crofton - Vesuvius
+                                                                                                                             1,172.0           1,092.0         80.0                 5.0
+     07 Earls Cove - Saltery Bay                                         722.0           631.0          07
+                                                                                                         91.0Earls Cove - Saltery
+                                                                                                                              721.0Bay          631.0          90.0                 0.0
+     08 Horseshoe Bay - Snug Cove                                       1,356.5         1,299.0         08
+                                                                                                         57.5Horseshoe Bay1,386.0
+                                                                                                                              - Snug Cove 1,299.0              87.0                 0.0
+     09 Tsawwassen - Southern Gulf Islands                               243.0           199.0          09
+                                                                                                         44.0Tsawwassen - Southern
+                                                                                                                              264.0     Gulf Islands
+                                                                                                                                                201.0          63.0                 0.0
+     12 Brentwood Bay - Mill Bay                                         796.0           715.0          12
+                                                                                                         81.0Brentwood Bay 803.0
+                                                                                                                              - Mill Bay        715.0          88.0                 1.0
+     13 Langdale - Gambier Island - Keats Landing                       1,377.0          935.0          13 Langdale - Gambier
+                                                                                                        442.0                1,372.0Island - Keats Landing
+                                                                                                                                                934.0         438.0                 0.0
+     17 Little River - Powell River                                      364.0           364.0          170.0Little River - Powell
+                                                                                                                              363.0River        364.0          -1.0                 1.0
+     18 Powell River - Blubber Bay                                       709.0           640.0          18
+                                                                                                         69.0Powell River - Blubber
+                                                                                                                              737.0 Bay         641.0          96.0                 0.0
+     19 Nanaimo Harbour - Gabriola                                      2,055.0         1,885.0         19 Nanaimo Harbour
+                                                                                                        170.0                    - Gabriola 1,885.0
+                                                                                                                             2,066.0                          181.0                 0.0
+     20 Chemainus - Thetis - Penelakut                                   920.0           832.0          20
+                                                                                                         88.0Chemainus - Thetis
+                                                                                                                              923.0- Penelakut 832.0           91.0                 0.0
+     21 Buckley Bay - Denman West                                       1,588.5         1,384.0         21 Buckley Bay - 1,598.0
+                                                                                                        204.5                Denman West 1,392.0              206.0                 0.0
+     22 Denman East - Hornby Island                                     1,090.5          997.0          22
+                                                                                                         93.5Denman East -1,100.0
+                                                                                                                              Hornby Island 997.0             103.0                 0.0
+     23 Campbell River - Quathiaski Cove                                2,506.5         2,353.0         23 Campbell River2,534.0
+                                                                                                        153.5                 - Quathiaski Cove2,353.0        181.0                 1.0
+     24 Heriot Bay - Whaletown                                           547.0           458.0          24
+                                                                                                         89.0Heriot Bay - Whaletown
+                                                                                                                              559.5             459.0         100.5                 0.0
+     25 Port McNeill - Alert Bay - Sointula                              988.0           897.0          25
+                                                                                                         91.0Port McNeill - Alert
+                                                                                                                              984.0Bay - Sointula
+                                                                                                                                                897.0          87.0                 2.0
+     26 Skidegate - Alliford Bay                                        1,125.5         1,027.0         26
+                                                                                                         98.5Skidegate - Alliford  Bay
+                                                                                                                             1,124.5           1,027.0         97.5                 0.0
+   North                                                                89.0            93.5         North
+                                                                                                         -4.5                 88.0               94.0          -6.0                 0.5
+     10 Port Hardy - Prince Rupert                                       28.0             27.5          100.5Port Hardy - Prince
+                                                                                                                             28.0Rupert       28.0              0.0                  0.0
+     11 Prince Rupert - Skidegate                                        50.0             49.0          111.0Prince Rupert - Skidegate
+                                                                                                                             50.0             49.0              1.0                  0.0
+     28 Port Hardy - Central Coast                                       11.0             17.0          28
+                                                                                                         -6.0Port Hardy - Central
+                                                                                                                             10.0 Coast       17.0             -7.0                  0.5
+    Total                                                              22,735.0         19,827.5       Total
+                                                                                                       2,907.5            22,874.0          19,851.0         3,023.0                13.5
+Section 2D - Fiscal Year to Date Ended June 30, 2025
+                                                                                        Power BI Desktop
+
+
+
+         YTD Actual Round Trips                     YTD Cancelled Round Trips                              YTD Scheduled Round Trips            YTD Scheduled Round Trips Cancelled
+
+                22.9K
+                 FY25: 22.7K
+                                                               61.5
+                                                               FY25: 197.0
+                                                                                                                  22.9K
+                                                                                                                  FY25: 22.9K
+                                                                                                                                                              0.3%
+                                                                                                                                                              FY25: 0.9%
+
+
+                                                                   YTD All Round Trip Cancellations by Route
+                                                                                                Allowable                                             Not Allowable              Total
+                                                      Emergency    Safety    Terminal     Terminal      Vessel    Vessel   Weather    Total   Crew   Traffic    Other   Total
+                                                                              (Dock)       (Mech)       (Mtce)    (Mech)
+
+ Majors                                                 0.0        0.0        2.0          0.0            0.0     19.0         0.0   21.0    0.0     0.0       0.0        0.0   21.0
+     01 Tsawwassen - Swartz Bay                          0.0        0.0        0.0          0.0            0.0      1.0         0.0    1.0    0.0     0.0       0.0        0.0    1.0
+     02 Horseshoe Bay - Nanaimo                          0.0        0.0        0.0          0.0            0.0     12.0         0.0   12.0    0.0     0.0       0.0        0.0   12.0
+     03 Horseshoe Bay - Langdale                         0.0        0.0        0.0          0.0            0.0      6.0         0.0    6.0    0.0     0.0       0.0        0.0    6.0
+     30 Nanaimo - Tsawwassen                             0.0        0.0        2.0          0.0            0.0      0.0         0.0    2.0    0.0     0.0       0.0        0.0    2.0
+   Minors                                               4.5        4.0        0.0          1.0            3.0     20.5         0.0   33.0    6.5     0.0       0.0        6.5   39.5
+     04 Swartz Bay - Fulford Harbour                     0.0        0.0        0.0          0.0            0.0     3.0          0.0    3.0    0.0     0.0       0.0        0.0    3.0
+     05 Swartz Bay - Southern Gulf Islands               0.0        0.0        0.0          0.0            0.0     0.0          0.0    0.0    1.0     0.0       0.0        1.0    1.0
+     06 Crofton - Vesuvius                               1.0        0.0        0.0          0.0            1.0     9.0          0.0   11.0    0.0     0.0       0.0        0.0   11.0
+     07 Earls Cove - Saltery Bay                         1.0        0.0        0.0          0.0            0.0     0.0          0.0    1.0    0.0     0.0       0.0        0.0    1.0
+     08 Horseshoe Bay - Snug Cove                        0.0        0.0        0.0          1.0            0.0     1.0          0.0    2.0    2.0     0.0       0.0        2.0    4.0
+     09 Tsawwassen - Southern Gulf Islands               0.0        0.0        0.0          0.0            0.0     0.0          0.0    0.0    1.0     0.0       0.0        1.0    1.0
+     12 Brentwood Bay - Mill Bay                         0.0        2.0        0.0          0.0            0.0     0.0          0.0    2.0    1.0     0.0       0.0        1.0    3.0
+     13 Langdale - Gambier Island - Keats Landing        0.0        0.0        0.0          0.0            0.0     0.0          0.0    0.0    0.0     0.0       0.0        0.0    0.0
+     17 Little River - Powell River                      1.0        0.0        0.0          0.0            0.0     0.0          0.0    1.0    0.0     0.0       0.0        0.0    1.0
+     18 Powell River - Blubber Bay                       1.0        0.0        0.0          0.0            0.0     0.0          0.0    1.0    0.0     0.0       0.0        0.0    1.0
+     19 Nanaimo Harbour - Gabriola                       0.5        1.0        0.0          0.0            0.0     0.0          0.0    1.5    0.5     0.0       0.0        0.5    2.0
+     20 Chemainus - Thetis - Penelakut                   0.0        0.0        0.0          0.0            0.0     0.0          0.0    0.0    0.0     0.0       0.0        0.0    0.0
+     21 Buckley Bay - Denman West                        0.0        0.0        0.0          0.0            0.0     1.0          0.0    1.0    0.0     0.0       0.0        0.0    1.0
+     22 Denman East - Hornby Island                      0.0        0.0        0.0          0.0            0.0     0.0          0.0    0.0    1.0     0.0       0.0        1.0    1.0
+     23 Campbell River - Quathiaski Cove                 0.0        0.0        0.0          0.0            0.0     3.0          0.0    3.0    0.0     0.0       0.0        0.0    3.0
+     24 Heriot Bay - Whaletown                           0.0        0.0        0.0          0.0            0.0     0.0          0.0    0.0    0.0     0.0       0.0        0.0    0.0
+     25 Port McNeill - Alert Bay - Sointula              0.0        0.0        0.0          0.0            2.0     2.0          0.0    4.0    0.0     0.0       0.0        0.0    4.0
+     26 Skidegate - Alliford Bay                         0.0        1.0        0.0          0.0            0.0     1.5          0.0    2.5    0.0     0.0       0.0        0.0    2.5
+   North                                                0.0        0.0        0.0          0.0            1.0     0.0          0.0    1.0    0.0     0.0       0.0        0.0    1.0
+     10 Port Hardy - Prince Rupert                       0.0        0.0        0.0          0.0            0.0      0.0         0.0    0.0    0.0     0.0       0.0        0.0    0.0
+     11 Prince Rupert - Skidegate                        0.0        0.0        0.0          0.0            0.0      0.0         0.0    0.0    0.0     0.0       0.0        0.0    0.0
+     28 Port Hardy - Central Coast                       0.0        0.0        0.0          0.0            1.0      0.0         0.0    1.0    0.0     0.0       0.0        0.0    1.0
+    Total                                                4.5        4.0        2.0          1.0            4.0     39.5         0.0   55.0    6.5     0.0       0.0        6.5   61.5
+Section 2E - Fiscal Year to Date Ended June 30, 2025
+                                                                                  Power BI Desktop
+
+
+
+
+                                     YTD Actual Round Trips                                                                   YTD Actual Round Trips
+
+                                            22.9K
+                                     CFSC (Annual) Minimum: 19.9K
+                                                                                                                                          22.9K
+                                                                                                                    Estimated Proportion of (Annual) Minimums: 22.0K
+
+
+                                                YTD Actual Round Trips versus Estimated Proportion of (Annual) Minimums by Route
+                                                                                                                                   FY26
+                                                                                Actual Round Trips   Estimated Proportion of (Annual)       Variance              Allowable Round Trip
+                                                                                                                Minimums                                              Cancellations
+
+ Majors                                                                            3,475.0                     3,104.0                      371.0                        1.0
+     01 Tsawwassen - Swartz Bay                                                      1,227.0                    1,050.0                      177.0                        0.0
+     02 Horseshoe Bay - Nanaimo                                                       737.5                      677.0                        60.5                        0.0
+     03 Horseshoe Bay - Langdale                                                      804.5                      733.0                        71.5                        1.0
+     30 Nanaimo - Tsawwassen                                                          706.0                      644.0                        62.0                        0.0
+   Minors                                                                          19,311.0                   18,793.0                      518.0                       12.0
+     04 Swartz Bay - Fulford Harbour                                                  721.0                      724.0                        -3.0                        2.0
+     05 Swartz Bay - Southern Gulf Islands                                            883.0                      866.0                        17.0                        0.0
+     06 Crofton - Vesuvius                                                           1,172.0                    1,183.0                      -11.0                        5.0
+     07 Earls Cove - Saltery Bay                                                      721.0                      722.0                        -1.0                        0.0
+     08 Horseshoe Bay - Snug Cove                                                    1,386.0                    1,390.0                       -4.0                        0.0
+     09 Tsawwassen - Southern Gulf Islands                                            264.0                      224.0                        40.0                        0.0
+     12 Brentwood Bay - Mill Bay                                                      803.0                      806.0                        -3.0                        1.0
+     13 Langdale - Gambier Island - Keats Landing                                    1,372.0                    1,025.0                      347.0                        0.0
+     17 Little River - Powell River                                                   363.0                      364.0                        -1.0                        1.0
+     18 Powell River - Blubber Bay                                                    737.0                      733.0                         4.0                        0.0
+     19 Nanaimo Harbour - Gabriola                                                   2,066.0                    2,067.0                       -1.0                        0.0
+     20 Chemainus - Thetis - Penelakut                                                923.0                      923.0                         0.0                        0.0
+     21 Buckley Bay - Denman West                                                    1,598.0                    1,487.0                      111.0                        0.0
+     22 Denman East - Hornby Island                                                  1,100.0                    1,088.0                       12.0                        0.0
+     23 Campbell River - Quathiaski Cove                                             2,534.0                    2,535.0                       -1.0                        1.0
+     24 Heriot Bay - Whaletown                                                        559.5                      550.0                         9.5                        0.0
+     25 Port McNeill - Alert Bay - Sointula                                           984.0                      988.0                        -4.0                        2.0
+     26 Skidegate - Alliford Bay                                                     1,124.5                    1,118.0                        6.5                        0.0
+   North                                                                             88.0                       94.0                         -6.0                        0.5
+     10 Port Hardy - Prince Rupert                                                    28.0                       28.0                          0.0                        0.0
+     11 Prince Rupert - Skidegate                                                     50.0                       49.0                          1.0                        0.0
+     28 Port Hardy - Central Coast                                                    10.0                       17.0                         -7.0                        0.5
+    Total                                                                           22,874.0                   21,991.0                      883.0                       13.5
+Section 2F - Fiscal Year to Date Ended June 30,Power
+                                                 2025BI Desktop
+
+
+
+
+                                                    YTD Performance Against Minimum (Daily) Core Service Levels for Days Missed
+                                                                                                    Cumulative Days When Round Trips Missed   Highest Consecutive Days When Round Trips
+                                                                                                          (Allowed 30 Days per Route)             Missed (Allowed 20 Days per Route)
+
+ Majors
+     01 Tsawwassen - Swartz Bay                                                                                       0                                          0
+     02 Horseshoe Bay - Nanaimo                                                                                       0                                          0
+     03 Horseshoe Bay - Langdale                                                                                      1                                          1
+     30 Nanaimo - Tsawwassen                                                                                          0                                          0
+   Minors
+     04 Swartz Bay - Fulford Harbour                                                                                  1                                          1
+     05 Swartz Bay - Southern Gulf Islands                                                                            0                                          0
+     06 Crofton - Vesuvius                                                                                            3                                          1
+     07 Earls Cove - Saltery Bay                                                                                      0                                          0
+     08 Horseshoe Bay - Snug Cove                                                                                     0                                          0
+     09 Tsawwassen - Southern Gulf Islands                                                                            0                                          0
+     12 Brentwood Bay - Mill Bay                                                                                      1                                          1
+     13 Langdale - Gambier Island - Keats Landing                                                                     0                                          0
+     17 Little River - Powell River                                                                                   1                                          1
+     18 Powell River - Blubber Bay                                                                                    0                                          0
+     19 Nanaimo Harbour - Gabriola                                                                                    0                                          0
+     20 Chemainus - Thetis - Penelakut                                                                                0                                          0
+     21 Buckley Bay - Denman West                                                                                     0                                          0
+     22 Denman East - Hornby Island                                                                                   0                                          0
+     23 Campbell River - Quathiaski Cove                                                                              1                                          1
+     24 Heriot Bay - Whaletown                                                                                        0                                          0
+     25 Port McNeill - Alert Bay - Sointula                                                                           2                                          1
+     26 Skidegate - Alliford Bay                                                                                      0                                          0
+   North
+     10 Port Hardy - Prince Rupert                                                                                    0                                          0
+     11 Prince Rupert - Skidegate                                                                                     0                                          0
+     28 Port Hardy - Central Coast                                                                                    1                                          1
+Section 2G - Quarter Ended June 30, 2025
+                                                                                              Power BI Desktop
+
+
+
+
+                                     Q1 Actual Round Trips                                                                                    YTD Actual Round Trips
+
+                                              38.5
+                                              FY25: 92.0
+                                                                                                                                                            38.5
+                                                                                                                                                            FY25: 92.0
+
+
+                                                      Q1 Alternative Service Round Trips by Route                                                                           YTD Round Trips
+                                                                                                             Q1                    YTD Only                                      Yes
+                                                                                 FY25                                           YTD Only (Date)
+                                                                                                                                         FY26                                    Yes
+                                                           Sailed Round Trips   AEQ Carried     Passengers        Sailed Round Trips    AEQ Carried          Passengers   FY25         FY26
+
+ Majors                                                          0.0               0               0  Majors      8.5                      0                  204       0.0          8.5
+     01 Tsawwassen - Swartz Bay                                   0.0               0               0                0.0 - Swartz Bay
+                                                                                                         01 Tsawwassen                       0                   0         0.0          0.0
+     02 Horseshoe Bay - Nanaimo                                   0.0               0               0    02 Horseshoe0.0
+                                                                                                                      Bay - Nanaimo          0                   0         0.0          0.0
+     03 Horseshoe Bay - Langdale                                  0.0               0               0    03 Horseshoe8.5
+                                                                                                                      Bay - Langdale         0                  204        0.0          8.5
+     30 Nanaimo - Tsawwassen                                      0.0               0               0    30 Nanaimo -0.0
+                                                                                                                      Tsawwassen             0                   0         0.0          0.0
+   Minors                                                       81.0               0             2,307
+                                                                                                       Minors      16.0                     3                  380       81.0         16.0
+     04 Swartz Bay - Fulford Harbour                              0.0               0                0    04 Swartz Bay 7.5- Fulford Harbour 0                  173        0.0          7.5
+     05 Swartz Bay - Southern Gulf Islands                        0.0               0                0    05 Swartz Bay 0.0- Southern Gulf Islands
+                                                                                                                                                0                 0        0.0          0.0
+     06 Crofton - Vesuvius                                        0.0               0                0    06 Crofton - 5.5
+                                                                                                                        Vesuvius                0                61        0.0          5.5
+     07 Earls Cove - Saltery Bay                                  0.0               0                0    07 Earls Cove0.0- Saltery Bay         0                 0        0.0          0.0
+     08 Horseshoe Bay - Snug Cove                                26.5               0             1,579   08 Horseshoe1.0 Bay - Snug Cove       0                74       26.5          1.0
+     09 Tsawwassen - Southern Gulf Islands                        0.0               0                0                  0.0
+                                                                                                          09 Tsawwassen - Southern Gulf Islands 0                 0        0.0          0.0
+     12 Brentwood Bay - Mill Bay                                  0.0               0                0    12 Brentwood  0.0
+                                                                                                                          Bay - Mill Bay        0                 0        0.0          0.0
+     13 Langdale - Gambier Island - Keats Landing                 0.0               0                0    13 Langdale 0.0
+                                                                                                                        - Gambier Island - Keats0 Landing         0        0.0          0.0
+     17 Little River - Powell River                               0.0               0                0                  0.0
+                                                                                                          17 Little River - Powell River        0                 0        0.0          0.0
+     18 Powell River - Blubber Bay                               44.5               0              584                  0.0- Blubber Bay
+                                                                                                          18 Powell River                       0                 0       44.5          0.0
+     19 Nanaimo Harbour - Gabriola                                6.0               0               89                  0.0
+                                                                                                          19 Nanaimo Harbour - Gabriola         0                 0        6.0          0.0
+     20 Chemainus - Thetis - Penelakut                            4.0               0               55    20 Chemainus  0.0- Thetis - Penelakut 0                 0        4.0          0.0
+     21 Buckley Bay - Denman West                                 0.0               0                0    21 Buckley Bay0.0 - Denman West       0                 0        0.0          0.0
+     22 Denman East - Hornby Island                               0.0               0                0    22 Denman East0.0 - Hornby Island 0                     0        0.0          0.0
+     23 Campbell River - Quathiaski Cove                          0.0               0                0    23 Campbell 0.0
+                                                                                                                        River - Quathiaski Cove 0                 0        0.0          0.0
+     24 Heriot Bay - Whaletown                                    0.0               0                0    24 Heriot Bay0.0- Whaletown           0                 0        0.0          0.0
+     25 Port McNeill - Alert Bay - Sointula                       0.0               0                0                  2.0
+                                                                                                          25 Port McNeill - Alert Bay - Sointula3                72        0.0          2.0
+     26 Skidegate - Alliford Bay                                  0.0               0                0    26 Skidegate0.0- Alliford Bay         0                 0        0.0          0.0
+   North                                                        11.0              107             106  North         14.0                   127               176       11.0         14.0
+     10 Port Hardy - Prince Rupert                                0.0               0                0    10 Port Hardy 0.0
+                                                                                                                          - Prince Rupert       0                0         0.0          0.0
+     11 Prince Rupert - Skidegate                                 0.0               0                0                  0.0 - Skidegate
+                                                                                                          11 Prince Rupert                      0                0         0.0          0.0
+     28 Port Hardy - Central Coast                               11.0              107             106    28 Port Hardy14.0
+                                                                                                                          - Central Coast     127               176       11.0         14.0
+    Total                                                        92.0              107            2,413 Total          38.5                   130               760       92.0         38.5
+                                Power BI Desktop
+
+
+
+
+Section 3
+
+Performance Against Scheduled
+Sailings
+Section 3A - Quarter Ended June 30, 2025
+                                                                                                       Power BI Desktop
+
+
+
+
+         Q1 Scheduled Sailings                                    Q1 Actual Sailings                                           YTD Scheduled Sailings                                       YTD Actual Sailings
+
+                 49.7K
+                  FY25: 49.6K
+                                                                         49.5K
+                                                                         FY25: 49.2K
+                                                                                                                                       49.7K
+                                                                                                                                        FY25: 49.6K
+                                                                                                                                                                                                 49.5K
+                                                                                                                                                                                                  FY25: 49.2K
+
+
+                                           Q1 Scheduled & Actual Sailings by Route                                                                                                         YTD Totals
+                                                                                                     Q1                                                                                      Yes
+                                                                         FY25                                                  FY26                                        FY25                               FY26
+                                                    Scheduled Sailings   Actual Sailings    Variance      Scheduled Sailings   Actual Sailings   Variance   Scheduled Sailings Actual Sailings Scheduled Sailings Actual Sailings
+                                                                                           
+
+ Majors                                                 6,973               6,937          Majors
+                                                                                             -36               6,992               6,950           -42           6,973             6,937             6,992             6,950
+     01 Tsawwassen - Swartz Bay                           2,485              2,466            -1901 Tsawwassen
+                                                                                                             2,456
+                                                                                                                - Swartz Bay  2,454                 -2            2,485            2,466             2,456             2,454
+     02 Horseshoe Bay - Nanaimo                           1,496              1,484            -1202 Horseshoe1,499
+                                                                                                              Bay - Nanaimo   1,475                -24            1,496            1,484             1,499             1,475
+     03 Horseshoe Bay - Langdale                          1,580              1,575             -503 Horseshoe1,621
+                                                                                                              Bay - Langdale 1,609                 -12            1,580            1,575             1,621             1,609
+     30 Nanaimo - Tsawwassen                              1,412              1,412              030 Nanaimo -1,416
+                                                                                                              Tsawwassen      1,412                 -4            1,412            1,412             1,416             1,412
+   Minors                                               42,388             42,022          -366
+                                                                                              Minors        42,411           42,309               -102           42,388           42,022            42,411            42,309
+     04 Swartz Bay - Fulford Harbour                      1,452              1,452               004 Swartz Bay1,448
+                                                                                                                   - Fulford Harbour1,442           -6            1,452            1,452             1,448             1,442
+     05 Swartz Bay - Southern Gulf Islands                3,069              3,051             -1805 Swartz Bay3,055
+                                                                                                                   - Southern Gulf Islands
+                                                                                                                                     3,040         -15            3,069            3,051             3,055             3,040
+     06 Crofton - Vesuvius                                2,366              2,364              -206 Crofton - Vesuvius
+                                                                                                                2,366                2,344         -22            2,366            2,364             2,366             2,344
+     07 Earls Cove - Saltery Bay                          1,444              1,444               007 Earls Cove1,444
+                                                                                                                  - Saltery Bay      1,442          -2            1,444            1,444             1,444             1,442
+     08 Horseshoe Bay - Snug Cove                         2,784              2,713             -7108 Horseshoe2,780
+                                                                                                                  Bay - Snug Cove 2,772             -8            2,784            2,713             2,780             2,772
+     09 Tsawwassen - Southern Gulf Islands                1,519              1,519               009 Tsawwassen 1,577- Southern Gulf 1,569
+                                                                                                                                     Islands        -8            1,519            1,519             1,577             1,569
+     12 Brentwood Bay - Mill Bay                          1,612              1,592             -2012 Brentwood1,612
+                                                                                                                  Bay - Mill Bay     1,606          -6            1,612            1,592             1,612             1,606
+     13 Langdale - Gambier Island - Keats Landing         2,919              2,919               013 Langdale -2,937
+                                                                                                                  Gambier Island - Keats
+                                                                                                                                     2,933 Landing -4             2,919            2,919             2,937             2,933
+     17 Little River - Powell River                        728                728                017 Little River 728
+                                                                                                                  - Powell River      726           -2             728              728               728               726
+     18 Powell River - Blubber Bay                        1,475              1,418             -5718 Powell River
+                                                                                                                1,476
+                                                                                                                    - Blubber Bay 1,474             -2            1,475            1,418             1,476             1,474
+     19 Nanaimo Harbour - Gabriola                        4,138              4,110             -2819 Nanaimo Harbour
+                                                                                                                4,136 - Gabriola 4,132              -4            4,138            4,110             4,136             4,132
+     20 Chemainus - Thetis - Penelakut                    2,835              2,825             -1020 Chemainus2,834- Thetis - Penelakut
+                                                                                                                                     2,834           0            2,835            2,825             2,834             2,834
+     21 Buckley Bay - Denman West                         3,230              3,177             -5321 Buckley Bay3,198
+                                                                                                                    - Denman West 3,196             -2            3,230            3,177             3,198             3,196
+     22 Denman East - Hornby Island                       2,219              2,181             -3822 Denman East2,202 - Hornby Island2,200          -2            2,219            2,181             2,202             2,200
+     23 Campbell River - Quathiaski Cove                  5,068              5,013             -5523 Campbell River
+                                                                                                                5,074- Quathiaski Cove
+                                                                                                                                     5,068          -6            5,068            5,013             5,074             5,068
+     24 Heriot Bay - Whaletown                            1,108              1,094             -1424 Heriot Bay1,119
+                                                                                                                  - Whaletown        1,119           0            1,108            1,094             1,119             1,119
+     25 Port McNeill - Alert Bay - Sointula               2,171              2,171               025 Port McNeill
+                                                                                                                2,171
+                                                                                                                    - Alert Bay - Sointula
+                                                                                                                                     2,163          -8            2,171            2,171             2,171             2,163
+     26 Skidegate - Alliford Bay                          2,251              2,251               026 Skidegate 2,254
+                                                                                                                 - Alliford Bay      2,249          -5            2,251            2,251             2,254             2,249
+   North                                                  276                268             North
+                                                                                                -8                290                 282           -8             276              268               290               282
+     10 Port Hardy - Prince Rupert                        130                130                  010 Port Hardy 130
+                                                                                                                 - Prince Rupert  130               0             130              130               130               130
+     11 Prince Rupert - Skidegate                         102                100                 -211 Prince Rupert
+                                                                                                                 100- Skidegate   100               0             102              100               100               100
+     28 Port Hardy - Central Coast                         44                 38                 -628 Port Hardy -60
+                                                                                                                   Central Coast   52              -8              44               38                60                52
+    Total                                                49,637             49,227             -410
+                                                                                                Total          49,693            49,541           -152           49,637           49,227            49,693            49,541
+Section 3B - Quarter Ended June 30, 2025
+                                                                                      Power BI Desktop
+
+
+
+
+            Q1 Actual Sailings                      Q1 Cancelled Sailings                                Q1 Scheduled Sailings                 Q1 Scheduled Sailings Cancelled
+
+                49.5K
+                  FY25: 49.2K
+                                                             152
+                                                             FY25: 410
+                                                                                                                49.7K
+                                                                                                                    FY25: 49.6K
+                                                                                                                                                             0.3%
+                                                                                                                                                             FY25: 0.8%
+
+
+
+                                                                     Q1 Sailing Cancellations by Route
+                                                      Crew       Emergency   Safety       Terminal       Terminal         Vessel   Vessel   Weather   Traffic      Other   Total
+                                                                                           (Dock)         (Mech)          (Mtce)   (Mech)
+
+ Majors                                               0            0          0             4              0               0       38        0         0           0       42
+     01 Tsawwassen - Swartz Bay                        0            0          0             0              0               0        2        0         0           0       2
+     02 Horseshoe Bay - Nanaimo                        0            0          0             0              0               0       24        0         0           0      24
+     03 Horseshoe Bay - Langdale                       0            0          0             0              0               0       12        0         0           0      12
+     30 Nanaimo - Tsawwassen                           0            0          0             4              0               0        0        0         0           0       4
+   Minors                                            20            9          8             0              2               6       41        4        12           0      102
+     04 Swartz Bay - Fulford Harbour                   0            0          0             0              0               0        6        0          0          0        6
+     05 Swartz Bay - Southern Gulf Islands             3            0          0             0              0               0        0        0         12          0       15
+     06 Crofton - Vesuvius                             0            2          0             0              0               2       18        0          0          0       22
+     07 Earls Cove - Saltery Bay                       0            2          0             0              0               0        0        0          0          0        2
+     08 Horseshoe Bay - Snug Cove                      4            0          0             0              2               0        2        0          0          0        8
+     09 Tsawwassen - Southern Gulf Islands             8            0          0             0              0               0        0        0          0          0        8
+     12 Brentwood Bay - Mill Bay                       2            0          4             0              0               0        0        0          0          0        6
+     13 Langdale - Gambier Island - Keats Landing      0            0          0             0              0               0        0        4          0          0        4
+     17 Little River - Powell River                    0            2          0             0              0               0        0        0          0          0        2
+     18 Powell River - Blubber Bay                     0            2          0             0              0               0        0        0          0          0        2
+     19 Nanaimo Harbour - Gabriola                     1            1          2             0              0               0        0        0          0          0        4
+     20 Chemainus - Thetis - Penelakut                 0            0          0             0              0               0        0        0          0          0        0
+     21 Buckley Bay - Denman West                      0            0          0             0              0               0        2        0          0          0        2
+     22 Denman East - Hornby Island                    2            0          0             0              0               0        0        0          0          0        2
+     23 Campbell River - Quathiaski Cove               0            0          0             0              0               0        6        0          0          0        6
+     24 Heriot Bay - Whaletown                         0            0          0             0              0               0        0        0          0          0        0
+     25 Port McNeill - Alert Bay - Sointula            0            0          0             0              0               4        4        0          0          0        8
+     26 Skidegate - Alliford Bay                       0            0          2             0              0               0        3        0          0          0        5
+   North                                              0            0          0             0              0               8       0         0         0           0        8
+     10 Port Hardy - Prince Rupert                     0            0          0             0              0               0        0        0         0           0       0
+     11 Prince Rupert - Skidegate                      0            0          0             0              0               0        0        0         0           0       0
+     28 Port Hardy - Central Coast                     0            0          0             0              0               8        0        0         0           0       8
+    Total                                             20            9          8             4              2              14       79        4        12           0      152
+Section 3C - Fiscal Year to Date Ended June 30, 2025
+                                                                                       Power BI Desktop
+
+
+
+
+           YTD Actual Sailings                      YTD Cancelled Sailings                                YTD Scheduled Sailings               YTD Scheduled Sailings Cancelled
+
+                 49.5K
+                  FY25: 49.2K
+                                                              152
+                                                              FY25: 410
+                                                                                                                 49.7K
+                                                                                                                     FY25: 49.6K
+                                                                                                                                                              0.3%
+                                                                                                                                                              FY25: 0.8%
+
+
+
+                                                                     YTD Sailing Cancellations by Route
+                                                       Crew       Emergency   Safety       Terminal       Terminal         Vessel   Vessel   Weather   Traffic      Other   Total
+                                                                                            (Dock)         (Mech)          (Mtce)   (Mech)
+
+ Majors                                                0             0         0              4             0               0       38        0         0            0      42
+     01 Tsawwassen - Swartz Bay                         0             0         0              0             0               0        2        0         0            0      2
+     02 Horseshoe Bay - Nanaimo                         0             0         0              0             0               0       24        0         0            0     24
+     03 Horseshoe Bay - Langdale                        0             0         0              0             0               0       12        0         0            0     12
+     30 Nanaimo - Tsawwassen                            0             0         0              4             0               0        0        0         0            0      4
+   Minors                                             20             9         8              0             2               6       41        4        12            0     102
+     04 Swartz Bay - Fulford Harbour                    0             0         0              0             0               0        6        0          0           0       6
+     05 Swartz Bay - Southern Gulf Islands              3             0         0              0             0               0        0        0         12           0      15
+     06 Crofton - Vesuvius                              0             2         0              0             0               2       18        0          0           0      22
+     07 Earls Cove - Saltery Bay                        0             2         0              0             0               0        0        0          0           0       2
+     08 Horseshoe Bay - Snug Cove                       4             0         0              0             2               0        2        0          0           0       8
+     09 Tsawwassen - Southern Gulf Islands              8             0         0              0             0               0        0        0          0           0       8
+     12 Brentwood Bay - Mill Bay                        2             0         4              0             0               0        0        0          0           0       6
+     13 Langdale - Gambier Island - Keats Landing       0             0         0              0             0               0        0        4          0           0       4
+     17 Little River - Powell River                     0             2         0              0             0               0        0        0          0           0       2
+     18 Powell River - Blubber Bay                      0             2         0              0             0               0        0        0          0           0       2
+     19 Nanaimo Harbour - Gabriola                      1             1         2              0             0               0        0        0          0           0       4
+     20 Chemainus - Thetis - Penelakut                  0             0         0              0             0               0        0        0          0           0       0
+     21 Buckley Bay - Denman West                       0             0         0              0             0               0        2        0          0           0       2
+     22 Denman East - Hornby Island                     2             0         0              0             0               0        0        0          0           0       2
+     23 Campbell River - Quathiaski Cove                0             0         0              0             0               0        6        0          0           0       6
+     24 Heriot Bay - Whaletown                          0             0         0              0             0               0        0        0          0           0       0
+     25 Port McNeill - Alert Bay - Sointula             0             0         0              0             0               4        4        0          0           0       8
+     26 Skidegate - Alliford Bay                        0             0         2              0             0               0        3        0          0           0       5
+   North                                               0             0         0              0             0               8       0         0         0            0       8
+     10 Port Hardy - Prince Rupert                      0             0         0              0             0               0        0        0         0            0      0
+     11 Prince Rupert - Skidegate                       0             0         0              0             0               0        0        0         0            0      0
+     28 Port Hardy - Central Coast                      0             0         0              0             0               8        0        0         0            0      8
+    Total                                              20             9         8              4             2              14       79        4        12            0     152
+                          Power BI Desktop
+
+
+
+
+Section 4
+
+On Time Performance and
+Overloads
+Section 4A - Quarter Ended June 30, 2025
+                                                                                   Power BI Desktop
+
+
+
+
+          Q1 On Time Sailings                              Q1 Delayed Sailings                              Q1 Actual Sailings                            Q1 On Time Performance
+
+                41.4K
+                 FY25: 40.3K
+                                                                    8.1K
+                                                                    FY25: 8.9K
+                                                                                                                  49.5K
+                                                                                                                   FY25: 49.2K
+                                                                                                                                                               83.6%
+                                                                                                                                                                FY25: 81.9%
+
+
+                   Q1 On Time Performance by Route                                Q1 On Time Performance                          Q1 On Time Performance & Delay Duration
+                                              On Time    Delayed      On Time
+                                                                                           On Time     Delayed
+                                              Sailings   Sailings   Performance                                                         1.4K (2.8%)
+                                                                                                                                 4.9K (9.8%)
+ Majors                                      4,948      2,002        71.2%       8.1K (16.4%)
+     01 Tsawwassen - Swartz Bay                2,021      433         82.4%
+                                                                                                                                                                              On Time
+     02 Horseshoe Bay - Nanaimo                1,062      413         72.0%
+     03 Horseshoe Bay - Langdale                966       643         60.0%                                                                                                   10-19 Minutes
+     30 Nanaimo - Tsawwassen                    899       513         63.7%
+                                                                                                                                                                              20-29 Minutes
+   Minors                                    36,274     6,035        85.7%
+     04 Swartz Bay - Fulford Harbour           1,251       191        86.8%                                                                                                   30-59 Minutes
+     05 Swartz Bay - Southern Gulf Islands     1,910      1,130       62.8%
+                                                                                                                                                                              60+ Minutes
+     06 Crofton - Vesuvius                     1,530       814        65.3%
+     07 Earls Cove - Saltery Bay               1,126       316        78.1%
+                                                                                                               41.4K                                           41.4K
+     08 Horseshoe Bay - Snug Cove              2,134       638        77.0%                                                                                    (83.6%)
+                                                                                                               (83.6%)
+     09 Tsawwassen - Southern Gulf Islands      954        615        60.8%
+     12 Brentwood Bay - Mill Bay               1,403       203        87.4%
+     13 Langdale - Gambier Island - Keats      2,910        23        99.2%
+     17 Little River - Powell River
+     18 Powell River - Blubber Bay
+                                                680
+                                               1,440
+                                                            46
+                                                            34
+                                                                      93.7%
+                                                                      97.7%
+                                                                                   Q1 Delay Controllability                        Q1 Duration of Delays by Route Grouping
+     19 Nanaimo Harbour - Gabriola             3,363       769        81.4%          Controllable    Non-Controllable                                           8.2%
+     20 Chemainus - Thetis - Penelakut         2,586       248        91.2%                                                                           8.9%
+                                                                                                                                                                12.4%
+     21 Buckley Bay - Denman West              3,124        72        97.7%
+                                                                                                                                      15.7%
+     22 Denman East - Hornby Island            2,069       131        94.0%                                      2.9K
+                                                                                                                 (36.2%)                                                      On Time
+     23 Campbell River - Quathiaski Cove       4,807       261        94.9%
+     24 Heriot Bay - Whaletown                  987        132        88.2%
+                                                                                                                                                                              10-19 Minutes
+     25 Port McNeill - Alert Bay - Sointula    1,856       307        85.8%
+     26 Skidegate - Alliford Bay               2,144       105        95.3%                                                                           85.7%                   20-29 Minutes
+   North                                       191        91         67.7%                                                           71.2%                     67.7%
+                                                                                                                                                                              30-59 Minutes
+     10 Port Hardy - Prince Rupert              82         48         63.1%
+     11 Prince Rupert - Skidegate               82         18         82.0%                                                                                                   60+ Minutes
+     28 Port Hardy - Central Coast              27         25         51.9%
+    Total                                     41,413     8,128        83.6%
+                                                                                   5.2K (63.8%)                                       Majors          Minors    North
+Section 4B - Fiscal Year to Date Ended June 30, 2025
+                                                                                   Power BI Desktop
+
+
+
+
+         YTD On Time Sailings                             YTD Delayed Sailings                             YTD Actual Sailings                           YTD On Time Performance
+
+                41.4K
+                 FY25: 40.3K
+                                                                    8.1K
+                                                                    FY25: 8.9K
+                                                                                                                  49.5K
+                                                                                                                   FY25: 49.2K
+                                                                                                                                                               83.6%
+                                                                                                                                                                FY25: 81.9%
+
+
+                  YTD On Time Performance by Route                                YTD On Time Performance                        YTD On Time Performance & Delay Duration
+                                              On Time    Delayed      On Time
+                                                                                           On Time     Delayed
+                                              Sailings   Sailings   Performance                                                         1.4K (2.8%)
+                                                                                                                                 4.9K (9.8%)
+ Majors                                      4,948      2,002        71.2%       8.1K (16.4%)
+     01 Tsawwassen - Swartz Bay                2,021      433         82.4%
+                                                                                                                                                                              On Time
+     02 Horseshoe Bay - Nanaimo                1,062      413         72.0%
+     03 Horseshoe Bay - Langdale                966       643         60.0%                                                                                                   10-19 Minutes
+     30 Nanaimo - Tsawwassen                    899       513         63.7%
+                                                                                                                                                                              20-29 Minutes
+   Minors                                    36,274     6,035        85.7%
+     04 Swartz Bay - Fulford Harbour           1,251       191        86.8%                                                                                                   30-59 Minutes
+     05 Swartz Bay - Southern Gulf Islands     1,910      1,130       62.8%
+                                                                                                                                                                              60+ Minutes
+     06 Crofton - Vesuvius                     1,530       814        65.3%
+     07 Earls Cove - Saltery Bay               1,126       316        78.1%
+                                                                                                               41.4K                                           41.4K
+     08 Horseshoe Bay - Snug Cove              2,134       638        77.0%                                                                                    (83.6%)
+                                                                                                               (83.6%)
+     09 Tsawwassen - Southern Gulf Islands      954        615        60.8%
+     12 Brentwood Bay - Mill Bay               1,403       203        87.4%
+     13 Langdale - Gambier Island - Keats      2,910        23        99.2%
+     17 Little River - Powell River
+     18 Powell River - Blubber Bay
+                                                680
+                                               1,440
+                                                            46
+                                                            34
+                                                                      93.7%
+                                                                      97.7%
+                                                                                  YTD Delay Controllability                       YTD Duration of Delays by Route Grouping
+     19 Nanaimo Harbour - Gabriola             3,363       769        81.4%          Controllable    Non-Controllable                                           8.2%
+     20 Chemainus - Thetis - Penelakut         2,586       248        91.2%                                                                           8.9%
+                                                                                                                                                                12.4%
+     21 Buckley Bay - Denman West              3,124        72        97.7%
+                                                                                                                                      15.7%
+     22 Denman East - Hornby Island            2,069       131        94.0%                                      2.9K
+                                                                                                                 (36.2%)                                                      On Time
+     23 Campbell River - Quathiaski Cove       4,807       261        94.9%
+     24 Heriot Bay - Whaletown                  987        132        88.2%
+                                                                                                                                                                              10-19 Minutes
+     25 Port McNeill - Alert Bay - Sointula    1,856       307        85.8%
+     26 Skidegate - Alliford Bay               2,144       105        95.3%                                                                           85.7%                   20-29 Minutes
+   North                                       191        91         67.7%                                                           71.2%                     67.7%
+                                                                                                                                                                              30-59 Minutes
+     10 Port Hardy - Prince Rupert              82         48         63.1%
+     11 Prince Rupert - Skidegate               82         18         82.0%                                                                                                   60+ Minutes
+     28 Port Hardy - Central Coast              27         25         51.9%
+    Total                                     41,413     8,128        83.6%
+                                                                                   5.2K (63.8%)                                       Majors          Minors    North
+Section 4C - Quarter Ended June 30, 2025
+                                                                                           Power BI Desktop
+
+
+
+
+     Q1 Sailings with Overloads                       Q1 % of Overloaded Sailings                           YTD Sailings with Overloads                          YTD % of Overloaded Sailings
+
+                  8.7K
+                  FY25: 7.1K
+                                                              18.8%
+                                                               FY25: 15.2%
+                                                                                                                          8.7K
+                                                                                                                         FY25: 7.1K
+                                                                                                                                                                              18.8%
+                                                                                                                                                                               FY25: 15.2%
+
+
+                                              Q1 Sailings with Overloads by Route                                                                                     YTD Totals
+                                                                                                   Q1                                                                      Yes
+                                                                              FY25                                   FY26                               FY25                              FY26
+                                                               Overloaded Sailings % of Sailings     Overloaded Sailings  % of Sailings   Overloaded Sailings % of Sailings Overloaded Sailings % of Sailings
+                                                                   
+
+ Majors                                                           2,762
+                                                                      Majors           39.8%               2,884             41.5%              2,762           39.8%             2,884            41.5%
+     01 Tsawwassen - Swartz Bay                                     1,028
+                                                                       01 Tsawwassen41.7%
+                                                                                      - Swartz Bay         1,134             46.2%              1,028           41.7%             1,134            46.2%
+     02 Horseshoe Bay - Nanaimo                                      570
+                                                                       02 Horseshoe Bay
+                                                                                     38.4%
+                                                                                         - Nanaimo          549              37.2%               570            38.4%              549             37.2%
+     03 Horseshoe Bay - Langdale                                     639
+                                                                       03 Horseshoe Bay
+                                                                                     40.6%
+                                                                                         - Langdale         631              39.2%               639            40.6%              631             39.2%
+     30 Nanaimo - Tsawwassen                                         525
+                                                                       30 Nanaimo - Tsawwassen
+                                                                                     37.2%                  570              40.4%               525            37.2%              570             40.4%
+   Minors                                                         4,294
+                                                                      Minors        11.0%                  5,859             14.9%              4,294           11.0%             5,859            14.9%
+     04 Swartz Bay - Fulford Harbour                                20204 Swartz Bay -13.9%
+                                                                                          Fulford Harbour     276            19.1%               202             13.9%             276             19.1%
+     05 Swartz Bay - Southern Gulf Islands                          29105 Swartz Bay -9.5%Southern Gulf Islands
+                                                                                                              302             9.9%               291              9.5%             302              9.9%
+     06 Crofton - Vesuvius                                          14606 Crofton - Vesuvius
+                                                                                         6.2%                 308            13.1%               146              6.2%             308             13.1%
+     07 Earls Cove - Saltery Bay                                     2307 Earls Cove - 1.6%
+                                                                                         Saltery Bay           36             2.5%                23              1.6%              36              2.5%
+     08 Horseshoe Bay - Snug Cove                                   32408 Horseshoe Bay 11.9%- Snug Cove      396            14.3%               324             11.9%             396             14.3%
+     09 Tsawwassen - Southern Gulf Islands                           2309 Tsawwassen 1.5%- Southern Gulf Islands
+                                                                                                               18             1.1%                23              1.5%              18              1.1%
+     12 Brentwood Bay - Mill Bay                                    31612 Brentwood Bay 19.8%- Mill Bay       780            48.6%               316             19.8%             780             48.6%
+     17 Little River - Powell River                                  4717 Little River - 6.5%
+                                                                                         Powell River          49             6.7%                47              6.5%              49              6.7%
+     18 Powell River - Blubber Bay                                   3918 Powell River 2.8%
+                                                                                         - Blubber Bay         29             2.0%                39              2.8%              29              2.0%
+     19 Nanaimo Harbour - Gabriola                                  82319 Nanaimo Harbour
+                                                                                        20.0%- Gabriola      1,194           28.9%               823             20.0%            1,194            28.9%
+     20 Chemainus - Thetis - Penelakut                              18920 Chemainus -6.7% Thetis - Penelakut 292             10.3%               189              6.7%             292             10.3%
+     21 Buckley Bay - Denman West                                   54721 Buckley Bay17.2%
+                                                                                         - Denman West        634            19.8%               547             17.2%             634             19.8%
+     22 Denman East - Hornby Island                                  4522 Denman East2.1%  - Hornby Island     52             2.4%                45              2.1%              52              2.4%
+     23 Campbell River - Quathiaski Cove                            89223 Campbell River17.8%- Quathiaski Cove
+                                                                                                             1,061           20.9%               892             17.8%            1,061            20.9%
+     24 Heriot Bay - Whaletown                                      25824 Heriot Bay -23.6%
+                                                                                         Whaletown            295            26.4%               258             23.6%             295             26.4%
+     25 Port McNeill - Alert Bay - Sointula                          2125 Port McNeill -1.0%
+                                                                                           Alert Bay - Sointula18             0.8%                21              1.0%              18              0.8%
+     26 Skidegate - Alliford Bay                                    10826 Skidegate - Alliford
+                                                                                         4.8% Bay             119             5.3%               108              4.8%             119              5.3%
+   North                                                           North
+                                                                     0                  0.0%                   1             0.4%                 0              0.0%               1              0.4%
+     10 Port Hardy - Prince Rupert                                     0 10 Port Hardy - 0.0%
+                                                                                         Prince Rupert       0                0.0%                0              0.0%               0               0.0%
+     11 Prince Rupert - Skidegate                                      0 11 Prince Rupert0.0%
+                                                                                          - Skidegate        1                1.0%                0              0.0%               1               1.0%
+     28 Port Hardy - Central Coast                                     0 28 Port Hardy - 0.0%
+                                                                                         Central Coast       0                0.0%                0              0.0%               0               0.0%
+    Total                                                            7,056
+                                                                       Total           15.2%               8,744             18.8%              7,056           15.2%             8,744            18.8%
+             Power BI Desktop
+
+
+
+
+Section 5
+
+Financials
+Section 5A - Quarter Ended June 30, 2025
+                                                                      Power BI Desktop
+
+
+
+                                                    Q1 Monthly Senior Passengers & Discount Amount
+                                                                                                                                Q1
+                                                                               April                           May                             June                        Total
+                                                                  Passengers            Amount    Passengers          Amount     Passengers            Amount    Passengers      Amount
+
+ Majors                                                           82,977          $1,606,603      88,086        $1,707,168          101,024      $1,958,537      272,087     $5,272,308
+     01 Tsawwassen - Swartz Bay                                    33,067              $661,340    35,452            $709,041        39,959           $799,179    108,478     $2,169,560
+     02 Horseshoe Bay - Nanaimo                                    21,582              $431,625    22,996            $459,920        25,769           $515,380     70,347     $1,406,925
+     03 Horseshoe Bay - Langdale                                   12,166              $190,398    12,541            $196,267        14,237           $222,798     38,944      $609,463
+     30 Nanaimo - Tsawwassen                                       16,162              $323,240    17,097            $341,940        21,059           $421,180     54,318     $1,086,360
+   Minors                                                         56,717              $666,275    57,691            $679,335        64,869           $773,005    179,277     $2,118,615
+     04 Swartz Bay - Fulford Harbour                                3,532              $43,267      3,531            $43,255          3,485            $42,691    10,548       $129,213
+     05 Swartz Bay - Southern Gulf Islands                          4,501              $58,218      4,705            $60,789          4,891            $63,321    14,097       $182,328
+     06 Crofton - Vesuvius                                          3,250              $39,813      3,409            $41,760          3,350            $41,038    10,009       $122,611
+     07 Earls Cove - Saltery Bay                                    1,546              $23,808      1,818            $27,997          2,309            $35,559    5,673        $87,364
+     08 Horseshoe Bay - Snug Cove                                   5,321              $63,586      5,337            $63,777          6,073            $72,572    16,731       $199,935
+     09 Tsawwassen - Southern Gulf Islands                          5,563              $80,164      5,629            $80,334          7,495           $109,547    18,687       $270,045
+     12 Brentwood Bay - Mill Bay                                    4,109              $32,050      3,956            $30,857          4,253            $33,173    12,318       $96,080
+     13 Langdale - Gambier Island - Keats Landing                   1,025               $7,739      1,025             $7,739          1,047             $7,905    3,097        $23,383
+     17 Little River - Powell River                                 4,134              $63,870      4,365            $67,439          5,444            $84,110    13,943       $215,419
+     18 Powell River - Blubber Bay                                  1,542              $17,193      1,556            $17,349          1,599            $17,829    4,697        $52,371
+     19 Nanaimo Harbour - Gabriola                                  7,040              $78,496      6,777            $75,564          7,214            $80,436    21,031       $234,496
+     20 Chemainus - Thetis - Penelakut                              1,292              $13,631      1,330            $14,032          1,511            $15,941    4,133        $43,604
+     21 Buckley Bay - Denman West                                   4,310              $43,747      4,296            $43,604          4,876            $49,491    13,482       $136,842
+     22 Denman East - Hornby Island                                 1,215              $12,332      1,382            $14,027          1,741            $17,671    4,338        $44,030
+     23 Campbell River - Quathiaski Cove                            5,847              $59,347      5,922            $60,108          6,511            $66,087    18,280       $185,542
+     24 Heriot Bay - Whaletown                                       602                $7,194       634              $7,576           679              $8,114    1,915        $22,884
+     25 Port McNeill - Alert Bay - Sointula                         1,476              $17,638      1,464            $17,495          1,806            $21,582    4,746        $56,715
+     26 Skidegate - Alliford Bay                                     412                $4,182       555              $5,633           585              $5,938    1,552        $15,753
+   North                                                            595               $19,410       978             $32,292          2,074           $82,833     3,647        $134,535
+     10 Port Hardy - Prince Rupert                                   275             $13,270        439            $22,333            1,039         $61,452        1,753       $97,055
+     11 Prince Rupert - Skidegate                                    316              $6,098        532             $9,554             978          $16,916        1,826       $32,568
+     28 Port Hardy - Central Coast                                    4                $42           7               $405               57           $4,465         68          $4,912
+    Total                                                          140,289         $2,292,288     146,755        $2,418,795          167,967      $2,814,375      455,011     $7,525,458
+Section 5B - Quarter Ended June 30, 2025
+                                                                             Power BI Desktop
+
+
+
+                                                                      Q1 Financial Reconciliation
+ 1. Ferry Transportation Fees
+
+
+   Per section 6(a)(i) of Schedule "B" of the CFSC
+
+
+     Ferry Transportation Fees paid by the Province for the Quarter                                 $41,011,471
+
+
+ 2. Calculation of amount payable by the Province
+
+
+   Per section 6(b)(ix) of Schedule "B" of the CFSC
+
+
+     Ferry Transportation Fee allocated to Route 13                                                 $82,280.22
+
+     Goods and Services Tax (5%) on Route 13 due from the Province                                   $4,114.01
+Section 5C - Quarter Ended June 30, 2025
+                                                                                               Power BI Desktop
+
+
+
+                                                                                    Q1 Fee Reduction Schedule
+ Calculation of Amount Payable to the Province
+
+ Per sections 3 and 6(b)(viii) of Schedule "B" of the CFSC
+
+ Beginning/carried forward accumulated balance for penalties (A)                                                                                  $78,000
+                                                             Non-Allowable Cancelled Round Trips   Fee Reduction per Round Trip   Total Penalty
+
+   Majors                                                                  0.0                             $28,000
+       01 Tsawwassen - Swartz Bay                                           0.0                              $7,000
+       02 Horseshoe Bay - Nanaimo                                           0.0                              $7,000
+       03 Horseshoe Bay - Langdale                                          0.0                              $7,000
+       30 Nanaimo - Tsawwassen                                              0.0                              $7,000
+     Minors                                                                2.0                             $17,100                 $2,000
+       04 Swartz Bay - Fulford Harbour                                      0.0                             $1,000
+       05 Swartz Bay - Southern Gulf Islands                                1.0                             $1,000                  $1,000
+       06 Crofton - Vesuvius                                                0.0                             $1,000
+       07 Earls Cove - Saltery Bay                                          0.0                             $1,000
+       08 Horseshoe Bay - Snug Cove                                         0.0                             $1,000
+       09 Tsawwassen - Southern Gulf Islands                                1.0                             $1,000                  $1,000
+       12 Brentwood Bay - Mill Bay                                          0.0                             $1,000
+       13 Langdale - Gambier Island - Keats Landing                         0.0                              $100
+       17 Little River - Powell River                                       0.0                             $1,000
+       18 Powell River - Blubber Bay                                        0.0                             $1,000
+       19 Nanaimo Harbour - Gabriola                                        0.0                             $1,000
+       20 Chemainus - Thetis - Penelakut                                    0.0                             $1,000
+       21 Buckley Bay - Denman West                                         0.0                             $1,000
+       22 Denman East - Hornby Island                                       0.0                             $1,000
+       23 Campbell River - Quathiaski Cove                                  0.0                             $1,000
+       24 Heriot Bay - Whaletown                                            0.0                             $1,000
+       25 Port McNeill - Alert Bay - Sointula                               0.0                             $1,000
+       26 Skidegate - Alliford Bay                                          0.0                             $1,000
+     North                                                                 0.0                            $107,000
+       10 Port Hardy - Prince Rupert                                        0.0                             $60,000
+       11 Prince Rupert - Skidegate                                         0.0                             $34,000
+       28 Port Hardy - Central Coast                                        0.0                             $13,000
+      Total                                                                 2.0                            $152,100                 $2,000
+ Balance this period for Penalties (B)                                                                                                            $2,000
+ Amount drawn to implement measures per the letter agreement with the Province, received March 25, 2024 (C)                                         $0
+ Accumulated penalty balance to be carried forward (A + B - C)                                                                                    $80,000
+                   Power BI Desktop
+
+
+
+
+Section 6
+
+Notes & Glossary
+Section 6A - Notes to Reports
+                                                                                                      Power BI Desktop
+
+
+
+Section                         Route                                          Notes to Report
+                                                                               
+Applicable Sections             All Routes                                     All routes: Various totals might not be additive or may show small discrepancies as round trip counts are rounded to one decimal point, and AEQ
+                                                                               and passenger counts are rounded to whole numbers.
+Applicable Sections             All Routes                                     All routes: The CFSC was amended for PT6 (commencing FY2025) so that round trips provided by alternative service are no longer included for
+                                                                               the purpose of meeting core service levels. In this report, Section 2G reports on the AEQs, passengers and round trips explicitly attributed to
+                                                                               alternative service. All other sections in this report do not include alternative service and report only on core service.
+Applicable Sections             All Routes                                     All routes: Deadhead sailings have been excluded from applicable sailing counts, on-time performance and capacity utilization as they are not
+                                                                               customer-serving sailings.
+Section 1A                      All Routes                                     At June 30, 2025, tariffs charged to customer on all routes were over price cap by $1.4 million (Vehicle $1.0 million and Passengers $0.4
+                                                                               million). At June 30, 2024, all routes were below price cap.
+Section 1A                      All Routes                                     All routes: "% Sailing within 10 Minutes" indicates percentages of sailings departing within 10 minutes of scheduled departure for the Major and
+                                                                               Minor Routes, and arriving within 10 minutes of scheduled arrival for the Northern Routes.
+Section 1A                      13 Langdale - Gambier Island - Keats Landing   Revenue arises from bike traffic and freight.
+Section 1A                      13 Langdale - Gambier Island - Keats Landing   This is a passenger-only route and no vehicles are carried. Negative AEQ tariff revenue pertains to discounts provided for ferry travel on this
+                                                                               route.
+Section 1A, 2B, 3A, 3B and 3C   13 Langdale - Gambier Island - Keats Landing   Core service levels include some round trips that are deliverable only 'on demand.'
+Section 2D                      All Routes                                     All routes: Due to amendments to the CFSC for PT6, round trip cancellations for insufficient crew as of FY2025 generally are no longer counted
+                                                                               as 'allowable' under the 'safety' category and are reported separately as 'not allowable' under the 'crew' category.
+Section 2F                      28 Port Hardy - Central Coast                  The variance in Section 2C of -3 round trips is a reduction of round trips for the Northern Sea Wolf’s 2025 annual refit over a period commencing
+                                                                               April 1, 2025 and concluding May 17, 2025, within Q1. This refit began in Q4 of FY2025 and continued into Q1 of FY2026 as part of the allowable
+                                                                               65-day refit window under Paragraph 2(c) of Schedule A of the CFSC. An additional 0.5 trip was cancelled on May 18, 2025 and is reportable
+                                                                               under Schedule A 2(a)(ii). Paragraph 2(c) of Schedule A of the CFSC indicates the core service level for the route includes an allowance for a
+                                                                               temporary service disruption of up to 65 consecutive days for the purposes of carrying out surveys and refits. Alternatives delivered during this
+                                                                               outage by water taxi and tug & barge have been included in Section 2G.
+Section 3A and 3C               All Routes                                     All routes: the year-to-date sailing cancellation totals will show slight variances when reconciled to the sum of the quarters due to minor
+                                                                               revisions to the number of cancellations on some routes. These differences are not material.
+Section 4A and 4B               All Routes                                     All routes: On-time performance is based on sailings departing within 10 minutes of scheduled departure for the Major and Minor Routes, and
+                                                                               arriving within 10 minutes of scheduled arrival for the Northern Routes.
+Section 4C                      All Routes                                     All routes: the overload reporting methodology for PT6 has been changed for increased accuracy. Previously, the overloads reported were based
+                                                                               on manually reported (i.e., flagged) figures. The new methodogy is drawn from the data itself. This will result in some variances with numbers
+                                                                               reported in previous fiscal years.
+Section 4C                      13 Langdale - Gambier Island - Keats Landing   Route 13 is not included in this overloads report as this is a passenger-only route and no vehicles are carried.
+Section 5B                      All Routes                                     All routes: Ferry Transportation Fees paid do not include the notional amount for the Senior Discounts, as described in section 1(b) of Schedule B
+                                                                               of the CFSC.
+Section 6B - Glossary
+                                                                                                      Power BI Desktop
+
+
+
+
+Term                          Definition
+%                             Abbreviation for "percentage" as in, for example, "% of Sailings cancelled"
+Actual Round Trips            Round Trips that were provided by BC Ferries
+Actual Sailings               Sailings that were provided by BC Ferries
+AEQ                           Automobile equivalent; an AEQ is a standard vehicle measure representing the amount of vessel capacity occupied by a particular vehicle type, expressed as the number of under height
+                              vehicles it displaces (e.g. a bus which displaces three under height vehicles – or cars – would have an AEQ of three)
+Allowable Cancellations       Cancellations of Required Round Trips for reasons specified in section 2(a) of Schedule "A" of the CFSC
+Alternative Service           Service provided by water taxi, tug & barge, etc.
+Cancelled Round Trips         Round Trips that BC Ferries cancelled
+Cancelled Sailings            Salings that BC Ferries cancelled
+Capacity Utilization          AEQs carried as a percentage of vessel capacity provided
+CFSC                          Coastal Ferry Services Contract, as amended for Performance Term Six (April 1, 2024 to March 31, 2028)
+CFSC Minimum(s)               The 'core' or minimum service levels (daily or by FY) in the CFSC, expressed as Required Round Trips
+Controllable Delays           Delays of Round Trips for reasons under the control of BC Ferries (e.g., loading procedure, fuelling, etc.)
+Core Service Levels           See "CFSC Minimum(s)"
+Delayed Sailing               A departure (or arrival for the Northern routes) more than 10 minutes after the scheduled time
+FY                            Fiscal Year. At BC Ferries the Fiscal Year is from April 1 to March 31
+Mech                          Abbreviation for "mechanical"
+Min                           Abbreviation for "minimum"
+Minimum (Daily / Annual)      The designated ferry route overviews in Appendix 1 of Schedule “A” of the CFSC specify each route’s minimum number of daily and annual required round trips. On some of these routes, the
+Round Trips                   sum of the daily minimums for a year will be less than the annual minimum. This provides BC Ferries flexibility to schedule more sailings on certain days of the week or during peak travel times.
+                              BC Ferries reports on performance against daily minimums in its quarterly reports, and on annual minimums in its year-end report
+Mtce                          Abbreviation for "maintenance"
+Non-Allowable Cancellations   Cancellations of Required Round Trips for reasons other than those specified in section 2(a) of Schedule "A" of the CFSC
+Non-Controllable Delays       Delays of Round Trips for reasons outside the control of BC Ferries (e.g., bad weather, medical emergency, marine rescue, etc.)
+OTP                           Acronym for "on-time performance"; a sailing that departed within 10 minutes of the scheduled departure for the Minor and Major routes, and arrived within 10 minutes of scheduled arrival for
+                              the Northern routes
+Overload                      One or more vehicles that were at the terminal, but unable to travel on the next sailing
+PT6                           Acronym for "Performance Term 6" (April 1, 2024 to March 31, 2028)
+Quarter 1 (Q1)                April 1 - June 30
+Quarter 2 (Q2)                July 1 - September 30
+Quarter 3 (Q3)                October 1 - December 31
+Quarter 4 (Q4)                January 1 - March 31
+Required Round Trips          Round trips required to meet CFSC Minimum service levels in the CFSC
+Round Trip                    A round trip is a ferry’s journey between terminals as stipulated in the designated route overviews in Appendix 1 of Schedule “A” of the CFSC, and constitutes a voyage from homeport back to
+                              homeport inclusive of any terminal stops
+RT                            Acronym for "Round Trip"
+Sailing                       A scheduled voyage on a designated ferry route between two terminals as published within seven days of departure
+Scheduled Round Trips         The number of Round Trips that were originally scheduled (Actual Round Trips + Cancelled Round Trips = Scheduled Round Trips)
+Scheduled Sailings            The number of Sailings that were originally scheduled (Actual Sailings + Cancelled Sailings = Scheduled Sailings)
+YTD                           Acronym for fiscal "year to date"
+

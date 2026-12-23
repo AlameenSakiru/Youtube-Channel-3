@@ -1,5 +1,10 @@
 # Video 4: what to make next, and why (22 Dec 2026)
 
+> **Updated 23 Dec 2026 after the full dossier** (`research/videos/06_bc_ferries/RESEARCH.md`). The pick stands. Three things below were wrong or are out of date:
+> - "Broke down again in March, September and November 2026": November was wind, not a breakdown.
+> - "Cancellations fell to 0.7%": true for the year to March 2026, but April to June 2026 jumped to 1.8%.
+> - Thumbnail is now the 1980 photo with **STILL SAILING**, not "BUILT IN 1964".
+
 **Pick: BC Ferries.** Working title: **Why BC Ferries Keeps Breaking Down**. Thumbnail text: **BUILT IN 1964**.
 
 ## Where the channel is
@@ -56,7 +61,7 @@ The pattern: something millions of people use and complain about, one plain "why
 1. **Scale.** 23.3 million passengers and 10.0 million vehicles in fiscal 2026 (BC Ferries annual report, via search result; read the PDF for the dossier).
 2. **It is in the news today.** CBC, 22 Dec 2026: BC Ferries warns of possible disruption on 10 routes on Wednesday; hurricane-force winds possible on parts of the coast.
 3. **Our own angle, with data.** On Tsawwassen-Swartz Bay, sailings cancelled for mechanical reasons: **0 in 2017, 47 in 2022, 151 in 2024, 535 in 2025** (fiscal years; BC Ferries data given to CBC, 14 May 2026).
-4. **A main character.** The *Queen of New Westminster* entered service in 1964. In September 2024 a propeller sheared off and was recovered from the seabed; she was out about six months. She broke down again in March, September and November 2026. She is due to retire in 2030.
+4. **A main character.** The *Queen of New Westminster* entered service in 1964. In September 2024 a propeller sheared off and was recovered from the seabed; she was out about six months. She broke down again in March and September 2026. She is due to retire in 2030.
 5. **A second act.** The 1990s fast ferries: about $460 million for three ships, auctioned in 2003 for $19.4 million.
 6. **A gap.** No documentary on this in the roughly 32,000 video titles in our data. YouTube itself was not searched for this exact idea (see limits).
 7. **Photos.** Wikimedia Commons has 15 files of this ship, 59 of Tsawwassen terminal, 71 of Swartz Bay, plus the PacifiCats. Licences still to be checked one by one.

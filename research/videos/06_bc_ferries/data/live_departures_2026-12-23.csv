@@ -1,0 +1,122 @@
+from,to,ship,major_ship,status_text
+Sunshine Coast (Langdale),Vancouver (Horseshoe Bay),Queen of Surrey,True,SCHEDULED: 6:20 AM ACTUAL: 6:20 AM ARRIVAL: 6:57 AM
+Sunshine Coast (Langdale),Vancouver (Horseshoe Bay),Queen of Surrey,True,SCHEDULED: 8:40 AM ACTUAL: 8:40 AM ARRIVAL: 9:21 AM
+Sunshine Coast (Langdale),Vancouver (Horseshoe Bay),Queen of Surrey,True,SCHEDULED: 11:00 AM ACTUAL: 11:00 AM ARRIVAL: 11:39 AM
+Sunshine Coast (Langdale),Vancouver (Horseshoe Bay),Queen of Surrey,True,SCHEDULED: 1:15 PM ACTUAL: 1:24 PM ARRIVAL: 2:08 PM
+Sunshine Coast (Langdale),Vancouver (Horseshoe Bay),Queen of Surrey,True,SCHEDULED: 3:35 PM ACTUAL: 3:55 PM ETA: 4:35 PM We are loading as many vehicles as possible
+Sunshine Coast (Langdale),Vancouver (Horseshoe Bay),Queen of Surrey,True,SCHEDULED: 5:55 PM
+Sunshine Coast (Langdale),Vancouver (Horseshoe Bay),Queen of Surrey,True,SCHEDULED: 8:15 PM
+Sunshine Coast (Langdale),Vancouver (Horseshoe Bay),Queen of Surrey,True,SCHEDULED: 10:30 PM Victoria (Swartz Bay) terminal
+Victoria (Swartz Bay),Southern Gulf Islands,Queen of Cumberland,False,SCHEDULED: 5:00 AM ACTUAL: 5:01 AM ARRIVAL: 7:28 AM
+Victoria (Swartz Bay),Southern Gulf Islands,Salish Raven,False,SCHEDULED: 5:05 AM ACTUAL: 5:05 AM ARRIVAL: 6:52 AM
+Victoria (Swartz Bay),Southern Gulf Islands,Salish Raven,False,SCHEDULED: 8:15 AM ACTUAL: 8:12 AM ARRIVAL: 8:54 AM
+Victoria (Swartz Bay),Southern Gulf Islands,Queen of Cumberland,False,SCHEDULED: 9:10 AM ACTUAL: 9:07 AM ARRIVAL: 11:43 AM
+Victoria (Swartz Bay),Southern Gulf Islands,Salish Raven,False,SCHEDULED: 10:10 AM ACTUAL: 10:08 AM ARRIVAL: 11:43 AM
+Victoria (Swartz Bay),Southern Gulf Islands,Salish Raven,False,SCHEDULED: 2:20 PM ACTUAL: 2:24 PM ARRIVAL: 3:02 PM
+Victoria (Swartz Bay),Southern Gulf Islands,Queen of Cumberland,False,SCHEDULED: 3:15 PM ACTUAL: 3:15 PM ETA: Variable
+Victoria (Swartz Bay),Southern Gulf Islands,Salish Raven,False,SCHEDULED: 4:30 PM On time
+Victoria (Swartz Bay),Southern Gulf Islands,Salish Raven,False,SCHEDULED: 7:10 PM
+Victoria (Swartz Bay),Southern Gulf Islands,Queen of Cumberland,False,SCHEDULED: 8:00 PM
+Victoria (Swartz Bay),Salt Spring Island (Fulford Harbour),Skeena Queen,False,SCHEDULED: 7:00 AM ACTUAL: 6:57 AM ARRIVAL: 7:28 AM
+Victoria (Swartz Bay),Salt Spring Island (Fulford Harbour),Skeena Queen,False,SCHEDULED: 9:00 AM ACTUAL: 8:57 AM ARRIVAL: 9:26 AM
+Victoria (Swartz Bay),Salt Spring Island (Fulford Harbour),Skeena Queen,False,SCHEDULED: 11:00 AM ACTUAL: 10:57 AM ARRIVAL: 11:28 AM
+Victoria (Swartz Bay),Salt Spring Island (Fulford Harbour),Skeena Queen,False,SCHEDULED: 1:00 PM ACTUAL: 12:59 PM ARRIVAL: 1:27 PM
+Victoria (Swartz Bay),Salt Spring Island (Fulford Harbour),Skeena Queen,False,SCHEDULED: 3:00 PM ACTUAL: 2:59 PM ARRIVAL: 3:32 PM
+Victoria (Swartz Bay),Salt Spring Island (Fulford Harbour),Skeena Queen,False,SCHEDULED: 5:00 PM
+Victoria (Swartz Bay),Salt Spring Island (Fulford Harbour),Skeena Queen,False,SCHEDULED: 7:00 PM
+Victoria (Swartz Bay),Salt Spring Island (Fulford Harbour),Skeena Queen,False,SCHEDULED: 9:00 PM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Coastal Celebration,True,SCHEDULED: 6:00 AM ACTUAL: 6:00 AM ARRIVAL: 7:35 AM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Spirit of Vancouver Island,True,SCHEDULED: 7:00 AM ACTUAL: 7:03 AM ARRIVAL: 8:31 AM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Queen of New Westminster,True,SCHEDULED: 8:00 AM ACTUAL: 8:00 AM ARRIVAL: 9:32 AM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Spirit of British Columbia,True,SCHEDULED: 9:00 AM ACTUAL: 8:59 AM ARRIVAL: 10:31 AM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Coastal Celebration,True,SCHEDULED: 10:00 AM ACTUAL: 10:02 AM ARRIVAL: 11:32 AM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Spirit of Vancouver Island,True,SCHEDULED: 11:00 AM ACTUAL: 11:02 AM ARRIVAL: 12:29 PM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Queen of New Westminster,True,SCHEDULED: 12:00 PM ACTUAL: 12:00 PM ARRIVAL: 1:27 PM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Spirit of British Columbia,True,SCHEDULED: 1:00 PM ACTUAL: 1:02 PM ARRIVAL: 2:28 PM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Coastal Celebration,True,SCHEDULED: 2:00 PM ACTUAL: 2:04 PM ARRIVAL: 3:32 PM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Spirit of Vancouver Island,True,SCHEDULED: 3:00 PM ACTUAL: 3:06 PM ETA: 4:41 PM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Queen of New Westminster,True,SCHEDULED: 4:00 PM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Spirit of British Columbia,True,SCHEDULED: 5:00 PM
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Coastal Celebration,True,SCHEDULED: 6:00 PM Cancelled
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Spirit of Vancouver Island,True,SCHEDULED: 7:00 PM Cancelled
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Queen of New Westminster,True,SCHEDULED: 8:00 PM Cancelled
+Victoria (Swartz Bay),Vancouver (Tsawwassen),Spirit of British Columbia,True,SCHEDULED: 9:00 PM Cancelled Vancouver (Tsawwassen) terminal
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Queen of Alberni,True,SCHEDULED: 5:15 AM ACTUAL: 5:15 AM ARRIVAL: 7:13 AM
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Coastal Inspiration,True,SCHEDULED: 7:45 AM ACTUAL: 7:47 AM ARRIVAL: 9:39 AM
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Queen of Alberni,True,SCHEDULED: 10:15 AM ACTUAL: 10:28 AM ARRIVAL: 12:20 PM We are loading as many vehicles as possible
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Queen of Coquitlam,True,SCHEDULED: 11:30 AM ACTUAL: 11:33 AM ARRIVAL: 1:21 PM
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Coastal Inspiration,True,SCHEDULED: 12:45 PM ACTUAL: 12:54 PM ARRIVAL: 2:44 PM
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Queen of Alberni,True,SCHEDULED: 3:15 PM ACTUAL: 3:35 PM ETA: 5:35 PM Peak travel. Loading maximum number of vehicles
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Queen of Coquitlam,True,SCHEDULED: 4:30 PM On time
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Coastal Inspiration,True,SCHEDULED: 5:45 PM
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Queen of Alberni,True,SCHEDULED: 8:15 PM Cancelled
+Vancouver (Tsawwassen),Nanaimo (Duke Point),Coastal Inspiration,True,SCHEDULED: 10:45 PM Cancelled
+Vancouver (Tsawwassen),Southern Gulf Islands,Salish Eagle,False,SCHEDULED: 9:55 AM ACTUAL: 10:31 AM ARRIVAL: 1:16 PM We are unloading multiple vessels at this time
+Vancouver (Tsawwassen),Southern Gulf Islands,Salish Heron,False,SCHEDULED: 2:30 PM ACTUAL: 2:28 PM ETA: Variable
+Vancouver (Tsawwassen),Southern Gulf Islands,Salish Heron,False,SCHEDULED: 6:45 PM Cancelled
+Vancouver (Tsawwassen),Southern Gulf Islands,Salish Eagle,False,SCHEDULED: 7:30 PM Cancelled
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Queen of New Westminster,True,SCHEDULED: 6:00 AM ACTUAL: 6:03 AM ARRIVAL: 7:28 AM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Spirit of British Columbia,True,SCHEDULED: 7:00 AM ACTUAL: 6:58 AM ARRIVAL: 8:31 AM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Coastal Celebration,True,SCHEDULED: 8:00 AM ACTUAL: 8:02 AM ARRIVAL: 9:28 AM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Spirit of Vancouver Island,True,SCHEDULED: 9:00 AM ACTUAL: 9:01 AM ARRIVAL: 10:31 AM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Queen of New Westminster,True,SCHEDULED: 10:00 AM ACTUAL: 10:02 AM ARRIVAL: 11:28 AM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Spirit of British Columbia,True,SCHEDULED: 11:00 AM ACTUAL: 11:03 AM ARRIVAL: 12:29 PM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Coastal Celebration,True,SCHEDULED: 12:00 PM ACTUAL: 12:02 PM ARRIVAL: 1:32 PM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Spirit of Vancouver Island,True,SCHEDULED: 1:00 PM ACTUAL: 1:06 PM ARRIVAL: 2:33 PM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Queen of New Westminster,True,SCHEDULED: 2:00 PM ACTUAL: 2:03 PM ARRIVAL: 3:32 PM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Spirit of British Columbia,True,SCHEDULED: 3:00 PM ACTUAL: 3:03 PM ETA: 4:38 PM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Coastal Celebration,True,SCHEDULED: 4:00 PM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Spirit of Vancouver Island,True,SCHEDULED: 5:00 PM
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Queen of New Westminster,True,SCHEDULED: 6:00 PM Cancelled
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Spirit of British Columbia,True,SCHEDULED: 7:00 PM Cancelled
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Coastal Celebration,True,SCHEDULED: 8:00 PM Cancelled
+Vancouver (Tsawwassen),Victoria (Swartz Bay),Spirit of Vancouver Island,True,SCHEDULED: 9:00 PM Cancelled Vancouver (Horseshoe Bay) terminal
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 5:45 AM ACTUAL: 5:44 AM ARRIVAL: 6:00 AM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 6:50 AM ACTUAL: 6:48 AM ARRIVAL: 7:08 AM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 8:05 AM ACTUAL: 8:04 AM ARRIVAL: 8:20 AM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 9:20 AM ACTUAL: 9:19 AM ARRIVAL: 9:37 AM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 10:35 AM ACTUAL: 10:36 AM ARRIVAL: 10:56 AM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 11:55 AM ACTUAL: 11:52 AM ARRIVAL: 12:08 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 1:10 PM ACTUAL: 1:10 PM ARRIVAL: 1:27 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 2:35 PM ACTUAL: 2:33 PM ARRIVAL: 2:53 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 3:55 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 5:20 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 6:35 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 7:50 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 8:55 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 10:00 PM
+Vancouver (Horseshoe Bay),Bowen Island (Snug Cove),Queen of Capilano,False,SCHEDULED: 11:00 PM
+Vancouver (Horseshoe Bay),Sunshine Coast (Langdale),Queen of Surrey,True,SCHEDULED: 7:30 AM ACTUAL: 7:30 AM ARRIVAL: 8:09 AM
+Vancouver (Horseshoe Bay),Sunshine Coast (Langdale),Queen of Surrey,True,SCHEDULED: 9:50 AM ACTUAL: 9:49 AM ARRIVAL: 10:31 AM
+Vancouver (Horseshoe Bay),Sunshine Coast (Langdale),Queen of Surrey,True,SCHEDULED: 12:10 PM ACTUAL: 12:15 PM ARRIVAL: 12:53 PM
+Vancouver (Horseshoe Bay),Sunshine Coast (Langdale),Queen of Surrey,True,SCHEDULED: 2:25 PM ACTUAL: 2:41 PM ARRIVAL: 3:21 PM We are loading as many vehicles as possible
+Vancouver (Horseshoe Bay),Sunshine Coast (Langdale),Queen of Surrey,True,SCHEDULED: 4:45 PM
+Vancouver (Horseshoe Bay),Sunshine Coast (Langdale),Queen of Surrey,True,SCHEDULED: 7:05 PM
+Vancouver (Horseshoe Bay),Sunshine Coast (Langdale),Queen of Surrey,True,SCHEDULED: 9:25 PM
+Vancouver (Horseshoe Bay),Sunshine Coast (Langdale),Queen of Surrey,True,SCHEDULED: 11:30 PM
+Vancouver (Horseshoe Bay),Nanaimo (Departure Bay),Queen of Oak Bay,True,SCHEDULED: 6:15 AM ACTUAL: 6:18 AM ARRIVAL: 8:00 AM
+Vancouver (Horseshoe Bay),Nanaimo (Departure Bay),Queen of Cowichan,True,SCHEDULED: 8:35 AM ACTUAL: 8:47 AM ARRIVAL: 10:25 AM Earlier loading procedure is causing ongoing delay
+Vancouver (Horseshoe Bay),Nanaimo (Departure Bay),Queen of Oak Bay,True,SCHEDULED: 11:05 AM ACTUAL: 11:07 AM ARRIVAL: 12:51 PM
+Vancouver (Horseshoe Bay),Nanaimo (Departure Bay),Queen of Cowichan,True,SCHEDULED: 1:25 PM ACTUAL: 1:24 PM ARRIVAL: 3:02 PM
+Vancouver (Horseshoe Bay),Nanaimo (Departure Bay),Queen of Oak Bay,True,SCHEDULED: 4:00 PM
+Vancouver (Horseshoe Bay),Nanaimo (Departure Bay),Queen of Cowichan,True,SCHEDULED: 6:20 PM
+Vancouver (Horseshoe Bay),Nanaimo (Departure Bay),Queen of Oak Bay,True,SCHEDULED: 8:30 PM
+Vancouver (Horseshoe Bay),Nanaimo (Departure Bay),Queen of Cowichan,True,SCHEDULED: 10:40 PM Nanaimo (Departure Bay) terminal
+Nanaimo (Departure Bay),Vancouver (Horseshoe Bay),Queen of Cowichan,True,SCHEDULED: 6:15 AM ACTUAL: 6:38 AM ARRIVAL: 8:20 AM We are working quickly to restock vessel supplies
+Nanaimo (Departure Bay),Vancouver (Horseshoe Bay),Queen of Oak Bay,True,SCHEDULED: 8:40 AM ACTUAL: 8:42 AM ARRIVAL: 10:31 AM
+Nanaimo (Departure Bay),Vancouver (Horseshoe Bay),Queen of Cowichan,True,SCHEDULED: 10:55 AM ACTUAL: 11:02 AM ARRIVAL: 12:44 PM
+Nanaimo (Departure Bay),Vancouver (Horseshoe Bay),Queen of Oak Bay,True,SCHEDULED: 1:20 PM ACTUAL: 1:20 PM ARRIVAL: 3:04 PM
+Nanaimo (Departure Bay),Vancouver (Horseshoe Bay),Queen of Cowichan,True,SCHEDULED: 4:00 PM
+Nanaimo (Departure Bay),Vancouver (Horseshoe Bay),Queen of Oak Bay,True,SCHEDULED: 6:20 PM
+Nanaimo (Departure Bay),Vancouver (Horseshoe Bay),Queen of Cowichan,True,SCHEDULED: 8:30 PM
+Nanaimo (Departure Bay),Vancouver (Horseshoe Bay),Queen of Oak Bay,True,SCHEDULED: 10:40 PM Nanaimo (Duke Point) terminal
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Coastal Inspiration,True,SCHEDULED: 5:15 AM ACTUAL: 5:15 AM ARRIVAL: 7:13 AM
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Queen of Alberni,True,SCHEDULED: 7:45 AM ACTUAL: 7:46 AM ARRIVAL: 9:49 AM
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Queen of Coquitlam,True,SCHEDULED: 9:00 AM ACTUAL: 9:01 AM ARRIVAL: 10:56 AM
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Coastal Inspiration,True,SCHEDULED: 10:15 AM ACTUAL: 10:21 AM ARRIVAL: 12:19 PM
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Queen of Alberni,True,SCHEDULED: 12:45 PM ACTUAL: 12:58 PM ARRIVAL: 3:00 PM Peak travel. Loading maximum number of vehicles
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Queen of Coquitlam,True,SCHEDULED: 2:00 PM ACTUAL: 2:00 PM ARRIVAL: 3:57 PM
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Coastal Inspiration,True,SCHEDULED: 3:15 PM ACTUAL: 3:16 PM ETA: 5:16 PM
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Queen of Alberni,True,SCHEDULED: 5:45 PM Peak travel. Loading maximum number of vehicles
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Coastal Inspiration,True,SCHEDULED: 8:15 PM Cancelled
+Nanaimo (Duke Point),Vancouver (Tsawwassen),Queen of Alberni,True,SCHEDULED: 10:45 PM Cancelled
