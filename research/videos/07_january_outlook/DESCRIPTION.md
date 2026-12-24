@@ -84,7 +84,7 @@ Music: original, made for this channel.
 Paste into the YouTube Studio tag box:
 
 ```
-canada winter forecast, canada winter forecast 2026-2027, canada winter forecast 2027, winter forecast 2026 2027 canada, canada winter outlook, el nino canada, el nino 2026 canada winter, el nino canada winter, super el nino 2026 canada, super el nino canada, el nino western canada, el nino alberta, el nino ontario, el nino atlantic canada, polar vortex canada, polar vortex 2026 canada, alberta winter forecast 2026, january in canada, ice storm 1998, quebec ice storm 1998, edmonton extreme cold
+canada winter forecast, canada winter forecast 2026-2027, winter forecast 2026 2027 canada, canada winter outlook, el nino canada, el nino 2026 canada winter, super el nino 2026 canada, super el nino canada, el nino western canada, el nino alberta, el nino ontario, el nino atlantic canada, polar vortex canada, polar vortex 2026 canada, alberta winter forecast 2026, january in canada, ice storm 1998, quebec ice storm 1998, edmonton extreme cold
 ```
 
 These are phrases YouTube's own autocomplete suggests in Canada (checked 24 December 2026), close to the words people type. YouTube says tags play a small role, so the title, thumbnail and description matter more.
