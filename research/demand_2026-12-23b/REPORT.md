@@ -66,7 +66,7 @@ It looked excellent at first: a 657-subscriber channel got 31,000 views in four 
 7. People may rely on it. Use official forecasts, show the source and date, never invent a warning.
 
 ## The video
-- **Working title:** *When Does Canada's Real Winter Start? The January Outlook, Explained.* Final wording after the data is in.
+- **Title:** *When Does Canada's Real Winter Start? What El Niño Means for January* (68 characters). No match among 1,371 collected titles, closest 0.59 (`title_check.py`, 24 Dec). Change it only if official data shows the lasting cold has already arrived.
 - **Length:** 7 to 9 minutes, about 1,300 words.
 - **Our own evidence:** what January and February did across Canadian cities in past very strong El Niño winters (1982-83, 1997-98, 2015-16), from Environment Canada records.
 - **To verify first:** Environment Canada's January and seasonal outlooks; NOAA's 10 Dec update (search result: 96% chance of a very strong El Niño, record odds cut to 25%); any mid-January polar vortex disruption, which so far comes only from a private forecaster.
