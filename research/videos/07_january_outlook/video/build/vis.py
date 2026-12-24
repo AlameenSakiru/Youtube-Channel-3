@@ -446,11 +446,11 @@ class Window(Plot):
     """Nine strong El Nino winters, January and February: when the brutal week came, if it came."""
     title = "NINE STRONG EL NIÑO WINTERS"; sub = "The week the Prairies turned brutally cold, if it happened"
     credit = "Data: Environment Canada airport records (Calgary, Edmonton, Saskatoon, Regina), via NOAA · strong = NOAA index of 1.5 or more · analysis: True West Canada"
-    def __init__(self, t_rows=0.3, t_weeks=2.5, t_band=6.0, t_note=None): self.t0, self.t1, self.t2, self.t3 = t_rows, t_weeks, t_band, t_note
+    def __init__(self, t_rows=0.3, t_weeks=2.5, t_band=6.0, t_note=None, step=0.12): self.t0, self.t1, self.t2, self.t3, self.step = t_rows, t_weeks, t_band, t_note, step
     def shapes(self, a, t, dur):
         self.X = lambda k: 420 + k/59*1360; self.Yr = lambda i: 292 + i*66; self.K = list(CD["weeks"]); b = fade(t, self.t2, 0.6)
         for i in range(9):
-            p = fade(t, self.t0 + i*0.12, 0.3); rect(a, 420, self.Yr(i) - 22, 1780, self.Yr(i) + 22, "#1B3049", p, r=8)
+            p = fade(t, self.t0 + i*self.step, 0.3); q = ease((t - self.t0 - i*self.step)/0.45); rect(a, 420, self.Yr(i) - 22, 420 + 1360*q, self.Yr(i) + 22, "#1B3049", p, r=8)
         if b > 0: rect(a, self.X(0), 252, self.X(11), 292 + 8*66 + 34, AMBER, 0.20*b, r=6); line(a, [(self.X(11), 252), (self.X(11), 854)], AMBER, 4, b); line(a, [(self.X(0), 252), (self.X(0), 854)], AMBER, 4, b)
         line(a, [(self.X(31), 262), (self.X(31), 850)], "#5F788C", 2, dash=(10, 8)); j = 0
         for i, k in enumerate(self.K):
@@ -461,7 +461,7 @@ class Window(Plot):
     def text(self, im, d, t, dur):
         j = 0
         for i, k in enumerate(self.K):
-            y = int(k); v = CD["weeks"][k]; hit = v[3]; p = fade(t, self.t0 + i*0.12, 0.3); put(im, T(f"{y-1}–{str(y)[2:]}", BOLD, 36, CREAM), 390, self.Yr(i), p, "rm")
+            y = int(k); v = CD["weeks"][k]; hit = v[3]; p = fade(t, self.t0 + i*self.step, 0.3); put(im, T(f"{y-1}–{str(y)[2:]}", BOLD, 36, CREAM), 390, self.Yr(i), p, "rm")
             if hit:
                 d0 = dt.date.fromisoformat(v[2]); s = (d0 - dt.date(d0.year, 1, 1)).days; put(im, T(f"{d0:%b} {d0.day} · {v[1]}, {abs(v[0]):.0f}° colder than normal", SEMI, 31, CREAM), self.X(s + 7) + 16 if s < 30 else self.X(s) - 16, self.Yr(i), fade(t, self.t1 + j*0.45 + 0.2), "lm" if s < 30 else "rm"); j += 1
             else: put(im, T("no brutal week", MED, 28, "#8299AC"), self.X(16), self.Yr(i), fade(t, self.t1 + 2.4), "lm")
@@ -495,20 +495,20 @@ class Runs(Plot):
 class Backtest(Plot):
     title = "WHEN DID THE MODEL SEE IT COMING?"; sub = "Runs out of 31 with a brutal Prairie week by mid-January 2024, by the date of the forecast"
     credit = "Data: NOAA GEFS archive, winter 2023–24 · analysis: True West Canada"
-    def __init__(self, t0=0.4, t_last=3.0, t_week=6.0): self.t0, self.t1, self.t2 = t0, t_last, t_week
+    def __init__(self, t0=0.4, t_last=3.0, t_week=6.0, t_num=None): self.t0, self.t1, self.t2 = t0, t_last, t_week; self.tn = t_num or t_last + 0.3
     def shapes(self, a, t, dur):
         # one true time scale: 23 December to 14 January
         self.X = lambda d: 230 + (d - dt.date(2023, 12, 23)).days/22*1500; self.Y = lambda v: 860 - v/31*520
         for v in (10, 20, 31): line(a, [(190, self.Y(v)), (1790, self.Y(v))], GRID, 2)
         for i, (s, v) in enumerate(CD["bt"]):
-            last = i == 4; t0 = self.t1 if last else self.t0 + i*0.45; p = ease((t - t0)/0.6); x = self.X(dt.date.fromisoformat(s))
+            last = i == 4; t0 = self.t1 if last else self.t0 + i*0.45; p = ease((t - t0)/(max(0.6, self.tn - self.t1 + 0.5) if last else 0.6)); x = self.X(dt.date.fromisoformat(s))
             if p > 0: rect(a, x - 42, self.Y(v*p), x + 42, 866, "#5DB7F2" if last else "#6F8CA3", 1, r=8)
         rect(a, 185, 860, 1795, 868, "#13243A"); line(a, [(190, 860), (1790, 860)], "#8FA6B8", 3); x = self.X(dt.date(2024, 1, 12)); b = fade(t, self.t2)
         if b > 0: rect(a, x - 34, 330, x + 34 + 2*68, 860, COLD, 0.30*b, r=6); y = 300; x4 = self.X(dt.date(2024, 1, 4)); q = ease((t - self.t2)/0.8); xe = x4 + (x - 40 - x4)*q; line(a, [(x4, y), (xe, y)], AMBER, 7); (poly(a, [(xe + 22, y), (xe - 8, y - 17), (xe - 8, y + 17)], AMBER) if q > .9 else None)
     def text(self, im, d, t, dur):
         for v in (0, 10, 20, 31): d.text((174, self.Y(v)), str(v), font=font(SEMI, 28), fill=INK2, anchor="rm")
         for i, (s, v) in enumerate(CD["bt"]):
-            last = i == 4; t0 = self.t1 if last else self.t0 + i*0.45; x = self.X(dt.date.fromisoformat(s)); q = dt.date.fromisoformat(s); put(im, T(str(v), BLACK, 84 if last else 52, CREAM), x, self.Y(v) - 4, fade(t, t0 + 0.3), "mb"); put(im, T(f"{q:%b} {q.day}", BOLD, 34, CREAM if last else INK2), x, 906, fade(t, t0))
+            last = i == 4; t0 = self.t1 if last else self.t0 + i*0.45; x = self.X(dt.date.fromisoformat(s)); q = dt.date.fromisoformat(s); put(im, T(str(v), BLACK, 84 if last else 52, CREAM), x, self.Y(v) - 4, fade(t, self.tn if last else t0 + 0.3), "mb"); put(im, T(f"{q:%b} {q.day}", BOLD, 34, CREAM if last else INK2), x, 906, fade(t, t0))
         if t > self.t2: x = self.X(dt.date(2024, 1, 12)); put(im, T("about one week", BLACK, 44, AMBER), (self.X(dt.date(2024, 1, 4)) + x)/2 - 10, 246, fade(t, self.t2 + 0.3)); put(im, T("−45.9\n−45.3\n−45.1", BLACK, 46, CREAM), x + 68, 470, fade(t, self.t2 + 0.4)); put(im, T("Edmonton,\nJan 12, 13, 14", BOLD, 30, CREAM), x + 68, 916, fade(t, self.t2 + 0.4))
 
 class VortexRuns(Plot):
@@ -536,21 +536,24 @@ class VortexRuns(Plot):
 class Breaks(Plot):
     title = "DOES A BROKEN VORTEX FREEZE CANADA?"
     credit = "Data: NOAA Chemical Sciences Laboratory list of major breakdowns (ERA5), Dec–Feb 1958–2024; Environment Canada records via NOAA · analysis: True West Canada"
-    def __init__(self, t_dots=0.3, t_pr=4.0, t_on=9.0): self.t0, self.t1, self.t2 = t_dots, t_pr, t_on; self.sub = "36 mid-winter breakdowns since 1958, and the six weeks after each one"
+    def __init__(self, t_dots=0.3, t_pr=4.0, t_on=9.0, step=0.05, t_pr2=None, t_d=None, t_no=None): self.step = step; self.gap = {t_pr: (t_pr2 - t_pr) if t_pr2 else 0.5, t_on: 0.5}; self.td, self.tno = t_d, t_no; self.t0, self.t1, self.t2 = t_dots, t_pr, t_on; self.sub = "36 mid-winter breakdowns since 1958, and the six weeks after each one"
     def shapes(self, a, t, dur):
         X = lambda y: 210 + (y - 1957)/69*1500; self.X = X; line(a, [(210, 340), (1720, 340)], "#5F788C", 3)
         for i, s in enumerate(CD["breaks"]):
-            q = dt.date.fromisoformat(s); p = ease((t - self.t0 - i*0.05)/0.3)
+            q = dt.date.fromisoformat(s); p = ease((t - self.t0 - i*self.step)/0.3)
             if p > 0: dot(a, X(q.year + (q.timetuple().tm_yday/365)), 340, 13, "#5DB7F2", p, ring="#0F1C2E")
         self.Y = lambda v: 560 - v*150
         for cx, t0, vals in ((560, self.t1, (-0.6, -1.3)), (1360, self.t2, (-0.7, -0.7))):
             b = fade(t, t0); line(a, [(cx - 270, 560), (cx + 270, 560)], "#C9D6E0", 3, b)
-            for k, v in enumerate(vals): p = ease((t - t0 - 0.2 - 0.5*k)/0.7); x = cx - 125 + k*250; (rect(a, x - 62, 562, x + 62, self.Y(v*p), ("#6F8CA3", "#5DB7F2")[k], 1, r=8) if p > 0.02 else None)
+            for k, v in enumerate(vals): p = ease((t - t0 - 0.2 - self.gap[t0]*k)/0.9); x = cx - 125 + k*250; (rect(a, x - 62, 562, x + 62, self.Y(v*p), ("#6F8CA3", "#5DB7F2")[k], 1, r=8) if p > 0.02 else None)
     def text(self, im, d, t, dur):
+        n = min(36, max(0, int((t - self.t0)/self.step) + 1)); put(im, T(str(n), BLACK, 96, "#5DB7F2"), 1760, 200, fade(t, self.t0), "rm"); put(im, T("breakdowns", SEMI, 34, INK2), 1760, 268, fade(t, self.t0), "rm")
         for y in range(1960, 2021, 10): d.text((self.X(y), 372), str(y), font=font(SEMI, 27), fill=INK2, anchor="mt")
         for cx, t0, n, vals in ((560, self.t1, "PRAIRIES", (-0.6, -1.3)), (1360, self.t2, "ONTARIO AND QUEBEC", (-0.7, -0.7))):
             put(im, T(n, BLACK, 44, CREAM), cx, 482, fade(t, t0)); put(im, T("Normal", SEMI, 27, INK2), cx - 282, 560, fade(t, t0), "rm")
-            for k, v in enumerate(vals): x = cx - 125 + k*250; put(im, T(f"{fmt(v)}°", BLACK, 58, CREAM), x, self.Y(v) + 4, fade(t, t0 + 0.6 + 0.5*k), "mt"); put(im, T(("Other\nwinters", "After a\nbreakdown")[k], SEMI, 32, INK2), x, 856, fade(t, t0 + 0.3 + 0.5*k), "mt")
+            for k, v in enumerate(vals): x = cx - 125 + k*250; put(im, T(f"{fmt(v)}°", BLACK, 58, CREAM), x, self.Y(v) + 4, fade(t, t0 + 0.7 + self.gap[t0]*k), "mt"); put(im, T(("Other\nwinters", "After a\nbreakdown")[k], SEMI, 32, INK2), x, 856, fade(t, t0 + 0.2 + self.gap[t0]*k), "mt")
+        if self.td: put(im, T("0.7°\ncolder", BLACK, 58, AMBER), 960, 700, fade(t, self.td))
+        if self.tno: put(im, T("no\ndifference", BLACK, 48, AMBER), 1770, 700, fade(t, self.tno))
 
 class TwoVortex(Plot):
     title = "THE TWO JANUARIES AND THE VORTEX"; credit = "Data: NOAA CSL list of major breakdowns; Environment Canada records via NOAA · analysis: True West Canada"

@@ -99,14 +99,14 @@ add(WT("4.4", "a record warm winter"), lambda st: _e24(0.0, legs=((0.05, 1.0),),
 # ================================================================ 5 the January window
 add(P("5.0", 0.35), lambda st: PH("sundogs", z=(1.0, 1.09), dark=0.1, over=caption([(0.35, "JUST BAD LUCK?", 130, CREAM)])))
 _win = lambda a, b, c, n=None: Window(a, b, c, n)
-add(WT("5.0", "we checked every"), lambda st: Window(0.2, WT("5.0", "five of them") - st, WT("5.0", "and in four") - st + 0.6))
+add(WT("5.0", "we checked every"), lambda st: Window(0.2, WT("5.0", "five of them") - st, WT("5.0", "and in four") - st + 0.6, step=(WT("5.0", "there have been nine") - st + 0.7)/9))
 add(P("5.1"), lambda st: Window(-9, -9, -9, 0.3))
 add(WT("5.1", "but it does tell you"), lambda st: CalJan(0.1, WT("5.1", "the first two weeks") - st))
 add(P("5.2"), lambda st: Runs("run26", "NOAA’S FORECAST FROM DECEMBER 23, 2026", 1, WT("5.2", "noaa runs") - st, 4.5, WT("5.2", "only one") - st))
 add(P("5.3"), lambda st: PH("cgy16a", z=(1.0, 1.07)))
 add(P("5.4", 0.4), lambda st: Runs("run23", "THE SAME FORECAST FROM DECEMBER 23, 2023", 3, 0.5, 4.0, WT("5.4", "three out of") - st))
 add(WT("5.4", "twenty days later"), lambda st: PH("bench", z=(1.10, 1.0), dark=0.38, over=caption([(0.15, "20 DAYS LATER", 80, CREAM), (WT("5.4", "minus forty five") - st, "−45.9", 260, AMBER)])))
-add(P("5.5"), lambda st: Backtest(0.3, WT("5.5", "january fourth") - st, WT("5.5", "that was one week") - st))
+add(P("5.5"), lambda st: Backtest(0.3, WT("5.5", "january fourth") - st, WT("5.5", "that was one week") - st, WT("5.5", "twenty five of its") - st))
 add(P("5.6"), lambda st: PH("sask", z=(1.0, 1.10), over=caption([(WT("5.6", "a quiet forecast") - st, "A QUIET FORECAST", 110, CREAM), (WT("5.6", "doesn't promise") - st, "IS NOT A QUIET JANUARY", 110, AMBER)])))
 add(WT("5.6", "if it comes"), lambda st: BIG("1 WEEK", "about how much warning you’d get", "skroad", t=(0.5, 0.9), size=250))
 
@@ -117,7 +117,7 @@ add(P("6.1"), lambda st: QUOTE("the Godzilla El Niño meeting the frigid polar v
 add(P("6.2"), lambda st: Wind("pv", [(0, 86, -100, 13000), (6, 80, -120, 9000)], lo=80, hi=280, title="DECEMBER 23, 2026", credit=_cv, extra=lambda g, im, t, dur: put(im, boxed("155 km/h", BLACK, 150, CREAM, "#0A1524", pad=(44, 6), alpha=225), W/2, H - 240, fade(t, WT("6.2", "a hundred and fifty") - st))))
 add(WT("6.2", "none of noaa's"), lambda st: VortexRuns(0.2, WT("6.2", "but by the") - st, WT("6.2", "fifteen of them") - st))
 add(P("6.3"), lambda st: Wind("pvb", [(0, 82, -95, 14500), (6.5, 78, -95, 12000)], lo=80, hi=270, title="A BROKEN VORTEX", sub="One of NOAA’s 15 runs, forecast for January 26, 2027", credit="Wind at 10 hPa in one NOAA GEFS run (member 26) started 23 Dec 2026 (public domain) · a forecast, not an observation · map: True West Canada", extra=lambda g, im, t, dur: put(im, boxed("Does Canada freeze when it breaks?", BLACK, 70, CREAM, "#0A1524", pad=(36, 8), alpha=228), W/2, H - 190, fade(t, WT("6.3", "when the vortex breaks") - st))))
-add(P("6.4"), lambda st: Breaks(0.3, WT("6.4", "on the prairies") - st, WT("6.4", "in ontario") - st))
+add(P("6.4"), lambda st: Breaks(0.3, WT("6.4", "on the prairies") - st, WT("6.4", "in ontario") - st, step=(WT("6.4", "on the prairies") - st - 1.0)/36, t_pr2=WT("6.4", "the six weeks that followed") - st + 0.5, t_d=WT("6.4", "less than one degree") - st, t_no=WT("6.4", "there was no difference") - st))
 add(P("6.5"), lambda st: TwoVortex(0.3, WT("6.5", "in twenty twenty") - st, WT("6.5", "on january sixteenth") - st))
 add(P("6.6"), lambda st: PH("yukon", z=(1.0, 1.09), dark=0.15, over=caption([(WT("6.6", "worth watching") - st, "WORTH WATCHING", 110, CREAM), (WT("6.6", "it isn't worth") - st, "NOT WORTH PANICKING OVER", 110, AMBER)])))
 

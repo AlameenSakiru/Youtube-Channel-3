@@ -61,6 +61,12 @@ All from Wikimedia Commons, all licensed for commercial use with credit (public 
 - `wm4_ottawa.jpg`: Rideau Canal, Ottawa, February 2009 · John B. Codrington, CC BY-SA 4.0 · [Commons page](https://commons.wikimedia.org/wiki/File:Ottawa_Rideau_Canal_Skating_Chateau_Laurier_Parliament.jpg)
 - `wm4_end.jpg`: Edmonton, December 2013 · Dane-Photography.ca, CC BY-SA 3.0 · [Commons page](https://commons.wikimedia.org/wiki/File:Edmonton_SkyLine_Cityscape_2013_Winter.jpg)
 
+## Checks run on the finished file (24 December 2026)
+- **Format:** 1920×1080, 30 fps, 9:43, 286 MB. Loudness −14.0 LUFS, peak −1.4 dBFS. No black frames.
+- **Words against picture:** speech recognition on the finished file heard the words where the storyboard expects them: median difference 0.02 s, 98–99% within 0.15 s.
+- **Every shot looked at twice:** once in the middle and once just before it ends.
+- **Numbers:** `data/check_script.py` (48 checks) and the assertions in `build/prep_data.py` all pass.
+
 ## Before publishing
 1. Watch it once with sound. Nothing here can judge music level or tone the way an ear can.
 2. The forecast lines are dated 23 December 2026 out loud, so they stay true. If NOAA's 31 December outlook changes the picture, a pinned comment is enough.
