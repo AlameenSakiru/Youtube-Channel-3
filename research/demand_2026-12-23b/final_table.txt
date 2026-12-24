@@ -1,0 +1,9 @@
+format                                             videos channels  median   5K+  20K+ | channels with a 20K+ video
+Canadian weather, all types                          107      43      663   32%   18% | 10 of 43 = 23%
+   season outlooks only                               57      30      663   39%   25% | 8 of 30 = 27%
+How people live, Canadian North                       43      37      351   23%   21% | 7 of 37 = 19%
+Roads and bridges, BC/Alberta (BC Ferries group)      25      21      430   24%   16% | 3 of 21 = 14%
+Lists of towns                                        42      28      495   19%   14% | 4 of 28 = 14%
+History of one town                                   19      18      104   11%   11% | 2 of 18 = 11%
+City explainers                                       18      15      496   28%   17% | 2 of 15 = 13%
+Wildlife and predators                                37      35      243   24%   14% | 5 of 35 = 14%

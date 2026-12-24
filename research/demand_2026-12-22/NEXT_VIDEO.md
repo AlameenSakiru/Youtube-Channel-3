@@ -1,5 +1,7 @@
 # Video 4: what to make next, and why (22 Dec 2026)
 
+> **SUPERSEDED 24 Dec 2026.** BC Ferries is parked: no small channel has a recent hit on it, and only 14% of channels in its group got one. New pick: a Canadian winter outlook, "When does Canada's real winter start?" See `research/demand_2026-12-23b/REPORT.md`.
+
 > **Updated 23 Dec 2026 after the full dossier** (`research/videos/06_bc_ferries/RESEARCH.md`). The pick stands. Three things below were wrong or are out of date:
 > - "Broke down again in March, September and November 2026": November was wind, not a breakdown.
 > - "Cancellations fell to 0.7%": true for the year to March 2026, but April to June 2026 jumped to 1.8%.

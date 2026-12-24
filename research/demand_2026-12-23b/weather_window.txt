@@ -1,0 +1,50 @@
+ALL 18 new weather channels                  n=316 median     411 | 5K+  27% | 20K+  12% | 50K+ 23
+
+by upload week (all 18)
+  last week                                  n= 77 median     459 | 5K+  25% | 20K+   9% | 50K+ 4
+  week before                                n=143 median     211 | 5K+  18% | 20K+   7% | 50K+ 5
+  two to three weeks ago                     n= 51 median     631 | 5K+  37% | 20K+  14% | 50K+ 6
+  late November                              n= 45 median   4,500 | 5K+  49% | 20K+  29% | 50K+ 8
+
+by upload week (the 7 good ones)
+  last week                                  n= 28 median   5,300 | 5K+  50% | 20K+  25% | 50K+ 4
+  week before                                n= 41 median   5,200 | 5K+  51% | 20K+  22% | 50K+ 5
+  two to three weeks ago                     n= 27 median   7,600 | 5K+  59% | 20K+  26% | 50K+ 6
+  late November                              n= 34 median  12,000 | 5K+  65% | 20K+  38% | 50K+ 8
+
+by topic (all 18)
+  the season (winter, January, El Nino, vortex) n= 98 median   3,000 | 5K+  42% | 20K+  23% | 50K+ 15
+  a storm or alert                           n=137 median     151 | 5K+  15% | 20K+   4% | 50K+ 3
+  January in the title                       n=  5 median   6,600 | 5K+  80% | 20K+  40% | 50K+ 0
+  El Nino in the title                       n= 20 median   3,000 | 5K+  40% | 20K+  35% | 50K+ 5
+  polar vortex in the title                  n= 26 median   1,011 | 5K+  38% | 20K+  27% | 50K+ 5
+
+by length (all 18)
+  3-7 min                                    n=116 median     432 | 5K+  29% | 20K+  10% | 50K+ 4
+  7-10 min                                   n=127 median     254 | 5K+  25% | 20K+  11% | 50K+ 10
+  10-13 min                                  n= 41 median     823 | 5K+  24% | 20K+  12% | 50K+ 5
+  13+ min                                    n= 32 median     289 | 5K+  31% | 20K+  19% | 50K+ 4
+
+season videos of the last 14 days, best first
+   173,000  11d ago  11m Sleetly Canada         Canada's Christmas Forecast Is About To Get Very COMPLICATED...
+    88,000   7d ago   9m Sleetly Canada         This Super El Niño Is About To Take OVER Canada's Whole Winter...
+    65,000  11d ago   7m True Latitude          El Niño Is About to Peak. Is Canada's Real Winter Next?
+    59,000  10d ago   9m Jet Stream Canada      Canada's Christmas Forecast Just Changed... And Not Everyone Will Like It
+    59,000   2w ago   8m True Latitude          Here's What El Niño Has Done to Canada So Far
+    46,000   3d ago   5m Canada Weather Watch   Canada's January Winter Forecast Just Got STRANGE
+    40,000   2w ago  15m Crazy Weather Canada   Polar Vortex vs El Niño: Round 2 Could Hit Canada HARD
+    31,000   2w ago   9m Jet Stream Canada      The Polar Vortex Is Reaching Toward Canada... Right Before Christmas?
+    29,000   2w ago   9m Jet Stream Canada      Canada's Winter Finally Has A Date... But Only For Half The Countr
+    24,000   6d ago   5m Canada Weather Watch   Canada's Warm Winter Could Hide One Brutal Week...
+    22,000   9d ago   9m Jet Stream Canada      Canada's Winter Forecast Just Got Updated... And January Looks Different
+    17,000   9d ago   7m True Latitude          Ontario's Real Winter Starts This Week
+    16,000  12d ago   9m Jet Stream Canada      A Stronger Polar Vortex Should Mean A Mild Christmas... For Half Of Canada
+    16,000  12d ago   7m Canada Weather Watch   Canada's Winter Forecast Just Got a Date. Here's Your City's Day
+    14,000   2w ago   8m IsobarWeatherCanada    Canada's Weather Next 2 Weeks… Winter Returns, But Not for Ontario
+    13,000   2w ago   9m Jet Stream Canada      Will Canada Get A White Christmas This Year? The Answer Isn't The Same Everywhere...
+    13,000   2w ago   6m Canada Weather Watch   Canada's Winter Just Got a Record El Niño. Now What?
+    10,000   7d ago   5m Canada Weather Watch   Canada's Winter Just Got Locked Behind Polar Vortex | Latest Forecast
+     9,300   6d ago  14m Isobar Report          Canada's Christmas Forecast Just Shifted… Arctic Air, Then a Storm That Could Decide Who Gets Snow
+     7,600   2w ago   5m Windchill Weather Cana Canada's White Christmas Odds Just Changed. Here's Your City
+     7,400   4d ago   4m Crazy Weather Canada   🚨Breaking Weather update: Is Your Town in the Path? Newfoundland’s Winter Storm Update
+     7,200   2w ago   7m Canada Weather Watch   Canada's Winter Just Got Pushed Back Again  Now Past Christmas?
