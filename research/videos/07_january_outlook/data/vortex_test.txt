@@ -1,0 +1,5 @@
+Prairies             after a breakdown -1.3 (n=36) | same dates, no breakdown -0.6 | chance of a gap this cold by luck 9% | colder than normal after: 21/36 vs 50% | El Nino breakdowns -0.5 (n=14)
+Vancouver            after a breakdown -0.3 (n=36) | same dates, no breakdown -0.3 | chance of a gap this cold by luck 37% | colder than normal after: 22/36 vs 55% | El Nino breakdowns +0.1 (n=14)
+Ontario and Quebec   after a breakdown -0.7 (n=36) | same dates, no breakdown -0.7 | chance of a gap this cold by luck 55% | colder than normal after: 21/36 vs 63% | El Nino breakdowns -0.4 (n=14)
+Whitehorse           after a breakdown -1.1 (n=36) | same dates, no breakdown -0.7 | chance of a gap this cold by luck 25% | colder than normal after: 22/36 vs 52% | El Nino breakdowns -0.9 (n=14)
+Halifax              after a breakdown -0.2 (n=34) | same dates, no breakdown -0.5 | chance of a gap this cold by luck 80% | colder than normal after: 21/34 vs 58% | El Nino breakdowns -0.2 (n=13)

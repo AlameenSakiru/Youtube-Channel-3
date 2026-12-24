@@ -1,0 +1,27 @@
+2026-27: Dec 1-22 +5.0
+
+strong El Nino winters by how warm Dec 1-22 was
+  2023-24 start +6.6 | then worst week Edmonton -19.4 from Jan 11
+  1997-98 start +4.4 | then worst week Calgary -18.0 from Jan 06
+  1957-58 start +4.3 | then worst week Calgary -12.9 from Feb 09
+  2015-16 start +4.1 | then worst week Saskatoon -6.5 from Jan 15
+  1965-66 start +3.0 | then worst week Calgary -19.8 from Jan 01
+  1982-83 start +0.7 | then worst week Regina -6.3 from Feb 02
+  1991-92 start +0.6 | then worst week Calgary -5.5 from Feb 07
+  2009-10 start -7.7 | then worst week Edmonton -7.8 from Jan 01
+  1972-73 start -8.3 | then worst week Calgary -13.4 from Jan 03
+
+all winters with a start of +3 or more: 18; followed by a week 10+ below normal: 16
+   [('1954-55', 7.1, -15.5), ('2023-24', 6.6, -19.4), ('2017-18', 5.6, -12.8), ('1987-88', 5.3, -15.8), ('1959-60', 5.2, -9.0), ('1974-75', 4.7, -16.7), ('2002-03', 4.6, -12.6), ('1988-89', 4.5, -16.8), ('1997-98', 4.4, -18.0), ('1957-58', 4.3, -12.9), ('1962-63', 4.1, -13.9), ('2015-16', 4.1, -6.5), ('2011-12', 4.0, -15.4), ('2014-15', 3.9, -10.2), ('2020-21', 3.7, -19.7), ('2018-19', 3.6, -18.2), ('1993-94', 3.5, -16.9), ('1999-00', 3.2, -11.5)]
+rank of 2026 start among 76 : 6
+
+Eastern cities: which strong El Nino winters had a week 10+ below normal in Jan-Feb
+   Toronto [('1957-58', -10.7, 'Feb 12')]
+   Ottawa [('1991-92', -10.3, 'Jan 15')]
+   Montreal []
+   Halifax []
+   Vancouver []
+   Winnipeg [('1965-66', -18.5, 'Feb 15'), ('1972-73', -11.3, 'Jan 03')]
+   Whitehorse [('1965-66', -25.3, 'Jan 03'), ('1972-73', -17.7, 'Jan 14'), ('1982-83', -17.0, 'Jan 07'), ('1991-92', -10.2, 'Feb 16'), ('1997-98', -18.4, 'Jan 03')]
+
+New Brunswick to Alberta, week of Jan 5-11 1998 against normal: {'Vancouver': -3.4, 'Whitehorse': -17.1, 'Yellowknife': -8.4, 'Calgary': -17.7, 'Edmonton': -14.2, 'Saskatoon': -9.0, 'Regina': -8.1, 'Winnipeg': 0.3, 'Toronto': 5.3, 'Ottawa': 5.4, 'Montreal': 4.5, 'Halifax': 1.6, "St. John's": -2.7, 'Iqaluit': -6.7}

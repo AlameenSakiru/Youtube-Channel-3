@@ -1,0 +1,57 @@
+strong El Nino winters (NOAA ONI 1.5+): ['1957-58 (1.69)', '1965-66 (1.82)', '1972-73 (1.84)', '1982-83 (2.14)', '1991-92 (1.54)', '1997-98 (2.37)', '2009-10 (1.5)', '2015-16 (2.59)', '2023-24 (1.99)']
+
+city       | El Nino winters: Dec Jan Feb | other winters: Dec Jan Feb | coldest week (median) El Nino vs others | week 10+ below normal: El Nino vs others
+Vancouver  |  +0.3  +0.6  +1.3 (n=9) |  -0.3  -0.8  -0.6 (n=67) |   -3.0 vs   -5.3 | 0/9 vs 2/67 = 3%
+Whitehorse |  +0.6  -2.4  +0.8 (n=9) |  -1.8  -2.3  -0.9 (n=61) |  -10.2 vs  -16.0 | 5/9 vs 51/61 = 84%
+Calgary    |  +0.4  -0.5  +1.4 (n=9) |  -1.0  -1.8  -1.0 (n=65) |  -12.9 vs  -14.9 | 5/9 vs 54/65 = 83%
+Edmonton   |  +0.3  -1.7  +1.9 (n=8) |  -1.0  -0.8  -0.8 (n=57) |   -9.6 vs  -13.5 | 4/8 vs 43/57 = 75%
+Saskatoon  |  +1.0  +0.4  +1.8 (n=9) |  -1.3  -1.8  -1.0 (n=66) |   -8.5 vs  -12.4 | 4/9 vs 49/66 = 74%
+Regina     |  +1.2  +1.0  +2.5 (n=9) |  -1.2  -1.5  -0.9 (n=66) |   -8.0 vs  -11.8 | 3/9 vs 49/66 = 74%
+Winnipeg   |  +1.9  +1.4  +2.3 (n=9) |  -1.4  -1.7  -1.0 (n=66) |   -7.3 vs  -10.3 | 2/9 vs 36/66 = 55%
+Toronto    |  +1.1  +0.4  +0.6 (n=9) |  -1.4  -1.2  -0.9 (n=67) |   -6.4 vs   -8.0 | 1/9 vs 13/67 = 19%
+Ottawa     |  +0.8  +1.1  +0.8 (n=9) |  -1.4  -0.9  -0.3 (n=65) |   -7.4 vs   -8.1 | 1/9 vs 17/65 = 26%
+Montreal   |  +0.6  +1.0  +0.7 (n=9) |  -1.5  -1.1  -0.5 (n=65) |   -5.8 vs   -7.9 | 0/9 vs 21/65 = 32%
+Halifax    |  -0.4  +0.7  +0.6 (n=8) |  -0.6  -0.4  -0.6 (n=58) |   -5.2 vs   -5.9 | 0/8 vs 4/58 = 7%
+
+each El Nino winter, Prairie cities: Dec anomaly average | Jan average | Feb average | worst city week
+  1957-58: Dec  +2.9 | Jan  +5.1 | Feb  -3.0 | Calgary -12.9 week of Feb 09
+  1965-66: Dec  -1.0 | Jan -11.1 | Feb  -2.9 | Calgary -19.8 week of Jan 01
+  1972-73: Dec  -5.8 | Jan  +1.3 | Feb  -0.2 | Calgary -13.4 week of Jan 03
+  1982-83: Dec  +1.1 | Jan  +2.4 | Feb  +3.2 | Regina -6.3 week of Feb 02
+  1991-92: Dec  +2.2 | Jan  +5.1 | Feb  +2.7 | Calgary -5.5 week of Feb 07
+  1997-98: Dec  +6.0 | Jan  -4.7 | Feb  +5.5 | Calgary -18.0 week of Jan 06
+  2009-10: Dec  -7.2 | Jan  +1.1 | Feb  -0.1 | Edmonton -7.8 week of Jan 01
+  2015-16: Dec  +2.0 | Jan  +2.0 | Feb  +7.0 | Saskatoon -6.5 week of Jan 15
+  2023-24: Dec  +7.1 | Jan  -1.3 | Feb  +3.6 | Edmonton -19.4 week of Jan 11
+
+ALL winters since 1950 with a mild Prairie December (+3 or more): what January and its worst week did
+  1953-54         Dec  +3.5 | Jan -10.1 | worst week Calgary -25.7, Jan 20
+  1954-55         Dec  +5.3 | Jan  +0.8 | worst week Calgary -15.5, Feb 22
+  1959-60         Dec  +5.1 | Jan  -3.0 | worst week Calgary -9.0, Feb 22
+  1974-75         Dec  +4.8 | Jan  -0.4 | worst week Calgary -16.7, Jan 30
+  1986-87         Dec  +4.0 | Jan  +5.8 | worst week Calgary -2.4, Feb 22
+  1987-88         Dec  +4.5 | Jan  -1.3 | worst week Calgary -15.8, Jan 30
+  1993-94         Dec  +3.4 | Jan  -4.5 | worst week Edmonton -16.9, Feb 20
+  1997-98 EL NINO Dec  +6.0 | Jan  -4.7 | worst week Calgary -18.0, Jan 06
+  1999-00         Dec  +5.6 | Jan  -2.2 | worst week Calgary -11.5, Jan 12
+  2002-03         Dec  +3.7 | Jan  -0.7 | worst week Regina -12.6, Feb 21
+  2011-12         Dec  +5.4 | Jan  +3.3 | worst week Calgary -15.4, Jan 15
+  2020-21         Dec  +3.3 | Jan  +3.5 | worst week Calgary -19.7, Feb 06
+  2023-24 EL NINO Dec  +7.1 | Jan  -1.3 | worst week Edmonton -19.4, Jan 11
+13 mild Decembers; 11 were followed by a week 10+ below normal in Jan-Feb
+
+2026 so far
+  Vancouver    Nov  +2.1 (28 days) | Dec 1-12  +1.9 (10 days)
+  Whitehorse   Nov  +5.8 (30 days) | Dec 1-12  +6.1 (12 days)
+  Yellowknife  Nov  +6.3 (30 days) | Dec 1-12  +6.4 (12 days)
+  Calgary      Nov  +4.6 (27 days) | Dec 1-12  +6.1 (11 days)
+  Edmonton     Nov  +5.1 (30 days) | Dec 1-12  +5.4 (12 days)
+  Saskatoon    Nov  +6.3 (30 days) | Dec 1-12  +6.7 (12 days)
+  Regina       Nov  +6.2 (30 days) | Dec 1-12  +7.5 (12 days)
+  Winnipeg     Nov  +6.1 (30 days) | Dec 1-12  +8.1 (12 days)
+  Toronto      Nov  +3.6 (30 days) | Dec 1-12  +5.4 (12 days)
+  Ottawa       Nov  +4.3 (30 days) | Dec 1-12  +4.2 (12 days)
+  Montreal     Nov  +4.7 (28 days) | Dec 1-12  +4.3 (12 days)
+  Halifax      Nov  +2.3 (30 days) | Dec 1-12  +0.3 (12 days)
+  St. John's   Nov  +0.2 (29 days) | Dec 1-12  +0.3 (12 days)
+  Iqaluit      Nov  +1.7 (30 days) | Dec 1-12  +7.4 (12 days)

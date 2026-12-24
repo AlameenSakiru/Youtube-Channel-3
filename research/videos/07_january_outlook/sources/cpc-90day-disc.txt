@@ -1,0 +1,253 @@
+Climate Prediction Center - Seasonal Outlook
+www.nws.noaa.gov
+Site Map
+News
+Organization
+Search
+Search by city or zip code. Press enter or select the go button to submit request
+Local forecast by
+"City, St" or Zip Code
+-->
+CPC Search
+About Us
+Our Mission
+Who We Are
+Contact Us
+CPC Information
+CPC Web Team
+Official 90-day Outlooks are issued once each month near mid-month
+at 8:30am Eastern Time. Please consult the schedule of 30 & 90-day outlooks
+for exact release dates.
+Text Discussions
+90day Prognostic
+30day Prognostic
+Hawaiian
+Tools
+More Outlooks
+0.5mn JFM 2027
+1.5mn FMA 2027
+2.5mn MAM 2027
+3.5mn AMJ 2027
+4.5mn MJJ 2027
+5.5mn JJA 2027
+6.5mn JAS 2027
+7.5mn ASO 2027
+8.5mn SON 2027
+9.5mn OND 2027
+10.5mn NDJ 2027
+11.5mn DJF 2027
+12.5mn JFM 2028
+0.5mn Jan 2027
+Tools Used (see Discussion for explanation)
+CCA
+OCN
+CMP
+SMT
+POE
+HOME > Outlook Maps >Seasonal Forecast Discussion
+Prognostic Discussion for Long-Lead Seasonal Outlooks
+NWS Climate Prediction Center College Park MD
+830 AM EST Thu Dec 17 2026
+SUMMARY OF THE OUTLOOK FOR NON-TECHNICAL USERS
+A very strong El Nino event continues over the tropical Pacific and
+significantly impacts the January-February-March (JFM) 2027 Seasonal Outlook
+for temperatures and precipitation. A strong to very strong El Nino is almost
+certain to persist through most of the JFM three-month season.
+The JFM Seasonal Outlook for temperature favors above-normal temperatures
+across most of Alaska, excluding the western Mainland and the Aleutians.
+Above-normal temperatures are likely for much of the northwestern contiguous
+United States (CONUS) and along the immediate Pacific coast of California.
+Above-normal temperatures are favored along the northern tier of the CONUS and
+across the northeastern CONUS reaching southward to the Central Mississippi
+Valley and the Tennessee Valley, with the highest probabilities for
+above-normal temperatures for the upper Great Lakes region and parts of the
+Northeast. The Seasonal Outlook leans slightly toward below-normal temperatures
+in parts of the Southwest and slightly toward near normal temperatures in parts
+of the Southeast.
+The JFM Seasonal Outlook for precipitation favors below-normal precipitation
+for the eastern Aleutians and most of Mainland Alaska, excluding the northwest
+and southern coasts. Above-normal precipitation is favored for the southeastern
+Mainland coast and adjacent areas of Southeast Alaska. Below-normal
+precipitation is favored for the Northern Rockies and northern High Plains and
+parts of the upper Great Lakes region. Above-normal precipitation is likely for
+a substantial area of the western CONUS from much of Oregon and California
+eastward into much of the Central and Southern Plains. Above-normal
+precipitation is likely for the central and eastern Gulf Coast and most of the
+Eastern Seaboard.
+Equal chances (EC) are forecast for areas where probabilities for each category
+(below, near, or above) of three-month mean temperatures or accumulated
+precipitation amounts are forecast to be similar to climatological
+probabilities.
+BASIS AND SUMMARY OF THE CURRENT LONG-LEAD OUTLOOKS
+Note: For Graphical Displays of the Forecast Tools Discussed Below See:
+https://www.cpc.ncep.noaa.gov/products/predictions/90day/tools/briefing
+CURRENT ATMOSPHERIC AND OCEANIC CONDITIONS
+The December monthly Nino 3.4 sea surface temperature (SST) anomaly relative to
+the global tropical anomaly was +2.3 degrees Celsius (C), while the most recent
+seasonal three-month average anomaly is at +2.2 C, the highest Relative Oceanic
+Nino Index (RONI) for this event. While the monthly anomaly represents a slight
+decrease relative to last month, it remains to be seen if the event has reached
+its peak strength. Positive relative SST anomalies are greater in the eastern
+equatorial Pacific Ocean than in the Nino 3.4 region, exceeding +4.0 C.
+Outgoing longwave radiation (OLR) anomalies were positive over the western
+tropical Pacific Ocean, associated with suppressed convection and precipitation
+over parts of the Maritime Continent. Negative OLR anomalies, indicating
+enhanced convection and precipitation, were present near the International Date
+Line and the eastern Pacific along the equator, consistent with El Nino
+conditions. Low-level (850-hPa) westerly wind anomalies and upper-level
+(200-hPa) easterly wind anomalies were present over the eastern central
+equatorial Pacific in recent weeks. Strong positive subsurface ocean
+temperature anomalies persist in the eastern equatorial Pacific Ocean,
+increasing the potential for strengthening of the El Nino event. Most dynamical
+and statistical model forecasts and the CPC El Nino Southern Oscillation (ENSO)
+Outlook predict the El Nino will continue to strengthen before beginning to
+decrease in magnitude in the boreal spring of 2027. Positive subsurface ocean
+temperature anomalies persist across the central equatorial Pacific Ocean from
+the surface to depths greater than 50 meters and to 200 meters depths or
+greater in the Eastern Pacific. Negative temperature anomalies have increased
+in magnitude and expanded in the western Pacific Ocean from 50 to 200 meters
+depth or more. These atmosphere and ocean anomaly patterns are consistent with
+a continuing very strong El Nino event.
+The NOAA ENSO Outlook predicts a greater than 80 percent chance of this El Nino
+event remaining strong or very strong through the JFM season, as determined by
+the relative anomaly of the Nino 3.4 region to the global tropical sea surface
+temperature anomaly .
+Positive SST anomalies are observed near the West Coast, the Gulf Coast, and
+the Atlantic Coast, with the greatest anomalies near California and the
+Mid-Atlantic region. Persistent coastal SST anomalies may influence seasonal
+temperatures of adjacent areas.
+PROGNOSTIC DISCUSSION OF SST FORECASTS
+The North American Multi-Model Ensemble (NMME) and the CPC SST Consolidation
+predict that relative Nino 3.4 anomalies will be near the +2.0 degrees C
+threshold of a very strong event for the JFM 2027 season. The CPC SST
+Consolidation and dynamical models predict that relative Nino 3.4 anomalies
+will continue to decrease in the seasons that follow. El Nino conditions are
+likely to be weak or moderate as of March-April-May (MAM) 2027, and ENSO
+neutral conditions are most likely in the late spring and early summer.
+According to statistical models, such as the Canonical Correlation Analysis
+(CCA) and Constructed Analog (CA), and the SST Consolidation based on these
+models, La Nina becomes most likely in late summer and may persist into next
+winter if it emerges. Although a La Nina often follows a strong El Nino and is
+most likely, as indicated by the ENSO Outlook probabilities for the
+July-August-September season, there is a small possibility that a second El
+Nino could emerge.
+PROGNOSTIC TOOLS USED FOR U.S. TEMPERATURE AND PRECIPITATION OUTLOOKS
+The Seasonal Temperature and Precipitation Outlooks are based primarily on
+forecast tools derived from the NMME, including calibrated versions, such as
+the Probability Anomaly Correlation (PAC) and the Calibration, Bridging and
+Merging (CBaM), which calibrates the dynamical model forecasts using Bayesian
+Joint Probability (BJP) models, as well as generating statistical or bridging
+BJP models of temperature and precipitation from dynamical model Nino 3.4
+anomaly forecast predictors. Additional dynamical model forecasts are provided
+by the International Multi-Model Ensemble (IMME). An ENSO-OCN forecast tool is
+used to represent the combined influence of the El Nino Southern Oscillation
+(ENSO) and decadal timescale trends in temperature and precipitation, based on
+the Optimum Climate Normal (OCN). Impacts of predicted persistence of this El
+Nino may influence the temperature and precipitation patterns in the winter and
+spring seasons for some regions. The spatial patterns of temperature and
+precipitation in the Seasonal Outlook are indicative of a moderate to strong El
+Nino event in the February-March-April (FMA) 2027 season and a weak or moderate
+event in the MAM season. Decadal variability in temperature and precipitation
+are generally the largest predictable signal for the seasonal forecasts,
+following diminishing impacts of El Nino in the spring of 2027. Decadal
+variability and trends are determined from the OCN, calculated from the
+difference between the most recent 15-year period average seasonal temperature
+or precipitation and the average for the climatology period from 1991-2020.
+Consolidations of multiple statistical tools and when available dynamical
+forecast tools that utilize PAC calibration are used throughout the outlooks
+from JFM 2027 to JFM 2028. Using the ENSO-OCN tool, the likelihood of La Nina
+conditions derived from the SST Consolidation is used to determine the
+probability of impacts on seasonal temperatures and precipitation for the late
+autumn of 2027 and next winter.
+PROGNOSTIC DISCUSSION OF OUTLOOKS - JFM 2027 TO JFM 2028
+TEMPERATURE
+The JFM 2027 Temperature Outlook favors above-normal temperatures for much of
+Alaska, excluding the western Mainland and most of the Aleutians, consistent
+with NMME and IMME dynamical model forecasts. Potential impacts of El Nino lead
+to greater uncertainty in the western Mainland, where the outlook indicates
+equal chances (EC) of below, near, and above-normal temperatures. Above-normal
+temperatures are favored for most of the northern CONUS and an expanding area
+of the eastern CONUS starting in JFM and continuing into early summer, mostly
+attributable to El Nino impacts combined with decadal temperature trends .
+Above-normal temperatures are likely for much of the northeastern CONUS with
+probabilities exceeding 60 percent for much of the Northeast and Great Lakes
+region. Probabilities lean towards below-normal temperatures for parts of the
+Southwest from JFM through MAM, consistent with dynamical models and potential
+El Nino impacts. Near normal temperatures are slightly favored for parts of the
+Southeast in the first seasonal lead. Although in composites El Nino tends to
+lead to cooler than average temperatures, the addition of positive decadal
+temperature trends and analogs for a strong El Nino favor near normal
+temperatures. Longer lead outlooks from summer into early autumn are based
+primarily on decadal timescale trends , using the consolidation and OCN tools as
+a guide. By late summer, above-normal temperatures are favored for nearly the
+entire forecast domain. Beginning in late autumn and continuing into next
+winter, the potential for La Nina conditions results in enhanced probabilities
+for above-normal temperatures across the southern tier of the CONUS and the
+northwestern coast of Mainland Alaska. EC is indicated across most of the
+northern CONUS in these seasons, where La Nina impacts increase the probability
+of near and below-normal temperatures.
+PRECIPITATION
+The JFM 2027 Precipitation Outlook favors below-normal precipitation for most
+of Mainland Alaska, excluding the northwestern and southern coasts, while
+above-normal precipitation is favored for parts of the Mainland south coast and
+northern areas of Southeast Alaska, indicating the potential impacts of a
+strong El Nino. This pattern persists, but decreases in extent, into FMA and
+MAM, as El Nino is predicted to decrease in strength. Over the CONUS,
+below-normal precipitation is favored for parts of the Northern Rockies,
+Northern Plains, and Great Lakes region from JFM through MAM, consistent with
+calibrated dynamical models and potential El Nino impacts. In JFM, above-normal
+precipitation is very likely from California into much of the Southwest,
+consistent with RONI-based El Nino composites and potential impacts of a strong
+El Nino. Above-normal precipitation is also very likely for the eastern Gulf
+Coast and most of the Atlantic Coast, where precipitation is strongly
+correlated to positive Nino 3.4 SST anomalies and consistent with the
+calibrated consolidation probabilities. From JFM into spring, above-normal
+precipitation is favored for a large area of the western CONUS from most of the
+Pacific coast to parts of the Great Plains, excluding northern areas of the
+CONUS, consistent with the consolidation and El Nino impacts. Above-normal
+precipitation is also favored for the central and eastern Gulf Coast and most
+of the Atlantic coast through MAM, with decreasing probabilities and northern
+extent over time, consistent with El Nino impacts. Beginning in late spring
+through summer, precipitation outlooks are mainly confined to small areas where
+decadal trend signals are significant, as determined by the ENSO-OCN tool. This
+includes favored below-normal precipitation in parts of the northwestern CONUS
+in warm seasons, and favored above-normal precipitation in the central Atlantic
+coast through autumn. Approaching next winter, below-normal precipitation is
+favored across much of the southern tier of the CONUS, while above-normal
+precipitation is favored for the western Ohio Valley in JFM 2028, due to the
+potential development of La Nina conditions.
+FORECASTER: Dan Collins
+The Climatic normals are based on conditions between 1991 and 2020, following
+the World Meterological Organization convention of using the most recent 3
+complete decades as the climatic reference period. The probability anomalies
+for temperature and precipitation based on these new normals better represent
+shorter term climatic anomalies than the forecasts based on older normals.
+For a description of of the standard forecast tools - their skill- and the
+forecast format please see our web page at
+https://www.cpc.ncep.noaa.gov/products/predictions/long_range/tools.html
+Information on the formation of skill of the CAS forecasts may be found at:
+http://www.cpc.ncep.noaa.gov/products/Soilmst_Monitoring/US/Outlook/outlook.shtml
+Notes - These climate outlooks are intended for use prior to the start of their
+valid period. Within any given valid period observations and short and medium
+range forecasts should be consulted.
+This set of outlooks will be superseded by the issuance of the new set next
+month on Jan 21 2027
+1991-2020 base period means were implemented effective with the May 20, 2021
+forecast release.
+$$
+NOAA/
+National Weather Service
+National Centers for Environmental Prediction
+Climate Prediction Center
+5830 University Research Court
+College Park, Maryland 20740
+Climate Prediction Center Web Team
+Page last modified: August 15, 2024
+Disclaimer
+Information Quality
+Credits
+Glossary
+Privacy Policy
+Freedom of Information Act
+About Us
+Career Opportunities

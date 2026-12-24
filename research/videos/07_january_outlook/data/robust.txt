@@ -1,0 +1,24 @@
+threshold | any Prairie city had such a week: El Nino winters vs others
+  -8: 5/9 vs 64/67 = 96%
+  -10: 5/9 vs 59/67 = 88%
+  -12: 5/9 vs 50/67 = 75%
+  -15: 3/9 vs 34/67 = 51%
+since 1981, -10: 2 / 6 vs 35 / 40 = 88%
+
+El Nino winters that did get one, start of the worst week: [('1957-58', 'Calgary', -12.9, 'Feb 09'), ('1965-66', 'Calgary', -19.8, 'Jan 01'), ('1972-73', 'Calgary', -13.4, 'Jan 03'), ('1997-98', 'Calgary', -18.0, 'Jan 06'), ('2023-24', 'Edmonton', -19.4, 'Jan 11')]
+other winters: share whose worst week began Jan 1-15: 19 of 59
+
+against the normals of their own time (1951-1980):
+   Calgary 1957-58 -11.2 Feb 11
+   Calgary 1965-66 -16.9 Jan 01
+   Calgary 1972-73 -10.4 Jan 03
+   Saskatoon 1957-58 -7.0 Feb 11
+   Saskatoon 1965-66 -15.8 Jan 22
+   Saskatoon 1972-73 -10.3 Jan 03
+   Regina 1957-58 -6.6 Feb 11
+   Regina 1965-66 -14.9 Jan 22
+   Regina 1972-73 -8.1 Jan 03
+
+breakdowns Dec-Feb in the NOAA table: 40 | Jan 30 1958(E), Jan 17 1960(N), Jan 29 1963(N), Dec 18 1965(E), Feb 23 1966(E), Jan 06 1968(N), Jan 02 1970(E), Jan 26 1970(E), Jan 18 1971(L), Jan 31 1973(E), Jan 15 1977(E), Feb 22 1979(N), Feb 29 1980(E), Feb 06 1981(N), Dec 04 1981(N), Feb 24 1984(L), Jan 01 1985(L), Jan 23 1987(E), Dec 08 1987(E), Feb 21 1989(L), Feb 05 1995(E), Dec 15 1998(L), Feb 26 1999(L), Feb 11 2001(L), Dec 30 2001(N), Feb 17 2002(N), Jan 18 2003(E), Jan 05 2004(N), Jan 21 2006(L), Feb 24 2007(E), Feb 22 2008(L), Jan 24 2009(L), Feb 09 2010(E), Jan 07 2013(L), Feb 12 2018(L), Jan 02 2019(E), Jan 05 2021(L), Feb 16 2023(L), Jan 16 2024(E), Feb 19 2024(E)
+within 40 days after a breakdown, a Prairie week 10+ below normal: 23 of 40 | in El Nino years: [('1958-01-30', -12.9, 'Calgary', 'Feb 09'), ('1965-12-18', -21.9, 'Calgary', 'Dec 30'), ('1966-02-23', -9.3, 'Edmonton', 'Mar 01'), ('1970-01-02', -20.7, 'Calgary', 'Jan 11'), ('1970-01-26', -11.2, 'Calgary', 'Feb 27'), ('1973-01-31', -11.8, 'Calgary', 'Feb 08'), ('1977-01-15', -7.1, 'Regina', 'Jan 26'), ('1980-02-29', -9.2, 'Regina', 'Mar 04'), ('1987-01-23', -3.7, 'Calgary', 'Feb 23'), ('1987-12-08', -9.4, 'Regina', 'Jan 03'), ('1995-02-05', -14.1, 'Calgary', 'Mar 03'), ('2003-01-18', -12.6, 'Regina', 'Feb 21'), ('2007-02-24', -5.9, 'Edmonton', 'Feb 24'), ('2010-02-09', -4.4, 'Regina', 'Feb 09'), ('2019-01-02', -18.2, 'Edmonton', 'Feb 03'), ('2024-01-16', -8.1, 'Calgary', 'Jan 16'), ('2024-02-19', -11.2, 'Edmonton', 'Feb 29')]
+same dates in winters without one: 850 of 1296 = 66%

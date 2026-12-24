@@ -1,0 +1,588 @@
+January 1998 North American ice storm - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Background
+2
+Meteorological synopsis
+3
+Impact
+4
+Operation Recuperation
+5
+Long-term effects
+6
+See also
+7
+References
+8
+External links
+Toggle the table of contents
+January 1998 North American ice storm
+8 languages
+Español
+فارسی
+Français
+Ido
+Norsk nynorsk
+Polski
+Русский
+Svenska
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+Coordinates : 45°07′N 73°40′W ﻿ / ﻿ 45.11°N 73.67°W ﻿ / 45.11; -73.67
+From Wikipedia, the free encyclopedia
+Major ice storm that affected Eastern Canada and northeastern US in 1998
+{{cite book|language=fr | first1 = Eugene L. | last1 = Lecomte | first2 = Alan W. | last2 = Pang | first3 = James W. | last3 = Russell | title = La tempête de verglas de 1998 | publisher = IPSC | year = 1998 | pages = 37 | url = http://www.iclr.org/images/ice_storm_report_french.pdf | access-date = November 7, 2018 }}</ref> <br />[[United States]]: 16 (plus 12 in floods in Southern States with same system)<ref name=\"NOAA2\">{{cite web\n |url= http://www.ncdc.noaa.gov/oa/reports/janstorm/janstorm.html#IMAGES\n |archive-url=https://web.archive.org/web/20140922205922/http://www.ncdc.noaa.gov/oa/reports/janstorm/janstorm.html\n |archive-date= September 22, 2014\n |title= Eastern U.S. Flooding and Ice Storm\n |author= National Climatic Data Center\n |author-link= National Climatic Data Center\n |publisher= [[National Oceanic and Atmospheric Administration]]\n |date= April 12, 1999\n |access-date =June 11, 2009\n}}.</ref>"},"areas_affected":{"wt":"[[Eastern Ontario]] including [[Ottawa]]<br> Southern Quebec including [[Montreal]] <br> [[New Brunswick]] <br> [[Nova Scotia]]<br> [[North Country (New York)|Northern New York]]<br> [[Vermont]] <br> [[New Hampshire]] <br> [[Maine]] <br>(lesser effects in [[Central New York]], western Ontario, and southern New England; rain/flooding in the northern [[Appalachian Mountains]])"}},"i":2}},{"template":{"target":{"wt":"Infobox weather event/Footer\n","href":"./Template:Infobox_weather_event/Footer"},"params":{},"i":3}}]}'> Ice Storm of 1998
+An example of the damage to trees
+Meteorological history
+Formed January 4, 1998
+Dissipated January 10, 1998
+Blizzard
+Maximum</span>"}]]}'>Max. snowfall around 5 inches (130 mm) ( freezing rain )
+Overall effects
+Fatalities Canada : 28 [ 1 ] United States : 16 (plus 12 in floods in Southern States with same system) [ 2 ]
+Damage $5–7 billion (2005 USD)
+Areas affected Eastern Ontario including Ottawa Southern Quebec including Montreal New Brunswick Nova Scotia Northern New York Vermont New Hampshire Maine (lesser effects in Central New York , western Ontario, and southern New England; rain/flooding in the northern Appalachian Mountains )
+Power outages
+4 million at peak
+The North American Ice Storm of 1998 (also known as the Great Ice Storm of 1998 or the January Ice Storm ) was a massive combination of five smaller successive ice storms in January 1998 that struck a relatively narrow swath of land from eastern Ontario to southern Quebec , New Brunswick and Nova Scotia in Canada, and bordering areas from northern New York to central Maine in the United States. It caused massive damage to trees and electrical infrastructure throughout the area, leading to widespread long-term power outages. Millions were left in the dark for periods varying from days to several weeks, and in some instances, months. It led to 34 fatalities, a shutdown of activities in large cities like Montreal and Ottawa , and an unprecedented effort in reconstruction of the power grid. The ice storm led to the largest deployment of Canadian military personnel since the Korean War , with over 16,000 Canadian Forces personnel deployed, 12,000 in Quebec and 4,000 in Ontario at the height of the crisis. [ 3 ] [ 4 ] : 16
+Background
+[ edit ]
+Freezing rain is common in the eastern half of Canada and New England , generally occurring at the narrow boundary between cold air from the east and north and moist air from the south. Typically, a warm air mass will travel northward along the Mississippi Valley and overrun a shallow layer of cold air trapped at the surface. [ 4 ] : 30 Such a favorable cold air damming happens with an east to northeasterly flow in the St. Lawrence (the predominant wind direction in the St. Lawrence Valley is usually either northeast or southwest) and the Ottawa Valley and along the axis of the Appalachian Mountains . [ 5 ]
+Snow is produced at upper levels in such a winter storm system, but it eventually melts into rain as it falls through a warm air layer of above-freezing temperature (of at least 1,200 feet (370 m) in-depth) associated with the overrunning. The rain passes through colder air near the surface and is supercooled . When that rain touches the ground or any other cold surface in the cold air below, the droplets freeze on contact, creating accumulations of ice. If the cold air layer is too thick, the droplets refreeze before hitting the ground and form ice pellets , which are usually less hazardous. [ 4 ] : 22
+The Montreal area typically receives freezing rain between 12 and 17 times a year, averaging between 45 and 65 total hours of rain. [ 6 ] However, a freezing rain storm usually lasts only a few hours and leaves a few millimeters of accumulation. It renders roads and sidewalks slippery, causing minor traffic collisions, but road crews use de-icing material to take care of it. Power lines and other equipment are built according to tough standards, since large accumulation events have happened many times prior to 1998. [ 6 ] In Quebec, standards were reinforced after a storm left 30 millimetres (1.2 in) to 40 millimetres (1.6 in) of ice in Montreal in 1961. [ 7 ]
+Prior to the 1998 storm, the last major ice storm to hit Montreal (1961) deposited around 30 to 60 millimetres (1.2 to 2.4 in) of ice. However, the 1998 storm left deposits twice as thick, downing power lines all over the region, damaging most of the trees in Montreal, and leaving streets covered in a thick, impassable layer of ice. [ 7 ]
+Meteorological synopsis
+[ edit ]
+The ice storm affected a large part of eastern Ontario, southwest Quebec, and New York state. This map shows the accumulation of freezing rain in those areas.
+On January 4, 1998, an upper level low system stalled over the Great Lakes , pumping warm and moist air from the Gulf of Mexico toward the upper St. Lawrence Valley. The upper flow then turned eastward, bringing this air mass down toward the Bay of Fundy . At the same time, a high pressure center was sitting farther north in Labrador , keeping an easterly flow of very cold air near the surface. [ 5 ] An unusually strong Bermuda high pressure area was anchored over the Atlantic Ocean, which prevented these systems from moving further to the east, as most winter storms do when they pass over the Great Lakes–St. Lawrence region. [ citation needed ]
+A series of surface low pressure systems passed in this atmospheric circulation between January 5 and January 10, 1998. For more than 80 hours, steady freezing rain and drizzle fell over an area of several thousand square miles of Eastern Ontario , including Ottawa, Brockville , and Kingston , an extensive area in southern Quebec, northern New York , and northern New England (including parts of Vermont , New Hampshire and Maine ). [ 5 ]
+Farther to the south, southern Ontario and western New York, as well as much of the Appalachian region from Tennessee northward, received heavy rain and severe flooding, while further east, the Canadian Maritimes mostly received heavy snow. Exacerbating the problem was a steep drop in temperature that immediately followed the passage of the freezing rain, which combined with the extreme power outages led to numerous indirect deaths due to carbon monoxide poisoning from generators and other sources as people desperately tried to remain warm. [ 5 ]
+Impact
+[ edit ]
+Two inches (50 mm) of ice on a twig, illustrating the impact.
+Many power lines broke and over 1,000 transmission towers collapsed in chain reactions under the weight of the ice, leaving more than 4 million people without electricity, most of them in southern Quebec , western New Brunswick and Eastern Ontario , some of them for an entire month. At least twenty-five people died in the areas affected by the ice, primarily from hypothermia , according to Environment Canada . [ 8 ] Twelve more deaths and hundreds of millions of dollars in additional damage were caused by the flooding farther south from the same storm system. [ 1 ] [ 2 ]
+The bridges and tunnels linking Montreal with the South Shore were closed because of concerns about weight tolerances or ice chunks falling from the superstructures. All but one power linkage to the island of Montreal were down for several days, [ 9 ] disabling both of the city's water pumping stations. [ 10 ] When power was restored, parts of Montreal remained impassable due to large chunks of ice falling from rooftops, which endangered pedestrians and motorists; large portions of Old Montreal and the downtown core were cordoned off by police due to the dangers of large sheets of ice falling from buildings. [ citation needed ]
+The area south of Montreal ( Montérégie ) was so affected that the triangle formed by Saint-Hyacinthe , Granby and Saint-Jean-sur-Richelieu was nicknamed the triangle noir ("dark or black triangle") by the French-language media, [ 11 ] and the Triangle of Darkness in English media, [ 9 ] for the total lack of electricity for weeks.
+Cities such as Ottawa , Smiths Falls , and other Eastern Ontario municipalities that had never experienced such an amount of freezing rain declared a state of emergency. On January 7, Ontario, Quebec, and New Brunswick called on the help of the Canadian Forces , prompting the deployment of more than 15,000 military personnel at the peak of the crisis. In addition, to help residents, CN locomotives ( CN3502 and CN3555) were moved off the tracks and used to provide power to residents of Boucherville and Coteau-du-Lac , south and west of Montreal respectively. A third locomotive was moved to Boucherville, but never actually put to use. [ 12 ]
+The loss of electrical power also greatly affected pig and cattle farmers, as they could no longer provide water or adequate ventilation to their barns full of livestock, leading to the death of many animals. Many barns also collapsed under the weight of the ice, killing the animals trapped inside. [ 13 ]
+Millions of trees were brought down by the weight of ice around the affected areas. [ 14 ] With many trees damaged or felled by the heavy ice, the maple syrup and orchard regions suffered heavy blows and massive losses in the storm; Quebec's maple sugar industry, the largest in the world, was devastated. [ 14 ] As another example, 5,000 trees in Montreal's Mount Royal Park had to be cut; 80% (140,000) of the rest were damaged to different degrees and had to be trimmed, a large number severely. [ 14 ]
+Critically, about 1,000 steel electrical pylons [ 15 ] and 35,000 wooden utility poles were pulled over by the weight of the ice, further damaging the power supply and hampering the return of electricity. Teams were brought in from places such as Prince Edward Island and Nova Scotia , along with teams from the United States and the Canadian Forces, to help restore power to affected homes in eastern Ontario and western Quebec.
+Roughly 700,000 of Maine 's 1.2 million residents were without electricity, the Maine National Guard was mobilized, and hundreds of utility crews from as far away as North Carolina arrived to help. [ 16 ] With 8 deaths, this became the deadliest natural disaster in Maine history. [ 17 ]
+Three weeks after the end of the ice storm, there were still thousands of people without electricity. In Quebec alone, 150,000 people were without electricity as of January 28. [ 18 ] Estimates of material damage reached around $2 billion Canadian for Quebec alone. Overall estimates are around $4–6 billion US$ for all the areas affected. [ 19 ] Damage to the power grid was so severe that major rebuilding , rather than repairing, of the electrical grid had to be undertaken. [ 20 ]
+Operation Recuperation
+[ edit ]
+This section needs more citations . Please help improve this section by adding citations to reliable sources . Unsourced material may be challenged and removed . ( January 2017 ) ( Learn how and when to remove this message )
+A T-shirt sold in Ottawa, Ontario , a region affected by the 1998 North American Ice Storm
+With many roads impassable due to heavy snowfall or fallen trees, broken power lines and coated with a heavy layer of ice, emergency vehicles could hardly move. On January 7, the provinces of New Brunswick, Ontario, and Quebec requested aid from the Canadian Forces (CF), and Operation Recuperation began on January 8. Over 15,000 troops were deployed. It was the largest deployment of troops ever to serve on Canadian soil in response to a natural disaster since the Manitoba floods in 1997 , where 14,000 troops were deployed, and the largest operational deployment of Canadian military personnel since the Korean War . [ 3 ] [ 4 ]
+CF members from about 200 units across Canada helped provincial and municipal workers clear roads, rescue people and animals trapped by storm wreckage, evacuate the sick, shelter and feed about 100,000 people frozen out of their homes, and ensure that farmers had the generators and fuel required to keep their operations going. CP-140 aircraft from 14 Wing Greenwood, NS , conducted aerial imagery of the downed power lines in Quebec and Ontario. Military engineers and technicians worked around the clock with hydro and telephone crews to repair and replace downed transmission towers and utility poles. On January 13, at the request of the Province of Quebec, CF members assumed the powers of peace officers in the most devastated areas around Montreal. [ citation needed ]
+At the height of this crisis, Operation Recuperation involved 15,784 deployed personnel (including 3,740 Reservists) from all three CF commands: 10,550 in Quebec, 4,850 in Ontario and 384 in New Brunswick. In addition, 6,200 CF members and DND employees working at their regular jobs provided the logistical support required to sustain the operation. [ 3 ]
+Long-term effects
+[ edit ]
+Project Ice Storm ( Projet Verglas ) was created to monitor the long-term effect of prenatal stress . Researchers at McGill University set up the project in the immediate aftermath of the disaster, finding 178 families to participate; some of the women were still pregnant at the start of the investigation. "The goal of the current study is to understand the long-term effects of the prenatal exposure to stress on the physical growth and functioning, cognitive development, and behaviour of the Project Ice Storm children by studying developmental trajectories through age 13. [ 21 ]
+See also
+[ edit ]
+2013–14 North American cold wave
+2020-21 North American winter
+2021 Texas power crisis
+2023 Canada ice storm
+Blizzard of 1977
+December 2005 North American ice storm
+December 2013 North American storm complex
+January 2007 North American ice storm
+February 2021 North American cold wave
+North American blizzard of 1996
+November 2014 North American cold wave
+References
+[ edit ]
+1 2 Lecomte, Eugene L.; Pang, Alan W.; Russell, James W. (1998). La tempête de verglas de 1998 (PDF) (in French). IPSC. p. 37 . Retrieved November 7, 2018 .
+1 2 National Climatic Data Center (April 12, 1999). "Eastern U.S. Flooding and Ice Storm" . National Oceanic and Atmospheric Administration . Archived from the original on September 22, 2014 . Retrieved June 11, 2009 . .
+1 2 3 "Operation RECUPERATION" . Past Operations . Canada Department of National Defense. 2005. Archived from the original on May 29, 2006 . Retrieved May 20, 2006 .
+1 2 3 4 Abley, Mark (1998). The ice storm: an historic record in photographs of January 1998 . Toronto : M&S. ISBN 978-0-7710-6100-4 .
+1 2 3 4 Burlington, Vermont National Weather Service (2008). "10th Anniversary of the Devastating 1998 Ice Storm in the Northeast" (PDF) . NOAA. Archived from the original on May 11, 2008 . Retrieved December 29, 2019 .
+1 2 David Phillips (December 18, 2002). "A closer look at a rare situation" . 1998 Ice Storm . Meteorological Service of Canada . Archived from the original on February 9, 2006 . Retrieved February 29, 2016 . .
+1 2 David Phillips (December 18, 2002). "The worst Ice Storm In Canadian History?" . Environment Canada . Archived from the original on July 19, 2006 . Retrieved March 3, 2008 .
+↑ "Ice Storm of 1998" . Environment Canada . 2000 . Retrieved May 20, 2006 .
+1 2 CBC News, Icestorm 10th anniversary , January 2008
+↑ "The Ice Storm of '98". The Gazette . January 28, 1998. pp. S. 13.
+↑ "The Ice Storm of 1998" . Canadian Broadcasting Corporation Archives. 2005 . Retrieved May 20, 2006 .
+↑ "ALCo/MLW locos" . CN Lines Special Interest Group. Archived from the original on December 19, 2007 . Retrieved May 20, 2006 .
+↑ Beshiri, Roland (2005). "How farmers weathered Ice Storm '98" . Statistics Canada . Archived from the original on March 8, 2006 . Retrieved May 20, 2006 .
+1 2 3 McCready, Jim (2004). "Ice Storm 1998: Lessons learned" (PDF) . Eastern Ontario Model Forest . Archived from the original (PDF) on August 18, 2006 . Retrieved September 10, 2006 .
+↑ Claude Turcotte (January 5, 2008). "L'après-crise aura coûté deux milliards" . Le Devoir (in French) . Retrieved November 6, 2013 .
+↑ Sharp, David (January 7, 2008). "Devastating ice storm of '98 remembered" . The Boston Globe . Archived from the original on December 8, 2021.
+↑ "These Natural Disasters Can Occur in Maine! Are You Prepared?" . Crisis Equipped . Retrieved November 28, 2022 .
+↑ Canadian Press (January 28, 1998). "150,000 in Quebec still lack electricity". The Globe and Mail . p. A3.
+↑ "NCDC: Eastern U.S. Flooding and Ice Storm" . noaa.gov . Archived from the original on September 7, 2002 . Retrieved March 14, 2015 .
+↑ The Weather Network News: Taken by storm Archived June 12, 2009, at the Wayback Machine
+↑ "Project Ice Storm: Continuing Effects of Prenatal Stress on Children's Physical, Cognitive and Behavioural Development in Adolescence" . Project Ice Storm . McGill University . Retrieved May 6, 2016 .
+External links
+[ edit ]
+Wikimedia Commons has media related to January 1998 North American ice storm .
+"Ice Storm'98 images" . TarotCanada.tripod.com .
+"Ice Storm narrative" . www.windupradio.com .
+"Photos of the Ice Storm of 1998" (in French). Archived from the original on May 27, 2006.
+"Ice Storm Project '98 fonds" . Queen's University Archives . Queen's University. [ permanent dead link ]
+"10th Anniversary of the Devastating 1998 Ice Storm in the Northeast" (PDF) . NWS Burlington, Vermont . January 5, 2008.
+"Icestorm 10th anniversary" . CBC News . Archived from the original on December 8, 2008.
+"The St. Lawrence River Valley 1998 ice storm: maps and facts" . Statistics Canada.
+Henson, William; R. Stewart; B. Kochtubajda; J. Thériault (September 2011). "The 1998 Ice Storm: Local flow fields and linkages to precipitation". Atmospheric Research . 101 (4): 852– 862. Bibcode : 2011AtmRe.101..852H . doi : 10.1016/j.atmosres.2011.05.014 .
+45°07′N 73°40′W ﻿ / ﻿ 45.11°N 73.67°W ﻿ / 45.11; -73.67 [[Geographic coordinate system|Coordinates]]: {{#parsoid\u0000fragment:46}}<span class=\"plainlinks nourlexpansion\">[https://geohack.toolforge.org/geohack.php?pagename=January_1998_North_American_ice_storm&params=45.11_N_73.67_W_scale:3000000 <span class=\"geo-nondefault\"><span class=\"geo-dms\" title=\"Maps, aerial photos, and other data for this location\"><span class=\"latitude\">45°07′N</span> <span class=\"longitude\">73°40′W</span></span></span><span class=\"geo-multi-punct\">&#xfeff; / &#xfeff;</span><span class=\"geo-default\"><span class=\"geo-dec\" title=\"Maps, aerial photos, and other data for this location\">45.11°N 73.67°W</span><span style=\"display:none\">&#xfeff; / <span class=\"geo\">45.11; -73.67</span></span></span>]</span>[[Category:Pages using gadget WikiMiniAtlas]]</span>"}}'/>
+v
+t
+e
+Major snow and ice events in the United States
+Seasons: 2007–08
+2008-09
+2009–10
+2010–11
+2011–12
+2012–13
+2013–14
+2014–15
+2015–16
+2016–17
+2017–18
+2018–19
+2019–20
+2020–21
+2021–22
+2022–23
+2023–24
+2024–25
+2025–26
+2026–27
+18th–19th century
+1717
+Feb 27–Mar 7
+1804
+Oct 4–11
+1886
+Jan 6–10
+1888
+Jan 12–13
+Mar 11–14
+1899
+Feb 11–14
+20th century
+1900
+Feb 27 – Mar 3
+1905
+Nov 27–28
+1913
+Nov 6–11
+1920
+Mar 15–18
+1922
+Jan 27–28
+1940
+Nov 10–12
+1947
+Dec 25–26
+1950
+Nov 24–30
+1952
+Feb 17–18
+1956
+Mar 18–19
+1958
+Mar 18–22
+1960
+Mar 2–5
+Dec 11–13
+1961
+Jan 11–13
+Jan 18–21
+Feb 2–5
+1962
+Mar 6–8
+1963
+Oct 25–30
+1964
+Dec 30, 1963 – Jan 4
+1966
+Jan 27–31
+1967
+Jan 26–27
+1969
+Feb 8–10
+Mar 5–8 )
+( Dec 25–28 )
+1971
+Mar 3–5
+1973
+Feb 9–11
+1975
+Jan 9–12
+1976
+Feb 2
+1977
+Jan 28 – Feb 1
+1978
+Jan 25–27
+Feb 5–7
+1979
+Jan 12–15
+1983
+February 9–12
+1989
+Dec 22–24
+1991
+Oct 31 – Nov 3
+1992
+Dec 10–12
+1993
+Mar 12–15
+1995
+Feb 2–6
+1996
+Jan 6–10
+1997
+Mar 31 – Apr 1 )
+( Oct 24–26
+1998
+Jan 4–10
+1999
+Jan 2–4
+Jan 14–15
+21st century
+2000s
+2000
+Jan 18–30
+Dec 27–31
+2002
+Jan 29–31
+Feb 7
+Dec 4–5
+2003
+Feb 14–19
+Dec 5–8
+2004
+Feb 17–23 )
+( Dec 21–24
+Dec 24–28
+2005
+Jan 20–23
+Dec 14–16
+2006
+Feb 11–13
+Oct 11–13
+Nov 20–24
+Nov 26 – Dec 1
+Dec 20 – Jan 1
+2007
+Jan 11–24
+Feb 12–20
+Apr 13–17
+Nov 29 – Dec 4
+Nov 29 – Dec 5
+Dec 8–18
+2008
+Jan 3–11
+Mar 6–10
+Dec 11–12
+Dec 19–25
+2009
+Jan 25–30 )
+Oct 13–20
+Dec 16–20
+Dec 22–28
+2010s
+2010
+( Jan 17–26
+Feb 1–6
+Feb 7–11
+Feb 24–27
+Mar 12–16 )
+( Oct 23–28
+Dec 5–29 )
+2011
+( Jan 8–13
+Jan 24–28
+Jan 29 – Feb 3 )
+( Oct 28 – Nov 1
+Nov 8–10 )
+2012
+( Jan 16–20 )
+( Oct 29 – Nov 2
+Nov 7–10
+Dec 17–22
+Dec 25–28 )
+2013
+( Feb 7–10
+Feb 22–29
+Mar 1–10
+Mar 18–20 )
+( Oct 3–5
+Nov 22–28
+Dec 19–23 )
+2014
+( Dec 30, 2013 – Jan 4
+Jan 20–22
+Jan 27–31
+Feb 11–14
+Feb 19–21
+Feb 27 – Mar 4
+Mar 24–28 )
+( Nov 8–13
+Nov 13–21
+Dec 9–11
+Dec 10–27 )
+2015
+( Jan 23–30
+Jan 31 – Feb 2
+Feb 12–17
+Feb 20 – Mar 1
+Feb 25–26
+Mar 1–6
+May 9–11 )
+( Nov 24–27
+Dec 26–30 )
+2016
+( Jan 21–24
+Jan 29 – Feb 7
+Feb 7–10
+Feb 23–24
+Mar 8–11
+Mar 21–25
+Apr 15–23 )
+( Dec 23–26 )
+2017
+( Jan 4–8
+Jan 7–13
+Jan 10–17
+Jan 19–24
+Jan 21–23
+Feb 6–10
+Feb 12–14
+Feb 8–22
+Mar 11–15
+Apr 28 – May 1 )
+( Oct 29–31
+Dec 8–10 )
+2018
+( Jan 2–5
+Jan 13–16
+Mar 1–3
+Mar 6–8
+Mar 11–15
+Mar 20–22
+Apr 12–15 )
+( Nov 14-15 )
+2019
+( Jan 16–21
+Feb 11–13
+Mar 3–4
+Mar 11–15
+Apr 10–12 )
+( Nov 26 – Dec 3
+Dec 21–26 )
+2020s
+2020
+( Jan 14–19
+Feb 2–5 )
+( Oct 26–28
+Oct 29–30
+Nov 29 – Dec 2
+Dec 4–6
+Dec 14–18
+Dec 23–25
+Dec 30 – Jan 2, 2021 )
+2021
+( Jan 12–17
+Jan 25 – Feb 4
+Feb 6–8
+Feb 10–12
+Feb 11–14
+Feb 13–17
+Feb 15–20
+Mar 10–17
+Mar 16–17
+Apr 15–17 )
+( Oct 24–26
+Dec 9–12
+Dec 13–18 )
+2022
+( Jan 3–4
+Jan 14–17
+Jan 27–30
+Feb 1–5
+Feb 22-26
+Apr 11-14 )
+( Nov 17–20
+Dec 12–16
+Dec 21–26 )
+2023
+( Jan 31–Feb 2
+Feb 21–28
+Mar 9–17 )
+2024
+( Jan 6–7
+Jan 8–10
+Jan 13–16
+Feb 1–7
+Feb 10–13
+Feb 16–17 )
+( Nov 7–9
+Nov 19–21
+Dec 19–22 )
+2025
+( Jan 3–7
+Jan 9–11
+Jan 18–20
+Jan 20–22
+Feb 10–12
+Feb 11–13
+Feb 13–16
+Feb 20–21
+Mar 3–5
+Mar 13–16
+Mar 17–21
+Mar 28–30
+May 21–24 )
+( Nov 28–30
+Dec 1–3
+Dec 12–15
+Dec 17–20
+Dec 25–27
+Dec 28–30 )
+2026
+( Jan 17–19
+Jan 23–27
+Jan 30–Feb 2
+Feb 15–20
+Feb 20–24
+Mar 10–14
+Mar 13–17 )
+( Sep 23–29
+Oct 10–12 )
+Related
+Cold wave
+Extreme weather
+Extratropical cyclone
+Northeast Snowfall Impact Scale (NESIS)
+Polar vortex
+Regional snowfall index (RSI)
+Storm naming
+Retrieved from " https://en.wikipedia.org/w/index.php?title=January_1998_North_American_ice_storm&oldid=1391146705 "
+Categories : Meteorological events in 1998
+1998 disasters in Canada
+1998 natural disasters in the United States
+Ice storms in Canada
+Natural disasters in Ontario
+Natural disasters in New York (state)
+Natural disasters in Maine
+Natural disasters in Vermont
+Natural disasters in New Hampshire
+Natural disasters in Quebec
+Natural disasters in New Brunswick
+1998 in Montreal
+1998 in New York (state)
+1998 in Maine
+1998 in Vermont
+1998 in New Hampshire
+Ice storms in the United States
+January 1998 in Canada
+January 1998 in the United States
+Hidden categories: Articles with short description
+Short description is different from Wikidata
+Use mdy dates from January 2012
+CS1 French-language sources (fr)
+CS1: unfit URL
+All articles with unsourced statements
+Articles with unsourced statements from October 2026
+Webarchive template wayback links
+Articles needing additional references from January 2017
+All articles needing additional references
+Articles with unsourced statements from January 2017
+Commons category link from Wikidata
+All articles with dead external links
+Articles with dead external links from January 2020
+Articles with permanently dead external links
+Pages using gadget WikiMiniAtlas
+Coordinates on Wikidata
+This page was last edited on 12 December 2026, at 17:18 (UTC) .
+Page was rendered with Parsoid .
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License ;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy . Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc. , a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+January 1998 North American ice storm
+8 languages
+Add topic

@@ -1,0 +1,227 @@
+Temperature and Precipitation Probabilistic Forecasts - Environment Canada
+Skip to main content
+Skip to "About government"
+Language selection
+Français
+Government of Canada /
+Gouvernement du Canada
+Search
+Search website
+Search
+You are here:
+Canada.ca
+Weather information
+Analyses and Modelling
+Seasonal Forecasts
+My Weather Profile
+Weather shortcuts
+Access city
+Go
+Temperature and Precipitation Probabilistic Forecasts
+Current Temperature and Precipitation Probabilistic Forecasts
+Period
+1-3 month
+2-4 month
+4-6 month
+7-9 month
+10-12 month
+Temperature
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Precipitation
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Probabilistic Forecasts Issued at the Beginning of the Previous Month
+Period
+1-3 month
+2-4 month
+4-6 month
+7-9 month
+10-12 month
+Temperature
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Precipitation
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Probabilistic Forecasts Issued Two Months ago
+Period
+1-3 month
+2-4 month
+4-6 month
+7-9 month
+10-12 month
+Temperature
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Precipitation
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+Map | Reliability
+What do these maps represent ?
+The probabilities for the below, near or above normal tercile categories are shown for
+temperature and precipitation for various lead times, ranging from months 1-3
+of the forecast period to months 10-12.
+In each case, 4 maps and a reliability
+diagram are shown. The first map
+displays at each location the
+probability for the most likely category. (The map for 1-3 month temperatures
+is reproduced at the top of
+this page.) In these maps, white over Canada represents regions of "equal chance" where
+forecast probabilities for none of the three categories exceed 40%, and hence where the
+categories are nearly equally probable. The occurrence of the white colour areas over
+Canada is more predominant for precipitation forecasts, which are generally less skillful
+than temperature forecasts, and increases with forecast range at longer lead times.
+The increasing occurrence of areas coloured in white over Canada implies diminishing
+ability of the forecasting system to make reliable and accurate predictions in these regions.
+The next 3 maps show the probabilities for each category individually.
+Finally, the reliability diagram, also known as attributes diagram, shows, for all locations in Canada, the frequency with which each category occurs (vertical axis) versus the probability with which it was forecast (horizontal axis). Ideally, the observed frequencies should equal the forecast
+probabilities, in which case the dots in the reliability
+diagrams would lie along the diagonal dashed
+line. To improve this property of the
+forecasts, a calibration method has been applied.
+To use the forecasts optimally it is strongly recommended to read carefully
+the user guide !
+How are these forecasts produced?
+The seasonal forecasts are based on a 20-member ensemble of predictions,
+10 members from each of two coupled atmosphere-ocean-land physical climate models .
+The forecast probabilities are estimated by first
+computing the anomalies or departures from normal
+for each ensemble member and then applying the
+calibration procedure
+to these values. (Forecast
+probabilities prior to June 2013 were
+uncalibrated, and obtained by counting the
+ensemble members in each of the three categories and
+then dividing by the ensemble size.)
+Weather shortcuts
+Add to shortcuts Organize shortcuts
+Organize Shortcuts
+Select to drag and drop, rename or delete.
+No shortcuts
+Report Severe Weather
+Canadian Weather
+Weather Radar - Canada
+Satellite - Canada
+Marine - Canada
+Air Quality
+Canadian Ice Service
+Seasonal forecasts
+Extended forecast
+Public Alerts - Canada
+Lightning
+Hurricane
+Weather Summaries
+Hazardous Weather
+Global and Regional forecast models
+Astronomy
+Water Level and Flow
+Historical Climate Data
+Aviation
+Guide to Public forecasts
+Guide to Marine forecasts
+Guide to Air Quality forecasts
+Canadian Centre for Climate Services Library
+Wind Chill and Humidex Calculators
+Weather and your health
+Add this page
+Name
+Save Cancel
+Rename
+Delete
+Save
+× Add to shortcuts
+The name you have entered for the shortcut already exists on your Weather shortcuts menu. Would you like to overwrite it?
+Yes No
+× Rename shortcut
+There is already a shortcut with the same name in this list. Do you want to rename " link " to " link(2) "?
+Yes No
+× Add to shortcuts
+Your shortcut list has reached the maximum size of 30
+Close
+How to use
+Add to shortcuts Go to the desired page on the site, open the Weather shortcuts menu and click on the "Add to shortcuts" button
+Page name will display in the "Add this page" window, the name can be changed by highlighting the text and entering the desired name
+Click on the "Save" button to add the link to the list
+Click on the "X" button to close the panel
+Delete a link Click on the "Organize shortcuts" button
+Select the link to delete
+Click on the "Delete" button to remove the link from the list
+Click on the "Close" button to save the change
+Move a link up/down the list Click on the "Organize shortcuts" button
+Click and hold the link and move to new location in the list
+Click on the "Close" button to save the change
+Rename a link Click on the "Organize shortcuts" button
+Select the link to rename
+Click on the "Rename" button and change the link name
+Click the enter or tab key
+Click on the "Close" button to save the change
+Keyboard navigation Use the Tab key to move to a button or link
+Use the Enter key to click on buttons or links
+Organize shortcuts navigation Use the ↑ Up key to select the link above. If none are selected, it will select the first link.
+Use the ↓ Down key to select the link below. If none are selected, it will select the last link.
+Use the Page Up key to move a selection up in the list.
+Use the Page Down key to move a selection down in the list.
+Restore default list Warning: Clicking on the button below will remove all your customized links.
+Restore default links
+Customized Weather shortcuts
+Save your customized list as a bookmark.
+Copy/paste or click on the link below then when the page displays, you can bookmark the page using the web browser. Bookmarking your customized list will allow you to access it even if the local storage on your device is erased.
+Close
+Features
+View yesterday's weather data
+Check out weather conditions from the previous day using the Past Data link on each location page.
+Feedback about this web site
+Date modified:
+2026-12-24
+About this site
+Weather in Canada
+Contact us
+Weather tools and resources
+Careers
+Government of Canada
+All contacts
+Departments and agencies
+About government
+Themes and topics
+Jobs
+Immigration and citizenship
+Travel and tourism
+Business
+Benefits
+Health
+Taxes
+Environment and natural resources
+National security and defence
+Culture, history and sport
+Policing, justice and emergencies
+Transport and infrastructure
+Canada and the world
+Money and finance
+Science and innovation
+Indigenous peoples
+Veterans and military
+Youth
+Government of Canada Corporate
+Social media
+Mobile applications
+About Canada.ca
+Terms and conditions
+Privacy

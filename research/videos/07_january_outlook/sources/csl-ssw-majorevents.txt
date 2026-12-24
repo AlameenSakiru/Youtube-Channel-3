@@ -1,0 +1,606 @@
+NOAA CSL: Stratospheric Modeling & Analysis: SSWC
+An official website of the United States government Here's how you know
+Official websites use .gov
+A .gov website belongs to an official government organization in the United States.
+Secure .gov websites use HTTPS
+A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
+The U.S. government is closed. This site will not be updated; however, NOAA websites and social media channels necessary to protect lives and property will be maintained. To learn more, visit commerce.gov . For the latest forecasts and critical weather information, visit weather.gov .
+OUTAGE NOTICE: The CSL website and data/ftp access will be unavailable all day Wednesday, 29 January due to planned maintenance.
+×
+OUTAGE NOTICE: Areas of the CSL website and data access are unavailable during critical maintenance.
+×
+Our name has changed. Learn more
+×
+-->
+Chemical Sciences Laboratory
+CSL
+Group Home
+Staff
+Publications
+Modeling & Assessments
+Projects
+Products
+Overview
+Stratospheric Data Set: BDBP
+Stratospheric Data Set: SWOOSH
+Stratospheric Data Set: SSWC
+Additional Data Sets: Supporting Data
+Outreach
+Research Programs
+Aerosol Properties & Processes
+Atmospheric Composition & Chemical Processes
+Atmospheric Composition Modeling
+Atmospheric Remote Sensing
+Chemical Processes & Instrument Development
+Clouds, Aerosol, & Climate
+Stratospheric Modeling & Analysis
+Tropospheric Chemistry
+Office of the Director
+Administrative Office
+Information Technology Services
+Stratospheric Modeling & Analysis: Products
+SSWC: Sudden Stratospheric Warming Compendium data set
+Table of major mid-winter SSWs in reanalyses products
+The date of the major warming is calculated for each reanalysis product using daily-mean zonal-mean zonal winds at 60N and 10 hPa, where the winds must return to westerly for 20 consecutive days between events, and for at least 10 days prior to April 30, following Charlton and Polvani (2007) .
+The El Niño-Southern Oscillation (ENSO) phase (E = El Niño, L = La Niña, N = Neutral) is defined following the convention of the NOAA NCEP Climate Prediction Center , which is based on the DJF Relative Oceanic Niño Index (RONI) using ERSSTv6 data with a +/-0.5C threshold.
+The Quasi-Biennial Oscillation (QBO) phase (E = easterly, W = westerly) is defined using the DJF-mean equatorial QBO time series at 50 hPa from the Karlsruhe Institute of Technology (KIT) , developed by the Freie Universität Berlin.
+* The frequency of SSWs for each reanalysis is calculated for the 1958-2024 period for NCEP-NCAR and JRA-55; for the 1958-2002 period for ERA-40; for the 1979-2019 period for ERA-interim; for the 1980-2026 period for MERRA-2; for the 1958-2025 period for JRA-3Q; and for the 1958-2026 period for CORe and ERA5. Reanalysis is updated from the Reanalysis Intercomparison Dataset developed at the Application Laboratory of JAMSTEC .
+Event Name
+NCEP-NCAR
+CORe
+ERA40
+ERA-Interim
+ERA5
+JRA-55
+JRA-3Q
+MERRA2
+ENSO
+QBO 50mb
+JAN 1958
+30-Jan-58
+1-Feb-58
+31-Jan-58
+1-Feb-58
+30-Jan-58
+30-Jan-58
+E
+W
+NOV 1958
+30-Nov-58
+****
+****
+****
+****
+****
+E
+E
+JAN 1960
+16-Jan-60
+17-Jan-60
+17-Jan-60
+17-Jan-60
+17-Jan-60
+7-Jan-60
+N
+W
+JAN 1963
+****
+28-Jan-63
+28-Jan-63
+27-Jan-63
+30-Jan-63
+29-Jan-63
+N
+E
+MAR 1965
+23-Mar-65
+****
+****
+****
+****
+****
+N
+W
+DEC 1965
+8-Dec-65
+18-Dec-65
+16-Dec-65
+16-Dec-65
+18-Dec-65
+16-Dec-65
+E
+E
+FEB 1966
+24-Feb-66
+24-Feb-66
+23-Feb-66
+22-Feb-66
+23-Feb-66
+22-Feb-66
+E
+E
+JAN 1968
+****
+8-Jan-68
+7-Jan-68
+7-Jan-68
+7-Jan-68
+6-Jan-68
+N
+W
+NOV 1968
+27-Nov-68
+29-Nov-68
+28-Nov-68
+28-Nov-68
+29-Nov-68
+28-Nov-68
+E
+E
+MAR 1969
+13-Mar-69
+****
+13-Mar-69
+13-Mar-69
+****
+****
+E
+E
+JAN 1970
+2-Jan-70
+1-Jan-70
+2-Jan-70
+2-Jan-70
+2-Jan-70
+1-Jan-70
+E
+W
+JAN 1970
+****
+****
+****
+****
+****
+26-Jan-70
+E
+W
+JAN 1971
+17-Jan-71
+18-Jan-71
+18-Jan-71
+18-Jan-71
+18-Jan-71
+18-Jan-71
+L
+E
+MAR 1971
+20-Mar-71
+19-Mar-71
+20-Mar-71
+20-Mar-71
+20-Mar-71
+19-Mar-71
+L
+E
+JAN 1973
+2-Feb-73
+31-Jan-73
+31-Jan-73
+31-Jan-73
+31-Jan-73
+31-Jan-73
+E
+E
+JAN 1977
+****
+10-Jan-77
+9-Jan-77
+9-Jan-77
+9-Jan-77
+15-Jan-77
+E
+E
+FEB 1979
+22-Feb-79
+22-Feb-79
+22-Feb-79
+22-Feb-79
+22-Feb-79
+22-Feb-79
+22-Feb-79
+N
+W
+FEB 1980
+29-Feb-80
+29-Feb-80
+29-Feb-80
+29-Feb-80
+29-Feb-80
+29-Feb-80
+29-Feb-80
+29-Feb-80
+E
+E
+FEB 1981
+****
+****
+****
+****
+****
+6-Feb-81
+6-Feb-81
+****
+N
+W
+MAR 1981
+****
+4-Mar-81
+4-Mar-81
+4-Mar-81
+4-Mar-81
+4-Mar-81
+4-Mar-81
+****
+N
+W
+DEC 1981
+4-Dec-81
+4-Dec-81
+4-Dec-81
+4-Dec-81
+4-Dec-81
+4-Dec-81
+4-Dec-81
+4-Dec-81
+N
+E
+FEB 1984
+24-Feb-84
+24-Feb-84
+24-Feb-84
+24-Feb-84
+24-Feb-84
+24-Feb-84
+24-Feb-84
+24-Feb-84
+L
+W
+JAN 1985
+2-Jan-85
+2-Jan-85
+1-Jan-85
+1-Jan-85
+1-Jan-85
+1-Jan-85
+1-Jan-85
+1-Jan-85
+L
+E
+JAN 1987
+23-Jan-87
+23-Jan-87
+23-Jan-87
+23-Jan-87
+23-Jan-87
+23-Jan-87
+23-Jan-87
+23-Jan-87
+E
+W
+DEC 1987
+8-Dec-87
+8-Dec-87
+8-Dec-87
+8-Dec-87
+8-Dec-87
+8-Dec-87
+8-Dec-87
+8-Dec-87
+E
+W
+MAR 1988
+14-Mar-88
+14-Mar-88
+14-Mar-88
+14-Mar-88
+14-Mar-88
+14-Mar-88
+****
+14-Mar-88
+E
+W
+FEB 1989
+22-Feb-89
+21-Feb-89
+21-Feb-89
+21-Feb-89
+21-Feb-89
+21-Feb-89
+21-Feb-89
+21-Feb-89
+L
+W
+FEB 1995
+****
+****
+****
+****
+****
+****
+5-Feb-95
+****
+E
+E
+DEC 1998
+15-Dec-98
+15-Dec-98
+15-Dec-98
+15-Dec-98
+15-Dec-98
+15-Dec-98
+15-Dec-98
+15-Dec-98
+L
+E
+FEB 1999
+25-Feb-99
+26-Feb-99
+26-Feb-99
+26-Feb-99
+26-Feb-99
+26-Feb-99
+26-Feb-99
+26-Feb-99
+L
+E
+MAR 2000
+20-Mar-00
+20-Mar-00
+20-Mar-00
+20-Mar-00
+20-Mar-00
+20-Mar-00
+20-Mar-00
+20-Mar-00
+L
+W
+FEB 2001
+11-Feb-01
+11-Feb-01
+11-Feb-01
+11-Feb-01
+11-Feb-01
+11-Feb-01
+11-Feb-01
+11-Feb-01
+L
+W
+DEC 2001
+2-Jan-02
+1-Jan-02
+31-Dec-01
+30-Dec-01
+30-Dec-01
+31-Dec-01
+30-Dec-01
+30-Dec-01
+N
+E
+FEB 2002
+****
+****
+18-Feb-02
+****
+17-Feb-02
+****
+17-Feb-02
+17-Feb-02
+N
+E
+JAN 2003
+18-Jan-03
+****
+18-Jan-03
+18-Jan-03
+18-Jan-03
+18-Jan-03
+18-Jan-03
+E
+W
+JAN 2004
+7-Jan-04
+6-Jan-04
+5-Jan-04
+5-Jan-04
+5-Jan-04
+5-Jan-04
+5-Jan-04
+N
+E
+JAN 2006
+21-Jan-06
+21-Jan-06
+21-Jan-06
+21-Jan-06
+21-Jan-06
+21-Jan-06
+21-Jan-06
+L
+E
+FEB 2007
+24-Feb-07
+24-Feb-07
+24-Feb-07
+24-Feb-07
+24-Feb-07
+24-Feb-07
+24-Feb-07
+E
+W
+FEB 2008
+22-Feb-08
+22-Feb-08
+22-Feb-08
+22-Feb-08
+22-Feb-08
+22-Feb-08
+22-Feb-08
+L
+E
+JAN 2009
+24-Jan-09
+24-Jan-09
+24-Jan-09
+24-Jan-09
+24-Jan-09
+24-Jan-09
+24-Jan-09
+L
+W
+FEB 2010
+9-Feb-10
+9-Feb-10
+9-Feb-10
+9-Feb-10
+9-Feb-10
+9-Feb-10
+9-Feb-10
+E
+W
+MAR 2010
+24-Mar-10
+24-Mar-10
+24-Mar-10
+24-Mar-10
+24-Mar-10
+24-Mar-10
+24-Mar-10
+E
+W
+JAN 2013
+7-Jan-13
+6-Jan-13
+6-Jan-13
+6-Jan-13
+7-Jan-13
+6-Jan-13
+6-Jan-13
+L
+E
+FEB 2018
+12-Feb-18
+12-Feb-18
+12-Feb-18
+12-Feb-18
+12-Feb-18
+12-Feb-18
+12-Feb-18
+L
+W
+MAR 2018
+****
+20-Mar-18
+****
+****
+****
+20-Mar-18
+****
+L
+W
+JAN 2019
+2-Jan-19
+2-Jan-19
+2-Jan-19
+1-Jan-19
+2-Jan-19
+2-Jan-19
+2-Jan-19
+E
+E
+JAN 2021
+5-Jan-21
+6-Jan-21
+5-Jan-21
+5-Jan-21
+5-Jan-21
+5-Jan-21
+L
+W
+FEB 2023
+16-Feb-23
+16-Feb-23
+16-Feb-23
+16-Feb-23
+16-Feb-23
+16-Feb-23
+L
+W
+JAN 2024
+17-Jan-24
+16-Jan-24
+16-Jan-24
+16-Jan-24
+16-Jan-24
+16-Jan-24
+E
+E
+FEB 2024
+****
+19-Feb-24
+****
+****
+****
+****
+E
+E
+MAR 2024
+4-Mar-24
+****
+4-Mar-24
+4-Mar-24
+4-Mar-24
+E
+E
+NOV 2025
+28-Nov-25
+28-Nov-25
+****
+28-Nov-25
+L
+E
+MAR 2026
+4-Mar-26
+4-Mar-26
+4-Mar-26
+L
+E
+Total Events
+41
+44
+29
+26
+46
+42
+46
+31
+Events/Decade*
+6.1
+6.4
+6.4
+6.3
+6.7
+6.3
+6.8
+6.6
+Back to SSWC
+Table prepared by Dr. A.H. Butler for the SSWC. Updated November 2026.
+Our Organization
+U.S. Department of Commerce (DoC)
+National Oceanic and Atmospheric Administration (NOAA)
+Office of Oceanic and Atmospheric Research (OAR)
+Chemical Sciences Laboratory (CSL)
+Contact Us
+Webmaster
+Provide Feedback
+Connect with Us
+Privacy • FOIA • Information Quality • Accessibility • Disclaimer • USA.gov
