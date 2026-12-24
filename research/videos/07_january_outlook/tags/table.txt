@@ -1,0 +1,81 @@
+phrase                                   typed? | Canada+weather | El Nino | last 31 days: videos, typical views | independents: videos, typical, best
+canada winter outlook                    yes #6 x2 | 100% |  15% | 12   69,380 |  8   45,704  2,932,423
+canadian winter forecast                 yes #1 x2 | 100% |  15% | 10   71,602 |  6   49,091    309,962
+el nino alberta                          yes #1 x15 | 100% |  85% | 10    4,277 |  7    1,406     88,970
+el nino atlantic canada                  yes #2 x2 | 100% |  85% | 10    1,016 |  9      627     65,383
+alberta winter forecast                  yes #1 x2 | 100% |   5% | 11   15,287 |  8    7,913  2,932,423
+edmonton extreme cold                    yes #3 x1 | 100% |   0% |  1       40 |  1       40         40
+el nino 2026 alberta                     yes #1 x2 | 100% |  85% |  5    8,710 |  3      539     88,970
+super el nino 2026 canada winter         yes #2 x3 | 100% |  95% |  7   79,070 |  5   16,204    262,705
+winter prediction canada                 yes #1 x4 | 100% |  20% | 11  146,772 |  9   91,891  2,932,423
+canada winter weather forecast           yes #1 x5 | 100% |  25% | 12  114,059 |  4  137,223    309,962
+canada winter forecast 2026-2027         yes #2 x3 |  95% |  25% |  4  356,844 |  0        0          0
+winter forecast canada                   yes #1 x5 |  95% |  15% | 12  114,039 |  8   69,380  2,932,423
+winter forecast 2026 27 canada           yes #3 x2 |  95% |  30% |  4  640,014 |  1 2,932,423  2,932,423
+canada winter prediction                 yes #5 x1 |  95% |  20% | 10  228,365 |  7   46,869  2,932,423
+warm winter canada                       yes #1 x3 |  95% |  15% | 14   42,777 | 11   24,676  2,932,423
+el nino canada                           yes #1 x23 |  95% |  85% | 10   60,408 |  9   59,939    298,119
+el nino winter canada                    yes #1 x2 |  95% |  80% |  8   60,408 |  6   42,307    298,119
+el nino update canada                    yes #1 x3 |  95% |  90% | 14   20,497 | 11   13,560    298,119
+el nino weather canada                   yes #1 x5 |  95% |  80% | 10   42,307 |  7   24,676    298,119
+how will el nino affect canada           yes #1 x2 |  95% |  95% |  6  100,751 |  3   65,383    122,433
+super el nino canada                     yes #1 x3 |  95% |  90% |  7   23,820 |  7   23,820     88,970
+alberta winter forecast 2026             yes #2 x2 |  95% |  15% |  8   13,083 |  7   15,287  2,932,423
+canada winter forecast                   yes #1 x4 |  90% |  10% | 14   76,384 |  9   60,878  2,932,423
+canada winter forecast 2027              yes #1 x8 |  90% |  25% |  8  228,365 |  3  309,962  2,932,423
+winter 2027 canada                       yes #1 x1 |  90% |  30% |  9   60,878 |  6   31,561    309,962
+el nino 2026 canada winter               yes #1 x4 |  90% |  75% |  7   88,970 |  6   74,454    298,119
+el nino western canada                   yes #2 x2 |  90% |  85% |  8    7,836 |  7    6,122    122,433
+what the super el nino means for canada  yes #4 x1 |  90% |  90% |  8   13,714 |  6    4,561     88,970
+ontario winter forecast                  yes #1 x1 |  90% |  15% | 12   28,023 |  7   22,825    175,452
+el nino 2026 western canada              yes #2 x2 |  90% | 100% |  3   45,126 |  2   46,519     88,970
+canada el nino forecast                  yes #3 x1 |  90% |  90% |  5   22,374 |  4   17,967     88,970
+winter forecast 2026 2027 canada         yes #1 x2 |  90% |  30% |  3  146,772 |  0        0          0
+january in canada                        yes #1 x1 |  89% |   0% | 11    8,869 | 11    8,869    154,938
+el nino quebec                           yes #1 x1 |  85% | 100% |  8   37,080 |  6   30,180     84,928
+polar vortex canada                      yes #1 x3 |  80% |  15% | 19   14,224 | 17    6,713    216,962
+polar vortex 2026 canada                 yes #1 x4 |  80% |  15% | 17   34,257 | 15   34,257    216,962
+canada coldest temperature               yes #2 x1 |  80% |   0% |  1       66 |  1       66         66
+el nino effect canada                    yes #1 x1 |  80% |  95% | 12   72,226 |  5   51,313     88,970
+el nino canada 2027                      yes #4 x1 |  75% |  85% | 11   60,878 |  9   60,878    298,119
+el nino bc                               yes #1 x3 |  75% |  95% |  7   16,204 |  4   11,163    278,947
+super el nino 2026 canada                yes #1 x3 |  75% |  90% | 13   65,383 | 10   58,894  2,628,853
+quebec ice storm 1998                    yes #9 x1 |  75% |   0% |  6      137 |  6      137        626
+el nino canada 2026                      yes #2 x1 |  70% |  90% | 11   65,383 |  7   65,383  2,628,848
+el nino 2026 canada                      yes #2 x1 |  70% |  95% | 11   65,383 |  8   62,661  2,628,853
+ice storm canada 1998                    yes #2 x1 |  68% |   0% |  2      215 |  2      215        328
+el nino saskatchewan                     yes #1 x1 |  60% |  90% |  8    3,616 |  6    2,094     88,970
+super el nino alberta                    yes #9 x1 |  60% |  95% |  9   82,062 |  8   85,516    484,518
+el nino 2026 montreal                    yes #1 x1 |  60% |  85% | 14   28,947 | 13   35,520  1,104,155
+el nino ontario                          yes #1 x1 |  50% |  95% | 13   99,361 |  9  122,433  2,628,848
+el nino manitoba                         yes #1 x1 |  45% |  95% | 13   57,849 |  7   59,162    127,228
+el nino 2026 ontario                     yes #1 x2 |  45% |  90% |  9   99,361 |  6   69,886    484,518
+el nino vs polar vortex                  yes #2 x1 |  21% |  71% | 12    6,351 | 12    6,351    592,533
+polar vortex 2027                        yes #1 x1 |  12% |  24% | 13      196 | 13      196     29,937
+polar vortex collapse 2026               yes #1 x3 |  12% |   0% | 17   53,783 | 16   55,270  1,267,744
+ice storm 1998                           yes #1 x2 |  10% |   0% |  0        0 |  0        0          0
+january 2027 weather                     yes #1 x1 |   6% |  35% | 13      261 | 12      228    423,291
+polar vortex 2026 2027                   yes #3 x1 |   6% |  22% | 11    6,713 | 11    6,713    592,533
+el nino 2026                             yes #1 x3 |   0% | 100% | 10  110,779 |  7  177,336    442,737
+el nino 2026 explained                   yes #1 x2 |   0% | 100% |  7  442,737 |  7  442,737  2,628,853
+el nino 2027                             yes #1 x2 |   0% |  95% | 12   32,103 | 11   37,116    484,518
+el nino winter 2026                      yes #1 x2 |   0% | 100% |  7  141,335 |  7  141,335  1,192,073
+el nino update                           yes #1 x2 |   0% | 100% | 13   35,550 | 12   88,442  1,334,698
+el nino explained                        yes #1 x3 |   0% | 100% |  4  250,293 |  4  250,293  2,628,853
+super el nino                            yes #1 x2 |   0% | 100% | 10   55,995 |  8   55,995  1,465,255
+super el nino 2026 winter                yes #4 x2 |   0% | 100% |  3   29,464 |  3   29,464     54,142
+super el nino 2027                       yes #1 x2 |   0% | 100% | 10   26,378 | 10   26,378    484,518
+strongest el nino on record              yes #4 x1 |   0% | 100% |  8   10,213 |  7    7,626    404,762
+godzilla el nino                         yes #1 x1 |   0% |  95% |  5 1,070,930 |  5 1,070,930  2,628,853
+el nino 1997                             yes #1 x1 |   0% |  89% |  0        0 |  0        0          0
+polar vortex explained                   yes #1 x2 |   0% |   0% |  2  440,086 |  1       41         41
+january 2027 weather outlook             yes #2 x1 |   0% |  21% | 15      164 | 15      164    100,032
+will it be a cold winter                 yes #1 x1 |   0% |  15% |  6   21,304 |  6   21,304    119,853
+el nino                                  yes #1 x2 |   0% | 100% | 11  142,060 | 10  159,698  1,465,264
+alberta extreme cold january 2024        no       | 100% |   0% |  1      617 |  1      617        617
+canada january forecast                  no       |  95% |   5% | 18   10,227 | 14    4,438  1,334,698
+canada warm winter                       no       |  95% |  10% | 14   51,873 | 11   24,676  6,209,356
+elnino canada                            no       |  90% |  95% |  5   79,070 |  3   65,383     88,970
+environment canada winter forecast       no       |  89% |  21% | 16   19,168 | 13    1,802     91,891
+canada's winter forecast el nino polar vortex no       |  85% |  70% | 15   40,684 | 12   40,391    281,044
+el nino january                          no       |   0% |  94% | 14   10,566 | 12   10,566  3,059,591
