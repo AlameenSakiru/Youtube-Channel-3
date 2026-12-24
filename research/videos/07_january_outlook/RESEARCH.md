@@ -114,7 +114,10 @@ We read NOAA's 31-run model (GEFS) directly from its public archive.
 
 ---
 
-## 8. Before recording
+## 8. For the next update
+
+The narration was recorded on 24 December 2026. The steps below are for a follow-up video or a pinned comment after 31 December.
+
 
 1. `bash data/refresh.sh YYYYMMDD` with the newest complete NOAA run.
 2. If the 1-of-31 or 15-of-31 numbers move, update sections 4 and 5 of the script and rebuild.

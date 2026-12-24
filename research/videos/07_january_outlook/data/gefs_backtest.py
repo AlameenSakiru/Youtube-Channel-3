@@ -53,3 +53,6 @@ for thr in (-5,-8,-10):
     r[thr]=[m for m in M if any(all((c,m,d) in W for d in ds[i:i+7]) and st.mean(W[c,m,d] for d in ds[i:i+7])<=thr for c in P for i in range(len(ds)-6))]
 wk=sorted(min(st.mean(W[c,m,d] for d in ds[i:i+7]) for c in P for i in range(len(ds)-6) if all((c,m,d) in W for d in ds[i:i+7])) for m in M)
 print(f"run of {d0:%d %b %Y}, days to {ds[-1]:%d %b}: runs with a Prairie week 10+ below normal {len(r[-10])}/31, 8+ {len(r[-8])}/31, 5+ {len(r[-5])}/31 | coldest week in the middle run {st.median(wk):+.1f}, in the coldest run {wk[0]:+.1f} | bias used {({k:round(v,1) for k,v in bias.items()})} | {sum(o is not None for _,o in R)}/{len(R)} fields {time.time()-t:.0f}s")
+# every run's coldest Prairie city, 7-day average against normal, by the day the week starts (used for the video's 31-line chart)
+O={m:{ds[i].isoformat():round(min(st.mean(W[c,m,d] for d in ds[i:i+7]) for c in P if all((c,m,d) in W for d in ds[i:i+7])),2) for i in range(len(ds)-6) if any(all((c,m,d) in W for d in ds[i:i+7]) for c in P)} for m in M}
+json.dump(O,open(f'{HERE}/members_{D}.json','w'))

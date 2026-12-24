@@ -16,6 +16,8 @@
 - `VISUAL` and `ON-SCREEN` lines are production notes and are **not read aloud**.
 - `NARRATION.txt` is generated from this file.
 
+**Recorded 24 December 2026.** The recording matches this script. In the video, "Regina, three." (section 6) is cut because the voice said the city's name wrong; the number is on the city board. See `voice/VOICE_CHECK.md`.
+
 **⚠️ Re-check on recording day** (`data/refresh.sh`): the lines marked ⏱ describe the forecast as of 23 December 2026. They are all dated out loud, so they stay true, but newer numbers are better.
 
 ---
