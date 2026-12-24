@@ -19,4 +19,4 @@ def A(c=(51.0, -101), w=5000):      # red Canada with the real January 2024 cold
 def vign(im, y0=560):
     g = np.clip((np.arange(H) - y0)/300, 0, 1)[:, None]*0.72*np.ones((H, W)); return Image.composite(Image.new("RGB", (W, H), "#050B14"), im, Image.fromarray((g*255).astype(np.uint8)))
 if __name__ == "__main__":
-    x = vign(A()); big(x, "LAST TIME:", (62, 612), 156, "#FFFFFF", 16); big(x, "−45.9°", (48, 732), 320, "#FFD23F", 20); x.convert("RGB").save(REPO + "/thumbnail.jpg", quality=93); print("thumbnail", os.path.getsize(REPO + "/thumbnail.jpg")//1024, "kB")
+    x = vign(A()); big(x, "LAST TIME:", (62, 612), 156, "#FFFFFF", 16); big(x, "−45.9°", (48, 732), 320, "#FFD23F", 20); x.convert("RGB").save(REPO + "/thumbnail_first_version.jpg", quality=93); print("thumbnail", os.path.getsize(REPO + "/thumbnail_first_version.jpg")//1024, "kB")

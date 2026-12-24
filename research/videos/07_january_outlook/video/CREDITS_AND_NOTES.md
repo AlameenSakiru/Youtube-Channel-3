@@ -22,7 +22,11 @@
 
 Every chart is drawn from `build/chart_data.json`, which `build/prep_data.py` makes from the research data. It stops if any number differs from the narration.
 
-**The thumbnail** puts two real things side by side: this winter's outlook (red, east) and the actual temperatures of 13 January 2024 (purple, west). "LAST TIME" is what makes that honest: it does not claim that cold is coming.
+**The thumbnail** (`thumbnail.jpg`) is the channel owner's own design, made from our first version (`thumbnail_first_version.jpg`): "JAN 2024", "−45.9°C", "AGAIN?" and an arrow to Edmonton. Checked on 24 December 2026:
+- The map is the same real data as ours, enlarged 1.58 times: air temperature on 13 January 2024 (ERA5) over this winter's outlook colours. Every coastline in it matches the original, so nothing was redrawn.
+- The dot covers Edmonton's airport, where −45.9 °C was recorded on 12 January 2024 (the dot's centre is about 35 km from it).
+- It is honest: the label gives the date, and "AGAIN?" is a question the video answers ("only one of the thirty-one" runs shows it).
+- 1920×1080, 248 kB, and clear of the corner where YouTube puts the video length.
 
 **No AI images, no CBC images, no identifiable people.** The phone is a drawing. The words on it are the public alert, as quoted by CBC.
 
