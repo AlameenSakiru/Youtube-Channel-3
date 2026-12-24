@@ -54,7 +54,7 @@ Same El Niño, same month:
 - True Latitude (539 subscribers): "Here's What El Niño Has Done to **Canada** So Far", 8 minutes, **59,000**.
 
 ## Why not "Living in the Yukon"
-It looked excellent at first: a 657-subscriber channel got 31,000 views in four days. Counting failures, only **3 of 23** small channels got a northern hit (`compare.py`). It also needs 30+ minutes: under 30 minutes, 1 of 20 passed 5,000 views; over 30, 55% did. Keep it as the second choice.
+It looked excellent at first: a 657-subscriber channel got 31,000 views in four days. Counting failures, only **4 of 31** small channels got a northern hit (`compare.py`). It also needs 30+ minutes: under 30 minutes, 1 of 28 videos passed 5,000 views; over 30, 46% did. Keep it as the second choice.
 
 ## Reasons to be careful
 1. **No guarantee.** About three in four channels that tried outlooks this month did not get a hit.
