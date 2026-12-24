@@ -1,6 +1,6 @@
 # What is working now for new small channels, and would it work for us? (23-24 Dec 2026)
 
-**Answer: Canadian winter outlooks. The next video should answer "When does Canada's real winter start?"**
+**Answer: Canadian winter outlooks. The next video: El Niño has the winter, but January could change that.**
 BC Ferries is parked. Its dossier stays in `research/videos/06_bc_ferries/`.
 
 ## The rule
@@ -43,6 +43,7 @@ The failures are severe: a dozen channels have typical videos under 100 views.
 | Videos about **the season** (98) | 3,000 | 23% |
 | **Storm alerts** (137) | 151 | 4% |
 
+- **Correction, 24 Dec:** the group below was drawn too loosely and flatters the idea. Counted strictly, "winter is late or pushed back" gave a hit to only 2 of 6 channels (`title_idea.py`).
 - **The winning question** (`real_winter.py`): 25 videos from 9 new channels asking when real winter starts. Typical 13,000 views, 76% over 5,000, 28% over 20,000. Their other 318 videos: typical 239.
 - **Whole-Canada titles win.** On six of these channels, titles naming Canada passed 20,000 views 36% of the time (78 videos). Western-only titles: 1 of 6.
 - Winners are calm, map-led and use Environment Canada data. Losers use capitals, "ALERT" and strings of numbers.
@@ -66,7 +67,11 @@ It looked excellent at first: a 657-subscriber channel got 31,000 views in four 
 7. People may rely on it. Use official forecasts, show the source and date, never invent a warning.
 
 ## The video
-- **Title:** *When Does Canada's Real Winter Start? What El Niño Means for January* (68 characters). No match among 1,371 collected titles, closest 0.59 (`title_check.py`, 24 Dec). Change it only if official data shows the lasting cold has already arrived.
+- **Title (changed 24 Dec):** ***Canada's Winter Belongs to El Niño. January Could Change That*** (61 characters). Unused: closest of 1,380 titles is 0.63 (`title_check3.py`).
+- **Why it changed** (`title_form.py`, `title_idea.py`): across the new weather channels, titles that open with a question became hits 6% of the time; plain statements 15-16%. Titles of 50-62 characters did best. The first pick opened with a question and had 68.
+- **The idea behind it:** two forces fighting over the winter. 4 of the 5 channels that tried it got a hit (11 videos). "The forecast just changed" is the best-tested idea: 6 of 13 channels, 41% of 39 videos.
+- **Rejected:** "Canada's Winter Is Late..." (used three times: 35, 653 and 1,900 views) and "El Niño vs the Polar Vortex: Who..." (195 and 21 views).
+- **Is it true?** Environment Canada, 8 Dec: "a warmer than normal winter across Canada", with El Niño "likely a main cause" of the very warm November (CBC, saved as `cbc-eccc-winter-forecast.html`). The January part is **not confirmed**: some models weaken the polar vortex in mid-January, others do not. NOAA's updated January outlook is expected 31 Dec. If the signal fades, change the title.
 - **Length:** 7 to 9 minutes, about 1,300 words.
 - **Our own evidence:** what January and February did across Canadian cities in past very strong El Niño winters (1982-83, 1997-98, 2015-16), from Environment Canada records.
 - **To verify first:** Environment Canada's January and seasonal outlooks; NOAA's 10 Dec update (search result: 96% chance of a very strong El Niño, record odds cut to 25%); any mid-January polar vortex disruption, which so far comes only from a private forecaster.

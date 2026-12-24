@@ -1,0 +1,48 @@
+ALL new weather channels
+   question first                     n= 34 channels= 8 median     153 | 20K+   6% | vs own normal 0.31x
+   fact first, then a question        n=112 channels=16 median     356 | 20K+   8% | vs own normal 0.62x
+   fact first, then a second fact     n= 67 channels=14 median   1,000 | 20K+  15% | vs own normal 1.06x
+   one plain statement                n=101 channels=15 median     521 | 20K+  16% | vs own normal 0.98x
+the 7 good channels only
+   question first                     n= 15 channels= 5 median   2,600 | 20K+  13% | vs own normal 0.66x
+   fact first, then a question        n= 35 channels= 6 median   7,200 | 20K+  26% | vs own normal 1.01x
+   fact first, then a second fact     n= 33 channels= 6 median   6,100 | 20K+  27% | vs own normal 0.67x
+   one plain statement                n= 47 channels= 6 median   8,900 | 20K+  34% | vs own normal 1.12x
+the 7 good channels, season videos only
+   question first                     n=  7 channels= 4 median   9,000 | 20K+  29% | vs own normal 2.50x
+   fact first, then a question        n= 29 channels= 6 median   7,300 | 20K+  24% | vs own normal 1.11x
+   fact first, then a second fact     n= 20 channels= 4 median  14,000 | 20K+  35% | vs own normal 1.47x
+   one plain statement                n= 19 channels= 6 median  16,000 | 20K+  42% | vs own normal 1.56x
+
+question first, season (best to worst)
+   1,100,000  10.2x Sleetly Canada       Is Canada About To Face Another Winter Like 1998?
+     122,000  33.9x True Latitude        What This Super El Niño Means For Ontario's Winter
+      15,000   4.2x True Latitude        Why the Prairies' Winter Is So Late This Year
+       9,000   2.5x True Latitude        When Will Ottawa Finally Get Snow?
+       2,600   0.2x Jet Stream Canada    Where in Canada Could This Weekend's Snow Last Until Christmas?
+         749   0.1x Jet Stream Canada    Why Christmas Eve Rain Turns Into a Christmas Day Freeze in Ontario and Québec
+         253   0.2x Crazy Weather Canada Will El Niño STEAL Canada's White Christmas?
+
+fact first, then a question, season (top 14)
+     125,000  12.6x IsobarWeatherCanada  The Polar Vortex Flipped… So When Does Canada Finally Freeze?
+      65,000  18.1x True Latitude        El Niño Is About to Peak. Is Canada's Real Winter Next?
+      61,000  11.6x Isobar Report        Canada's Winter Is Being Pulled Two Ways… Will the Super El Niño or the Broken Polar Vortex 
+      58,000   5.9x IsobarWeatherCanada  Canada’s Missing Winter… When Will the First Snow Come?
+      53,000   5.4x IsobarWeatherCanada  Canada's Winter Just Took a U-Turn… What Does December Bring?
+      31,000   2.1x Jet Stream Canada    The Polar Vortex Is Reaching Toward Canada... Right Before Christmas?
+      20,000   2.0x IsobarWeatherCanada  Canada's Winter Arrives This Week… Where Does It Hit First?
+      18,000   1.8x IsobarWeatherCanada  Canada Weather: How Much Snow Is On The Way?
+      13,000   1.3x IsobarWeatherCanada  Canada Is Way Too Warm… When Will Winter Actually Begin?
+      13,000   1.7x Canada Weather Watch Canada's Winter Just Got a Record El Niño. Now What?
+      11,000   1.1x IsobarWeatherCanada  Canada's Big Weather Change Starts Tuesday… Snow Next?
+      10,000   1.0x IsobarWeatherCanada  Canada's Snow Is Running Late… Will the GTA Get Any?
+       9,900   1.0x IsobarWeatherCanada  Canada’s Cold Sweeps East Next Week… When Does It Reach Your City?
+       7,400   4.5x Crazy Weather Canada 🚨Breaking Weather update: Is Your Town in the Path? Newfoundland’s Winter Storm Update
+
+starts with "Canada's"
+   starts with Canada's               n= 38 channels= 5 median  10,500 | 20K+  37% | vs own normal 1.36x
+   does not                           n= 37 channels= 7 median   7,400 | 20K+  27% | vs own normal 1.31x
+   0-50 characters                    n= 14 channels= 5 median  15,500 | 20K+  29% | vs own normal 2.29x
+   50-62 characters                   n= 23 channels= 5 median  13,000 | 20K+  43% | vs own normal 1.31x
+   62-75 characters                   n= 23 channels= 7 median   9,900 | 20K+  30% | vs own normal 1.25x
+   75-200 characters                  n= 15 channels= 4 median   5,200 | 20K+  20% | vs own normal 0.53x
