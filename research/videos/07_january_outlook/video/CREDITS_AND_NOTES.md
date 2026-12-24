@@ -3,7 +3,7 @@
 **File:** `january_outlook_1080p.mp4` (1920×1080, 30 fps, H.264 + AAC). It is not in the repository, because GitHub's limit is 100 MB a file. `contact_sheet.jpg` shows frames from the finished file. Rebuild it with the scripts in `build/`.
 
 **Title:** Canada's Winter Belongs to El Niño. January Could Change That
-**Length:** 9:43 · 81 shots, each one starting on a spoken word (`../voice/word_timings.json`)
+**Length:** 9:42 · 84 shots, each one starting on a spoken word (`../voice/word_timings.json`)
 **Audio:** the narration in `../voice/`, plus a quiet original music bed made by `build/music.py` (D minor; no samples, nothing licensed). −14.0 LUFS, peak −1.5 dBTP.
 
 ## What was changed in the narration
@@ -28,6 +28,10 @@ Every chart is drawn from `build/chart_data.json`, which `build/prep_data.py` ma
 
 ## Photos
 All from Wikimedia Commons, all licensed for commercial use with credit (public domain, CC0, CC BY or CC BY-SA). The place and date are on screen every time.
+
+**Rechecked photo by photo on 24 December 2026:** all 18 Flickr photos passed Commons' own licence review, and so did the Panoramio one. The other ten are the photographers' own uploads, NOAA, or a 500px photo imported under its Creative Commons licence. No page carries a deletion, copyright or permission warning.
+
+**"Copyright free" is not quite the right word.** These are free to use *if the credits stay in the description*. The licences also ask for a note of what was changed and a link to each licence; both are in the description. Photos were cropped, darkened and given text, and licence plates in the Vancouver photo are blurred. Our versions of the CC BY-SA photos are shared under the same licences.
 - The two photos of the January 1998 ice storm were taken on the **U.S. side** (NOAA, Portland, Maine office). The video says so on screen. No free photo of the Canadian side was found.
 - Photos from other years stand in for some moments (for example Edmonton in 2017 for January 2024). Their dates are on screen.
 
@@ -62,12 +66,13 @@ All from Wikimedia Commons, all licensed for commercial use with credit (public 
 - `wm4_end.jpg`: Edmonton, December 2013 · Dane-Photography.ca, CC BY-SA 3.0 · [Commons page](https://commons.wikimedia.org/wiki/File:Edmonton_SkyLine_Cityscape_2013_Winter.jpg)
 
 ## Checks run on the finished file (24 December 2026)
-- **Format:** 1920×1080, 30 fps, 9:43, 286 MB. Loudness −14.0 LUFS, peak −1.4 dBFS. No black frames.
+- **Format:** 1920×1080, 30 fps, 9:42. Loudness −14.0 LUFS, peak −1.4 dBFS. No black frames.
 - **Words against picture:** speech recognition on the finished file heard the words where the storyboard expects them: median difference 0.02 s, 98–99% within 0.15 s.
 - **Every shot looked at twice:** once in the middle and once just before it ends.
 - **Numbers:** `data/check_script.py` (48 checks) and the assertions in `build/prep_data.py` all pass.
 
 ## Before publishing
+0. Upload `captions_en.srt` under Subtitles in YouTube Studio. YouTube's automatic captions would hear "since 1950, four" as "since 1954".
 1. Watch it once with sound. Nothing here can judge music level or tone the way an ear can.
 2. The forecast lines are dated 23 December 2026 out loud, so they stay true. If NOAA's 31 December outlook changes the picture, a pinned comment is enough.
 3. **ElevenLabs:** a monetised video needs a paid ElevenLabs plan for the voice.

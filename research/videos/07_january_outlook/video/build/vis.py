@@ -572,7 +572,7 @@ class TwoVortex(Plot):
 
 class Board(Plot):
     """The city board: nine squares per city, one per strong El Nino winter."""
-    title = "DID THE BRUTAL WEEK REACH YOUR CITY?"; sub = "The nine strong El Niño winters since 1950, 1957–58 to 2023–24"
+    title = "DID THE BRUTAL WEEK REACH YOUR CITY?"; sub = "One square = one strong El Niño winter since 1950 · blue = brutal week · slash = no record"
     credit = "Data: Environment Canada airport records, via NOAA · a brutal week = 7 days averaging 10 °C or more below normal, January–February · analysis: True West Canada"
     N = {"Montreal": "Montréal"}
     def __init__(self, times): self.times = times

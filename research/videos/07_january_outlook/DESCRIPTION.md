@@ -11,44 +11,42 @@ Canada's Winter Belongs to El Niño. January Could Change That
 Paste everything inside the box.
 
 ```
-Environment Canada expects a warm winter almost everywhere, and one of the strongest El Niños ever measured is the reason. But since 1950, four strong El Niño winters have started about this mild on the Prairies, and only one stayed that way. January 1998 and January 2024 are the two you may remember. This video looks at what the official forecast says about this January, what it can't see yet, and how much warning you'd get.
+Canada's winter forecast for 2026–2027 is warm almost everywhere, and one of the strongest El Niños ever measured is the reason. But since 1950, four strong El Niño winters have started about this mild on the Prairies, and only one stayed that way. You may remember two of the others: January 1998 and January 2024. Here is what the official forecast says about this January, what it can't see yet, and how much warning you'd get.
 
 A deep freeze is not in the forecast. The video says so, and shows why a quiet forecast in December doesn't settle January.
 
 What we found
-- In the first 22 days of December 2026, Winnipeg was 7.1 °C warmer than normal, Edmonton 5.1 and Montréal 5.1. In Winnipeg, Ottawa and Montréal every single day was warmer than normal.
-- In an ordinary winter, 59 times out of 67, the Prairies get at least one week that averages 10 °C or more below normal after New Year. In strong El Niño winters: 5 of 9.
-- In four of those five, the week began between January 1 and January 11.
-- NOAA's model, run on December 23, 2026: 1 of 31 runs shows a week like that by mid-January. The same model on December 23, 2023 showed 3 of 31. Twenty days later Edmonton's airport was at −45.9 °C.
-- We checked 36 mid-winter breakdowns of the polar vortex since 1958. Over the next six weeks the Prairies averaged less than 1 °C colder than in other winters. Ontario and Quebec: no difference.
+- In the first 22 days of December, every single day was warmer than normal in Winnipeg, Ottawa and Montréal.
+- In 59 of 67 ordinary winters, the Prairies had a week 10 °C or more below normal after New Year. In strong El Niño winters: 5 of 9. Four of those five weeks began January 1 to 11.
+- NOAA's model on December 23, 2026: 1 of 31 runs shows such a week by mid-January. On the same date in 2023 it was 3 of 31. Twenty days later Edmonton's airport hit −45.9 °C.
+- After 36 mid-winter breakdowns of the polar vortex, the Prairies averaged less than 1 °C colder than in other winters. Ontario and Quebec: no difference.
 
-Forecast numbers are as of December 23, 2026. For today's forecast and any warnings, use Environment Canada: weather.gc.ca
-
-How we counted: "normal" is the 1991–2020 average for the same dates at airport stations. A strong El Niño is a NOAA Oceanic Niño Index of 1.5 or more (nine past winters since 1950). A brutal week is seven days in a row averaging 10 °C or more below normal, in January or February, in at least one of Calgary, Edmonton, Saskatoon or Regina. Nine winters is a small sample: a pattern, not a law.
+Forecast numbers are from December 23, 2026. For today's forecast and warnings, use Environment Canada: weather.gc.ca
 
 Chapters
 0:00 Almost all red
-0:52 El Niño's winter
-2:19 January 1998
-3:25 January 2024
-4:39 The January window
-5:56 The polar vortex
-7:12 Your city
-8:32 What to watch
-8:52 Who owns this winter?
+0:51 El Niño's winter
+2:18 January 1998
+3:24 January 2024
+4:38 The January window
+5:55 The polar vortex
+7:11 Your city
+8:31 What to watch
+8:50 Who owns this winter?
 
 Where were you in January 1998, or January 2024? Tell us in the comments.
 
-Sources
-- Environment and Climate Change Canada: seasonal outlook for December to February (issued November 30, 2026) and daily climate records
-- NOAA Climate Prediction Center: El Niño update (December 10, 2026) and Oceanic Niño Index; NOAA GEFS model runs, December 2023 to January 2024 and December 2026; GHCN-Daily station records; NOAA list of polar vortex breakdowns
-- CBC News: Environment Canada's winter forecast (December 8, 2026); David Phillips on El Niño (2026); Alberta's grid alert and Edmonton's record cold (January 2024); Canada's warmest winter (March 2024); the ice storm (January 2018)
+How we counted: normal = the 1991–2020 average for the same dates at airport stations. Strong El Niño = NOAA's index at 1.5 or more, nine past winters since 1950. Brutal week = seven days averaging 10 °C or more below normal, January–February, in Calgary, Edmonton, Saskatoon or Regina. Nine winters is a small sample: a pattern, not a law.
 
-Maps and data
-- Outlook map and Canadian temperature records: based on Environment and Climate Change Canada data. Outlook map redrawn by True West Canada
-- Air temperature maps: ERA5 hourly data, Copernicus Climate Change Service / ECMWF, CC BY 4.0, via NSF NCAR. Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use of it.
-- Sea temperature: NOAA OISST v2.1. Jet stream and polar vortex winds: NOAA GEFS. Outlines: Natural Earth.
-- Charts and counts: True West Canada
+Sources
+- Environment and Climate Change Canada: winter outlook (November 30, 2026), daily climate records
+- NOAA: El Niño update (December 10, 2026), Oceanic Niño Index, GEFS model runs, GHCN-Daily records, list of polar vortex breakdowns
+- CBC News: winter forecast and David Phillips (2026), Alberta's grid alert, Edmonton's record cold and Canada's warmest winter (2024), the ice storm (2018)
+
+Maps and thumbnail
+- Outlook map and Canadian records: based on Environment and Climate Change Canada data, redrawn
+- Air temperature: ERA5, Copernicus Climate Change Service / ECMWF, CC BY 4.0, via NSF NCAR. Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use of it.
+- Sea temperature: NOAA OISST. Winds: NOAA GEFS. Outlines: Natural Earth.
 
 Photos
 Wikimedia Commons. Places and dates are also on screen.
@@ -73,6 +71,8 @@ Wikimedia Commons. Places and dates are also on screen.
 - NSEasternShoreChemist, CC BY-SA 4.0: Jeddore Harbour, Nova Scotia, January 2018
 - John B. Codrington, CC BY-SA 4.0: Rideau Canal, Ottawa, February 2009
 - Dane-Photography.ca, CC BY-SA 3.0: Edmonton, December 2013
+Changes: cropped, darkened, text added; licence plates blurred. Our versions of CC BY-SA photos are shared under the same licences.
+Licences: creativecommons.org/licenses/by/2.0 · /by/4.0 · /by-sa/2.0 · /by-sa/3.0 · /by-sa/4.0 · creativecommons.org/publicdomain/zero/1.0
 
 Music: original, made for this channel.
 
@@ -91,6 +91,8 @@ These are phrases YouTube's own autocomplete suggests in Canada (checked 24 Dece
 
 ## Before you publish
 
-- **Publish before New Year if you can.** The window the video talks about opens on January 1.
+- **Publish today or tomorrow.** Checked 24 December 2026 (`recent_2026-12-24.json`): "El Niño Peaks in January. Then Winter Could Flip." by Tuesday Fox had 36,199 views after 13 hours. The topic is moving now. No video has our title; the closest shares only common words (similarity 0.38).
+- **Paste the whole description.** The photo credits, the note of changes and the licence links are what make the photos free to use.
+- **Upload `video/captions_en.srt`** (YouTube Studio, Subtitles, English). YouTube's automatic captions would write "since 1954" for "since 1950, four".
 - **Pinned comment idea for December 31:** "NOAA's new January outlook is out today. Here is what changed: …" Ask for the numbers and they can be ready in a few minutes.
 - The ending promises a follow-up after New Year. If you don't plan one, say so before publishing and that line can be cut.

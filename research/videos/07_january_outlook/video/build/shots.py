@@ -36,7 +36,7 @@ CAP = [("Whitehorse", "r"), ("Vancouver", "l"), ("Calgary", "l"), ("Edmonton", "
 def allcity(f, t0, step=0.09, names=None): return [chip(n, f({"Montréal": "Montreal"}.get(n, n)), t0 + i*step, side=s, k=0.9) for i, (n, s) in enumerate(CAP) if names is None or n in names]
 
 # ================================================================ 1 almost all red (cold open)
-add(0.0, lambda st: Outlook([(0, 61, -96, 7000), (P("1.1") - st + 2, 58, -97, 6100)], t_rev=1.0, d_rev=3.4, t_leg=WT("1.0", "red means warmer") - st, title="ENVIRONMENT CANADA’S WINTER OUTLOOK", sub="December to February · issued November 30, 2026"))
+add(0.0, lambda st: Outlook([(0, 61, -96, 7000), (P("1.1") - st + 2, 58, -97, 6100)], t_rev=-0.2, d_rev=3.6, t_leg=WT("1.0", "red means warmer") - st, title="ENVIRONMENT CANADA’S WINTER OUTLOOK", sub="December to February · issued November 30, 2026"))
 add(WT("1.1", "one of the strongest"), lambda st: Ocean([(0, 12, -158, 18200), (6.0, 3, -135, 13500)], [(0.1, 0), (3.6, 29)], title="EL NIÑO, GROWING SINCE JUNE"))
 add(WT("1.1", "and so far"), lambda st: Geo("canada", [(0, 59, -97, 6700), (5, 58, -97, 6300)], marks=allcity(dec, 0.15), title="DECEMBER SO FAR", sub="December 1–22, 2026, compared with normal", credit=CR_DEC))
 add(P("1.2"), lambda st: FourWinters(0.3, 3.4, t_drop=WT("1.2", "only one of them") - st))
@@ -59,9 +59,11 @@ add(WT("2.2", "vancouver was", lead=0.5), lambda st: Geo("south", [(0, 53.5, -11
 add(WT("2.2", "winnipeg was"), lambda st: CityRow("Winnipeg", "+7.1°", "22 of 22 days warmer than normal\n2nd-mildest start to December since 1950", WT("2.2", "seven degrees") - st, WT("2.2", "its second mildest") - st))
 add(WT("2.2", "toronto's was"), lambda st: Geo("south", [(0, 47.2, -80, 2700), (6, 45.6, -78, 2150)], title="DECEMBER 1–22, 2026", sub="Compared with normal for the same dates", credit=CR_DEC, marks=[
     chip("Toronto", dec("Toronto"), 0.2, side="l", sub="2nd-mildest since 1950", k=1.15), chip("Montréal", dec("Montreal"), WT("2.2", "montreal's was") - st, side="r", sub="3rd-mildest since 1950", k=1.15)]))
-add(P("2.3"), lambda st: QUOTE("has arrived unusually early", "Bill Merryfield, on El Niño’s warming influence", "Research scientist, Environment Canada · CBC News, December 8, 2026", "cgy16a", size=92, t=WT("2.3", "has arrived") - st, t_who=0.4))
+add(P("2.3"), lambda st: PH("cgy16c", z=(1.0, 1.08), lt="BILL MERRYFIELD · RESEARCH SCIENTIST, ENVIRONMENT CANADA"))
+add(WT("2.3", "has arrived", lead=0.4), lambda st: QUOTE("has arrived unusually early", "Bill Merryfield, on El Niño’s warming influence", "Research scientist, Environment Canada · CBC News, December 8, 2026", "cgy16c", size=92, t=0.25, t_who=0.5))
 add(WT("2.3", "a main cause"), lambda st: Geo("canada", [(0, 59, -97, 6700), (6, 58.5, -97, 6400)], marks=allcity(nov, 0.2, 0.12), title="NOVEMBER 2026", sub="Compared with normal", credit="Data: Environment Canada airport records, November 2026, against the 1991–2020 normal · analysis: True West Canada"))
-add(P("2.4"), lambda st: Brutal(WT("2.4", "seven days in a row") - st, WT("2.4", "at least ten degrees") - st))
+add(P("2.4"), lambda st: PH("regina", z=(1.0, 1.09), over=caption([(WT("2.4", "picture a brutal") - st, "PICTURE A BRUTAL WEEK", 110, CREAM)])))
+add(WT("2.4", "seven days in a row", lead=0.45), lambda st: Brutal(0.35, WT("2.4", "at least ten degrees") - st))
 add(WT("2.4", "in an ordinary winter"), lambda st: Odds(0.3, WT("2.4", "in a strong el nino") - st))
 add(P("2.5"), lambda st: PH("trail", z=(1.0, 1.09), dark=0.35, over=caption([(WT("2.5", "real protection") - st, "REAL PROTECTION.", 120, CREAM), (WT("2.5", "it just isn't") - st, "NOT A GUARANTEE.", 120, AMBER)])))
 
@@ -80,7 +82,7 @@ add(P("3.4"), lambda st: PH("ice98b", fit=0.70, z=(1.0, 1.05), over=caption([(0.
 add(WT("3.4", "millions of people"), lambda st: PH("pylon", z=(1.0, 1.12), c1=(.6, .4), dark=0.12, over=caption([(0.25, "MILLIONS WITHOUT POWER", 110, CREAM)])))
 add(P("3.5"), lambda st: Geo("canada", [(0, 56, -98, 6900), (7, 54, -98, 6000)], title="JANUARY 5–11, 1998", sub="Compared with normal", credit="Data: Environment Canada airport records, via NOAA · normal 1991–2020 · analysis: True West Canada", marks=
     [chip(n, CD["split"][n], WT("3.5", "deep cold") - st + i*0.14, side=s) for i, (n, s) in enumerate((("Edmonton", "t"), ("Calgary", "b"), ("Saskatoon", "r")))] + [chip(n, CD["split"][n.replace("é", "e")], WT("3.5", "the ice storm") - st + i*0.14, side=s, dx=x) for i, (n, s, x) in enumerate((("Ottawa", "t", -62), ("Montréal", "r", 0), ("Toronto", "l", 0)))]))
-add(P("3.6"), lambda st: _e98(0.0, legs=((0.9, 0.72), (WT("3.6", "as if january") - st, 1.0)), notes=((0.9, "1998-01-10", -40, "January: −6°", V.COLD, 0, 0, "mm"), (WT("3.6", "four degrees") - st, "1998-02-14", 6.5, "February: +4°", V.WARM, 0, 0, "mm"))))
+add(P("3.6", -0.45), lambda st: _e98(0.0, legs=((0.9, 0.72), (WT("3.6", "as if january") - st, 1.0)), notes=((0.9, "1998-01-10", -40, "January: −6°", V.COLD, 0, 0, "mm"), (WT("3.6", "four degrees") - st, "1998-02-14", 6.5, "February: +4°", V.WARM, 0, 0, "mm"))))
 
 # ================================================================ 4 January 2024
 add(P("4.0", 0.4), lambda st: PH("edmsky", z=(1.0, 1.10), c0=(.45, .5), c1=(.55, .5), lt="EDMONTON"))
@@ -94,7 +96,7 @@ add(WT("4.3", "demand dropped"), lambda st: PH("night", z=(1.0, 1.10), over=capt
 _e24 = lambda *a, **k: Daily("edm24", "EDMONTON, WINTER 2023–24", "Daily average temperature", *a, **k)
 add(P("4.4"), lambda st: _e24(0.1, legs=((WT("4.4", "it was the warmest") - st - 0.7, 1.0),)))
 add(WT("4.4", "it was the warmest"), lambda st: BIG("+5.2 °C", "Winter 2023–24: the warmest on record in Canada", "cgy16c", t=(WT("4.4", "more than five") - st, 0.2), sub="Compared with average · Environment Canada, reported by CBC News"))
-add(WT("4.4", "a record warm winter"), lambda st: _e24(0.0, legs=((0.05, 1.0),), notes=((WT("4.4", "minus forty five") - st, "2024-01-13", -36, "−45.9 at its coldest", "#7A3FC0", 70, 0, "lm"),)))
+add(WT("4.4", "a record warm winter"), lambda st: _e24(0.0, legs=((0.05, 1.0),), notes=((WT("4.4", "minus forty five") - st, "2024-01-13", -36, "Overnight low: −45.9", "#7A3FC0", 70, 0, "lm"),)))
 
 # ================================================================ 5 the January window
 add(P("5.0", 0.35), lambda st: PH("sundogs", z=(1.0, 1.09), dark=0.1, over=caption([(0.35, "JUST BAD LUCK?", 130, CREAM)])))
@@ -103,7 +105,7 @@ add(WT("5.0", "we checked every"), lambda st: Window(0.2, WT("5.0", "five of the
 add(P("5.1"), lambda st: Window(-9, -9, -9, 0.3))
 add(WT("5.1", "but it does tell you"), lambda st: CalJan(0.1, WT("5.1", "the first two weeks") - st))
 add(P("5.2"), lambda st: Runs("run26", "NOAA’S FORECAST FROM DECEMBER 23, 2026", 1, WT("5.2", "noaa runs") - st, 4.5, WT("5.2", "only one") - st))
-add(P("5.3"), lambda st: PH("cgy16a", z=(1.0, 1.07)))
+add(P("5.3"), lambda st: PH("end", z=(1.0, 1.08)))
 add(P("5.4", 0.4), lambda st: Runs("run23", "THE SAME FORECAST FROM DECEMBER 23, 2023", 3, 0.5, 4.0, WT("5.4", "three out of") - st))
 add(WT("5.4", "twenty days later"), lambda st: PH("bench", z=(1.10, 1.0), dark=0.38, over=caption([(0.15, "20 DAYS LATER", 80, CREAM), (WT("5.4", "minus forty five") - st, "−45.9", 260, AMBER)])))
 add(P("5.5"), lambda st: Backtest(0.3, WT("5.5", "january fourth") - st, WT("5.5", "that was one week") - st, WT("5.5", "twenty five of its") - st))
@@ -113,10 +115,11 @@ add(WT("5.6", "if it comes"), lambda st: BIG("1 WEEK", "about how much warning y
 # ================================================================ 6 the polar vortex
 _cv = "Wind at 10 hPa, about 30 km up: NOAA GEFS analysis, 23 Dec 2026 (public domain) · map: True West Canada, Natural Earth"
 add(P("6.0", 0.4), lambda st: Wind("pv", [(0, 74, -95, 9500), (WT("6.0", "the polar vortex") - st + 1.5, 86, -100, 14800), (12.5, 87, -100, 13200)], lo=80, hi=280, title="THE POLAR VORTEX", sub="The real wind about 30 km up, December 23, 2026", t_title=WT("6.0", "the polar vortex") - st, credit=_cv, marks=[dict(lat=89.9, lon=-95, name="North Pole", t=WT("6.0", "above the arctic") - st, col=AMBER, side="r"), dict(kind="text", lat=78, lon=60, name="COLDEST AIR", size=54, t=WT("6.0", "the coldest air") - st, fill="#FFFFFF")]))
-add(P("6.1"), lambda st: QUOTE("the Godzilla El Niño meeting the frigid polar vortex", "David Phillips", "Environment Canada’s longtime climatologist, to CBC News", "yukon2", size=84, t=WT("6.1", "the godzilla") - st, t_who=0.4))
+add(P("6.1"), lambda st: PH("yukon2", z=(1.0, 1.08), lt="DAVID PHILLIPS · ENVIRONMENT CANADA’S LONGTIME CLIMATOLOGIST"))
+add(WT("6.1", "the godzilla", lead=0.4), lambda st: QUOTE("the Godzilla El Niño meeting the frigid polar vortex", "David Phillips", "Environment Canada’s longtime climatologist, to CBC News", "yukon2", size=84, t=0.25, t_who=0.6))
 add(P("6.2"), lambda st: Wind("pv", [(0, 86, -100, 13000), (6, 80, -120, 9000)], lo=80, hi=280, title="DECEMBER 23, 2026", credit=_cv, extra=lambda g, im, t, dur: put(im, boxed("155 km/h", BLACK, 150, CREAM, "#0A1524", pad=(44, 6), alpha=225), W/2, H - 240, fade(t, WT("6.2", "a hundred and fifty") - st))))
 add(WT("6.2", "none of noaa's"), lambda st: VortexRuns(0.2, WT("6.2", "but by the") - st, WT("6.2", "fifteen of them") - st))
-add(P("6.3"), lambda st: Wind("pvb", [(0, 82, -95, 14500), (6.5, 78, -95, 12000)], lo=80, hi=270, title="A BROKEN VORTEX", sub="One of NOAA’s 15 runs, forecast for January 26, 2027", credit="Wind at 10 hPa in one NOAA GEFS run (member 26) started 23 Dec 2026 (public domain) · a forecast, not an observation · map: True West Canada", extra=lambda g, im, t, dur: put(im, boxed("Does Canada freeze when it breaks?", BLACK, 70, CREAM, "#0A1524", pad=(36, 8), alpha=228), W/2, H - 190, fade(t, WT("6.3", "when the vortex breaks") - st))))
+add(P("6.3"), lambda st: Wind("pvb", [(0, 82, -95, 14500), (6.5, 78, -95, 12000)], lo=80, hi=270, title="A BROKEN VORTEX", sub="One of the 15 runs that break it, for January 26, 2027", credit="Wind at 10 hPa in one NOAA GEFS run (member 26) started 23 Dec 2026 (public domain) · a forecast, not an observation · map: True West Canada", extra=lambda g, im, t, dur: put(im, boxed("Does Canada freeze when it breaks?", BLACK, 70, CREAM, "#0A1524", pad=(36, 8), alpha=228), W/2, H - 190, fade(t, WT("6.3", "when the vortex breaks") - st))))
 add(P("6.4"), lambda st: Breaks(0.3, WT("6.4", "on the prairies") - st, WT("6.4", "in ontario") - st, step=(WT("6.4", "on the prairies") - st - 1.0)/36, t_pr2=WT("6.4", "the six weeks that followed") - st + 0.5, t_d=WT("6.4", "less than one degree") - st, t_no=WT("6.4", "there was no difference") - st))
 add(P("6.5"), lambda st: TwoVortex(0.3, WT("6.5", "in twenty twenty") - st, WT("6.5", "on january sixteenth") - st))
 add(P("6.6"), lambda st: PH("yukon", z=(1.0, 1.09), dark=0.15, over=caption([(WT("6.6", "worth watching") - st, "WORTH WATCHING", 110, CREAM), (WT("6.6", "it isn't worth") - st, "NOT WORTH PANICKING OVER", 110, AMBER)])))
@@ -130,7 +133,7 @@ add(P("7.2"), lambda st: PH("cgy16b", z=(1.0, 1.08), lt="CALGARY, JANUARY 2016")
 add(WT("7.2", "that year the cold"), lambda st: TempMap("201602", [(0, 56, -90, 4600), (WT("7.2", "toronto fell") - st, 46.4, -79, 2300), (12, 45.3, -77.5, 1800)], [(0, D(2016, 2, 11)), (WT("7.2", "toronto fell") - st, D(2016, 2, 13, 13)), (12, D(2016, 2, 14, 13))], leg=False, marks=[
     chip("Toronto", "−26.3", WT("7.2", "minus twenty six") - st, side="l", sub="February 13"), chip("Montréal", "−27.6", WT("7.2", "minus twenty eight") - st, side="r", sub="February 14"), chip("Ottawa", "−29.6", WT("7.2", "minus thirty") - st, side="t", sub="February 14")]))
 add(P("7.3"), lambda st: Outlook([(0, 60, -96, 6900), (WT("7.3", "above ninety") - st, 53.5, -74, 3500), (WT("7.3", "in southern alberta") - st - 0.4, 53.5, -74, 3400), (WT("7.3", "fifty to seventy") - st, 51.8, -112, 2300), (17.5, 51.6, -112, 1950)], t_leg=0.5, title="CHANCE OF A WARMER WINTER", marks=[
-    dict(kind="text", lat=52.6, lon=-72.5, name="OVER 90%", size=110, t=WT("7.3", "above ninety") - st, out=WT("7.3", "in southern alberta") - st, fill="#FFFFFF"), chip("Calgary", "50–70%", WT("7.3", "fifty to seventy") - st, side="r", col="#0F1C2E", sub="southern Alberta", k=1.25)]))
+    dict(kind="text", lat=52.6, lon=-72.5, name="OVER 90%", size=110, t=WT("7.3", "above ninety") - st, out=WT("7.3", "in southern alberta") - st, fill="#FFFFFF"), dict(lat=50.7, lon=-113.2, name="Southern Alberta", val="50–70%", t=WT("7.3", "fifty to seventy") - st, side="r", col="#0F1C2E", k=1.35)]))
 add(P("7.4"), lambda st: PH("vanrain", z=(1.0, 1.10), over=caption([(WT("7.4", "a wetter winter") - st, "B.C. SOUTH COAST", 60, AMBER), (WT("7.4", "a wetter winter") - st + 0.2, "WETTER", 130, CREAM), (WT("7.4", "with more rain") - st, "More rain than snow at low elevations", 56, CREAM)])))
 add(WT("7.4", "drier weather in"), lambda st: PH("chinook", z=(1.0, 1.10), c1=(.55, .55), dark=0.30, over=caption([(0.2, "ALBERTA, PARTS OF SASKATCHEWAN AND MANITOBA", 56, AMBER), (0.35, "DRIER", 130, CREAM), (WT("7.4", "with more thaws") - st, "With more thaws", 56, CREAM)])))
 add(WT("7.4", "and in atlantic canada"), lambda st: PH("atlantic", z=(1.0, 1.10), over=caption([(0.2, "ATLANTIC CANADA", 60, AMBER), (WT("7.4", "more time near") - st, "NEAR FREEZING", 130, CREAM), (WT("7.4", "which can mean") - st, "Snow, rain or freezing rain", 56, CREAM)])))

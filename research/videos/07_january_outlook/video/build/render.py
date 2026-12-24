@@ -7,6 +7,7 @@ import vis
 from vis import fade, ease, cached, paste, T, INK2
 import shots as S
 XF = 0.35
+TRIM = 33      # frames cut from the start (1.1 s of silence)
 SH = S.build(); STARTS = [v._start for v in SH]; TOTAL = S.TOTAL; NFR = int(round(TOTAL * FPS))
 def lt_tile(text):
     def mk():
@@ -45,15 +46,15 @@ def final():
     outdir = SP + "/parts"; P = 300; n = (NFR + P - 1)//P
     with open(outdir + "/list.txt", "w") as f: f.write("".join(f"file 'part{k:03d}.mp4'\n" for k in range(n)))
     out = REPO + "/january_outlook_1080p.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", outdir + "/list.txt", "-i", SP + "/final_audio.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out], check=True); print("wrote", out)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", outdir + "/list.txt", "-ss", f"{TRIM/FPS:.4f}", "-i", SP + "/final_audio.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest", out], check=True); print("wrote", out)
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "full"
     if mode == "stills":
         os.makedirs(SP + "/stills", exist_ok=True); end = "end" in sys.argv; part = next((a[4:] for a in sys.argv if a.startswith("part")), None); ts = [(None, float(x)) for x in sys.argv[2:] if x.replace(".", "").isdigit()] or [(i, (v._end - XF - 0.35) if end else v._start + 0.6*(v._end - v._start)) for i, v in enumerate(SH)]
         if part: a, b = map(int, part.split("/")); ts = ts[a::b]
-        for i, Tm in ts: frame_at(Tm).resize((960, 540), Image.LANCZOS).save(f"{SP}/stills/{'e' if end else 'm'}_{(i if i is not None else 0):02d}_{Tm:06.1f}.jpg", quality=88)
+        for i, Tm in ts: frame_at(Tm).resize((960, 540), Image.LANCZOS).save(f"{SP}/{os.environ.get("STILLS", "stills")}/{'e' if end else 'm'}_{(i if i is not None else 0):02d}_{Tm:06.1f}.jpg", quality=88)
         print(len(ts), "stills"); sys.exit()
     if mode == "join": final(); sys.exit()
-    nproc = int(sys.argv[2]) if len(sys.argv) > 2 else 4; outdir = SP + "/parts"; os.makedirs(outdir, exist_ok=True); P = 300; J = [(n, n*P, min(NFR, (n+1)*P)) for n in range((NFR + P - 1)//P)]
+    nproc = int(sys.argv[2]) if len(sys.argv) > 2 else 4; outdir = SP + "/parts"; os.makedirs(outdir, exist_ok=True); P = 300; J = [(n, n*P if n else TRIM, min(NFR, (n+1)*P)) for n in range((NFR + P - 1)//P)]
     if len(sys.argv) > 3: J = [j for j in J if any(a*FPS < j[2] and b*FPS > j[1] for a, b in (map(float, x.split("-")) for x in sys.argv[3].split(",")))]      # only the pieces that contain these times
     procs = [Process(target=worker, args=(k, J[k::nproc], outdir)) for k in range(nproc)]; [p.start() for p in procs]; [p.join() for p in procs]; assert all(p.exitcode == 0 for p in procs); final()

@@ -14,9 +14,9 @@ if mode == "sync":
     for s in T["sections"][a::b]:
         W = T["words"][str(s["n"])]; P = [p for p in T["paragraphs"] if p["section"] == s["n"]]; H = []
         for p in P:
-            t0 = max(0, p["start"] - 0.3); st = r.create_stream(); st.accept_waveform(sr, x[int(t0*sr):int((p["end"] + 0.5)*sr)]); r.decode_stream(st); cur = None
+            t0 = max(0, p["start"] - 0.3); st = r.create_stream(); st.accept_waveform(sr, x[max(0, int((t0 - 1.1)*sr)):int((p["end"] - 0.6)*sr)]); r.decode_stream(st); cur = None
             for tok, t in zip(st.result.tokens, st.result.timestamps):
-                if tok.startswith(" ") or cur is None: cur = [tok.strip(), t0 + t]; H.append(cur)
+                if tok.startswith(" ") or cur is None: cur = [tok.strip(), max(t0, 1.1) + t]; H.append(cur)
                 else: cur[0] += tok
         A, B = [n(q[0]) for q in W], [n(q[0]) for q in H]; tot += len(A)
         for i, j, k in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
