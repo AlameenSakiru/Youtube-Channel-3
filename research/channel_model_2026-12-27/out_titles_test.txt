@@ -1,0 +1,24 @@
+574 videos from 34 weather channels with 5+ videos
+
+Whole country: 'Canada' in the title                 YES 385 videos, typical    556, 20K+  12%, against own channel 1.04x
+                                                     no  189 videos, typical    327, 20K+   8%, against own channel 0.93x
+Only one region or city named                        YES 189 videos, typical    327, 20K+   8%, against own channel 0.93x
+                                                     no  385 videos, typical    556, 20K+  12%, against own channel 1.04x
+About the season (winter, January, El Nino, vortex)  YES 267 videos, typical    612, 20K+  14%, against own channel 1.05x
+                                                     no  307 videos, typical    291, 20K+   7%, against own channel 0.95x
+Storm alert, warning, 'don't travel'                 YES 229 videos, typical    210, 20K+   8%, against own channel 1.00x
+                                                     no  345 videos, typical    612, 20K+  12%, against own channel 1.00x
+Hype word in capitals (INSANE, DANGEROUS...)         YES  74 videos, typical    672, 20K+  14%, against own channel 1.00x
+                                                     no  500 videos, typical    449, 20K+  10%, against own channel 1.00x
+No capitals, no emoji: calm title                    YES 443 videos, typical    392, 20K+  10%, against own channel 1.00x
+                                                     no  131 videos, typical    660, 20K+  11%, against own channel 1.00x
+Something just changed ('just', 'about to')          YES 154 videos, typical  1,800, 20K+  22%, against own channel 1.60x
+                                                     no  420 videos, typical    368, 20K+   6%, against own channel 0.89x
+Question title                                       YES 168 videos, typical    361, 20K+   6%, against own channel 0.90x
+                                                     no  406 videos, typical    525, 20K+  12%, against own channel 1.00x
+Has a number                                         YES 254 videos, typical    231, 20K+   3%, against own channel 0.97x
+                                                     no  320 videos, typical    769, 20K+  17%, against own channel 1.05x
+Emoji or warning sign                                YES  75 videos, typical    741, 20K+  12%, against own channel 1.00x
+                                                     no  499 videos, typical    404, 20K+  10%, against own channel 1.00x
+Compares with a past year (1998, 2010...)            YES  24 videos, typical    575, 20K+   4%, against own channel 0.73x
+                                                     no  550 videos, typical    457, 20K+  11%, against own channel 1.00x

@@ -1,0 +1,34 @@
+574 videos, 34 channels
+'Something just changed'                                   better in 18 of 23 channels
+Hype word in capitals                                      better in 6 of 14 channels
+Season topic                                               better in 18 of 28 channels
+'Canada' in the title                                      better in 12 of 23 channels
+No number                                                  better in 14 of 23 channels
+Not a question                                             better in 10 of 18 channels
+Season + 'Canada' + 'just changed'                         better in 12 of 17 channels
+
+channel by channel, 'something just changed' against its other videos:
+   Kyle's Forecasts             208,000 ( 3) against   22,500 ( 8)
+   Jet Stream Canada             59,000 ( 5) against    3,600 (13)
+   IsobarWeatherCanada           50,500 ( 4) against    8,400 (24)
+   True Latitude                 37,050 ( 2) against    4,050 (18)
+   Isobar Report                 31,650 ( 4) against    1,200 ( 9)
+   Crazy Weather Canada          15,000 ( 5) against    2,200 (21)
+   Canada on Alert               11,000 (11) against    5,800 ( 2)
+   Canada Weather Watch           8,550 (18) against    3,200 ( 9)
+   Windchill Weather Canada       5,700 ( 5) against      521 (16)
+   Canada Weaport                 4,400 (13) against      407 (17)
+   Canada Weather Now             2,800 ( 7) against      569 (18)
+   Boreal Weather                 2,450 ( 4) against    4,950 ( 4)
+   Canada Weather Today           1,000 ( 7) against       56 (17)
+   Weather Velocity USA             651 ( 6) against      179 (10)
+   Cinaika Weather                  480 ( 2) against      497 (15)
+   Nexa Weather Canada              376 ( 2) against        6 (20)
+
+All                                                            574 videos, 34 channels | typical     463 | 20K+  10% | 100K+   2%
+Season + Canada                                                200 videos, 29 channels | typical     636 | 20K+  16% | 100K+   3%
+Season + Canada + just changed                                  72 videos, 22 channels | typical   3,800 | 20K+  28% | 100K+   7%
+  ...and no number, no question                                 52 videos, 16 channels | typical   5,250 | 20K+  31% | 100K+   8%
+  ...and calm (no capitals, no emoji)                           41 videos, 15 channels | typical   4,500 | 20K+  32% | 100K+   5%
+  ...and with capitals or emoji                                 11 videos,  6 channels | typical   6,000 | 20K+  27% | 100K+  18%
+Season + Canada, nothing 'just changed'                        128 videos, 27 channels | typical     526 | 20K+   9% | 100K+   1%

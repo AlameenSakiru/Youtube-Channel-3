@@ -1,0 +1,80 @@
+2974 videos seen; 1627 independent, English, about Canada, 4+ minutes, 1+ day old
+Everything about Canada (baseline)                             1149 channels | got a hit  32% | over 5,000  43% | typical best   1,542 | 1627 videos, typical   2,753
+Roads, bridges, trains: all                                     207 channels | got a hit  20% | over 5,000  30% | typical best     448 | 271 videos, typical     446
+Roads...: 'why/how' title                                        61 channels | got a hit  13% | over 5,000  20% | typical best     297 |  95 videos, typical     416
+Roads...: 'why/how' title, 5 to 15 minutes                       26 channels | got a hit   4% | over 5,000  12% | typical best     146 |  42 videos, typical     251
+Roads...: other titles                                          151 channels | got a hit  23% | over 5,000  33% | typical best     615 | 176 videos, typical     510
+Any place: title starts with Why, 5 to 15 minutes               102 channels | got a hit  16% | over 5,000  24% | typical best     130 | 133 videos, typical     259
+Any place: title starts with Why, over 15 minutes                84 channels | got a hit  23% | over 5,000  35% | typical best   1,410 | 104 videos, typical   1,549
+Any place: 'shocking / insane / no one expected' titles         110 channels | got a hit  29% | over 5,000  42% | typical best   1,736 | 145 videos, typical   2,027
+Lists (10 towns, 15 places...)                                  108 channels | got a hit  31% | over 5,000  44% | typical best   3,654 | 158 videos, typical   3,665
+
+Roads why/how, short
+     253,146  Northbound Geo               Why BC Can't Keep the Coquihalla Open
+       5,627  Next Build                   Why Vancouver Island Still Has No Bridge
+       5,306  Northern Cities              How Calgary Is Slowly Turning Into Canada's Next Skyscraper City
+       4,950  Northern Build               Why Cargo Is Skipping America for a Canadian Port With 23-Foot Tides
+       1,557  Waypoint Atlas               Why Is Canada's Main Highway Still Two Lanes Through Northern Ontario?
+       1,357  Mapping With Mackenzie       Why Canada Built a Second Tunnel Under Rogers Pass
+         752  Construction Season          Why Canada Has Only One Road Between East and West
+         434  Canuck Daily                 Why Building a Highway Across Canada Was Nearly Impossible   #transcanadahighway
+         271  Whispering Dawn              Why Ottawa and Gatineau Can't Add a Bridge
+         231  Against The Elements         How Canada Built the Impossible 250-Mile Ice Road That Turned Lakes Into Highway
+         162  Canada's Hidden Latitude     Why Did Canada Pay for a Bridge Into Michigan?
+         161  Epic Engineering             How Canada Built the Impossible 13 km Bridge Across a Frozen Sea (Confederation 
+         147  Travel Secrets Unlocked      How People Live in Nunavut | No Road In or Out
+         146  CFAX 1070                    Why B.C. business is fighting for more ferry funding as BC Ferries says 40% more
+         108  The Forgotten North          Why Canada Can't Build a Bridge to Newfoundland
+          89  GeoParadox                   Why No One Can Build a Bridge to Newfoundland
+          59  Tiny Answers                 Why Canada Has No Bridge to Vancouver Island
+          56  True North Build             How Alberta's New Railway Could Connect Canada's Next Megaregion
+          43  SIDEWALK                     How Toronto Built a Traffic Trap It Can't Escape
+          25  Mega Builds Universe         Why Canada Can’t Build a Bridge to Vancouver Island
+          11  WKU _ Stories                Why BC Can't Keep the Sea-to-Sky Open (One Road, No Way Out)
+           9  Brainrot States              Why Toronto Can't Stop Rebuilding the Gardiner Expressway
+           6  Hidden Geography             Why Canada Wants a Major Port in a Town You Can't Drive To
+           6  WkU                          Why Vancouver Can't Replace a 67-Year-Old Tunnel (Bridge, Tunnel, Bridge)
+           6  Mega Projects Illustrated    How Canada’s Confederation Bridge Handles Moving Ice
+           3  LinguaMundo                  Why North Vancouver Still Has No SkyTrain
+
+Any place, starts with Why, short
+     584,219  Slow Fuse                    Why Hudson Bay Makes No Sense
+     360,876  UNEVEN EARTH                 Why Canada Is Empty
+     253,146  Northbound Geo               Why BC Can't Keep the Coquihalla Open
+     226,560  Dominion Loyalist            Why Canada's Best Soldiers Stay Corporals. Or Quit.
+     115,595  Alberta Hometowns            Why Tiny Nanton, Alberta Keeps a WWII Lancaster Bomber
+     113,237  Geonomics                    Why the World Suddenly Wants Canada's Debt
+      71,103  Punch Clock                  What Went On in Every 1970s BC Logging Camp (You'd Be Fired for It Now)
+      61,975  Caleb Chan                   Why Living In Canada Is Impossible
+      48,117  Fact Quickie                 Why Canada Makes Its Engineers Swear a Secret Oath
+      44,573  KNOT THEORY                  Why Spain's New Frigate Hit the Water Before Canada's Destroyer
+      43,570  지식부장관                        Why Canada Should Be Grateful to South Korea
+      40,409  True North Defence           Why Canada's Next Warship Is More Important Than People Think
+      31,216  Mega Stadiums and Mega Stadi Why WHITECAPS Could LEAVE VANCOUVER Over a STADIUM
+      29,157  Countries in Frame           Why Ontario’s Geography Breaks Every Rule of Scale
+      28,984  Canadian War Machine         Why Canada Can't Decide Between the F-35 and the Gripen
+      21,131  The Map Knows                Why Is There No City on Hudson Bay?
+      16,383  Flight Ledger                Why Canada REFUSED to Let This Soviet Biplane Fly
+      12,571  Paper Skylines Mapping       Why Driving Across Canada Is 10x Harder Than Australia
+      10,571  OceanLab                     Why Can't Lake Ontario Get Its Salmon Back?
+       9,626  Northern Cities              How Calgary Is Slowly Turning Into Canada's Next Skyscraper City
+       8,184  Knightley Talk               Why Japan & Korea Are Dumping The Panama Canal For Canada's 9-Day Port
+       6,372  The map’s version            Why Canada is secretly 2 countries (The failed Assimilation of  French Canada)🇨🇦
+       5,627  Next Build                   Why Vancouver Island Still Has No Bridge
+       5,364  Beloved Canada               Why Nobody Wants to Live in Whistler Canada Anymore
+       4,950  Northern Build               Why Cargo Is Skipping America for a Canadian Port With 23-Foot Tides
+       4,869  Hidden Canada                Why Canada Emptied an Entire Village Before the Ground Collapsed
+       3,954   Wildacre Atlas              Why Almost Nobody Lives in Alberta's Peace River Country (And Why Off-Gridders L
+       3,336  Ponder Pocket                Why Is the Canadian Side of Lake Erie So Empty?
+       2,990  SoThatsWhyMaps               Why Is Victoria the Capital of BC and Not Vancouver?
+       2,250  Between The Maps             Why Canada Suddenly Allowed China's EVs
+       1,954  The Odd World                Why Canada Is Still Insanely Well Designed
+       1,661  Nobody Built It              Why You Still Can't Drive to Vancouver Island
+       1,557  Waypoint Atlas               Why Is Canada's Main Highway Still Two Lanes Through Northern Ontario?
+       1,422  Hudson Bay Finance and Why P Why Almost Nobody in Canada Took the 10-Year Mortgage
+       1,357  Mapping With Mackenzie       Why Canada Built a Second Tunnel Under Rogers Pass
+         752  Construction Season          Why Canada Has Only One Road Between East and West
+         652  Nuvelith                     Why Canada Is Building a $5.9 Billion Island Off Vancouver
+         569  Dreaming North               Why Montreal Can't Get Rid Of Its Orange Cones
+         488  NorthFinds                   Why Canada Is Basically Empty
+         478  Data Dossier                 Why Canada's Richest NHL Teams Can't Buy a Stanley Cup

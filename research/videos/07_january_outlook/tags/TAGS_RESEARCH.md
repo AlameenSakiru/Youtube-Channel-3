@@ -31,5 +31,5 @@ The views belong to other channels. They show where the audience is, not what th
 
 ## Limits
 - YouTube doesn't publish search volumes. "Suggested often and high up" is a stand-in.
-- We can't see which tags rival videos use.
+- Rival videos' tags were not checked. YouTube doesn't display them, but they are in each video page's code (we read them for videos 3 and 4).
 - YouTube's help page on tags could not be opened from here; that it ranks title, thumbnail and description above tags comes from a search summary of that page.
