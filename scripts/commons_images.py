@@ -1,6 +1,6 @@
 """List files (with licence) in Wikimedia Commons categories, politely. Usage: commons_images.py out.json "Category:A" "Category:B" ..."""
 import requests, json, time, html, re, sys
-UA = {"User-Agent": "TrueWestCanadaResearch/1.0 (https://github.com/AlameenSakiru/Youtube-Channel-3; one-off documentary research)"}
+UA = {"User-Agent": "DocumentaryResearch/1.0 (one-off media lookup for a documentary; polite, low volume)"}
 API = "https://commons.wikimedia.org/w/api.php"
 time.sleep(60)  # back off after an earlier 429 before sending anything
 out = {}

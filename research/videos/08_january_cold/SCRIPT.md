@@ -21,8 +21,8 @@
 
 ## 0. THE ANSWER
 
-**VISUAL:** Real satellite clouds cross Canada for two seconds, then the whole map floods with warm colours from coast to coast. Alberta and Saskatchewan flicker between warm and icy blue, like a coin turning. Then 31 small moving maps; six have a blue patch, and the blue drains out of all six. On "a night", one second of Edmonton's lights flickering.
-**ON-SCREEN:** `A COLD WEEK IN ANY OF 13 CITIES, JANUARY 1–10 · FORECAST OF DEC 24: 6 OF 31 · DEC 26: 0 OF 31`
+**VISUAL:** Real satellite clouds cross Canada for two seconds, then the whole map floods with warm colours from coast to coast. Alberta and Saskatchewan flicker between warm and icy blue, like a coin turning. Then 31 small moving maps; six light up, and two days later none do. On "a night", Edmonton's lights flicker.
+**ON-SCREEN:** `ALBERTA + SASKATCHEWAN, and the northeast corner of B.C.` (Fort St. John 15 of 31, Fort Nelson 18) and `A COLD WEEK IN ANY OF 13 CITIES, JANUARY 1–10 · FORECAST OF DEC 24: 6 OF 31 · DEC 26: 0 OF 31`
 
 Canada's January just lost its cold start. / And after that, real cold is a coin flip in one part of the country: Alberta and Saskatchewan.
 
@@ -35,7 +35,7 @@ Canada's January just lost its cold start. / And after that, real cold is a coin
 ## 1. THE CLIMB
 
 **VISUAL:** One tall board, 13 rungs, 31 dots each. The camera climbs it. At each rung it dives into the real place for two or three seconds: moving footage or the forecast map running forward, with the city's name. Then back to the board, one rung higher.
-**ON-SCREEN:** `ONE COLD WEEK BY THE END OF JANUARY = 7 DAYS, 5 °C OR MORE BELOW NORMAL` and, rung by rung, the city, its odds and its dots: `HALIFAX 0 OF 31 · ST. JOHN'S 0 · VANCOUVER 1 · TORONTO 2 · YELLOWKNIFE 2 · MONTRÉAL 3 · OTTAWA 4 · WINNIPEG 5 · WHITEHORSE 8 · EDMONTON 10 · CALGARY 12 · REGINA 15 · SASKATOON 16`. In the corner the whole time: `NOAA FORECAST OF DEC 27, 2026` (or the newest one when we publish). On the subscribe line: `SUBSCRIBE · YOUR CITY'S ODDS, UPDATED`. Small print beside a rung, never spoken: `MONCTON, CHARLOTTETOWN, SYDNEY: LIKE HALIFAX · VICTORIA, NANAIMO, KELOWNA, KAMLOOPS: LIKE VANCOUVER · HAMILTON, LONDON, WINDSOR: LIKE TORONTO · QUEBEC CITY, SHERBROOKE: LIKE MONTRÉAL · KINGSTON: LIKE OTTAWA · BRANDON: LIKE WINNIPEG · GRANDE PRAIRIE: LIKE EDMONTON · RED DEER, LETHBRIDGE, MEDICINE HAT: LIKE CALGARY · MOOSE JAW: LIKE REGINA · PRINCE ALBERT: LIKE SASKATOON`
+**ON-SCREEN:** `ONE COLD WEEK BY THE END OF JANUARY = 7 DAYS, 5 °C OR MORE BELOW NORMAL` and, rung by rung, the city, its odds and its dots: `HALIFAX 0 OF 31 · ST. JOHN'S 0 · VANCOUVER 1 · TORONTO 2 · YELLOWKNIFE 2 · MONTRÉAL 3 · OTTAWA 4 · WINNIPEG 5 · WHITEHORSE 8 · EDMONTON 10 · CALGARY 12 · REGINA 15 · SASKATOON 16`. In the corner the whole time: `NOAA FORECAST OF DEC 27, 2026` (or the newest one when we publish). On the subscribe line: `SUBSCRIBE · YOUR CITY'S ODDS, UPDATED`. Each town outside the 13 gets its own number on the board of towns at the end (`data/other_places.py`); nothing is shown as "like" another city.
 
 What counts is one cold week before the end of January. Seven days, at least five degrees below normal.
 
@@ -94,7 +94,7 @@ The next evening, at six forty-four, an emergency alert went out across Alberta:
 ## 4. OUR CALL
 
 **VISUAL:** The whole map again, running forward from January 1 to 30. Then the finished board, all 13 cities, held long enough to find yours.
-**ON-SCREEN:** `ALL 13 CITIES, CHANCE OF A COLD WEEK IN JANUARY` and `FOR WARNINGS WHERE YOU ARE: WEATHER.GC.CA`
+**ON-SCREEN:** `FIND YOUR TOWN`: 78 places with their own number out of 31. The warning line (weather.gc.ca) is in the description.
 
 Nobody can tell you the exact weather three weeks out. That's why these are odds, and not promises.
 

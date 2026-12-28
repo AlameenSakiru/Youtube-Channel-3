@@ -1,6 +1,6 @@
 # Video 5: Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip — research
 
-**Status, 28 December 2026:** script rewritten after three blind reads, and checked (`SCRIPT.md`, 59 checks in `data/check_script.py`, all good). Waiting for a yes on the new title, then the voice recording. **Target:** publish 30 December.
+**Status, 28 December 2026:** script rewritten after three blind reads, and checked (`SCRIPT.md`, 59 checks in `data/check_script.py`, all good). The new title was approved on 28 December. Waiting for the voice recording; the pictures, music, description and captions are built (`video/build/`). **Target:** publish 30 December.
 
 ## The story in one paragraph
 On 24 December, 6 of NOAA's 31 forecasts still brought a cold week to at least one of our 13 cities between 1 and 10 January. By 26 December none did: January lost its cold start. The rest of the month is a ladder, from zero in Halifax and St. John's to about half in Regina and Saskatoon. A brutal week shows up in only 3 of 31, so a deep freeze is **not** the forecast.
@@ -8,10 +8,16 @@ On 24 December, 6 of NOAA's 31 forecasts still brought a cold week to at least o
 ## Correction: why the title changed (28 December)
 The first title was "Canada's January Forecast Just Lost Its Cold, Except in One Place". It said more than the data. The change is real only for **the first ten days**. For the whole month the odds barely moved: a cold week in any of the 13 cities by 25 January showed up in 20, 17, 18, 15, 16 and 19 of 31 forecasts from 22 to 27 December, and in 13, 13, 11, 8, 7 and 12 of 31 outside Alberta and Saskatchewan. So the title now claims only the lost **cold start**.
 
+## Checks made while building the maps (28 December)
+- **Northeast B.C. is a coin flip too:** Fort Nelson 18 of 31, Fort St. John 15 (model error there is larger: spread 3.1 and 1.8 °C). The spoken lines stay true, because they are about "our thirteen cities", but the map shows that corner blue and the screen names it. By province, the average chance is highest in Saskatchewan (12.7 of 31) and Alberta (10.6), then B.C. (8.6), Yukon (6.2), Manitoba (6.1); everywhere else under 3.5.
+- **78 more towns** have their own odds now (`data/other_places.py`, own 1991–2020 normal and own model error of 10–22 December). Some differ from the nearest big city: Prince Albert 11 against Saskatoon 16, Windsor 4 against Toronto 2. So the earlier idea of small print saying "like Calgary" was dropped.
+- **"None of those forecasts starts one before January eleventh"** is true for Toronto, Ottawa and Montréal, which are named on the screen. Of 15 Ontario and Quebec towns, one (Windsor) has one forecast that starts on 10 January.
+- **How the maps are made:** the 31 forecasts on a 0.5° grid against ERA5 normals, minus a coast and mountain offset, then tied to 91 weather stations. On average the map misses a station's odds by 0.4 of 31. Nowhere does it show more than the nearest stations support (plus 2 of 31).
+- **Halifax, 25 December 2026:** 65.9 mm of precipitation, high of 14.1 °C, after 12 cm of snow on the ground the day before (Environment Canada). The satellite pictures of that storm are in the video.
+
 ## Definitions
 - **Forecast:** NOAA's GEFS model, 31 versions, run of 27 December 2026 unless another date is given. 13 cities. Each city is corrected with its own error over 10 to 22 December (model start value against Environment Canada).
 - **Cold week:** seven days in a row averaging 5 °C or more below normal. **Brutal week:** 10 °C or more. **Normal:** 1991–2020, same dates.
-- **"Moves with":** the weekly temperatures of the two places rise and fall together across the 31 versions (correlation 0.90 or higher, `data/near.txt`). Places below 0.90 are not named: Fort McMurray, Thunder Bay, Sudbury, Prince George, Saguenay, Fredericton.
 
 ## The numbers and where they come from
 | Fact | Value | File |
@@ -38,7 +44,7 @@ The first title was "Canada's January Forecast Just Lost Its Cold, Except in One
 ## Before publishing
 1. Run the newest forecast (`../07_january_outlook/data/gefs_cities.py YYYYMMDD 35`, then `data/cold_weeks.py`). If a spoken number has moved, record only that section again. If Alberta and Saskatchewan no longer stand out, change the title.
 2. Repeat the title check on YouTube (it was not answering on 28 December; 8,658 stored titles, closest 0.43).
-3. Use the newest numbers on the city boards and show the forecast date.
+3. `echo YYYYMMDD > run.txt`, then `data_grid.py`, `data/other_places.py run`, `data_anom.py`, `data_charts.py`, `data_fields.py`, `make_description.py`: boards, maps and description take the newest numbers by themselves. The spoken odds are in `base.py` (`SPOKEN`).
 
 ## Title, thumbnail and shape
 - **Title:** "Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip" (67 characters). True: 6 of 31 down to 0 for 1 to 10 January; 18 of 31 for Alberta or Saskatchewan by 30 January, 17 of 31 for Regina or Saskatoon alone. Unused on YouTube on 28 December (8,667 titles, closest 0.31). It keeps the tested pattern: "Canada" + the season + "just", no number, no question, one part of the country teased.

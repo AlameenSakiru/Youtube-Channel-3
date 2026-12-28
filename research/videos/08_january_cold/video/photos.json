@@ -1,0 +1,204 @@
+{
+ "halifax": {
+  "file": "wm5_halifax.jpg",
+  "credit": "MacKay Bridge, Halifax, January 2026 · Quintin Soloviev, CC BY 4.0",
+  "caption": "MacKay Bridge, Halifax, January 2026",
+  "artist": "Quintin Soloviev",
+  "title": "A. Murray MacKay Bridge in Halifax, NS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A._Murray_MacKay_Bridge_in_Halifax,_NS.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "date": "2026-01-25 10:00:49",
+  "pan": [
+   0.05,
+   0.55
+  ]
+ },
+ "stjohns": {
+  "file": "wm5_stjohns.jpg",
+  "credit": "The Battery, St. John’s, October 2013 · Maciej, CC BY-SA 2.0",
+  "caption": "The Battery, St. John’s, October 2013",
+  "artist": "Maciej",
+  "title": "Battery village (10565407934).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Battery_village_(10565407934).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "date": "2013-10-20 16:41",
+  "pan": [
+   0.3,
+   0.75
+  ]
+ },
+ "rink": {
+  "file": "wm5_rink.jpg",
+  "credit": "Nathan Phillips Square, Toronto, December 2015 · Self_Same_Self, CC BY 2.0",
+  "caption": "Nathan Phillips Square, Toronto, December 2015",
+  "artist": "Self_Same_Self",
+  "title": "Skating on thin ice (23782244565).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Skating_on_thin_ice_(23782244565).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2015-12-14 18:58"
+ },
+ "tostreet": {
+  "file": "wm5_tostreet.jpg",
+  "credit": "University Avenue, Toronto, February 2019 · Paf, CC BY 2.0",
+  "caption": "University Avenue, Toronto, February 2019",
+  "artist": "Paf",
+  "title": "Aerial view of Toronto's University Avenue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Toronto%27s_University_Avenue.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2019-02-01 13:31"
+ },
+ "yellowknife": {
+  "file": "wm5_yellowknife.jpg",
+  "credit": "Yellowknife, December 2017 · Mike Tidd, CC BY 2.0",
+  "caption": "Yellowknife, December 2017",
+  "artist": "Mike Tidd",
+  "title": "Yellowknife cold morning (39310075051).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yellowknife_cold_morning_(39310075051).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2017-12-25 16:23"
+ },
+ "montreal": {
+  "file": "wm5_montreal.jpg",
+  "credit": "Mount Royal, Montréal, December 2022 · Wilfredo Rodríguez, CC0",
+  "caption": "Mount Royal, Montréal, December 2022",
+  "artist": "Wilfredo Rodríguez",
+  "title": "Kondiaronk Belvedere, Montreal city, Canada.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kondiaronk_Belvedere,_Montreal_city,_Canada.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2022-12-27 12:58:39",
+  "pan": [
+   0.15,
+   0.75
+  ]
+ },
+ "winnipeg": {
+  "file": "wm5_winnipeg.jpg",
+  "credit": "Winnipeg, January 2014 · Robert Linsdell, CC BY 2.0",
+  "caption": "Winnipeg, January 2014",
+  "artist": "Robert Linsdell",
+  "title": "The Forks & Main St from Toronto-Dominion Centre, 201 Portage Ave, Winnipeg (500011) (12024155755).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Forks_%26_Main_St_from_Toronto-Dominion_Centre,_201_Portage_Ave,_Winnipeg_(500011)_(12024155755).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "Taken on 10 January 2014, 13:39"
+ },
+ "whitehorse": {
+  "file": "wm5_whitehorse.jpg",
+  "credit": "Whitehorse at 40 below, January 2012 · Anthony DeLorenzo, CC BY 2.0",
+  "caption": "Whitehorse at 40 below, January 2012",
+  "artist": "Anthony DeLorenzo",
+  "title": "40 below commute (6734157119).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:40_below_commute_(6734157119).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2012-01-20 08:31"
+ },
+ "commute": {
+  "file": "wm5_commute.jpg",
+  "credit": "Whitehorse at 40 below, January 2012 · Anthony DeLorenzo, CC BY 2.0",
+  "caption": "Whitehorse at 40 below, January 2012",
+  "artist": "Anthony DeLorenzo",
+  "title": "View from the bike lane at 40 below (6734158239).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_from_the_bike_lane_at_40_below_(6734158239).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2012-01-20 08:33"
+ },
+ "edmonton": {
+  "file": "wm5_edmonton.jpg",
+  "credit": "Edmonton, February 2025 · Joli Rumi, CC BY-SA 4.0",
+  "caption": "Edmonton, February 2025",
+  "artist": "Joli Rumi",
+  "title": "A partial view of Edmonton's downtown, winter 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_partial_view_of_Edmonton%27s_downtown,_winter_2025.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "5 February 2025 (according to Exif data)"
+ },
+ "regina": {
+  "file": "wm5_regina.jpg",
+  "credit": "Regina, January 2010 · Daniel Paquet, CC BY 2.0",
+  "caption": "Regina, January 2010",
+  "artist": "Daniel Paquet",
+  "title": "Regina by a cold winter day (4278939461).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Regina_by_a_cold_winter_day_(4278939461).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2010-01-07 09:01",
+  "pan": [
+   0.7,
+   0.2
+  ]
+ },
+ "saskatoon": {
+  "file": "wm5_saskatoon.jpg",
+  "credit": "Saskatoon, January 2008 · Thomas Kelley, CC BY-SA 3.0",
+  "caption": "Saskatoon, January 2008",
+  "artist": "Thomas Kelley",
+  "title": "Saskatoon Skyline in Winter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saskatoon_Skyline_in_Winter.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "date": "2008-01-03 17:44",
+  "box": [
+   0.27,
+   0,
+   0.72,
+   1
+  ],
+  "pan": [
+   0,
+   1
+  ]
+ },
+ "heater": {
+  "file": "wm5_heater.jpg",
+  "credit": "Whitehorse, March 2012 · Anthony DeLorenzo, CC BY 2.0",
+  "caption": "Whitehorse, March 2012",
+  "artist": "Anthony DeLorenzo",
+  "title": "Parked for the winter (6885131935).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parked_for_the_winter_(6885131935).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2012-03-06 21:39"
+ },
+ "prairie": {
+  "file": "wm5_prairie.jpg",
+  "credit": "Road to Regina, January 2007 · Daniel Paquet, CC BY-SA 2.0",
+  "caption": "Road to Regina, January 2007",
+  "artist": "Daniel Paquet",
+  "title": "Road to Regina (348018338).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Road_to_Regina_(348018338).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "date": "2007-01-05 09:45"
+ },
+ "again": {
+  "file": "wm5_again.jpg",
+  "credit": "Edmonton, January 2011 · Kurt Bauschardt, CC BY-SA 2.0",
+  "caption": "Edmonton, January 2011",
+  "artist": "Kurt Bauschardt",
+  "title": "Whiteout (5341730048).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Whiteout_(5341730048).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "date": "2011-01-09 14:41"
+ },
+ "valley": {
+  "file": "wm5_valley.jpg",
+  "credit": "Edmonton, November 2019 · Kurayba, CC BY-SA 2.0",
+  "caption": "Edmonton, November 2019",
+  "artist": "Kurayba",
+  "title": "Monotone Town (49039994963).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monotone_Town_(49039994963).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "date": "2019-11-09 12:20"
+ }
+}
