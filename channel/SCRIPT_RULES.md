@@ -23,6 +23,11 @@ python3 scripts/opening_check.py path/to/NARRATION.txt "words the thumbnail prom
 14. **Say odds as "one in fifteen".** A bare number next to a city sounds like a temperature.
 15. **Name what was measured.** "One of our thirteen cities", not "somewhere in Canada".
 16. **Get one blind read before recording:** a reader who knows nothing about the video marks where each viewer would leave.
+17. **Few numbers in the first 40 seconds.** Say what changed in plain words first ("a chance of one, two days later it was gone"), then give the number. Never read out a row of counts: put the row on the screen and say the highest and the lowest.
+18. **Promise something to viewers outside the list** ("not one of our thirteen? seventy-eight more places are coming"), and announce the test of a claim right after the claim.
+19. **Check who said a quote, not only the words.** In January's first video the "winter jacket" line went to the wrong scientist. The checker now looks at the last name before the quote in the source.
+20. **Compare only like with like.** Two forecasts may only be compared over the same dates. A 16-day file against a 35-day file once looked like a jump from 4 to 16.
+21. **A frightening number from one version needs its label in the same breath:** "That's one version, not the forecast."
 
 **How we judge each new video:** the share still watching at 1:15, compared with our earlier videos. YouTube's mark for a better-than-typical start is 50% at 0:30.
 

@@ -2,7 +2,8 @@
 fetch HGT|PRMSL     downloads one field a day (00 UTC) for all 31 versions, days 4-35    |   test     compares the versions just before their Saskatoon cold week with all versions on the same date"""
 import sys, os, json, time, urllib.request, datetime as dt, statistics as st, numpy as np
 from concurrent.futures import ThreadPoolExecutor
-H = os.path.dirname(os.path.abspath(__file__)); SP = "/tmp/claude-0/s/796822948610/scratchpad/vid5/grid"; RUN = "20261227"; r0 = dt.datetime(2026, 12, 27); M = ["gec00"] + [f"gep{i:02d}" for i in range(1, 31)]; DAYS = list(range(4, 36))
+H = os.path.dirname(os.path.abspath(__file__)); SP = "/tmp/claude-0/s/796822948610/scratchpad/vid5/grid"; RUN = os.environ.get("RUN", "20261227"); r0 = dt.datetime.strptime(RUN, "%Y%m%d"); OFF = (dt.datetime(2027, 1, 1) - r0).days - 4;      # OFF: where January 1 stands in the downloaded days
+M = ["gec00"] + [f"gep{i:02d}" for i in range(1, 31)]; DAYS = list(range(4, 36))
 LA = slice(20, 141); LO = slice(300, 641)      # 80N to 20N, 150E to 40W at half a degree
 if sys.argv[1] == "fetch":
     import eccodes as ec
@@ -36,13 +37,13 @@ if sys.argv[1] == "test":
             for b in box:
                 q = cut(Z[k], b); q = q - q.mean(0); r = []      # version, day index (day 4 = 31 December)
                 for lag in (-5, -3, -1, 1, 3, 5):
-                    v = [q[i, s + 1 + lag] for i, s in S.items() if 0 <= s + 1 + lag < 32]; ids = [s + 1 + lag for s in S.values() if 0 <= s + 1 + lag < 32]; rnd = np.array([np.mean([q[rng.integers(31), t] for t in ids]) for _ in range(400)]); m = np.mean(v); r.append(f"{lag:+d}d {m:+6.1f} ({sum(x > 0 for x in v)}/{len(v)}, {np.mean(np.abs(rnd) >= abs(m)):.2f})")
+                    v = [q[i, s + OFF + lag] for i, s in S.items() if 0 <= s + OFF + lag < 32]; ids = [s + OFF + lag for s in S.values() if 0 <= s + OFF + lag < 32]; rnd = np.array([np.mean([q[rng.integers(31), t] for t in ids]) for _ in range(400)]); m = np.mean(v); r.append(f"{lag:+d}d {m:+6.1f} ({sum(x > 0 for x in v)}/{len(v)}, {np.mean(np.abs(rnd) >= abs(m)):.2f})")
                 print(f"    {b:36}", " | ".join(r))
 if sys.argv[1] == "mild":
     B = json.load(open(f"{H}/gefs_cities_{RUN}.json")); lat = 80 - np.arange(121) * .5; lon = 150 + np.arange(341) * .5; J = [dt.date(2027, 1, 1) + dt.timedelta(k) for k in range(30)]
     cold = {i for i in range(31) if any(st.mean([B[f"{c}|{d}"][i] for d in J][k:k + 7]) <= -5 for c in ("Calgary", "Edmonton", "Saskatoon", "Regina") for k in range(24))}
     for f, nm, (a, z, w, e), sc, lim in (("HGT", "500 hPa height, Alaska + Yukon", (60, 70, 195, 230), 1, (100, 150, 200)), ("PRMSL", "sea-level pressure, Yukon + NWT", (60, 69, 219, 250), 100, (8, 12, 16)), ("PRMSL", "sea-level pressure, Alaska + Yukon", (60, 70, 195, 230), 100, (8, 12, 16))):
-        Z = np.load(f"{SP}/{f}_{RUN}.npz")["a"] / sc; y = (lat >= a) & (lat <= z); x = (lon >= w) & (lon <= e); W = np.cos(np.radians(lat[y]))[:, None]; q = (Z[:, :, y][:, :, :, x] * W).sum((-1, -2)) / (W.sum() * x.sum()); q = q - q.mean(0); s = q[:, 1:28]      # 1-27 January
+        Z = np.load(f"{SP}/{f}_{RUN}.npz")["a"] / sc; y = (lat >= a) & (lat <= z); x = (lon >= w) & (lon <= e); W = np.cos(np.radians(lat[y]))[:, None]; q = (Z[:, :, y][:, :, :, x] * W).sum((-1, -2)) / (W.sum() * x.sum()); q = q - q.mean(0); s = q[:, OFF:OFF + 27]      # 1-27 January
         m5 = np.stack([s[:, k:k + 5].mean(1) for k in range(s.shape[1] - 4)], 1).max(1)
         print(nm, "| strongest 5 days in January, against the average of all versions on those dates: cold versions", sorted(round(float(m5[i])) for i in cold), "| mild versions", sorted(round(float(m5[i])) for i in range(31) if i not in cold))
         for l in lim: h = [i for i in range(31) if m5[i] >= l]; o = [i for i in range(31) if m5[i] < l]; print(f"    {l}+ above for 5 days: {len(h)} versions, {sum(i in cold for i in h)} of them turn cold | never: {len(o)} versions, {sum(i in cold for i in o)} turn cold")

@@ -13,7 +13,7 @@ ID = {"Vancouver": "1108395", "Saskatoon": "4057152", "Toronto": "6158731", "Ott
 dec = {c: {q["Date/Time"]: q for q in csv.DictReader(io.StringIO(open(f"{H}/eccc_2026/{i}_2026.csv", encoding="utf-8-sig").read()))} for c, i in ID.items()}; hi = lambda c, d: float(dec[c][d]["Max Temp (°C)"]); lo = lambda c, d: float(dec[c][d]["Min Temp (°C)"])
 OLD = collections.defaultdict(dict)
 for q in csv.DictReader(open(H + "/eccc_januaries.csv", encoding="utf8")): OLD[q["city"]][D.fromisoformat(q["date"])] = (float(q["high_c"]), float(q["low_c"]))
-USE = json.load(open(H + "/usual_odds.json")); usual = lambda c: USE[c]["all"][0] / USE[c]["all"][1]; NONE = {int(y): v for y, v in json.load(open(H + "/no_cold_at_all.json")).items()}; RUNS = json.load(open(H + "/odds_by_run.json")); TT = json.load(open(H + "/track_table.json")); TOWN = json.load(open(H + "/other_places_20261227.json")); FLIP = open(H + "/what_flips_it.txt").read(); OC = open(H + "/other_checks.txt").read()
+USE = json.load(open(H + "/usual_odds.json")); usual = lambda c: USE[c]["all"][0] / USE[c]["all"][1]; NONE = {int(y): v for y, v in json.load(open(H + "/no_cold_at_all.json")).items()}; RUNS = json.load(open(H + "/odds_by_run.json")); TT = json.load(open(H + "/track_table.json")); TOWN = json.load(open(f"{H}/other_places_{RUNDAY}.json")); _f = f"{H}/what_flips_it_{RUNDAY}.txt"; FLIP = open(_f if os.path.exists(_f) else H + "/what_flips_it.txt").read(); OC = open(H + "/other_checks.txt").read()
 bad = n = 0; SP = []
 def ok(say, cond, got):
     """say: the words as spoken; they must stand in NARRATION.txt, and the claim must be true."""
