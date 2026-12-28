@@ -1,7 +1,7 @@
 """The storyboard: every shot starts on a spoken word."""
 import json, re, difflib, datetime as dt
 from base import *
-from scenes import *
+from scenes2 import *
 import scenes as S5, vis as V
 from content import SECTIONS, NSEC
 TL = json.load(open(SP5 + "/timeline.json")); PARA = {p["id"]: p for p in TL["paragraphs"]}; SECT = {s["n"]: s for s in TL["sections"]}; TOTAL = TL["total"]
@@ -30,86 +30,147 @@ def WT(pid, phrase, occ=0, lead=.10):
 SHOTS = []
 def add(t, fn): SHOTS.append((round(t, 3), fn))
 D_ = dt.datetime
-_alt = {"halifax": "atlantic", "stjohns": "atlantic", "vancouver": "vanbay", "tostreet": "toronto", "rink": "toronto", "yellowknife": "yukon", "winnipeg": "sask", "whitehorse": "yukon2", "edmonton": "edmsky", "calgary": "cgy16a", "saskatoon": "bench", "heater": "frost", "storm": "vanrain", "jacket": "ottawa", "mild": "cgy16b", "prairie": "skroad", "again": "trail"}
+_alt = {"halifax": "atlantic", "stjohns": "atlantic", "vancouver": "vanbay", "tostreet": "toronto", "rink": "toronto", "yellowknife": "yukon", "winnipeg": "sask", "whitehorse": "yukon2", "edmonton": "edmsky", "saskatoon": "bench", "heater": "frost", "storm": "vanrain", "jacket": "ottawa", "mild": "cgy16b", "prairie": "skroad", "again": "trail"}
 K = lambda k: k if k in PHOTO else _alt[k]
 def PH(key, **kw): return Photo(K(key), **kw)
+def W_(st, *items, **k): return words([(max(.05, t - st) if t > 5 else t, *r) for t, *r in items], **k)      # times are spoken moments of the whole video
 STOPS = {}      # when each city lights up on the ladder
-def rung(city, pid, phrase, key, odds=None, occ=0, at=None, **kw):
-    t = at if at is not None else WT(pid, phrase, occ); STOPS[city] = t + .12; add(t, lambda st: Rung(city, K(key), t_odds=(odds - st) if odds is not None else .55, **kw))
+def rung(city, pid, phrase, key, odds=None, occ=0, at=None, usual=None, t_us=None, **kw):
+    t = at if at is not None else WT(pid, phrase, occ); STOPS[city] = t + .12; add(t, lambda st: RungU(city, K(key), t_odds=(odds - st) if odds is not None else .55, usual=usual, t_us=(t_us - st) if t_us is not None else ((odds - st) if odds is not None else .55) + .9, **kw))
+def pair(at, pid, a, b, ka, kb, ta, tb, oa, ob, coin=None):
+    STOPS[a], STOPS[b] = ta + .05, tb + .05; add(at, lambda st: Pair((a, b), (K(ka), K(kb)), (ta - st, tb - st), (oa - st, ob - st), (coin - st) if coin else None))
+NOT_ = "One of NOAA’s 31 GEFS runs of Dec 27, 2026 (public domain): not a prediction, one possibility · map: True West Canada, Natural Earth"
+WH = "#FFFFFF"
 
 # ================================================================ 1 the answer
 add(0.0, lambda st: Opening(WT("1.0", "lost its cold start")))
 add(WT("1.0", "and after that"), lambda st: CoinFlip(max(.2, WT("1.0", "real cold") - st), WT("1.0", "alberta and") - st))
 add(P("1.1"), lambda st: Sky(WT("1.1", "the american") - st))
 add(WT("1.1", "runs the same"), lambda st: Wall(-.35, WT("1.1", "six of them") - st, WT("1.1", "two days later") - st + .35))
-add(P("1.2"), lambda st: Split(WT("1.2", "in two cities") - st, WT("1.2", "half of them") - st))
-add(WT("1.2", "so let's climb it"), lambda st: Tower(.25, WT("1.2", "find your city") - st - .2, WT("1.2", "find your city") - st))
-add(WT("1.2", "and near the top"), lambda st: Flicker("night", max(.6, WT("1.2", "nearly turned out") - st), 1.3, z=(1.0, 1.10)))
+add(P("1.2"), lambda st: NoneWall(WT("1.2", "ten of the") - st, [WT("1.2", w) - st for w in ("toronto", "winnipeg", "saskatoon")]))
+add(WT("1.2", "since nineteen fifty"), lambda st: Years(.0, WT("1.2", "happened twice") - st))
+add(P("1.3"), lambda st: Split(WT("1.3", "zero") - st, WT("1.3", "fifty fifty") - st))
+add(WT("1.3", "find your city"), lambda st: Tower(-.5, WT("1.3", "near the top") - WT("1.3", "find your city") + .4, .1))
+add(WT("1.3", "near the top"), lambda st: Flicker("night", max(.6, WT("1.3", "nearly turned out") - st), 1.3, z=(1.0, 1.10)))
+add(WT("1.3", "and at the end"), lambda st: SixWinters("bench", WT("1.3", "you can trust") - st))
 # ================================================================ 2 the climb
 add(P("2.0"), lambda st: ColdWeek(.1, WT("2.0", "seven days") - st, WT("2.0", "at least five") - st))
-def pair(at, pid, a, b, ka, kb, ta, tb, oa, ob, coin=None):
-    STOPS[a], STOPS[b] = ta + .05, tb + .05; add(at, lambda st: Pair((a, b), (K(ka), K(kb)), (ta - st, tb - st), (oa - st, ob - st), (coin - st) if coin else None))
+add(WT("2.0", "in a usual january"), lambda st: Eight(.05, WT("2.0", "eight of our") - st))
 pair(P("2.1"), "2.1", "Halifax", "St. John's", "halifax", "stjohns", WT("2.1", "halifax and"), WT("2.1", "saint john's"), WT("2.1", "zero"), WT("2.1", "zero") + .12)
-add(WT("2.1", "environment canada says"), lambda st: Storm(WT("2.1", "closer to the freezing") - st, WT("2.1", "snow rain") - st))
-rung("Vancouver", "2.2", "vancouver", "vancouver", at=P("2.2"), odds=WT("2.2", "one chance"))
+add(WT("2.1", "on christmas day"), lambda st: Storm2(WT("2.1", "fourteen degrees") - st, WT("2.1", "sixty six") - st))
+add(WT("2.1", "and saint john's hasn't"), lambda st: PH("stjohns4", z=(1.0, 1.12), over=W_(st, (.1, "ST. JOHN’S: LAST COLD WEEK", 84, WH), (WT("2.1", "in january since"), "IN JANUARY, 2014", 150, YEL))))
+add(WT("2.1", "environment canada says"), lambda st: PH("halifax2", z=(1.0, 1.10), over=W_(st, (WT("2.1", "closer to the freezing"), "CLOSER TO FREEZING", 130, WH), (WT("2.1", "snow rain"), "SNOW · RAIN · FREEZING RAIN", 96, YEL))))
+rung("Vancouver", "2.2", "vancouver", "vancouver", at=P("2.2"), odds=WT("2.2", "one chance"), usual="4 in 10")
 add(WT("2.2", "it stays near"), lambda st: Flat("Vancouver", "VANCOUVER HARDLY MOVES", .05, 2.0, tag=("about 5°, week after week", WT("2.2", "week after") - st, 1250, 800)))
-rung("Toronto", "2.3", "toronto", "toronto", at=P("2.3"), odds=WT("2.3", "one in fifteen"))
-add(WT("2.3", "it should average"), lambda st: PH("tostreet", z=(1.0, 1.0), over=words([(WT("2.3", "right around") - st, "THIS WEEK: ABOUT 0 °C", 140, "#FFFFFF"), (WT("2.3", "right around") - st + .7, "right around freezing", 70, YEL)])))
-add(WT("2.3", "and about one degree"), lambda st: MidMap([(0, 46.5, -81, 2700), (4, 44.2, -79.6, 1500)], 0, 5, D(2027, 1, 4), D(2027, 1, 10), marks=[dict(lat=43.68, lon=-79.63, name="Toronto, January 4–10", val="+1 °C", sub="average of day and night · normal: −4°", t=.25, side="r", dy=70, col=HOT, k=1.6)]))
+add(WT("2.2", "the last time"), lambda st: PH("vanrain", z=(1.0, 1.12), over=W_(st, (.1, "THE LAST COLD WEEK", 90, WH), (WT("2.2", "twenty twenty"), "JANUARY 2024", 150, WH), (WT("2.2", "remember that"), "REMEMBER THAT MONTH", 100, YEL))))
+rung("Toronto", "2.3", "toronto", "toronto", at=P("2.3"), odds=WT("2.3", "one in fifteen"), usual="6 in 10", t_us=WT("2.3", "it's six"))
+add(WT("2.3", "by december third"), lambda st: PH("tostreet", z=(1.0, 1.0), over=W_(st, (WT("2.3", "without a trace"), "NO TRACE OF SNOW BY DEC 3", 104, WH), (WT("2.3", "in records"), "never so late since 1937", 84, YEL))))
+add(WT("2.3", "and from the first"), lambda st: Highs(.1, 2.0, WT("2.3", "every single day") - st))
+add(WT("2.3", "in twenty one of"), lambda st: Count("uniave", 21, "21 of 31", "January brings a week that averages above 0 °C", .25, head_="A WEEK ABOVE FREEZING", t_txt=.3))
 add(WT("2.3", "that's not rink"), lambda st: PH("rink", z=(1.02, 1.12), over=words([(.15, "NOT RINK WEATHER", 150, YEL)])))
-rung("Yellowknife", "2.4", "yellowknife", "yellowknife", at=P("2.4"), odds=WT("2.4", "the same"))
-add(WT("2.4", "it should be averaging"), lambda st: Thermos(K("yellowknife"), [("NORMAL", -24, ICE, WT("2.4", "minus twenty four") - st - .3), ("NOW", -11, HOT, WT("2.4", "it's closer") - st)], "YELLOWKNIFE", "average for the week of December 28 to January 3", note="13° above normal", t_note=WT("2.4", "minus eleven") - st + .2))
-pair(P("2.5"), "2.5", "Montreal", "Ottawa", "montreal", "ottawa", WT("2.5", "montreal"), WT("2.5", "ottawa one"), WT("2.5", "one in ten"), WT("2.5", "one in eight"))
+rung("Yellowknife", "2.4", "yellowknife", "yellowknife", at=P("2.4"), odds=WT("2.4", "the same"), usual="8 in 10", t_us=WT("2.4", "eight in ten"))
+add(WT("2.4", "it should be averaging"), lambda st: Thermos(K("yellowknife2"), [("NORMAL", -24, ICE, WT("2.4", "minus twenty four") - st - .3), ("NOW", -11, HOT, WT("2.4", "it's closer") - st)], "YELLOWKNIFE", "average for the week of December 28 to January 3", note="13° above normal", t_note=WT("2.4", "minus eleven") - st + .2))
+rung("Montreal", "2.5", "montreal", "montreal", at=P("2.5"), odds=WT("2.5", "one in ten"), usual="6 in 10")
+add(WT("2.5", "on december fifteenth"), lambda st: WarmDays("montreal", WT("2.5", "sixteen degrees") - st, WT("2.5", "only three") - st))
+rung("Ottawa", "2.6", "ottawa", "ottawa", at=P("2.6"), odds=WT("2.6", "one in eight"), usual="6 in 10")
+add(WT("2.6", "and in ottawa"), lambda st: PH("ottawa", z=(1.12, 1.0), over=W_(st, (WT("2.6", "when does the canal"), "WHEN DOES THE CANAL OPEN?", 116, YEL))))
+add(WT("2.6", "the rideau canal"), lambda st: Ice("ottawa", .1, WT("2.6", "thirty centimetres") - st))
+add(WT("2.6", "remember those two"), lambda st: Years(-3, .1))
+add(WT("2.6", "that winter"), lambda st: Seasons("ottawa", WT("2.6", "never opened") - st, WT("2.6", "in twenty twenty four") - st, z=(1.0, 1.08)))
 def _east(st):
-    c = lambda la, lo, n, v, s, t, side, **k: dict(lat=la, lon=lo, name=n, val=v, sub=s, t=t, side=side, col=HOT, k=1.45, **k); a, b = WT("2.5", "both should") - st, WT("2.5", "normal is minus") - st
+    c = lambda la, lo, n, v, s, t, side, **k: dict(lat=la, lon=lo, name=n, val=v, sub=s, t=t, side=side, col=HOT, k=1.45, **k); a = WT("2.7", "minus three") - st
     return MidMap([(0, 48.5, -80, 3300), (4, 46.3, -76.5, 1900)], 0, 6, D(2027, 1, 1), D(2027, 1, 10), marks=[c(45.47, -73.74, "Montréal", "−3°", "normal: −8°", a + .3, "r"), c(45.32, -75.67, "Ottawa", "−3°", "normal: −9°", a + .5, "l")])
-add(WT("2.5", "both should"), _east)
-if "mtltraffic" in PHOTO:
-    add(WT("2.5", "and if a cold week"), lambda st: PH("mtltraffic", z=(1.0, 1.0), over=words([(.1, "IF A COLD WEEK", 130, "#FFFFFF"), (.35, "REACHES THE EAST…", 130, YEL)])))
-    add(WT("2.5", "it comes later"), lambda st: CalDots("start_east", "TORONTO, OTTAWA, MONTRÉAL", "the day a cold week starts, in the forecasts that have one", .0, .9, .12, clear=10))
-else: add(WT("2.5", "and if a cold week"), lambda st: CalDots("start_east", "TORONTO, OTTAWA, MONTRÉAL", "the day a cold week starts, in the forecasts that have one", .05, WT("2.5", "it comes later") - st, .12, clear=10))
-add(P("2.6"), lambda st: LadderBig(7, .05, WT("2.6", "six to go") - st))
-add(WT("2.6", "these odds move"), lambda st: Moves(.0, 2.1, WT("2.6", "subscribe") - st))
-rung("Winnipeg", "2.7", "winnipeg", "winnipeg", at=P("2.7"), odds=WT("2.7", "one in six"))
-add(WT("2.7", "this new year's"), lambda st: Rank(.1, "Winnipeg", WT("2.7", "ten degrees") - st, WT("2.7", "only yellowknife") - st))
-add(WT("2.7", "this is the winter"), lambda st: Ocean([(0, 12, -158, 18200), (5, 3, -138, 13800)], [(0.1, 0), (3.0, 29)], title="THE STRONGEST EL NIÑO SINCE 1950", sub="World Meteorological Organization, December 2026", leg=False))
-add(WT("2.7", "and that usually"), lambda st: PH("mild", z=(1.02, 1.12), over=words([(.1, "USUALLY MILDER", 140, YEL), (WT("2.7", "western and central") - st, "in western and central Canada", 78, "#FFFFFF")])))
-rung("Whitehorse", "2.8", "whitehorse", "whitehorse", at=P("2.8"), odds=WT("2.8", "one in four")); rung("Edmonton", "2.8", "edmonton one", "edmonton", odds=WT("2.8", "one in three")); rung("Calgary", "2.8", "calgary", "calgary", odds=WT("2.8", "a little over"))
-pair(P("2.9"), "2.9", "Regina", "Saskatoon", "regina", "saskatoon", WT("2.9", "regina"), WT("2.9", "saskatoon"), WT("2.9", "one in two"), WT("2.9", "one in two") + .12, WT("2.9", "a coin flip"))
-add(WT("2.9", "you wouldn't guess"), lambda st: Pano("saskatoon", .22, .60, over=words([(.1, "YOU WOULDN’T", 130, "#FFFFFF"), (.25, "GUESS IT TODAY", 130, YEL)])))
-add(WT("2.9", "this new year's"), lambda st: Thermos(K("saskatoon"), [("THIS WEEK", -8, HOT, .15), ("NORMAL", -15, ICE, WT("2.9", "normal is") - st)], "SASKATOON", "average for the week of December 28 to January 3", lo=-26, hi=6))
-LADDER_ON = (P("2.1"), WT("2.9", "you wouldn't guess")); LADDER_OFF = [(WT("2.6", "seven cities") - .2, P("2.7"))]
-# ================================================================ 3 if the coin lands on cold
-add(P("3.0"), lambda st: CoinLand("commute", WT("3.0", "cold") - st + .25))
-add(WT("3.0", "in past januarys"), lambda st: TagMap("ONE OF THE 31 FORECASTS", "run5", [(0, 57.5, -113, 4500), (4, 53, -109, 3000)], [(0, D_(2027, 1, 9)), (3.6, D_(2027, 1, 16))], on="west", leg=False, credit="One of NOAA’s 31 GEFS runs of Dec 27, 2026 (public domain): not a prediction, one possibility · map: True West Canada, Natural Earth"))
-add(WT("3.0", "calgary a night"), lambda st: Thermos("frost", [("CALGARY", -25, ICE, .1), ("REGINA", -32, ICE, WT("3.0", "regina") - st), ("EDMONTON", -34, ICE, WT("3.0", "edmonton") - st), ("SASKATOON", -35, ICE, WT("3.0", "saskatoon") - st)], "THE COLDEST NIGHT", "usual low in a cold January week like that, since 1951", lo=-44, hi=0, dark=.5, credit="Middle of 16 to 25 past cold (not brutal) January weeks at each airport since 1951 · Environment Canada records, via NOAA · analysis: True West Canada"))
-add(WT("3.0", "if you live there"), lambda st: PH("prairie", z=(1.0, 1.10), over=words([(WT("3.0", "not a disaster") - st, "NOT A DISASTER.", 120, "#FFFFFF"), (WT("3.0", "that's january") - st, "THAT’S JANUARY.", 150, YEL)])))
-add(WT("3.0", "just check"), lambda st: PH("heater", z=(1.0, 1.12), over=words([(.15, "CHECK THE BLOCK HEATER", 120, YEL)])))
-add(P("3.1"), lambda st: CalDots("start_prairies", "IF IT COMES, WHEN?", "first day of the cold week, in the 18 forecasts that bring one to Alberta or Saskatchewan", .05, .3, .06, band=(11, 18), t_band=WT("3.1", "around the middle") - st))
-# ================================================================ 4 back to Edmonton
-add(P("4.0"), lambda st: TempMap("202401", [(0, 60, -115, 4400), (4.4, 54.2, -113.2, 2500)], [(0, D_(2024, 1, 8)), (4.4, D_(2024, 1, 12, 15))], leg=False, on="west", title="BACK TO JANUARY 2024", sub="The real cold, hour by hour"))
-add(WT("4.0", "the airport hit"), lambda st: PH("frost", z=(1.0, 1.12), dark=.15, over=words([(WT("4.0", "minus forty five") - st, "−45.9 °C", 260, "#FFFFFF"), (.1, "EDMONTON INTERNATIONAL AIRPORT, JANUARY 12, 2024", 46, CREAM)])))
-add(WT("4.0", "in the middle of"), lambda st: V.Daily("edm24", "THE WARMEST WINTER IN CANADA’S RECORDS", "Edmonton, day by day, 2023–24 (daily average)", t0=.0, legs=((WT("4.0", "canada's records") - st + .3, 1.0),), notes=((.9, "2024-01-13", -38, "January 12: −45.9 overnight", "#7A3FC0", 60, 0, "lm"),)))
-add(P("4.1"), lambda st: Phone("night", .1, WT("4.1", "an emergency alert") - st))
-add(WT("4.1", "that night"), lambda st: Grid5(WT("4.1", "ten megawatts") - st, WT("4.1", "more than twelve") - st))
-add(WT("4.1", "people switched"), lambda st: _lights(st))
-def _lights(st): f = Flicker("night", .1, 1.0, back=True, z=(1.10, 1.0)); f.after = words([(WT("4.1", "and the lights stayed") - st, "THE LIGHTS STAYED ON", 150, YEL)]); return f
-add(P("4.2"), lambda st: PH("again", z=(1.0, 1.10), over=words([(.1, "COULD IT HAPPEN AGAIN?", 130, "#FFFFFF"), (WT("4.2", "it could") - st, "IT COULD.", 130, YEL)])))
-add(WT("4.2", "somewhere on the prairies"), lambda st: TagMap("ONE OF THE THREE BRUTAL ONES", "run5b", [(0, 57.5, -113, 4500), (4.5, 53, -109, 3000)], [(0, D_(2027, 1, 10)), (4.4, D_(2027, 1, 17))], on="west", leg=False, credit="One of NOAA’s 31 GEFS runs of Dec 27, 2026 (public domain): not a prediction, one possibility · map: True West Canada, Natural Earth"))
-add(WT("4.2", "shows up in"), lambda st: Boards(WT("4.2", "three of the") - st - .3, WT("4.2", "in fourteen") - st - .4, WT("4.2", "but more than") - st))
-add(WT("4.2", "that was a loud"), lambda st: Waves(.05, WT("4.2", "this is a whisper") - st))
-add(P("4.3"), lambda st: Wind("pv", [(0, 80, -98, 12500), (6, 86, -100, 9800)], lo=80, hi=280, title="THE POLAR VORTEX", sub="The real wind about 30 km up, December 23, 2026", credit="Wind at 10 hPa: NOAA GEFS analysis, 23 Dec 2026 (public domain) · map: True West Canada, Natural Earth"))
-add(WT("4.3", "in eleven"), lambda st: Rings(.0, .35))
-add(WT("4.3", "but after past"), lambda st: Small("sundogs", WT("4.3", "less than one") - st, WT("4.3", "than in winters") - st))
-# ================================================================ 5 our call
-add(P("5.0"), lambda st: Flat("Saskatoon", "31 FORECASTS FOR SASKATOON", .1, 3.0, lo=-38, hi=10, tag=("ODDS, NOT PROMISES", WT("5.0", "odds") - st, 640, 330)))
-add(P("5.1"), lambda st: MidMap([(0, 60, -96, 6900), (7, 58, -97, 6200)], .1, WT("5.1", "after that") - st, D(2027, 1, 1), D(2027, 1, 10), leg=False, extra=lambda g, im, t, dur: big_text(im, "MILDER, COAST TO COAST", W / 2, H - 120, 130, "#FFFFFF", fade(t, WT("5.1", "milder than") - st, .2), "mm")))
-add(WT("5.1", "after that"), lambda st: Recap(WT("5.1", "long odds") - st, WT("5.1", "about one in three") - st, WT("5.1", "a coin flip") - st))
-add(P("5.2"), lambda st: PH("jacket", z=(1.0, 1.08), over=words([(.05, "IS WINTER OVER?", 150, "#FFFFFF"), (WT("5.2", "no") - st, "NO.", 150, YEL)])))
-add(WT("5.2", "jennifer smith"), lambda st: Quote5(K("jacket"), "JENNIFER SMITH", "Environment Canada, on the mild winter outlook · CBC News, December 8, 2026", "not an indication to put away the winter jacket by any means", WT("5.2", "not an indication") - st, WT("5.2", "any means") - st + .3, z=(1.08, 1.0)))
-add(P("5.3"), lambda st: DatePage("sundogs", "DECEMBER", "31", "NOAA updates its January outlook", .1, .6))
-add(WT("5.3", "if the odds move"), lambda st: Everyone(.05, .9, q="COLD: BRING IT, OR STAY AWAY?", t_q=WT("5.4", "do you want") - st))
-add(PARA["5.4"]["end"] + 1.6, lambda st: End5(.3))
+add(P("2.7"), _east)
+add(WT("2.7", "and if a cold week"), lambda st: PH(K("mtltraffic") if "mtltraffic" in PHOTO else "montreal", z=(1.0, 1.0), over=W_(st, (.1, "IF A COLD WEEK", 130, WH), (.35, "REACHES THE EAST…", 130, YEL))))
+add(WT("2.7", "it comes later"), lambda st: CalDots("start_east", "TORONTO, OTTAWA, MONTRÉAL", "the day a cold week starts, in the forecasts that have one", .0, .9, .12, clear=10))
+add(P("2.8"), lambda st: LadderBig(7, .05, WT("2.8", "six to go") - st))
+add(WT("2.8", "these odds move"), lambda st: Moves(.0, 2.1, WT("2.8", "subscribe") - st))
+# ================================================================ 3 the steep part
+rung("Winnipeg", "3.0", "winnipeg", "winnipeg", at=P("3.0"), odds=WT("3.0", "one in six"), usual="8 in 10", t_us=WT("3.0", "eight in ten"))
+add(WT("3.0", "this new year's"), lambda st: Rank(.1, "Winnipeg", WT("3.0", "ten degrees") - st, WT("3.0", "only yellowknife") - st))
+add(WT("3.0", "that's about thirty"), lambda st: Heat(.25, WT("3.0", "thirty per cent") - st + .2))
+add(WT("3.0", "and in all thirty"), lambda st: Months("Winnipeg", .1, "ALL 31 ABOVE NORMAL", WT("3.0", "every single one") - st))
+add(P("3.1"), lambda st: Ocean([(0, 12, -158, 18200), (6, 3, -138, 13800)], [(0.1, 0), (4.0, 29)], title="THE STRONGEST EL NIÑO SINCE 1950", sub="World Meteorological Organization, December 2026", leg=False))
+add(WT("3.1", "and that usually"), lambda st: PH("mild", z=(1.02, 1.12), over=W_(st, (.1, "USUALLY MILDER", 140, YEL), (WT("3.1", "western and central"), "in western and central Canada", 78, WH))))
+add(WT("3.1", "in january of"), lambda st: TempSay("199801", [(0, 55, -116, 4200), (5.5, 52.6, -114.5, 2500)], [(0, D_(1998, 1, 4)), (6.0, D_(1998, 1, 12))], leg=False, on="west", title="JANUARY 1998", sub="Another giant El Niño", say=lambda im, t, dur: (big_text(im, "CALGARY: A WEEK", 60, 880, 90, WH, fade(t, WT("3.1", "calgary had") - st, .2)), big_text(im, "18° BELOW NORMAL", 60, 986, 124, YEL, fade(t, WT("3.1", "eighteen degrees") - st, .2)))))
+add(P("3.2"), lambda st: LadderBig(8, -1, .1))
+rung("Whitehorse", "3.2", "whitehorse", "whitehorse", odds=WT("3.2", "one in four"), usual="8 in 10"); rung("Edmonton", "3.2", "edmonton one", "edmonton", odds=WT("3.2", "one in three"), usual="8 in 10")
+rung("Calgary", "3.3", "calgary", "calgary", at=P("3.3"), odds=WT("3.3", "a little over"), usual="8 in 10")
+add(WT("3.3", "and look how"), lambda st: Fork(WT("3.3", "twelve of the") - st, WT("3.3", "twelve bring") - st))
+pair(P("3.4"), "3.4", "Regina", "Saskatoon", "regina", "saskatoon", WT("3.4", "regina"), WT("3.4", "saskatoon"), WT("3.4", "one in two"), WT("3.4", "one in two") + .12, WT("3.4", "a coin flip"))
+add(WT("3.4", "on christmas eve"), lambda st: SplitDay(WT("3.4", "minus twenty seven") - st, WT("3.4", "fifteen in ottawa") - st))
+add(WT("3.4", "but this new year's"), lambda st: Thermos(K("saskatoon"), [("THIS WEEK", -8, HOT, WT("3.4", "about minus eight") - st - .4), ("NORMAL", -15, ICE, WT("3.4", "normal is") - st)], "SASKATOON", "average for the week of December 28 to January 3", lo=-26, hi=6))
+add(P("3.5"), lambda st: PH("regina6", z=(1.0, 1.10), over=W_(st, (.1, "JUST ONE", 140, WH), (.3, "ODD FORECAST?", 140, YEL))))
+add(WT("3.5", "we checked six"), lambda st: SixRuns([WT("3.5", w) - st for w in ("eighteen of the", "fifteen", "seventeen", "fourteen", "sixteen sixteen")] + [WT("3.5", "sixteen the cold") - st], WT("3.5", "the cold start fell") - st, WT("3.5", "the coin flip barely") - st))
+add(P("3.6"), lambda st: Pano("saskatoon", .22, .60, over=W_(st, (WT("3.6", "for saskatoon"), "A COIN FLIP IS", 120, WH), (WT("3.6", "good news"), "GOOD NEWS", 170, YEL))))
+add(WT("3.6", "since nineteen fifty"), lambda st: UsualNow(.25, WT("3.6", "four januarys") - st))
+add(WT("3.6", "and a cold week isn't"), lambda st: Months("Saskatoon", .1, "22 OF 31 ABOVE NORMAL", WT("3.6", "in twenty two of") - st, d=1.8))
+LADDER_ON = (P("2.1"), WT("3.4", "on christmas eve")); LADDER_OFF = [(P("2.8") - .2, P("3.0"))]
+# ================================================================ 4 your town
+add(P("4.0"), lambda st: Towns(.15, [("Quebec City", WT("4.0", "one in ten") - st, "1 in 10", -34, -70, "rm"), ("London, Ont.", WT("4.0", "one in fifteen") - st, "1 in 15", -34, -40, "rm"), ("Moncton", WT("4.0", "zero") - st, "zero", 34, 20, "lm")], [(0, 58, -96, 6500), (WT("4.0", "quebec city") - st - .7, 57.5, -95, 6300), (WT("4.0", "one in ten") - st + .1, 47.5, -74, 3200)], head_=("78 MORE PLACES", "the same test, each with its own number")))
+add(P("4.1"), lambda st: Towns(-3, [], [(0, 57, -98, 6200), (WT("4.1", "it's fort nelson") - st + .2, 55.2, -118, 3300), (WT("4.1", "nanaimo") - st + .6, 54.2, -120.5, 2650)], t_fort=WT("4.1", "fort nelson") - st, t_18=WT("4.1", "eighteen of") - st, t_nan=WT("4.1", "nanaimo") - st))
+# ================================================================ 5 what flips the coin
+add(P("5.0"), lambda st: PH("chinook", z=(1.0, 1.08), over=words([(.05, "SO WHAT DECIDES IT?", 140, YEL)])))
+add(WT("5.0", "we took the eighteen"), lambda st: Count("skroad", 18, "18 of 31", "turn cold in Alberta or Saskatchewan", WT("5.0", "eighteen versions") - st, col=ICE, head_="WHAT DO THEY SHARE?"))
+add(WT("5.0", "in seventeen of"), lambda st: HighMap(.2, max(3.4, WT("5.0", "northwest territories") - st), [(0, 58, -108, 5600), (6, 60, -113, 4900)], t_h=WT("5.0", "high pressure builds") - st, note=lambda g, im, t: tag(im, "17 of 18", W - 60, 90, fade(t, .1, .2), 90, "rm")))
+add(P("5.1"), lambda st: HighMap(-2, -1, [(0, 60, -113, 4900), (6, 58.5, -113, 4500)], t_h=-1, t_wind=.1, l1=5, note=lambda g, im, t: (put(im, T("ARCTIC AIR, HEADING SOUTH", BLACK, 64, WH, halo="#04090F", hw=8), W - 60, 90, fade(t, WT("5.1", "the wind blows south") - st, .2), "rm"))))
+add(P("5.2"), lambda st: PH("icefog", z=(1.0, 1.10), over=words([(.1, "NOT A GUARANTEE", 140, WH)])))
+add(WT("5.2", "in nine of the"), lambda st: Nine(.1, WT("5.2", "seven of those") - st))
+add(WT("5.2", "so if you see"), lambda st: HighMap(0, 5, [(0, 61, -120, 5000), (6, 61.5, -122, 4300)], t_h=WT("5.2", "a big h") - st, l0=2, l1=5, note=CoinNote(WT("5.2", "leaning toward cold") - st - .3)))
+# ================================================================ 6 if the coin lands on cold
+add(P("6.0"), lambda st: CoinLand("commute", WT("6.0", "cold") - st + .25))
+add(WT("6.0", "in past januarys"), lambda st: TagMap("ONE OF THE 31 FORECASTS", "run5", [(0, 57.5, -113, 4500), (4, 53, -109, 3000)], [(0, D_(2027, 1, 9)), (3.6, D_(2027, 1, 16))], on="west", leg=False, credit=NOT_))
+add(WT("6.0", "calgary a night"), lambda st: Thermos("frost", [("CALGARY", -25, ICE, .1), ("REGINA", -32, ICE, WT("6.0", "regina") - st), ("EDMONTON", -34, ICE, WT("6.0", "edmonton") - st), ("SASKATOON", -35, ICE, WT("6.0", "saskatoon") - st)], "THE COLDEST NIGHT", "usual low in a cold January week like that, since 1951", lo=-44, hi=0, dark=.5, credit="Middle of 16 to 25 past cold (not brutal) January weeks at each airport since 1951 · Environment Canada records, via NOAA · analysis: True West Canada"))
+add(WT("6.0", "if you live there"), lambda st: PH("prairie", z=(1.0, 1.10), over=W_(st, (WT("6.0", "not a disaster"), "NOT A DISASTER.", 120, WH), (WT("6.0", "that's january"), "THAT’S JANUARY.", 150, YEL))))
+add(WT("6.0", "just check"), lambda st: PH("heater", z=(1.0, 1.12), over=words([(.15, "CHECK THE BLOCK HEATER", 120, YEL)])))
+add(P("6.1"), lambda st: CalDots("start_prairies", "IF IT COMES, WHEN?", "first day of the cold week, in the 18 forecasts that bring one to Alberta or Saskatchewan", .05, .3, .06, band=(11, 18), t_band=WT("6.1", "around the middle") - st))
+# ================================================================ 7 back to Edmonton
+PEA, PUR = "#F5B470", "#8E5BD0"
+add(P("7.0"), lambda st: PH("edmsky", z=(1.0, 1.12), over=W_(st, (.1, "BACK TO EDMONTON", 130, WH), (WT("7.0", "january of"), "JANUARY 2024", 150, YEL))))
+add(WT("7.0", "that december"), lambda st: EdmLine([(WT("7.0", "eight above") - st, "2023-12-28")], [(WT("7.0", "more than six") - st, "2023-12-20", 10, "December: 6½° above normal", 420, -26, "lm", PEA, "#0F1C2E"), (WT("7.0", "eight above") - st, "2023-12-28", 8.2, "December 28: +8", 60, 34, "lm", YEL, "#0F1C2E")]))
+add(P("7.1"), lambda st: TempSay("202401", [(0, 62, -118, 4600), (WT("7.1", "on january fifth") - st, 56.5, -115, 3300)], [(0, D_(2024, 1, 8)), (WT("7.1", "on january fifth") - st, D_(2024, 1, 11, 12))], leg=False, on="west", title="THE HIGH ARRIVES", sub="Real temperatures, hour by hour", say=lambda im, t, dur: (big_text(im, "“AN ARCTIC RIDGE", 60, 838, 96, WH, fade(t, WT("7.1", "an arctic ridge") - st, .2)), big_text(im, "OF HIGH PRESSURE”", 60, 938, 96, WH, fade(t, WT("7.1", "an arctic ridge") - st + .3, .2)), put(im, T("Environment Canada, in CBC News, January 13, 2024", BOLD, 38, YEL, halo="#04090F", hw=5), 64, 1016, fade(t, WT("7.1", "an arctic ridge") - st + .5, .2), "lm"))))
+add(WT("7.1", "on january fifth"), lambda st: EdmLine([(WT("7.1", "minus three") - st, "2024-01-05"), (WT("7.1", "one week later") - st + .1, "2024-01-05"), (WT("7.1", "minus thirty four") - st, "2024-01-12")], [(WT("7.1", "minus three") - st, "2024-01-05", -3.2, "January 5: −3", 0, -110, "mm", PEA, "#0F1C2E"), (WT("7.1", "minus thirty four") - st, "2024-01-12", -34.4, "January 12, warmest: −34", 40, -14, "lm", YEL, "#0F1C2E")], start="2023-12-28"))
+add(WT("7.1", "the coldest was"), lambda st: PH("frost", z=(1.0, 1.12), dark=.15, over=W_(st, (WT("7.1", "minus forty five"), "−45.9 °C", 260, WH), (.1, "EDMONTON INTERNATIONAL AIRPORT, JANUARY 12, 2024", 46, CREAM))))
+add(WT("7.1", "and all of this"), lambda st: V.Daily("edm24", "THE WARMEST WINTER IN CANADA’S RECORDS", "Edmonton, day by day, 2023–24 (daily average)", t0=.0, legs=((WT("7.1", "canada's records") - st + .3, 1.0),), notes=((.9, "2024-01-13", -38, "January 12: −45.9 overnight", "#7A3FC0", 60, 0, "lm"),)))
+add(P("7.2"), lambda st: Phone("night", .1, WT("7.2", "an emergency alert") - st))
+add(WT("7.2", "that night"), lambda st: Grid5(WT("7.2", "ten megawatts") - st, WT("7.2", "more than twelve") - st))
+def _lights(st): f = Flicker("night", .1, 1.0, back=True, z=(1.10, 1.0)); f.after = words([(.2, "PEOPLE SWITCHED THINGS OFF", 102, WH)]); return f
+add(P("7.3"), _lights)
+add(WT("7.3", "within about an"), lambda st: Up404(.2, WT("7.3", "four hundred") - st + .2))
+add(WT("7.3", "and the lights stayed"), lambda st: PH("night", z=(1.0, 1.08), over=words([(.1, "THE LIGHTS STAYED ON", 150, YEL)])))
+add(P("7.4"), lambda st: EdmLine([(WT("7.4", "ten above") - st, "2024-01-30")], [(WT("7.4", "ten above") - st, "2024-01-30", 10.4, "January 30: +10", -40, -30, "rm", YEL, "#0F1C2E"), (WT("7.4", "fifty six") - st, "2024-01-17", -42, "56° warmer in 18 days", 60, 0, "lm", WH, "#0F1C2E")], start="2024-01-13"))
+# ================================================================ 8 could it happen again
+add(P("8.0"), lambda st: PH("again", z=(1.0, 1.10), over=W_(st, (.1, "COULD IT HAPPEN AGAIN?", 130, WH), (WT("8.0", "it could"), "IT COULD.", 130, YEL))))
+add(WT("8.0", "somewhere on the prairies"), lambda st: TagMap("ONE OF THE THREE BRUTAL ONES", "run5b", [(0, 57.5, -113, 4500), (4.5, 53, -109, 3000)], [(0, D_(2027, 1, 10)), (4.4, D_(2027, 1, 17))], on="west", leg=False, credit=NOT_))
+add(WT("8.0", "shows up in"), lambda st: Count("drift", 3, "3 of 31", "about 1 in 10", WT("8.0", "three of the") - st, col=VIO, head_="A BRUTAL PRAIRIE WEEK"))
+add(WT("8.0", "in one of them"), lambda st: PH("sask", z=(1.0, 1.10), dark=.1, over=W_(st, (WT("8.0", "saskatoon averages"), "SASKATOON, JANUARY 13–19", 76, WH), (WT("8.0", "minus twenty nine"), "−29 °C ALL WEEK", 170, YEL), (WT("8.0", "for a whole week"), "in one version of 31: possible, not forecast", 54, CREAM))))
+add(P("8.1"), lambda st: Fading([WT("8.1", "it was eight") - st + .2, WT("8.1", "then seven") - st + .2, WT("8.1", "five four") - st, WT("8.1", "four four") - st, WT("8.1", "four and three") - st, WT("8.1", "three and on") - st], 9))
+add(WT("8.1", "and on the same"), lambda st: Boards(.0, WT("8.1", "in fourteen") - st - .4, .3))
+add(WT("8.1", "that was a loud"), lambda st: Waves(.05, WT("8.1", "this is a whisper") - st))
+add(P("8.2"), lambda st: Wind("pv", [(0, 80, -98, 12500), (6, 86, -100, 9800)], lo=80, hi=280, title="THE POLAR VORTEX", sub="The real wind about 30 km up, December 23, 2026", credit="Wind at 10 hPa: NOAA GEFS analysis, 23 Dec 2026 (public domain) · map: True West Canada, Natural Earth"))
+add(WT("8.2", "in eleven"), lambda st: Rings(.0, .35))
+add(WT("8.2", "but after past"), lambda st: Small("sundogs", WT("8.2", "less than one") - st, WT("8.2", "than in winters") - st))
+# ================================================================ 9 can you trust it
+add(P("9.0"), lambda st: SixWinters("trail", .3))
+add(WT("9.0", "start with why"), lambda st: PH("sky", z=(1.0, 1.05), over=W_(st, (WT("9.0", "thirty one"), "WHY 31?", 190, YEL), (WT("9.0", "nobody can measure"), "NOBODY CAN MEASURE THE WHOLE SKY", 84, WH))))
+add(WT("9.0", "so noaa starts"), lambda st: Flat("Saskatoon", "31 STARTS, ALMOST THE SAME", .1, max(2.5, WT("9.0", "when they agree") - st), lo=-38, hi=10))
+add(WT("9.0", "when they agree"), lambda st: Flat("Vancouver", "WHEN THEY AGREE", -4, 1, tag=("A SIGNAL", WT("9.0", "a signal") - st, 1400, 800)))
+add(WT("9.0", "when they split"), lambda st: Flat("Saskatoon", "WHEN THEY SPLIT", -4, 1, lo=-38, hi=10, tag=("A COIN FLIP", WT("9.0", "a coin flip") - st, 1400, 330)))
+add(P("9.1"), lambda st: Card78(WT("9.1", "this same date") - st - .4, max(2.2, WT("9.1", "thirteen cities") - WT("9.1", "this same date")), WT("9.1", "seventy eight") - st))
+add(P("9.2"), lambda st: Report((.05, WT("9.2", "when almost") - st, WT("9.2", "and when it gave") - st), (WT("9.2", "four times") - st, WT("9.2", "sixteen times") - st, WT("9.2", "zero times") - st), WT("9.2", "eighteen times") - st))
+add(P("9.3"), lambda st: PH("valley", z=(1.0, 1.10), over=W_(st, (.1, "A SMALL TEST.", 130, WH), (WT("9.3", "it's not a promise"), "NOT A PROMISE.", 130, YEL))))
+add(WT("9.3", "but this year"), lambda st: Mild8([WT("9.3", w) - st for w in ("halifax", "saint john's", "vancouver", "toronto", "yellowknife", "montreal", "ottawa and", "winnipeg")]))
+add(P("9.4"), lambda st: NoneBars(WT("9.4", "in the last six") - st, WT("9.4", "more than four") - st, WT("9.4", "it's ten") - st))
+# ================================================================ 10 our call
+add(P("10.0"), lambda st: PH("skroad", z=(1.0, 1.10), over=W_(st, (WT("10.0", "these are odds"), "ODDS,", 150, YEL), (WT("10.0", "and not promises"), "NOT PROMISES", 150, WH))))
+add(P("10.1"), lambda st: MidMap([(0, 60, -96, 6900), (7, 58, -97, 6200)], .1, WT("10.1", "after that") - st, D(2027, 1, 1), D(2027, 1, 10), leg=False, extra=lambda g, im, t, dur: big_text(im, "MILDER, COAST TO COAST", W / 2, H - 120, 130, WH, fade(t, WT("10.1", "milder than") - st, .2), "mm")))
+add(WT("10.1", "after that"), lambda st: Recap(WT("10.1", "long odds") - st, WT("10.1", "about one in three") - st, WT("10.1", "a coin flip") - st))
+add(P("10.2"), lambda st: PH("winnipeg2", z=(1.0, 1.08), over=W_(st, (.05, "IS WINTER OVER?", 150, WH), (WT("10.2", "no"), "NO.", 150, YEL))))
+add(WT("10.2", "bill merryfield"), lambda st: Quote5("winnipeg2", "BILL MERRYFIELD", "Research scientist, Environment Canada · CBC News, December 8, 2026", "not an indication to put away the winter jacket by any means", WT("10.2", "not an indication") - st, WT("10.2", "any means") - st + .3, z=(1.08, 1.0)))
+add(P("10.3"), lambda st: DatePage("sundogs", "DECEMBER", "31", "NOAA updates its January outlook", .1, .6))
+add(WT("10.3", "if the odds move"), lambda st: LadderBig(13, -1, 99))
+add(P("10.4"), lambda st: Everyone(.05, 1.2, q="COLD: BRING IT, OR STAY AWAY?", t_q=WT("10.4", "do you want") - st))
+add(PARA["10.4"]["end"] + 2.6, lambda st: End5(.3))
 def build():
     out = []; S = sorted(SHOTS, key=lambda x: x[0])
     for i, (t, fn) in enumerate(S): v = fn(t); v._start = t; v._end = S[i+1][0] if i+1 < len(S) else TOTAL; out.append(v)

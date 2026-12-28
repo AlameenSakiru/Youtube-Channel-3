@@ -1,9 +1,26 @@
 # Video 5: Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip — research
 
-**Status, 28 December 2026:** script rewritten after three blind reads, and checked (`SCRIPT.md`, 59 checks in `data/check_script.py`, all good). The new title was approved on 28 December. Waiting for the voice recording; the pictures, music, description and captions are built (`video/build/`). **Target:** publish 30 December.
+**Status, 28 December 2026:** the channel owner asked for a video of more than ten minutes, so the five-minute script was replaced by a longer one with new research (`SCRIPT.md`, checks in `data/check_script.py`). Waiting for the voice recording. **Target:** publish 30 December.
 
 ## The story in one paragraph
-On 24 December, 6 of NOAA's 31 forecasts still brought a cold week to at least one of our 13 cities between 1 and 10 January. By 26 December none did: January lost its cold start. The rest of the month is a ladder, from zero in Halifax and St. John's to about half in Regina and Saskatoon. A brutal week shows up in only 3 of 31, so a deep freeze is **not** the forecast.
+On 24 December, 6 of NOAA's 31 forecasts still brought a cold week to at least one of our 13 cities between 1 and 10 January. By 26 December none did: January lost its cold start. In 10 of the 31, no city gets a cold week all month, which has happened twice since 1951. The rest is a ladder, from zero in Halifax and St. John's to about half in Regina and Saskatoon. A brutal week shows up in only 3 of 31, so a deep freeze is **not** the forecast.
+
+## New research for the longer version (28 December)
+| Finding | Value | File |
+|---|---|---|
+| No cold week in any of the 13 cities, January 1–30 | 10 of 31 versions. In the station records since 1951: only 2001 and 2023, even if every missing day had been 25 °C below normal. A usual January: 8 of the 13 cities | `data/no_cold_at_all.py`, `data/check_2001_2023.py` |
+| How often each city gets one in a usual January (1951–2026) | Halifax 45%, St. John's 19%, Vancouver 36%, Toronto 62%, Yellowknife 80%, Montréal 62%, Ottawa 62%, Winnipeg 81%, Whitehorse 79%, Edmonton 77%, Calgary 79%, Regina 79%, Saskatoon 82% | `data/usual_odds.py` |
+| **Was this forecast right before?** Same model, same date (27 December), last six winters, 13 cities = 78 tests against airport thermometers | Under 1 in 4: 18 times, the cold week came 0 times. 14 to 17 of 31: 10 times, came 4. 25 or more: 20 times, came 16. The versions with no cold week anywhere: 0, 0, 2, 1, 4, 0 in the past six; 10 now | `data/track_record.py`, `data/track_table.txt` |
+| Six forecasts in a row, 22 to 27 December, same dates in each | A cold week in Calgary, Edmonton, Regina or Saskatoon by 26 January: 18, 15, 17, 14, 16, 16 of 31. A cold start (1–10 January, any of 13 cities): 4, 3, 6, 1, 0, 0. A brutal Prairie week: 8, 7, 5, 4, 4, 3 | `data/odds_by_run.py` |
+| **What the cold versions share** | In 17 of the 18 versions with a cold week in Alberta or Saskatchewan, air pressure over Yukon and the Northwest Territories is above the average of all versions on the fourth day of that week (+9 hPa on average; random draws never reach it). A strong high there (12 hPa or more, five days): 9 versions, 7 turn cold. January 2024 had it too: +19 to +22 hPa on 11–14 January | `data/what_flips_it.py` |
+| Environment Canada on January 2024 | "an Arctic ridge of high pressure that was pulled down from the Northwest Territories" (Thomas Anderson, CBC, 13 January 2024) | `../07_january_outlook/sources/` |
+| Edmonton's airport | December 2023: 6.5 °C above normal, 28 December +8.2. 5 January 2024 high −3.2; 12 January high −34.4, low −45.9; 30 January high +10.4 | `data/eccc_januaries.csv` |
+| Rideau Canal Skateway | At least 30 cm of ice; never opened in winter 2022–23; 10 days in 2023–24 | `sources/cbc-2024-01-canal-opens.txt`, `sources/cbc-2024-02-canal-closes.txt` |
+| December 2026 days | Ottawa +15.1 and Saskatoon −26.9 on 24 December; Montréal 15.8 on 15 December (as warm in December since 1951: 6 December 1951, 6 December 2001, 24 December 2015); Toronto above 0 °C every day from 1 to 27 December (lowest high: 0.1); Halifax 14.1 °C and 65.9 mm of rain on 25 December | `data/eccc_2026/` |
+| Heating need in Winnipeg, 28 December to 3 January | 30% below normal (heating degree days under 18 °C) | `data/check_script.py` |
+| January as a whole milder than normal | Winnipeg 31 of 31 versions, Saskatoon 22 | `data/more_facts.py` |
+
+**Mistakes caught on the way:** (1) the "winter jacket" quote belongs to **Bill Merryfield**, not Jennifer Smith; the last January video has it wrong and needs the correction line in its description. The checker now looks at who is named before a quote. (2) "Saskatoon went from 4 to 16 of 31 in three days" compared a 16-day file with a 35-day file; with equal dates the number was steady (16, 15, 16, 11, 14, 15). (3) "Four other December days as warm in Montréal" was three; the fourth was before 1951.
 
 ## Correction: why the title changed (28 December)
 The first title was "Canada's January Forecast Just Lost Its Cold, Except in One Place". It said more than the data. The change is real only for **the first ten days**. For the whole month the odds barely moved: a cold week in any of the 13 cities by 25 January showed up in 20, 17, 18, 15, 16 and 19 of 31 forecasts from 22 to 27 December, and in 13, 13, 11, 8, 7 and 12 of 31 outside Alberta and Saskatchewan. So the title now claims only the lost **cold start**.
@@ -39,7 +56,7 @@ The first title was "Canada's January Forecast Just Lost Its Cold, Except in One
 | Western and central Canada usually milder in El Niño winters | CBC, 2026 | `../07_january_outlook/sources/` |
 | Warmest winter in Canada's records (2023–24) | CBC, March 2024 | `../07_january_outlook/sources/` |
 | Environment Canada's winter outlook: Quebec over 90%, southern Alberta 50–70% | map of 30 November 2026 | `../07_january_outlook/RESEARCH.md` |
-| Atlantic Canada and the freezing mark | Jennifer Smith, Environment Canada, in CBC, 8 December 2026 | `../07_january_outlook/sources/` |
+| Atlantic Canada and the freezing mark | Jennifer Smith, Environment Canada, in CBC, 8 December 2026 (paraphrased there, not a direct quote) | `../07_january_outlook/sources/` |
 
 ## Before publishing
 1. Run the newest forecast (`../07_january_outlook/data/gefs_cities.py YYYYMMDD 35`, then `data/cold_weeks.py`). If a spoken number has moved, record only that section again. If Alberta and Saskatchewan no longer stand out, change the title.

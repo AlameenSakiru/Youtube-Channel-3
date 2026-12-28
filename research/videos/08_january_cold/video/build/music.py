@@ -24,12 +24,12 @@ if __name__ == "__main__":
     sec = {x["n"]: x for x in TL["sections"]}; L = np.zeros((2, N), np.float64); BPM = 100; beat = 60 / BPM; bar = 4 * beat
     # chords per part: open and light for the climb, darker for Edmonton (Am F C G / Dm Bb F C / C G Am F)
     A = [[45, 57, 60, 64], [41, 57, 60, 65], [48, 55, 60, 64], [43, 55, 59, 62]]; B = [[38, 53, 57, 62], [46, 53, 58, 62], [41, 53, 57, 60], [36, 52, 55, 60]]; C = [[48, 55, 60, 64], [43, 55, 59, 62], [45, 57, 60, 64], [41, 57, 60, 65]]
-    dark = (S.P("4.0"), sec[4]["end"]); n = int(bar * 1.35 * SR); k = 0; t = 0.0
+    dark = (S.P("7.0"), sec[7]["end"]); n = int(bar * 1.35 * SR); k = 0; t = 0.0
     while t < DUR - .5:
         ch = (B if dark[0] <= t < dark[1] else C if t >= dark[1] else A)[k % 4]; e = np.ones(n); a = int(.5 * SR); e[:a] = np.linspace(0, 1, a) ** 1.5; e[-a:] = np.linspace(1, 0, a) ** 1.5; m = min(n, N - int(t * SR))
         for j, nt in enumerate(ch): x = sum(np.sin(2 * np.pi * hz(nt) * det * np.arange(n) / SR + rng.uniform(0, 6)) for det in (.9988, 1.0012)) * e * (.10 if j else .16); put_(L, lp(x, 1400), t, 1.0, (-.35, -.1, .2, .4)[j])
         # pulse: eighth notes, a little stronger as we climb
-        climb = np.clip((t - S.P("2.1")) / (S.WT("2.9", "a coin flip") - S.P("2.1")), 0, 1) if S.P("2.0") <= t < S.P("3.0") else .35
+        climb = np.clip((t - S.P("2.1")) / (S.WT("3.4", "a coin flip") - S.P("2.1")), 0, 1) if S.P("2.0") <= t < S.P("4.0") else .35
         quiet = .35 if dark[0] <= t < dark[1] else 1.0
         for q in range(8):
             nt = ch[1 + (q * 2 + q // 3) % 3] + (12 if q % 4 == 2 else 0); m2 = int(.28 * SR); x = tone(hz(nt), m2, ((1, 1), (2, .25))) * env(m2, .004, .07); put_(L, x, t + q * beat / 2, (.05 + .06 * climb) * quiet, -.25 if q % 2 else .25)
@@ -45,8 +45,14 @@ if __name__ == "__main__":
         if nm in ("CoinFlip",): [put_(F, coin_(), v._start + v.tc + q, .10 / (1 + i * .25)) for i, q in enumerate((0, .45, .95, 1.6, 2.5))]
         if nm == "CoinLand": put_(F, coin_(), v._start + v.tl, .22); put_(F, thud(), v._start + v.tl, .35)
         if nm == "Wall": [put_(F, tick(), v._start + v.ti + i * v.step, .16, rng.uniform(-.5, .5)) for i in range(31)]; put_(F, shimmer(hz(76)), v._start + v.t6, .10); put_(F, thud(), v._start + v.t2, .3)
+        if nm == "NoneWall": [put_(F, shimmer(hz(64 + [0, 3, 5, 7, 10][i % 5]), .6), v._start + v.t10 + i * .05, .04, rng.uniform(-.5, .5)) for i in range(10)]
+        if nm == "Years" and v.t0 >= 0: put_(F, shimmer(hz(69), 1.6), v._start + v.th, .12)
+        if nm == "Report": [put_(F, tick(), v._start + q, .3) for q in v.tr]; put_(F, thud(), v._start + v.tr[2], .4); put_(F, shimmer(hz(76), 1.6), v._start + v.tr[2] + .05, .10)
+        if nm == "Mild8": [put_(F, tick(), v._start + q, .35) for q in v.ts]
+        if nm == "Fading": [put_(F, thud(), v._start + q, .10) for q in v.ts]
+        if nm == "HighMap" and v.th is not None and v.th > 0: put_(F, thud(), v._start + v.th, .35)
         if nm == "Boards": put_(F, shimmer(hz(57), 1.5), v._start + v.t1 + .5, .12); put_(F, thud(), v._start + v.t2 + .5, .4)
-    for a, b, g in ((S.WT("3.0", "in past januarys"), S.WT("3.0", "if you live there"), .10), (S.P("4.0"), S.P("4.1"), .16), (S.WT("4.2", "somewhere on the prairies"), S.WT("4.2", "shows up in"), .10)): put_(F, wind(b - a + 1.2), a - .3, g)
+    for a, b, g in ((S.WT("3.1", "in january of"), S.P("3.2"), .10), (S.WT("6.0", "in past januarys"), S.WT("6.0", "if you live there"), .10), (S.P("7.1"), S.P("7.2"), .16), (S.WT("8.0", "somewhere on the prairies"), S.WT("8.0", "shows up in"), .10)): put_(F, wind(b - a + 1.2), a - .3, g)
     m, f = L / np.abs(L).max(), F
     def wav(p, x): w = wave.open(p, "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x.T, -1, 1) * 32767).astype(np.int16).tobytes()); w.close()
     wav(SP5 + "/bed.wav", m * .5); wav(SP5 + "/fx.wav", f * .9); print("music and sounds:", round(DUR, 1), "s")

@@ -1,0 +1,28 @@
+forecast of 27 December (versions of 31 with a cold week in January 1-30) -> coldest 7 days measured, against normal
+Halifax      2021:  5 ->  +0.3 (29d) | 2022: 18 ->  -3.5 (30d) | 2023:  0 ->  +0.9 (30d) | 2024:  1 ->  -1.4 (30d) | 2025:  3 ->  -2.9 (30d) | 2026: 11 ->  -6.6*(30d)
+St. John's   2021:  1 ->  +0.6 (29d) | 2022: 10 ->  -0.4 (29d) | 2023:  0 ->  -2.0 (30d) | 2024:  0 ->  -2.1 (30d) | 2025:  0 ->  -2.5 (30d) | 2026:  1 ->  -3.0 (30d)
+Vancouver    2021: 14 ->  -1.9 (30d) | 2022: 27 ->  -2.7 (30d) | 2023: 10 ->  -1.2 (30d) | 2024:  8 ->  -7.9*(28d) | 2025:  5 ->  -3.7 (29d) | 2026: 15 ->  +0.4 (27d)
+Toronto      2021: 11 ->  -1.2 (29d) | 2022:  9 ->  -5.9*(27d) | 2023:  2 ->  +1.6 (30d) | 2024:  6 ->  -4.9 (30d) | 2025:  6 ->  -4.4 (30d) | 2026: 12 ->  -8.0*(30d)
+Yellowknife  2021: 27 ->  -3.7 (30d) | 2022: 31 ->  -5.5*(29d) | 2023: 18 ->  -0.8 (30d) | 2024: 17 -> -13.9*(30d) | 2025: 13 ->  -5.4*(30d) | 2026: 29 ->  -4.8 (30d)
+Montreal     2021: 15 ->  -1.8 (30d) | 2022: 24 ->  -9.1*(30d) | 2023:  3 ->  +1.3 (30d) | 2024:  6 ->  -1.5 (27d) | 2025: 14 ->  -2.6 (29d) | 2026: 23 ->  -7.9*(28d)
+Ottawa       2021: 14 ->  -1.8 (29d) | 2022: 24 -> -10.5*(30d) | 2023:  3 ->  +0.1 (29d) | 2024:  5 ->  -2.6 (30d) | 2025:  6 ->  -3.9 (30d) | 2026: 23 ->  -8.3*(30d)
+Winnipeg     2021: 24 ->  -4.5 (30d) | 2022: 30 ->  -8.8*(30d) | 2023: 20 ->  -4.0 (30d) | 2024: 21 ->  -7.3*(30d) | 2025: 17 ->  -5.4*(30d) | 2026: 26 -> -10.3*(30d)
+Whitehorse   2021: 23 ->  -5.3*(30d) | 2022: 31 -> -19.8*(30d) | 2023: 18 ->  +1.5 (30d) | 2024: 17 ->  -8.0*(30d) | 2025: 18 ->  -5.0*(30d) | 2026: 31 -> -11.6*(30d)
+Edmonton     2021: 26 ->  -8.0*(30d) | 2022: 31 -> -14.4*(30d) | 2023: 18 ->  +1.1 (30d) | 2024: 19 -> -19.4*(30d) | 2025: 18 ->  -4.1 (30d) | 2026: 30 ->  -5.2*(30d)
+Calgary      2021: 27 ->  -6.9*(30d) | 2022: 31 -> -14.3*(30d) | 2023: 14 ->  +0.1 (29d) | 2024: 16 -> -17.5*(30d) | 2025:  9 ->  -4.6 (30d) | 2026: 27 ->  -3.3 (28d)
+Regina       2021: 29 ->  -5.4*(30d) | 2022: 31 -> -10.0*(30d) | 2023: 19 ->  -1.5 (30d) | 2024: 21 -> -14.1*(30d) | 2025: 22 ->  -7.2*(30d) | 2026: 27 -> -10.2*(30d)
+Saskatoon    2021: 29 ->  -7.8*(30d) | 2022: 31 -> -12.5*(30d) | 2023: 19 ->  +0.3 (30d) | 2024: 21 -> -15.3*(30d) | 2025: 20 ->  -6.5*(30d) | 2026: 28 -> -11.7*(30d)
+78 city-Januarys, shortest record 27 of 30 days
+under 1 in 10                         11 times, average forecast 4%, the cold week came  0 times = 0%
+1 in 10 to 1 in 4                      7 times, average forecast 18%, the cold week came  0 times = 0%
+under 1 in 4 (0-7 of 31)              18 times, average forecast 9%, the cold week came  0 times = 0%
+1 in 4 to under 45% (8-13)             9 times, average forecast 33%, the cold week came  5 times = 56%
+about a coin flip, 45-55% (14-17)     10 times, average forecast 49%, the cold week came  4 times = 40%
+13-18 of 31                           17 times, average forecast 52%, the cold week came  6 times = 35%
+under half (0-15)                     33 times, average forecast 23%, the cold week came  5 times = 15%
+18-24 of 31                           21 times, average forecast 66%, the cold week came 12 times = 57%
+25-31 of 31                           20 times, average forecast 93%, the cold week came 16 times = 80%
+half or more (16-31)                  45 times, average forecast 77%, the cold week came 32 times = 71%
+cold weeks that came although fewer than half the versions had one: [(2026, 'Halifax', 11, -6.6), (2024, 'Vancouver', 8, -7.9), (2022, 'Toronto', 9, -5.9), (2026, 'Toronto', 12, -8.0), (2025, 'Yellowknife', 13, -5.4)]
+no cold week although 25 or more had one: [(2022, 'Vancouver', 27, -2.7), (2021, 'Yellowknife', 27, -3.7), (2026, 'Yellowknife', 29, -4.8), (2026, 'Calgary', 27, -3.3)]
+score (0 is perfect, always saying the average is 0.249): 0.165

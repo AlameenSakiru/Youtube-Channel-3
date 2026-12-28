@@ -28,7 +28,7 @@ Environment Canada expects a warm winter almost everywhere, because one of the s
 |---|---|---|
 | Environment Canada's December to February map: over 90% odds of warmer than normal across Quebec. Southern Alberta 50–70% | [V] | `eccc_s123pfe1t_cal_comb.gif`, produced 30 Nov 2026 |
 | "The big picture is a warmer than normal winter across Canada" (Jennifer Smith). El Niño was "likely a main cause of the extremely warm November" (Bill Merryfield) | [R] | `cbc-2026-12-08-eccc-winter-forecast` |
-| "Not an indication to put away the winter jacket by any means" (Smith) | [R] | same |
+| "Not an indication to put away the winter jacket by any means" (**Bill Merryfield**. The published video wrongly says Jennifer Smith at 9:07; correction line added to `DESCRIPTION.md` on 28 December) | [R] | same |
 | NOAA, 10 Dec: this El Niño "already rivals the strongest events" and should peak in the next month or two. Next update 14 Jan 2027 | [V] | `cpc-enso-disc` |
 | Traditional index (ONI) for Sep–Nov 2026: **2.73**, above every winter since 1950 (previous high 2.59, 2015–16) | [V] | `cpc-oni-ascii.txt` |
 | NOAA's newer official index (RONI) is 2.15, still below 1982–83, 1997–98 and 2015–16. **So say "by its traditional index"** | [V] | `cpc-roni` |

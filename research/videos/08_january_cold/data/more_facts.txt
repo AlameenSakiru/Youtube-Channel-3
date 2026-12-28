@@ -1,0 +1,24 @@
+versions of 31 with: a week 5+ above normal | a week that averages above 0 C | the same after January 10 | middle January average against normal
+Halifax       28   25   14   +3.7   versions whose January is milder than normal: 31
+St. John's    25   30   29   +4.0   versions whose January is milder than normal: 31
+Vancouver      0   31   31   +0.8   versions whose January is milder than normal: 28
+Toronto       21   21   11   +2.2   versions whose January is milder than normal: 28
+Yellowknife   31    0    0   +6.4   versions whose January is milder than normal: 31
+Montreal      24   11    4   +3.3   versions whose January is milder than normal: 28
+Ottawa        26    6    3   +3.4   versions whose January is milder than normal: 29
+Winnipeg      30    4    0   +6.0   versions whose January is milder than normal: 31
+Whitehorse    28    0    0   +3.6   versions whose January is milder than normal: 27
+Edmonton      28    0    0   +3.2   versions whose January is milder than normal: 23
+Calgary       24   12    7   +2.5   versions whose January is milder than normal: 24
+Regina        26    0    0   +2.2   versions whose January is milder than normal: 23
+Saskatoon     27    0    0   +1.5   versions whose January is milder than normal: 22
+
+last week, January 24-30, middle forecast against normal: {'Halifax': 3.6, "St. John's": 4.9, 'Vancouver': 0.8, 'Toronto': 1.9, 'Yellowknife': 5.9, 'Montreal': 3.7, 'Ottawa': 3.5, 'Winnipeg': 3.2, 'Whitehorse': 2.2, 'Edmonton': 0.4, 'Calgary': 1.4, 'Regina': -0.6, 'Saskatoon': -0.8}
+
+brutal versions (a Prairie week 10+ below normal):
+  version 19: Regina from Jan 18, -14.0 against normal, averaging -28 C; other cities' coldest weeks {'Halifax': (-1.0, 'Jan 16'), "St. John's": (2.9, 'Jan 04'), 'Vancouver': (-0.0, 'Jan 13'), 'Toronto': (-2.5, 'Jan 14'), 'Yellowknife': (-2.6, 'Jan 13'), 'Montreal': (-4.2, 'Jan 15'), 'Ottawa': (-3.0, 'Jan 15'), 'Winnipeg': (-7.8, 'Jan 17'), 'Whitehorse': (1.7, 'Jan 15'), 'Edmonton': (-7.7, 'Jan 20'), 'Calgary': (-8.8, 'Jan 20'), 'Saskatoon': (-12.4, 'Jan 18')}
+  version 28: Edmonton from Jan 18, -12.7 against normal, averaging -25 C; other cities' coldest weeks {'Halifax': (-1.3, 'Jan 16'), "St. John's": (-0.9, 'Jan 22'), 'Vancouver': (-1.6, 'Jan 14'), 'Toronto': (-5.3, 'Jan 14'), 'Yellowknife': (-3.2, 'Jan 17'), 'Montreal': (0.5, 'Jan 15'), 'Ottawa': (-1.1, 'Jan 15'), 'Winnipeg': (-5.9, 'Jan 17'), 'Whitehorse': (-14.0, 'Jan 19'), 'Calgary': (-12.5, 'Jan 17'), 'Regina': (-10.3, 'Jan 17'), 'Saskatoon': (-11.8, 'Jan 17')}
+  version 29: Saskatoon from Jan 13, -13.9 against normal, averaging -29 C; other cities' coldest weeks {'Halifax': (2.7, 'Jan 01'), "St. John's": (1.9, 'Jan 02'), 'Vancouver': (-5.6, 'Jan 14'), 'Toronto': (-2.1, 'Jan 13'), 'Yellowknife': (-5.1, 'Jan 13'), 'Montreal': (1.6, 'Jan 14'), 'Ottawa': (0.6, 'Jan 14'), 'Winnipeg': (-6.2, 'Jan 16'), 'Whitehorse': (-11.5, 'Jan 14'), 'Edmonton': (-11.2, 'Jan 13'), 'Calgary': (-13.0, 'Jan 14'), 'Regina': (-12.1, 'Jan 13')}
+mildest version for the Prairies: 12 {'Calgary': (4.7, 6.1, 5.0), 'Edmonton': (4.7, 7.6, 2.3), 'Saskatoon': (2.7, 6.0, -2.9), 'Regina': (1.3, 5.2, -3.3)}
+
+every cold week by region: versions with one in {'none of the 13 cities': 0, 'Ontario + Quebec': 5, 'the four Alberta and Saskatchewan cities': 18, 'any of 13': 21}

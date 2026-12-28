@@ -1,0 +1,13 @@
+Halifax      1951-2026 29/65 = 45% | 1991-2020 13/29 = 45% | last 20 5/19 = 26% | strong El Nino 2/8 | this year 0/31 = 0% | last one: January 2026
+St. John's   1951-2026 14/73 = 19% | 1991-2020  6/29 = 21% | last 20 1/17 = 6% | strong El Nino 2/9 | this year 0/31 = 0% | last one: January 2014
+Vancouver    1951-2026 27/74 = 36% | 1991-2020 10/30 = 33% | last 20 5/18 = 28% | strong El Nino 3/9 | this year 1/31 = 3% | last one: January 2024
+Toronto      1951-2026 46/74 = 62% | 1991-2020 18/29 = 62% | last 20 10/19 = 53% | strong El Nino 5/9 | this year 2/31 = 6% | last one: January 2026
+Yellowknife  1951-2026 60/75 = 80% | 1991-2020 22/29 = 76% | last 20 13/20 = 65% | strong El Nino 7/9 | this year 2/31 = 6% | last one: January 2025
+Montreal     1951-2026 45/72 = 62% | 1991-2020 17/28 = 61% | last 20 10/18 = 56% | strong El Nino 3/8 | this year 3/31 = 10% | last one: January 2026
+Ottawa       1951-2026 46/74 = 62% | 1991-2020 18/29 = 62% | last 20 10/19 = 53% | strong El Nino 3/9 | this year 4/31 = 13% | last one: January 2026
+Winnipeg     1951-2026 61/75 = 81% | 1991-2020 23/29 = 79% | last 20 16/20 = 80% | strong El Nino 5/9 | this year 5/31 = 16% | last one: January 2026
+Whitehorse   1951-2026 57/72 = 79% | 1991-2020 22/26 = 85% | last 20 14/19 = 74% | strong El Nino 6/9 | this year 8/31 = 26% | last one: January 2026
+Edmonton     1951-2026 50/65 = 77% | 1991-2020 22/29 = 76% | last 20 13/20 = 65% | strong El Nino 6/8 | this year 10/31 = 32% | last one: January 2026
+Calgary      1951-2026 57/72 = 79% | 1991-2020 21/28 = 75% | last 20 12/17 = 71% | strong El Nino 6/9 | this year 12/31 = 39% | last one: January 2024
+Regina       1951-2026 60/76 = 79% | 1991-2020 24/30 = 80% | last 20 17/20 = 85% | strong El Nino 5/9 | this year 15/31 = 48% | last one: January 2026
+Saskatoon    1951-2026 62/76 = 82% | 1991-2020 25/30 = 83% | last 20 18/20 = 90% | strong El Nino 6/9 | this year 16/31 = 52% | last one: January 2026

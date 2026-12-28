@@ -8,10 +8,10 @@ Made by `video/build/make_description.py` from the video's own data (forecast of
 Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip
 ```
 
-## Description (4646 of 5,000 characters)
+## Description (4868 of 5,000 characters)
 
 ```
-Canada's January just lost its cold start. On Christmas Eve, 6 of NOAA's 31 forecasts still brought a cold week to one of our 13 cities by January 10. Two days later: none. After that the odds climb, from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
+Canada's January just lost its cold start. In 10 of NOAA's 31 forecasts, none of our 13 cities gets a cold week all month. Since 1951, that has happened twice. For the rest, the odds climb from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
 
 A deep freeze is not the forecast. These are odds, not promises. For today's forecast and warnings: weather.gc.ca
 
@@ -26,47 +26,60 @@ The North: Whitehorse 8 · Dawson City 1 · Watson Lake 11 · Old Crow 2 · Yell
 
 Chapters
 0:00 The cold start is gone
-0:43 Find your city: from zero to fifty-fifty
-2:33 If the coin lands on cold
-2:58 Edmonton, January 2024
-4:05 January in one breath
+0:54 The climb: Halifax to Ottawa
+3:17 Winnipeg to Saskatoon
+5:10 78 more towns
+5:36 What flips the coin
+6:14 If it lands on cold
+6:39 Edmonton, January 2024
+7:47 Could it happen again?
+8:40 Can you trust this forecast?
+9:56 January in one breath
 
-Where is your city on the list? And do you want the cold to show up, or stay away?
+Where is your town on the list? And do you want the cold to show up, or stay away?
 
-How we counted: a cold week = seven days in a row averaging at least 5 °C below the 1991–2020 normal. Forecast = NOAA's GEFS model, 31 runs, corrected with each town's own recent error. Forecasts this far ahead are only odds, and they move with every new run.
+How we counted: a cold week = seven days in a row averaging at least 5 °C below the 1991–2020 normal, January 1–30. Forecast = NOAA's GEFS model, 31 runs, corrected with each town's own recent error. The test: the same forecast of December 27 in the last six winters, against airport thermometers.
 
 Sources
-- NOAA: GEFS forecasts of December 24, 26 and 27, 2026 and December 27, 2023; GOES-18 and GOES-19 satellites; OISST sea temperature; GHCN-Daily
-- Environment and Climate Change Canada: daily climate records; Jennifer Smith's comments in CBC News, December 8, 2026
-- World Meteorological Organization, in CBC News, December 3, 2026 (El Niño); CBC News, January and March 2024 (Alberta's grid alert, warmest winter)
-- Normals on the maps and January 2024 temperatures: ERA5, Copernicus Climate Change Service / ECMWF, CC BY 4.0. Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use of it.
-- Map outlines: Natural Earth
+- NOAA: GEFS forecasts, December 2020 to 2026; GOES-18 and GOES-19 satellites; OISST; GHCN-Daily
+- Environment and Climate Change Canada: daily climate records
+- CBC News: December 3 and 8, 2026 (El Niño; Jennifer Smith and Bill Merryfield, Environment Canada); January 12–21, February 25 and March 2024 (Alberta's grid, Thomas Anderson, Rideau Canal, warmest winter)
+- Normals on the maps, January 1998 and 2024: ERA5, Copernicus Climate Change Service / ECMWF, CC BY 4.0. Neither the European Commission nor ECMWF is responsible for any use of it.
+- Maps: Natural Earth
 
-Photos and clips (Wikimedia Commons; places and dates are also on screen)
-- IQRemix, CC BY-SA 2.0: High Level Bridge, Edmonton, February 2017; Edmonton, January 2017
-- Quintin Soloviev, CC BY 4.0: MacKay Bridge, Halifax, January 2026
-- Maciej, CC BY-SA 2.0: The Battery, St. John’s, October 2013
-- La Citta Vita, CC BY-SA 2.0: Vancouver, February 2012
-- Dillan Payne, CC BY-SA 4.0: Queen Street East, Toronto, January 2026
-- Sky’s Trains, CC BY 3.0: Queen’s Quay, Toronto, March 2025
-- Self_Same_Self, CC BY 2.0: Nathan Phillips Square, Toronto, December 2015
-- Mike Tidd, CC BY 2.0: Yellowknife, December 2017
-- Wilfredo Rodríguez, CC0: Mount Royal, Montréal, December 2022
-- John B. Codrington, CC BY-SA 4.0: Rideau Canal, Ottawa, February 2009
-- LIFEOFVIDS, CC BY 3.0: Winter traffic, Montréal, March 2017
-- Robert Linsdell, CC BY 2.0: Winnipeg, January 2014
-- Daniel (Glasgow), CC BY 2.0: Calgary, January 2016
-- Anthony DeLorenzo, CC BY 2.0: Whitehorse at 40 below, January 2012; Whitehorse, March 2012
-- Joli Rumi, CC BY-SA 4.0: Edmonton, February 2025
-- Daniel Paquet, CC BY 2.0: Regina, January 2010
-- Thomas Kelley, CC BY-SA 3.0: Saskatoon, January 2008
-- Daniel Paquet, CC BY-SA 2.0: Road to Regina, January 2007
-- Kurt Bauschardt, CC BY-SA 2.0: Edmonton, January 2011
-- daryl_mitchell, CC BY-SA 2.0: Sun dogs, Regina, December 2009
+Photos and clips (Wikimedia Commons; place and date on screen)
+- IQRemix, CC BY-SA 2.0: High Level Bridge, Edmonton 2017; Edmonton 2017
+- Quintin Soloviev, CC BY 4.0: MacKay Bridge, Halifax 2026
+- Maciej, CC BY-SA 2.0: The Battery, St. John’s 2013
+- Joanna Poe, CC BY-SA 2.0: The Battery, St. John’s 2010
+- La Citta Vita, CC BY-SA 2.0: Vancouver 2012
+- Tom Harpel, CC BY 2.0: Vancouver 2003
+- Dillan Payne, CC BY-SA 4.0: Queen Street East, Toronto 2026
+- Sky’s Trains, CC BY 3.0: Queen’s Quay, Toronto 2025
+- Paf, CC BY 2.0: University Avenue, Toronto 2019
+- Self_Same_Self, CC BY 2.0: Nathan Phillips Square, Toronto 2015
+- Mike Tidd, CC BY 2.0: Yellowknife 2017
+- Wilfredo Rodríguez, CC0: Mount Royal, Montréal 2022
+- John B. Codrington, CC BY-SA 4.0: Rideau Canal, Ottawa 2009
+- LIFEOFVIDS, CC BY 3.0: Winter traffic, Montréal 2017
+- Robert Linsdell, CC BY 2.0: Winnipeg 2014; The Forks, Winnipeg 2014
+- Daniel (Glasgow), CC BY 2.0: Calgary 2016
+- Anthony DeLorenzo, CC BY 2.0: Whitehorse at 40 below 2012; Ice fog, Whitehorse 2012; Whitehorse 2012
+- Joli Rumi, CC BY-SA 4.0: Edmonton 2025
+- Daniel Paquet, CC BY 2.0: Regina 2010
+- Thomas Kelley, CC BY-SA 3.0: Saskatoon 2008
+- Jack Borno, CC BY-SA 3.0: Chinook arch west of Calgary, Alberta 2011
+- Qyd, CC BY-SA 3.0: Highway 37, Saskatchewan 2010
+- Daniel Paquet, CC BY-SA 2.0: Road to Regina 2007
+- formulanone, CC BY-SA 2.0: Edmonton 2017
+- Kurt Bauschardt, CC BY-SA 2.0: Edmonton 2011
+- BriYYZ, CC BY-SA 2.0: Saskatchewan 2009
+- daryl_mitchell, CC BY-SA 2.0: Sun dogs, Regina 2009
+- Kurayba, CC BY-SA 2.0: Edmonton 2019
 Changes: cropped, darkened, text added. Our versions of CC BY-SA photos are shared under the same licences.
 Licences: creativecommons.org/licenses/by/2.0 · /by/3.0 · /by/4.0 · /by-sa/2.0 · /by-sa/3.0 · /by-sa/4.0 · creativecommons.org/publicdomain/zero/1.0
 
-Music and sounds: original, made for this channel.
+Music and sounds: original.
 
 #CanadaWeather #CanadaWinter #Alberta
 ```

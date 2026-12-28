@@ -1,0 +1,14 @@
+From en.wikipedia.org (CC BY-SA 4.0), read 28 December 2026:
+
+The multiple simulations are conducted to account for the two usual sources of uncertainty in forecast models: (1) the errors introduced by the use of imperfect initial conditions, amplified by the chaotic nature of the equations of the atmosphere, which is often referred to as sensitive dependence on initial conditions ; and (2) errors introduced because of imperfections in the model formulation, such as the approximate mathematical methods to solve the equations.
+an estimate of the types of weather that might occur, given inevitable uncertainties in the forecast initial conditions and in the accuracy of the computational representation of the equations.
+The NCEP ensemble, the Global Ensemble Forecasting System, uses a technique known as vector breeding .
+Co-ordinated research [ edit ] Main article: THORPEX Interactive Grand Global Ensemble The Observing System Research and Predictability Experiment (THORPEX) is a 10-year international research and development programme to accelerate improvements in the accuracy of one-day to two-week high impact weather forecasts for the benefit of society, the economy and the environment.
+One of its key components is THORPEX Interactive Grand Global Ensemble (TIGGE), a World Weather Research Programme to accelerate the improvements in the accuracy of 1-day to 2 week high-impact weather forecasts for the benefit of humanity.
+See also [ edit ] Chaos theory Climate ensemble Consensus forecast Ensemble Kalman filter Ensemble (fluid mechanics) Forecasting Probabilistic forecasting THORPEX Interactive Grand Global Ensemble North American Ensemble Forecast System References [ edit ] ↑ Cox, John D.
+Retrieved 2010-12-31 .
+125 (12): 3297– 3319.
+2931 .
+S2CID 123117331 .
+S2CID 33134061 .
+S2CID 123181502 .

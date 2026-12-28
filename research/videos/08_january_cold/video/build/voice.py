@@ -1,5 +1,5 @@
-"""Takes the narrator's recording (one long MP3, or 01.mp3 ... 05.mp3 in the voice folder), checks every word against NARRATION.txt and cuts it into the five sections.
-voice.py FILE.mp3      Writes voice/01-05.mp3, voice/word_timings.json and a report. Transcription is done on this machine (sherpa-onnx, NVIDIA Parakeet TDT 0.6b v2)."""
+"""Takes the narrator's recording (one long MP3, or one file per section), checks every word against NARRATION.txt and cuts it into the sections of content.py.
+voice.py FILE.mp3      Writes voice/01.mp3 and so on, voice/word_timings.json and a report. Transcription is done on this machine (sherpa-onnx, NVIDIA Parakeet TDT 0.6b v2)."""
 import sys, os, re, json, subprocess, difflib, glob, numpy as np
 from base import *
 from content import SECTIONS, NSEC

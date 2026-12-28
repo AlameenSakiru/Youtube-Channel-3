@@ -7,6 +7,7 @@ import vis
 from vis import fade, ease, cached, paste, T, INK2
 import shots as S
 from scenes import ladder
+import scenes2
 XF, PUSH = .22, .30
 SH = S.build(); STARTS = [v._start for v in SH]; TOTAL = S.TOTAL; NFR = int(round(TOTAL * FPS)); OUT = VID + "/cold_start_1080p.mp4"
 def credit_tile(text):
@@ -19,8 +20,8 @@ def ladder_on(Tm): return S.LADDER_ON[0] - .1 <= Tm < S.LADDER_ON[1] and not any
 def shot_frame(i, Tm):
     v = SH[i]; t = max(0.0, Tm - v._start); dur = v._end - v._start; im = v.frame(t, dur)
     if im.mode != "RGB": im = im.convert("RGB")
-    if type(v).__name__ in ("Boards", "Moves", "Rank", "Flat", "CalDots", "ColdWeek", "Grid5", "Waves", "Rings", "LadderBig"): im = vis.camera(im, t, dur, 1.0, 1.045)      # charts never stand still
-    if getattr(v, "credit", None): tile = credit_tile(v.credit); paste(im, tile, ((20 if type(v).__name__ in ("Rung", "Pair") else W - tile.width - 20), H - 40), 1.0)
+    if type(v).__name__ in ("Boards", "Moves", "Rank", "Flat", "CalDots", "ColdWeek", "Grid5", "Waves", "Rings", "LadderBig", "NoneWall", "Years", "Eight", "Highs", "Heat", "Months", "Fork", "SixRuns", "UsualNow", "Nine", "EdmLine", "Up404", "Fading", "Card78", "Report", "Mild8", "NoneBars"): im = vis.camera(im, t, dur, 1.0, 1.045)      # charts never stand still
+    if getattr(v, "credit", None): tile = credit_tile(v.credit); paste(im, tile, ((20 if type(v).__name__ in ("Rung", "RungU", "Pair") else W - tile.width - 20), H - 40), 1.0)
     return im
 def frame_at(Tm):
     i = bisect.bisect_right(STARTS, Tm) - 1; im = shot_frame(i, Tm)
@@ -31,7 +32,7 @@ def frame_at(Tm):
             if push: o = int(H * ease(q)); c = Image.new("RGB", (W, H)); c.paste(im, (0, o)); c.paste(nx, (0, o - H)); im = c      # we climb: the next city comes in from above
             else: im = Image.blend(im, nx, ease(q))
     v = SH[bisect.bisect_right(STARTS, Tm + PUSH) - 1]
-    if ladder_on(Tm) and type(v).__name__ in ("Rung", "Pair"): ladder(im, Tm, S.STOPS, S.LADDER_ON[0] - .4, 1e9)
+    if ladder_on(Tm) and type(v).__name__ in ("Rung", "RungU", "Pair"): ladder(im, Tm, S.STOPS, S.LADDER_ON[0] - .4, 1e9)
     if Tm > TOTAL - 1.0: im = Image.blend(im, Image.new("RGB", (W, H)), ease((Tm - (TOTAL - 1.0)) / 1.0))
     return im
 P5 = 300

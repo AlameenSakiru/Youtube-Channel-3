@@ -34,6 +34,9 @@ Chapters
 8:31 What to watch
 8:50 Who owns this winter?
 
+Correction:
+9:07 The words "not an indication to put away the winter jacket by any means" are from Bill Merryfield, research scientist at Environment Canada, not Jennifer Smith.
+
 Where were you in January 1998, or January 2024? Tell us in the comments.
 
 How we counted: normal = the 1991–2020 average for the same dates at airport stations. Strong El Niño = NOAA's index at 1.5 or more, nine past winters since 1950. Brutal week = seven days averaging 10 °C or more below normal, January–February, in Calgary, Edmonton, Saskatoon or Regina. Nine winters is a small sample: a pattern, not a law.

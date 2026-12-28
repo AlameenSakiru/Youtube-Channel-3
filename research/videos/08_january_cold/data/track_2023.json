@@ -1,0 +1,158 @@
+{
+"Vancouver": {
+"odds": 10,
+"runs": 31,
+"actual": [
+-1.2,
+24,
+24,
+30
+],
+"bias": 0.2,
+"bias_days": 13
+},
+"Whitehorse": {
+"odds": 18,
+"runs": 31,
+"actual": [
+1.5,
+9,
+24,
+30
+],
+"bias": 0.2,
+"bias_days": 13
+},
+"Yellowknife": {
+"odds": 18,
+"runs": 31,
+"actual": [
+-0.8,
+24,
+24,
+30
+],
+"bias": 2.7,
+"bias_days": 12
+},
+"Calgary": {
+"odds": 14,
+"runs": 31,
+"actual": [
+0.1,
+24,
+17,
+29
+],
+"bias": -1.4,
+"bias_days": 13
+},
+"Edmonton": {
+"odds": 18,
+"runs": 31,
+"actual": [
+1.1,
+2,
+24,
+30
+],
+"bias": 1.8,
+"bias_days": 13
+},
+"Saskatoon": {
+"odds": 19,
+"runs": 31,
+"actual": [
+0.3,
+24,
+24,
+30
+],
+"bias": 1.4,
+"bias_days": 13
+},
+"Regina": {
+"odds": 19,
+"runs": 31,
+"actual": [
+-1.5,
+24,
+24,
+30
+],
+"bias": 1.7,
+"bias_days": 13
+},
+"Winnipeg": {
+"odds": 20,
+"runs": 31,
+"actual": [
+-4.0,
+24,
+24,
+30
+],
+"bias": 1.3,
+"bias_days": 13
+},
+"Toronto": {
+"odds": 2,
+"runs": 31,
+"actual": [
+1.6,
+10,
+24,
+30
+],
+"bias": -0.6,
+"bias_days": 13
+},
+"Ottawa": {
+"odds": 3,
+"runs": 31,
+"actual": [
+0.1,
+11,
+17,
+29
+],
+"bias": -1.2,
+"bias_days": 13
+},
+"Montreal": {
+"odds": 3,
+"runs": 31,
+"actual": [
+1.3,
+10,
+24,
+30
+],
+"bias": -1.2,
+"bias_days": 13
+},
+"Halifax": {
+"odds": 0,
+"runs": 31,
+"actual": [
+0.9,
+6,
+24,
+30
+],
+"bias": -0.2,
+"bias_days": 13
+},
+"St. John's": {
+"odds": 0,
+"runs": 31,
+"actual": [
+-2.0,
+6,
+24,
+30
+],
+"bias": 0.4,
+"bias_days": 13
+}
+}

@@ -200,5 +200,93 @@
   "lic": "CC BY-SA 2.0",
   "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
   "date": "2019-11-09 12:20"
+ },
+ "halifax2": {
+  "file": "wm5_halifax2.jpg",
+  "credit": "MacKay Bridge, Halifax, January 2026 · Quintin Soloviev, CC BY 4.0",
+  "caption": "MacKay Bridge, Halifax, January 2026",
+  "artist": "Quintin Soloviev",
+  "title": "A. Murray MacKay Bridge in Halifax.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A._Murray_MacKay_Bridge_in_Halifax.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "date": "2026-01-25 07:30:18"
+ },
+ "stjohns4": {
+  "file": "wm5_stjohns4.jpg",
+  "credit": "The Battery, St. John’s, April 2010 · Joanna Poe, CC BY-SA 2.0",
+  "caption": "The Battery, St. John’s, April 2010",
+  "artist": "Joanna Poe",
+  "title": "NL 2010-04-22 15-42-47 (4544459133).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NL_2010-04-22_15-42-47_(4544459133).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "date": "2010-04-22 15:42"
+ },
+ "uniave": {
+  "file": "wm5_uniave.jpg",
+  "credit": "University Avenue, Toronto, February 2019 · Paf, CC BY 2.0",
+  "caption": "University Avenue, Toronto, February 2019",
+  "artist": "Paf",
+  "title": "Aerial view of Toronto's University Avenue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Toronto%27s_University_Avenue.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2019-02-01 13:31"
+ },
+ "yellowknife2": {
+  "file": "wm5_yellowknife2.jpg",
+  "credit": "Yellowknife, December 2017 · Mike Tidd, CC BY 2.0",
+  "caption": "Yellowknife, December 2017",
+  "artist": "Mike Tidd",
+  "title": "Yelloknife -40 (25441821428).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yelloknife_-40_(25441821428).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2017-12-25 16:25"
+ },
+ "winnipeg2": {
+  "file": "wm5_winnipeg2.jpg",
+  "credit": "The Forks, Winnipeg, February 2014 · Robert Linsdell, CC BY 2.0",
+  "caption": "The Forks, Winnipeg, February 2014",
+  "artist": "Robert Linsdell",
+  "title": "The Forks, Winnipeg (500160) (12607082105).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Forks,_Winnipeg_(500160)_(12607082105).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2014-02-16 18:09"
+ },
+ "icefog": {
+  "file": "wm5_icefog.jpg",
+  "credit": "Ice fog, Whitehorse, January 2012 · Anthony DeLorenzo, CC BY 2.0",
+  "caption": "Ice fog, Whitehorse, January 2012",
+  "artist": "Anthony DeLorenzo",
+  "title": "Ice fog commute (6734159407).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ice_fog_commute_(6734159407).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2012-01-20 08:37"
+ },
+ "calgary": {
+  "file": "wm5_calgary.jpg",
+  "credit": "Calgary, December 24, 2016 · Daniel (Glasgow), CC BY 2.0",
+  "caption": "Calgary, December 24, 2016",
+  "artist": "Daniel (Glasgow)",
+  "title": "Christmas Eve in Calgary (11) (31813866366).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_in_Calgary_(11)_(31813866366).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2016-12-24 13:55"
+ },
+ "regina6": {
+  "file": "wm5_regina6.jpg",
+  "credit": "Regina, January 2010 · Daniel Paquet, CC BY 2.0",
+  "caption": "Regina, January 2010",
+  "artist": "Daniel Paquet",
+  "title": "Regina by a cold winter day (4278950117).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Regina_by_a_cold_winter_day_(4278950117).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2010-01-07 15:30"
  }
 }

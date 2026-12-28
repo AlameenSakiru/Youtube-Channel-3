@@ -1,0 +1,93 @@
+ok    | Canada's January just lost its cold start. | {'20261222': 4, '20261223': 3, '20261224': 6, '20261225': 1, '20261226': 0, '20261227': 0}
+ok    | real cold is a coin flip in one part of the country: Alberta and Saskatchewan. | a cold week in at least one of the four cities by January 26: {'20261222': 18, '20261223': 15, '20261224': 17, '20261225': 14, '20261226': 16, '20261227': 16}
+ok    | runs the same forecast thirty-one ways. | 31 values a day
+ok    | On Christmas Eve, six of them still brought a cold week to at least one of our thirteen cities in the first ten days of January. Two days later, none did. | {'20261222': 4, '20261223': 3, '20261224': 6, '20261225': 1, '20261226': 0, '20261227': 0}
+ok    | And in ten of the thirty-one, it never comes at all. Not Toronto, not Winnipeg, not even Saskatoon. None of those thirteen cities gets a cold week, all January. | 10 versions, January 1-30
+ok    | Since nineteen fifty-one, that has happened twice. | [2001, 2023]; holds even if every missing day had been 25 degrees below normal (check_2001_2023.txt)
+ok    | from zero to fifty-fifty. | {'Halifax': 0, "St. John's": 0, 'Vancouver': 1, 'Toronto': 2, 'Yellowknife': 2, 'Montreal': 3, 'Ottawa': 4, 'Winnipeg': 5, 'Whitehorse': 8, 'Edmonton': 10, 'Calgary': 12, 'Regina': 15, 'Saskatoon': 16}
+ok    | test this forecast against the last six winters | January 2021 to January 2026
+ok    | In a usual January, eight of our thirteen cities get one. | middle of 1951-2026: 8.0
+ok    | Halifax and Saint John's. Zero. Not one of the thirty-one gets them there. | (0, 0)
+ok    | On Christmas Day, Halifax got fourteen degrees and sixty-six millimetres of rain. | ('14.1', '65.9')
+ok    | Saint John's hasn't had a cold week in January since twenty fourteen. | {2014: -6.1, 2015: -3.4, 2016: -1.7, 2017: -3.0, 2018: -0.5, 2019: -2.0, 2020: -4.3, 2021: 0.6, 2022: -0.4, 2023: -2.0, 2024: -2.1, 2025: -2.5, 2026: -3.0}
+ok    | Environment Canada says the region could sit closer to the freezing mark this winter, and that can mean snow, rain or freezing rain. | CBC, 8 December 2026
+ok    | Vancouver, one chance in thirty. | 1
+ok    | It stays near five degrees, week after week. | [5.2, 5.3, 5.5, 5.4]
+ok    | The last time Vancouver got a cold week in January was twenty twenty-four. | {2024: -7.9, 2025: -3.7, 2026: 0.4}
+ok    | Toronto, one in fifteen. In a usual January, it's six in ten. | (2, '62% of Januarys since 1951')
+ok    | By December third, Toronto had never gone so late in the season without a trace of snow, in records back to nineteen thirty-seven. | CBC, 3 and 8 December 2026
+ok    | from the first of December to the twenty-seventh, every single day got above freezing. | lowest daily high 0.1
+ok    | In twenty-one of the thirty-one, January brings Toronto a whole week that averages above freezing, day and night together. | 21
+ok    | Yellowknife, the same. One in fifteen, in a city where it's usually eight in ten. | (2, '80%')
+ok    | It should be averaging minus twenty-four right now. It's closer to minus eleven. | (-23.9, -10.7)
+ok    | Montréal, one in ten. On December fifteenth, it almost touched sixteen degrees. Only three other December days since nineteen fifty-one have been that warm. | (3, 15.8, ['1951-12-06', '2001-12-06', '2015-12-24'])
+ok    | Ottawa, one in eight. | 4
+ok    | The Rideau Canal Skateway needs at least thirty centimetres of ice. | CBC, January 2024
+ok    | Remember those two Januarys with no cold week in any of our cities? One was twenty twenty-three. That winter, the canal never opened. In twenty twenty-four, it opened for just ten days. | CBC, 25 February 2024
+ok    | the first full week of January should sit near minus three, in Ottawa and in Montréal. Normal is minus eight or nine. | {'Ottawa': (-3.4, -9.0), 'Montreal': (-3.5, -8.1)}
+ok    | if a cold week does reach Toronto, Ottawa or Montréal, it comes later. None of those forecasts starts one before January eleventh. | earliest 2027-01-11
+ok    | Seven cities down, six to go. | Halifax to Ottawa are 7 of 13
+ok    | Winnipeg, one in six. Usually, it's eight in ten. | (5, '81%')
+ok    | This New Year's week it should run about ten degrees above normal, and only Yellowknife beats that. | [('Yellowknife', 13.3), ('Winnipeg', 10.0), ('Regina', 7.5)]
+ok    | That's about thirty per cent less heating than a normal week. | heating degree days below 18 C, Dec 28-Jan 3: -31%
+ok    | in all thirty-one versions, every single one, Winnipeg's January as a whole comes out milder than normal. | {'Halifax': 31, "St. John's": 31, 'Vancouver': 28, 'Toronto': 28, 'Yellowknife': 31, 'Montreal': 28, 'Ottawa': 29, 'Winnipeg': 31, 'Whitehorse': 27, 'Edmonton': 23, 'Calgary': 24, 'Regina': 23, 'Saskatoon': 22}
+ok    | One big reason: this is the winter of the strongest El Niño since modern records began, | World Meteorological Organization and Environment Canada, in CBC
+ok    | that usually keeps western and central Canada milder than normal. | CBC
+ok    | In January of nineteen ninety-eight, in the middle of another giant El Niño, Calgary had a week eighteen degrees below normal. | (-18.0, 'ONI 2.22')
+ok    | Whitehorse, one in four. Edmonton, one in three. | (8, 10)
+ok    | Calgary, a little over one in three. | 12
+ok    | Twelve of the thirty-one bring Calgary a cold week. Twelve bring it a week that averages above freezing. | (12, 12)
+ok    | at the top, Regina and Saskatoon. One in two. A coin flip. | (15, 16)
+ok    | On Christmas Eve, it got down to minus twenty-seven in Saskatoon. The same day, it got up to fifteen in Ottawa. | (-26.9, 15.1)
+ok    | this New Year's week, Saskatoon should average about minus eight. Normal is minus fifteen. | (-7.5, -14.8)
+ok    | We checked six in a row, one a day. A cold week in Calgary, Edmonton, Regina or Saskatoon by late January: eighteen of the thirty-one. Then fifteen, seventeen, fourteen, sixteen, sixteen. | [18, 15, 17, 14, 16, 16]
+ok    | The cold start fell apart. The coin flip barely moved. | ([4, 3, 6, 1, 0, 0], [18, 15, 17, 14, 16, 16])
+ok    | Since nineteen fifty-one, it has had a cold week in four Januarys out of five. | [62, 76] = 82%
+ok    | January as a whole comes out milder than normal in twenty-two of the thirty-one. | 22
+ok    | We ran the same test for seventy-eight more places. | 78
+ok    | Quebec City, one in ten. London, Ontario, one in fifteen. Moncton, zero. | (3, 2, 0)
+ok    | the highest number of all isn't on the Prairies. It's Fort Nelson, in the northeast corner of British Columbia. Eighteen of the thirty-one. Nanaimo, in the same province, has zero. | (('Fort Nelson', 18), 0)
+ok    | We took the eighteen versions where Alberta or Saskatchewan turns cold, and looked for what they share. In seventeen of them, the same thing shows up as the cold moves in: high pressure builds over Yukon and the Northwest Territories. | sea-level pressure on the fourth day of the cold week: +9.3 hPa on average, above the others in 17 of 18
+ok    | Air turns clockwise around a high. | Wikipedia
+ok    | In nine of the thirty-one, that high gets strong and stays for days. Seven of those turn cold. | 12 hPa or more above the average of all versions for five days
+ok    | given Calgary a night near minus twenty-five. | middle of 18 past Januarys: -25.2
+ok    | Regina, minus thirty-two. | middle of 23 past Januarys: -32.3
+ok    | Edmonton, minus thirty-four. | middle of 16 past Januarys: -33.6
+ok    | Saskatoon, minus thirty-five. | middle of 25 past Januarys: -34.9
+ok    | the most likely start is around the middle of January. | middle start January 12.5, 15 of 18 between the 7th and the 18th
+ok    | That December had been mild too, more than six degrees above normal. Three days after Christmas, the airport was at eight above. | (6.5, 8.2)
+ok    | Environment Canada described an Arctic ridge of high pressure, pulled down from the Northwest Territories. | CBC, 13 January 2024
+ok    | On January fifth, the airport still got up to minus three. One week later, the warmest it got all day was minus thirty-four. The coldest was minus forty-five point nine. | ((-3.2, -14.0), (-34.4, -45.9))
+ok    | in the middle of the warmest winter in Canada's records. | CBC, March 2024
+ok    | The next evening, at six forty-four, phones buzzed across Alberta with an emergency alert: turn off everything you don't need. | Saturday 13 January 2024, CBC
+ok    | the power grid got down to as little as ten megawatts in reserve. Two days earlier, the province had set a record by using more than twelve thousand. | CBC
+ok    | People switched things off. Within about an hour, the reserve was back above four hundred. And the lights stayed on. | 404 megawatts at 7:45 p.m., CBC
+ok    | On January thirtieth, the same airport hit ten above. Fifty-six degrees warmer, in eighteen days. | (10.4, 56.3)
+ok    | Somewhere on the Prairies, a week like that, ten degrees or more below normal, shows up in three of the thirty-one. About one in ten. | [19, 28, 29]
+ok    | In one of them, Saskatoon averages minus twenty-nine for a whole week, starting January thirteenth. | -29.2
+ok    | On December twenty-second, it was eight of the thirty-one. Then seven, five, four, four, and three. | [8, 7, 5, 4, 4, 3], by January 26
+ok    | on the same date in twenty twenty-three, the very same forecast already had it in fourteen. Nearly half, more than two weeks before that night. | two separate calculations
+ok    | In eleven of the thirty-one, it does. | wind at 10 hPa, 60 N turns round
+ok    | the Prairies averaged less than one degree colder than in winters without one. | [-1.3, -0.6]
+ok    | this same date, December twenty-seventh, in each of the last six winters. Thirteen cities, six winters, seventy-eight tests. | 78
+ok    | When it called a coin flip, the cold week came four times out of ten. | 14 to 17 of 31 versions: (4, 10)
+ok    | When almost every version said cold, it came sixteen times out of twenty. | 25 or more of 31: (16, 20)
+ok    | when it gave a city less than one chance in four? That happened eighteen times. The cold week came zero times. Not once. | 0 to 7 of 31: (0, 18)
+ok    | eight of our thirteen cities are in that last group: Halifax, Saint John's, Vancouver, Toronto, Yellowknife, Montréal, Ottawa and Winnipeg. | ['Halifax', "St. John's", 'Vancouver', 'Toronto', 'Yellowknife', 'Montreal', 'Ottawa', 'Winnipeg']
+ok    | In the last six winters, on this date, the forecast never gave it more than four of the thirty-one. This year, it's ten. | ({2021: 0, 2022: 0, 2023: 2, 2024: 1, 2025: 4, 2026: 0}, 10)
+ok    | NOAA starts the forecast from thirty-one slightly different points, and lets each one run. | one control and 30 members with changed starting values
+ok    | The first ten days should be milder than normal in every city on this map. | {'Halifax': 3.2, "St. John's": 3.0, 'Vancouver': 1.2, 'Toronto': 4.1, 'Yellowknife': 10.4, 'Montreal': 3.3, 'Ottawa': 4.8, 'Winnipeg': 9.8, 'Whitehorse': 3.1, 'Edmonton': 4.7, 'Calgary': 3.7, 'Regina': 5.3, 'Saskatoon': 5.0}
+ok    | about one in three for Calgary and Edmonton, and a coin flip for Regina and Saskatoon. | {'Halifax': 0, "St. John's": 0, 'Vancouver': 1, 'Toronto': 2, 'Yellowknife': 2, 'Montreal': 3, 'Ottawa': 4, 'Winnipeg': 5, 'Whitehorse': 8, 'Edmonton': 10, 'Calgary': 12, 'Regina': 15, 'Saskatoon': 16}
+ok    | Bill Merryfield, a scientist at Environment Canada, says the mild outlook is "not an indication to put away the winter jacket by any means." | CBC, 8 December 2026: the last name before the quote is Merryfield
+ok    | NOAA updates its January outlook on December thirty-first. | NOAA Climate Prediction Center
+
+sentences with a number and no check of their own:
+   - Seven days, at least five degrees below normal.
+   - These odds move every time the forecast does, so subscribe if you want to see your city climb or drop.
+   - Now, back to Edmonton, and January of twenty twenty-four.
+   - Start with why there are thirty-one.
+   - Six winters is a small test.
+   - And that January with no cold week in any of the thirteen?
+   - Nobody can tell you the exact weather three weeks out.
+
+82 checks, ALL GOOD

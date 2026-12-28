@@ -22,13 +22,18 @@ const fixes = [["Regina", "Rej-eye-na"], ["Grande Prairie", "Grand Prairie"]];  
 for (let i = 0; i < paras.length; i++) for (const [a, b] of fixes) paras[i] = paras[i].split(a).join(b);
 for (const p of paras) if (/[0-9…\/()\[\]]/.test(p)) throw new Error("Unspoken character left in: " + p.slice(0, 80));
 
-// Each section starts at the paragraph that begins with this text (matches SCRIPT.md sections 0-8).
+// Each section starts at the paragraph that begins with this text (matches SCRIPT.md).
 const sections = [
-  { title: "The answer", start: "Canada's January just lost its cold start.", how: "Quick and confident, like big news told to a friend. A small pause before \"Two days later, none did.\" Then an invitation on \"let's climb it\", and a lower, darker voice for the last sentence." },
-  { title: "The climb", start: "What counts is one cold week", how: "Like reading results that keep getting more exciting. Start low and light at \"Zero\". Give every city and its number its own beat. A smile on \"That's not rink weather.\" Lift the energy from \"Then it gets steep\" and land hard on \"A coin flip.\"" },
-  { title: "If the coin lands on cold", start: "So what if the coin lands on cold?", how: "Matter-of-fact on the cold nights. Warm and proud on \"That's January.\" A smile on the block heater." },
-  { title: "Back to Edmonton", start: "Now, back to Edmonton.", how: "Slow down and drop your voice. Tell it like a story. Leave a real pause before \"People switched things off.\" Strong on \"That was a loud warning\", almost whispered on \"This is a whisper.\" Calm and steady on the polar vortex." },
-  { title: "Our call", start: "Nobody can tell you the exact weather", how: "Friendly and honest, then upbeat like a sign-off. Read Jennifer Smith's words as a quotation. Smile on the last question." },
+  { title: "The answer", start: "Canada's January just lost its cold start.", how: "Quick and confident, like big news told to a friend. A small pause before \"Two days later, none did\" and before \"that has happened twice.\" Then an invitation on \"let's climb this map\", and a lower, darker voice on Alberta's lights." },
+  { title: "The climb", start: "What counts is one cold week", how: "Like reading results that keep getting more exciting. Start low and light at \"Zero\". Give every city and its number its own beat. A smile on \"That's not rink weather.\" A little suspense on the canal." },
+  { title: "The steep part", start: "Winnipeg, one in six.", how: "More energy with every step. Surprised on \"every single one\". Land hard on \"A coin flip.\" Then lean in, as if sharing a secret, on \"here's the twist.\"" },
+  { title: "Your town", start: "Not on the ladder?", how: "Friendly and quick. Real surprise on \"isn't on the Prairies.\"" },
+  { title: "What flips the coin", start: "So what decides it?", how: "Curious, like showing someone a trick. Plain and slow on the sentence about the wind." },
+  { title: "If the coin lands on cold", start: "So what if it lands on cold?", how: "Matter-of-fact on the cold nights. Warm and proud on \"That's January.\" A smile on the block heater." },
+  { title: "Back to Edmonton", start: "Now, back to Edmonton", how: "Slow down and drop your voice. Tell it like a story. Leave a real pause before \"People switched things off.\" Relief on \"the lights stayed on.\"" },
+  { title: "Could it happen again?", start: "Could it happen again this January?", how: "Honest and calm. Strong on \"That was a loud warning\", almost whispered on \"This is a whisper.\" Steady on the polar vortex." },
+  { title: "Can you trust it?", start: "So, can you trust any of this?", how: "Like opening an envelope with a result inside. Slow down before \"zero times\" and let \"Not once\" stand alone." },
+  { title: "Our call", start: "Nobody can tell you the exact weather", how: "Friendly and honest, then upbeat like a sign-off. Read Bill Merryfield's words as a quotation. Smile on the last question." },
 ];
 
 // Split paragraphs into sections and check every paragraph is used once, in order.
@@ -70,6 +75,10 @@ const boxPara = (t, first) => new Paragraph({
 const wordsTable = [
   ["Rej-eye-na", "Regina: it rhymes with \"China\"", "Ruh-jigh-nuh"],
   ["NOAA", "NO-ah, like the name Noah", "Noah"],
+  ["Merryfield", "MERRY-field", "Merry field"],
+  ["Nanaimo", "nuh-NYE-moh", "Nuh-nye-mo"],
+  ["Rideau", "ree-DOH", "Ree-doe"],
+  ["Moncton", "MUNK-tun", "Munkton"],
   ["Montréal", "mun-tree-ALL, or the French way", "Montreal"],
   ["Saskatchewan", "sus-KATCH-uh-wun", "Suh-skatch-uh-won"],
   ["Prairies", "PRAIR-eez", "as written"],
