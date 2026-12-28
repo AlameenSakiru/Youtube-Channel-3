@@ -1,0 +1,28 @@
+1705 of 1705 fields
+Victoria        moves with Vancouver   0.98 (typical gap 0.2 degrees) | then Calgary 0.55
+Nanaimo         moves with Vancouver   0.98 (typical gap 0.2 degrees) | then Calgary 0.55
+Kelowna         moves with Vancouver   0.92 (typical gap 0.8 degrees) | then Calgary 0.50
+Kamloops        moves with Vancouver   0.93 (typical gap 1.0 degrees) | then Calgary 0.61
+Prince George   moves with Calgary     0.85 (typical gap 1.7 degrees) | then Edmonton 0.81
+Red Deer        moves with Calgary     0.99 (typical gap 0.5 degrees) | then Edmonton 0.98
+Lethbridge      moves with Calgary     0.95 (typical gap 1.0 degrees) | then Edmonton 0.89
+Medicine Hat    moves with Calgary     0.92 (typical gap 1.4 degrees) | then Edmonton 0.89
+Fort McMurray   moves with Edmonton    0.87 (typical gap 1.8 degrees) | then Saskatoon 0.83
+Grande Prairie  moves with Edmonton    0.94 (typical gap 1.3 degrees) | then Calgary 0.91
+Prince Albert   moves with Saskatoon   0.98 (typical gap 0.8 degrees) | then Regina 0.94
+Moose Jaw       moves with Regina      0.99 (typical gap 0.4 degrees) | then Saskatoon 0.97
+Brandon         moves with Winnipeg    0.96 (typical gap 1.0 degrees) | then Regina 0.91
+Thunder Bay     moves with Winnipeg    0.86 (typical gap 2.0 degrees) | then Toronto 0.68
+Sudbury         moves with Toronto     0.88 (typical gap 1.2 degrees) | then Ottawa 0.83
+Hamilton        moves with Toronto     0.99 (typical gap 0.4 degrees) | then Ottawa 0.83
+London          moves with Toronto     0.97 (typical gap 0.6 degrees) | then Ottawa 0.80
+Windsor         moves with Toronto     0.92 (typical gap 0.8 degrees) | then Ottawa 0.71
+Kingston        moves with Ottawa      0.96 (typical gap 0.8 degrees) | then Toronto 0.95
+Quebec City     moves with Montreal    0.91 (typical gap 1.1 degrees) | then Ottawa 0.86
+Sherbrooke      moves with Montreal    0.95 (typical gap 0.9 degrees) | then Ottawa 0.91
+Saguenay        moves with Montreal    0.84 (typical gap 1.5 degrees) | then Ottawa 0.80
+Moncton         moves with Halifax     0.94 (typical gap 0.7 degrees) | then Montreal 0.73
+Fredericton     moves with Halifax     0.89 (typical gap 1.0 degrees) | then Montreal 0.79
+Saint John      moves with Halifax     0.94 (typical gap 0.7 degrees) | then Montreal 0.80
+Charlottetown   moves with Halifax     0.95 (typical gap 0.6 degrees) | then Montreal 0.67
+Sydney          moves with Halifax     0.90 (typical gap 0.8 degrees) | then St. John's 0.75

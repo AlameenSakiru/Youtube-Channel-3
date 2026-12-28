@@ -1,0 +1,6 @@
+Runs made on 28 December 2026 with the tools in ../../07_january_outlook/data/
+
+gefs_backtest.py 20231227 20240130 : forecast of 27 Dec 2023, runs with a Prairie week 10+ below normal by 29 Jan: 14/31 (8+: 16/31, 5+: 23/31)
+gefs_backtest.py 20261227 20270131 : forecast of 27 Dec 2026, same question by 30 Jan: 3/31 (8+: 10/31, 5+: 17/31 in weeks from the run date)
+gefs_vortex.py 20261227 48        : wind at 10 hPa, 60 N turns round (vortex breakdown) in 11 of 31 runs by 30 Jan
+near.py (here)                     : extra places against the 13 cities, correlation of weekly temperatures across runs
