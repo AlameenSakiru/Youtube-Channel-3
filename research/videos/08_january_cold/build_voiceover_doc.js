@@ -5,7 +5,7 @@ const fs = require("fs");
 const path = require("path");
 const {
   Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell,
-  WidthType, ShadingType, BorderStyle, AlignmentType, LevelFormat, PageBreak,
+  WidthType, ShadingType, BorderStyle, AlignmentType, LevelFormat,
 } = require("docx");
 
 const HERE = __dirname;
@@ -24,10 +24,10 @@ for (const p of paras) if (/[0-9…\/()\[\]]/.test(p)) throw new Error("Unspoken
 
 // Each section starts at the paragraph that begins with this text (matches SCRIPT.md).
 const sections = [
-  { title: "The answer", start: "Canada's January just lost its cold start.", how: "Quick and confident, like big news told to a friend. A small pause before \"Two days later, none did\" and before \"that has happened twice.\" Then an invitation on \"let's climb this map\", and a lower, darker voice on Alberta's lights." },
+  { title: "The answer", start: "Canada's January just lost its cold start.", how: "Quick and confident, like big news told to a friend. A small pause before \"it was gone\" and before \"that has happened twice.\" Then an invitation on \"let's climb this map\", and a lower, darker voice on Alberta's lights." },
   { title: "The climb", start: "What counts is one cold week", how: "Like reading results that keep getting more exciting. Start low and light at \"Zero\". Give every city and its number its own beat. A smile on \"That's not rink weather.\" A little suspense on the canal." },
   { title: "The steep part", start: "Winnipeg, one in six.", how: "More energy with every step. Surprised on \"every single one\". Land hard on \"A coin flip.\" Then lean in, as if sharing a secret, on \"here's the twist.\"" },
-  { title: "Your town", start: "Not on the ladder?", how: "Friendly and quick. Real surprise on \"isn't on the Prairies.\"" },
+  { title: "Your town", start: "Not on the ladder?", how: "Friendly and quick. Real surprise on \"It isn't even on the Prairies.\"" },
   { title: "What flips the coin", start: "So what decides it?", how: "Curious, like showing someone a trick. Plain and slow on the sentence about the wind." },
   { title: "If the coin lands on cold", start: "So what if it lands on cold?", how: "Matter-of-fact on the cold nights. Warm and proud on \"That's January.\" A smile on the block heater." },
   { title: "Back to Edmonton", start: "Now, back to Edmonton", how: "Slow down and drop your voice. Tell it like a story. Leave a real pause before \"People switched things off.\" Relief on \"the lights stayed on.\"" },
@@ -64,10 +64,10 @@ const h2 = t => new Paragraph({ style: "Heading2", keepNext: true, keepLines: tr
 const numbered = t => new Paragraph({ numbering: { reference: "steps", level: 0 }, spacing: { after: 80, line: 276 }, children: [run(t, { size: 22, color: INK })] });
 const bullet = t => new Paragraph({ numbering: { reference: "dots", level: 0 }, spacing: { after: 80, line: 276 }, children: [run(t, { size: 22, color: INK })] });
 const boxPara = (t, first) => new Paragraph({
-  children: [run(t, { size: 25, color: INK })],
+  children: [run(t, { size: 24, color: INK })],
   shading: { type: ShadingType.CLEAR, color: "auto", fill: BOX },
   border: { left: { style: BorderStyle.SINGLE, size: 24, color: BLUE, space: 12 } },
-  spacing: { before: first ? 120 : 0, after: 180, line: 336 },
+  spacing: { before: first ? 120 : 0, after: 160, line: 320 },
   indent: { left: 240, right: 240 },
 });
 
@@ -130,7 +130,7 @@ const body = [
   new Paragraph({ style: "Heading2", pageBreakBefore: true, keepNext: true, children: [run("What is already done for the AI")] }),
   bullet("Every number, year, temperature and date is written out in words (\"minus forty-five point nine\", \"twenty twenty-four\"), so the AI reads them the way a person would."),
   bullet("There are no brackets, three dots or stage directions inside the shaded boxes; the pauses are in the directions for each section."),
-  bullet("One word matters most: Regina. Last time the voice said \"ree-JEE-na\" and it had to be cut. This time it is typed Rej-eye-na in the boxes, so it rhymes with China. Make that one line first and listen: \"And at the top, Rej-eye-na and Saskatoon. One in two.\""),
+  bullet("One word matters most: Regina. Last time the voice said \"ree-JEE-na\" and it had to be cut. This time it is typed Rej-eye-na in the boxes, so it rhymes with China. Make that one line first and listen: \"And at the top, Saskatchewan. Rej-eye-na and Saskatoon, one in two.\""),
   bullet(`Save each section as its own file, named 01.mp3 to ${pad(n - 1)}.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections.`),
 
   h2("Words to listen for"),
@@ -140,8 +140,7 @@ const body = [
 
 sections.forEach((s, k) => {
   const w = s.paras.reduce((a, p) => a + words(p), 0);
-  body.push(new Paragraph({ children: [new PageBreak()] }));
-  body.push(h1(`${pad(k)}  ${s.title}`));
+  body.push(new Paragraph({ style: "Heading1", pageBreakBefore: true, children: [run(`${pad(k)}  ${s.title}`)] }));      // no blank page after a full one
   body.push(para([run("Save as: ", { bold: true, color: GREY, size: 20 }), run(`${pad(k)}.mp3`, { color: GREY, size: 20 }), run(`     Length: ${fmtLen(w)}`, { color: GREY, size: 20 })], { spacing: { after: 160, line: 276 } }));
   body.push(para([run("How to read it (do not paste): ", { bold: true, italics: true, color: GREY, size: 20 }), run(s.how, { italics: true, color: GREY, size: 20 })], { spacing: { after: 240, line: 276 } }));
   s.paras.forEach((p, i) => body.push(boxPara(p, i === 0)));

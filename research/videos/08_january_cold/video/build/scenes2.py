@@ -344,7 +344,7 @@ class Report(Plot):
                 if q > 0: dot(a, x, yy, 30 * q, ICE, 1, ring="#FFFFFF", rw=3)
     def text(self, im, d, t, dur):
         head(im, t, "WHAT THE THERMOMETERS SAID", "each dot is one city in one January · blue: the cold week came", size=92, y=80)
-        for r, (a_, b_, n, k_) in enumerate(self.G): y = 350 + r * 240; al = fade(t, self.ts[r], .2); put(im, T(a_, BLACK, 50, CREAM), 90, y - 26, al, "lm") if len(a_) < 14 else put(im, T(a_.replace("ALMOST EVERY ", "ALMOST EVERY\n").replace("LESS THAN 1", "LESS THAN\n1"), BLACK, 50, CREAM, align="left", spacing=1.0), 90, y - 30, al, "lm"); put(im, T(b_, BOLD, 36, INK2), 92, y + (30 if len(a_) < 14 else 48), al, "lm"); big_text(im, f"{k_} of {n}", 1810, y, 140 if r < 2 else 190, YEL if r == 2 else "#FFFFFF", fade(t, self.tr[r] + (.2 if r < 2 else 0), .2), "rm")
+        for r, (a_, b_, n, k_) in enumerate(self.G): y = 350 + r * 240; al = fade(t, self.ts[r], .2); put(im, T(a_, BLACK, 50, CREAM), 90, y - 26, al, "lm") if len(a_) < 14 else put(im, T(a_.replace("ALMOST EVERY ", "ALMOST EVERY\n").replace("LESS THAN 1", "LESS THAN\n1"), BLACK, 50, CREAM, align="left", spacing=1.0), 90, y - 30, al, "lm"); put(im, T(b_, BOLD, 36, INK2), 92, y + (30 if len(a_) < 14 else 48), al, "lm"); big_text(im, f"{k_} of {n}", 1810, y, 140 if r < 2 else 168, YEL if r == 2 else "#FFFFFF", fade(t, self.tr[r] + (.2 if r < 2 else 0), .2), "rm")
 class Mild8(Visual):
     """The eight cities below one in four, one after the other, on the ladder."""
     credit = VER
@@ -357,7 +357,7 @@ class Mild8(Visual):
             if p > 0: rect(a, x0, y - h / 2, x0 + w, y + h / 2, HOT, p, r=14)
         im = Image.fromarray(a)
         for i, c in enumerate(LADDER): y = yb - i * g; put(im, T(NICE.get(c, c), BLACK, 42, "#FFFFFF" if i < 8 else "#8FA6B8"), x0 + 28, y, 1, "lm"); put(im, T(SPOKEN[c], BLACK, 40, "#FFFFFF" if i < 8 else "#8FA6B8"), x0 + w - 28, y, 1, "rm")
-        n = sum(t >= q for q in self.ts); big_text(im, str(min(8, n)), 1490, 400, 330, YEL, 1 if n else 0, "mm"); put(im, T("of our 13 cities", BLACK, 66, CREAM), 1490, 600, fade(t, self.ts[0], .2)); put(im, T("LESS THAN 1 IN 4", BLACK, 78, "#FFFFFF"), 1490, 710, fade(t, self.ts[0], .2)); put(im, T("18 past tests like this: 0 cold weeks", BOLD, 46, INK2), 1490, 800, fade(t, self.ts[2], .3)); return im
+        n = sum(t >= q for q in self.ts); big_text(im, str(min(8, n)), 1490, 400, 330, YEL, 1 if n else 0, "mm"); put(im, T("of our 13 cities", BLACK, 66, CREAM), 1490, 600, fade(t, self.ts[0], .2)); put(im, T("LESS THAN 1 IN 4", BLACK, 78, "#FFFFFF"), 1490, 710, fade(t, self.ts[0], .2)); put(im, T("18 past tests like this: 0 cold weeks", BOLD, 42, INK2), 1490, 800, fade(t, self.ts[2], .3)); return im
 class NoneBars(Plot):
     """How often the forecast of 27 December said: no cold week in any of the 13 cities."""
     credit = "NOAA GEFS forecasts of December 27, 2020 to 2026 (public domain), 31 versions each: no cold week in any of 13 cities in January 1–30 · analysis: True West Canada"
