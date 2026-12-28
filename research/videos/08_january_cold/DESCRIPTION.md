@@ -8,7 +8,7 @@ Made by `video/build/make_description.py` from the video's own data (forecast of
 Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip
 ```
 
-## Description (4503 of 5,000 characters)
+## Description (4646 of 5,000 characters)
 
 ```
 Canada's January just lost its cold start. On Christmas Eve, 6 of NOAA's 31 forecasts still brought a cold week to one of our 13 cities by January 10. Two days later: none. After that the odds climb, from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
@@ -42,16 +42,18 @@ Sources
 - Normals on the maps and January 2024 temperatures: ERA5, Copernicus Climate Change Service / ECMWF, CC BY 4.0. Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use of it.
 - Map outlines: Natural Earth
 
-Photos (Wikimedia Commons; places and dates are also on screen)
+Photos and clips (Wikimedia Commons; places and dates are also on screen)
 - IQRemix, CC BY-SA 2.0: High Level Bridge, Edmonton, February 2017; Edmonton, January 2017
 - Quintin Soloviev, CC BY 4.0: MacKay Bridge, Halifax, January 2026
 - Maciej, CC BY-SA 2.0: The Battery, St. John’s, October 2013
 - La Citta Vita, CC BY-SA 2.0: Vancouver, February 2012
 - Dillan Payne, CC BY-SA 4.0: Queen Street East, Toronto, January 2026
+- Sky’s Trains, CC BY 3.0: Queen’s Quay, Toronto, March 2025
 - Self_Same_Self, CC BY 2.0: Nathan Phillips Square, Toronto, December 2015
 - Mike Tidd, CC BY 2.0: Yellowknife, December 2017
 - Wilfredo Rodríguez, CC0: Mount Royal, Montréal, December 2022
 - John B. Codrington, CC BY-SA 4.0: Rideau Canal, Ottawa, February 2009
+- LIFEOFVIDS, CC BY 3.0: Winter traffic, Montréal, March 2017
 - Robert Linsdell, CC BY 2.0: Winnipeg, January 2014
 - Daniel (Glasgow), CC BY 2.0: Calgary, January 2016
 - Anthony DeLorenzo, CC BY 2.0: Whitehorse at 40 below, January 2012; Whitehorse, March 2012
@@ -62,7 +64,7 @@ Photos (Wikimedia Commons; places and dates are also on screen)
 - Kurt Bauschardt, CC BY-SA 2.0: Edmonton, January 2011
 - daryl_mitchell, CC BY-SA 2.0: Sun dogs, Regina, December 2009
 Changes: cropped, darkened, text added. Our versions of CC BY-SA photos are shared under the same licences.
-Licences: creativecommons.org/licenses/by/2.0 · /by/4.0 · /by-sa/2.0 · /by-sa/3.0 · /by-sa/4.0 · creativecommons.org/publicdomain/zero/1.0
+Licences: creativecommons.org/licenses/by/2.0 · /by/3.0 · /by/4.0 · /by-sa/2.0 · /by-sa/3.0 · /by-sa/4.0 · creativecommons.org/publicdomain/zero/1.0
 
 Music and sounds: original, made for this channel.
 

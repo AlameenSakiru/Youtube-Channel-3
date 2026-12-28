@@ -13,7 +13,7 @@ for v in S.build():
 by = collections.OrderedDict()
 for k in used:
     m = V.PHOTO[k]
-    if "clip" in m: continue
+    if "clip" in m and "lic" not in m: continue      # our own satellite clips; borrowed clips need their credit like photos do
     cap, rest = m["credit"].split(" · ", 1); a, lic = rest.rsplit(", ", 1); by.setdefault((a, lic), []); by[(a, lic)] += [cap] if cap not in by[(a, lic)] else []
 photos = "\n".join(f"- {a}, {lic}: {'; '.join(c)}" for (a, lic), c in by.items()); lics = sorted({l for _, l in by}); U = {"CC BY 2.0": "by/2.0", "CC BY 4.0": "by/4.0", "CC BY 3.0": "by/3.0", "CC BY-SA 2.0": "by-sa/2.0", "CC BY-SA 3.0": "by-sa/3.0", "CC BY-SA 4.0": "by-sa/4.0"}; lic = " · ".join((["creativecommons.org/licenses/" + "/".join(U[l].split("/"))] if i == 0 else ["/" + U[l]])[0] for i, l in enumerate([l for l in lics if l in U])) + (" · creativecommons.org/publicdomain/zero/1.0" if "CC0" in lics else "")
 DESC = f"""Canada's January just lost its cold start. On Christmas Eve, 6 of NOAA's 31 forecasts still brought a cold week to one of our 13 cities by January 10. Two days later: none. After that the odds climb, from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
@@ -38,7 +38,7 @@ Sources
 - Normals on the maps and January 2024 temperatures: ERA5, Copernicus Climate Change Service / ECMWF, CC BY 4.0. Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use of it.
 - Map outlines: Natural Earth
 
-Photos (Wikimedia Commons; places and dates are also on screen)
+Photos and clips (Wikimedia Commons; places and dates are also on screen)
 {photos}
 Changes: cropped, darkened, text added. Our versions of CC BY-SA photos are shared under the same licences.
 Licences: {lic}
