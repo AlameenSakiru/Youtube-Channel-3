@@ -8,10 +8,10 @@ Made by `video/build/make_description.py` from the video's own data (forecast of
 Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip
 ```
 
-## Description (4970 of 5,000 characters)
+## Description (4884 of 5,000 characters)
 
 ```
-Canada's January just lost its cold start. In 10 of NOAA's 31 forecasts, none of our 13 cities gets a cold week all month. Since 1951, that has happened twice. For the rest, the odds climb from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
+Canada's winter weather forecast for January 2027, city by city. The cold start is gone in this El Niño winter. Will real cold still reach Alberta, Saskatchewan, Ontario or your town? The odds of one cold week climb from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
 
 Subscribe to see your city's odds move: https://www.youtube.com/@TrueWestCanada?sub_confirmation=1
 
@@ -38,9 +38,7 @@ Chapters
 10:06 Can you trust this forecast?
 11:31 January in one breath
 
-Where is your town on the list? And do you want the cold to show up, or stay away?
-
-How we counted: a cold week = seven days in a row averaging at least 5 °C below the 1991–2020 normal, January 1–30. Forecast = NOAA's GEFS model, 31 runs, corrected with each town's own recent error. The test: the same forecast of December 27 in the last six winters, against airport thermometers.
+How we counted: a cold week = seven days in a row averaging at least 5 °C below the 1991–2020 normal, January 1–30. Forecast = NOAA's GEFS model, 31 runs, corrected with each town's own recent error. The test: the last six winters, against airport thermometers.
 
 Sources
 - NOAA: GEFS forecasts, December 2020 to 2026; GOES-18 and GOES-19 satellites; OISST; GHCN-Daily
@@ -83,13 +81,13 @@ Licences: creativecommons.org/licenses/by/2.0 · /by/3.0 · /by/4.0 · /by-sa/2.
 
 Music and sounds: original.
 
-#CanadaWeather #CanadaWinter #Alberta
+#CanadaWeather #CanadaWinter #AlbertaWeather
 ```
 
 ## Tags (477 of 500 characters)
 
 ```
-canada winter forecast, canada winter forecast 2027, canada weather in january, january 2027 weather, weather forecast january 2027, canada winter weather forecast, canada winter prediction, alberta winter forecast, saskatchewan winter, saskatchewan weather forecast, manitoba winter forecast, ontario winter forecast 2027, bc winter forecast, polar vortex canada, polar vortex 2026 canada, el nino canada 2027, el nino canada winter, canada warm winter, cold weather in canada
+canada weather in january, canada winter forecast 2027, canada winter weather forecast, canada winter prediction, canada warm winter, alberta winter forecast, saskatchewan winter 2026, saskatchewan weather forecast, manitoba winter forecast, ontario winter forecast 2027, quebec winter forecast, bc winter forecast, western canada weather forecast, toronto winter forecast, ottawa winter predictions, canada polar vortex, el nino canada, el nino western canada, el nino alberta
 ```
 
-Every tag is a search that YouTube itself suggests in Canada (checked 28 December 2026).
+Every tag is a search that YouTube itself suggests in Canada, and YouTube answers it with Canadian winter weather. How they were chosen: `tags/TAGS_RESEARCH.md` (28 December 2026).

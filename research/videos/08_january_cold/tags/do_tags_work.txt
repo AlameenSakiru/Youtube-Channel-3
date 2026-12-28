@@ -1,0 +1,3 @@
+El Nino searches that were tags of the January video: on the first page for 3 of 12: [('el nino weather canada', 5), ('el nino update canada', 6), ('el nino 2026 canada winter', 8)]
+El Nino searches that were not: 7 of 25: [('el nino canada january', 2), ('canada winter el nino january', 4), ('el nino canada prairies', 5), ('el nino canada temperature', 8), ('elnino canada', 9), ('canada el nino', 12), ('el nino in canada', 19)]
+any other search: []

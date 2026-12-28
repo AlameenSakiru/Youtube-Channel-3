@@ -28,6 +28,8 @@ python3 scripts/opening_check.py path/to/NARRATION.txt "words the thumbnail prom
 19. **Check who said a quote, not only the words.** In January's first video the "winter jacket" line went to the wrong scientist. The checker now looks at the last name before the quote in the source.
 20. **Compare only like with like.** Two forecasts may only be compared over the same dates. A 16-day file against a 35-day file once looked like a jump from 4 to 16.
 21. **A frightening number from one version needs its label in the same breath:** "That's one version, not the forecast."
+22. **The first line of the description says what people type.** Canada, winter, weather, forecast, the month and the provinces, in one natural sentence. Check with `research/videos/08_january_cold/tags/check_words.py`. Tags made no visible difference in our own test; this line is what search reads. Never open with a repeat of the title.
+23. **Look up a hashtag's page before using it.** #Alberta was all land and retirement videos.
 
 **How we judge each new video:** the share still watching at 1:15, compared with our earlier videos. YouTube's mark for a better-than-typical start is 50% at 0:30.
 

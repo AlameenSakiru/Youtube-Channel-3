@@ -1,0 +1,184 @@
+search                            typed | small new videos in the first ten | fits | typical of small channels | ours
+el nino canada prairies            no   |  3 |  95% |    5,075 | 5
+canada winter el nino january      no   |  3 |  95% |    2,103 | 4
+el nino 2026 canada winter        #4    |  2 |  95% |   35,992 | 8
+el nino canada january             no   |  2 |  90% |    1,548 | 2
+el nino update canada             #5    |  2 |  70% |    7,509 | 6
+elnino canada                      no   |  1 |  95% |   51,091 | 9
+el nino canada temperature         no   |  1 |  90% |   21,182 | 8
+el nino weather canada            #2    |  1 |  75% |   21,849 | 5
+el nino in canada                 #4    |  0 |  90% |   51,239 | 19
+canada el nino                    #1    |  0 |  70% |   40,724 | 12
+saskatchewan winter 2026          #3    |  6 |  90% |      161 | 
+canada january weather             no   |  5 |  95% |    2,659 | 
+regina winter                     #1    |  5 |  95% |    1,239 | 
+january 2027 forecast canada       no   |  5 |  89% |    1,046 | 
+canada weather in january         #1    |  4 | 100% |    2,536 | 
+canada arctic blast                no   |  4 |  95% |      296 | 
+saskatoon winter                  #1    |  4 |  95% |      931 | 
+winnipeg weather forecast         #1    |  4 |  89% |       75 | 
+saskatoon weather                 #1    |  4 |  85% |      296 | 
+canada polar vortex               #1    |  4 |  80% |    7,035 | 
+alberta winter forecast           #1    |  3 | 100% |   15,297 | 
+manitoba winter forecast          #1    |  3 | 100% |      135 | 
+warm winter canada                 no   |  3 | 100% |    9,135 | 
+ottawa winter predictions         #1    |  3 |  95% |      211 | 
+canadian prairie weather          #2    |  3 |  95% |    4,041 | 
+saskatoon cold                    #1    |  3 |  85% |      292 | 
+canada winter prediction          #1    |  2 | 100% |   99,988 | 
+canada cold snap                   no   |  2 | 100% |      572 | 
+edmonton cold weather             #2    |  2 | 100% |    1,818 | 
+quebec weather                    #1    |  2 |  95% |   12,040 | 
+el nino alberta                   #1    |  2 |  95% |    1,409 | 
+el nino western canada            #6    |  2 |  95% |   21,182 | 
+alberta winter forecast 2026      #2    |  2 |  95% |   15,297 | 
+saskatchewan weather news         #1    |  2 |  95% |    5,435 | 
+montreal winter forecast          #1    |  2 |  95% |    1,316 | 
+saskatchewan weather forecast     #1    |  2 |  95% |    1,317 | 
+winipeg weather                    no   |  2 |  95% |      123 | 
+regina weather                    #1    |  2 |  90% |    2,336 | 
+winnipeg weather                  #1    |  2 |  85% |      123 | 
+el nino news canada                no   |  2 |  75% |   21,182 | 
+el nino quebec                     no   |  2 |  70% |    6,610 | 
+warmest city in canada            #1    |  2 |  60% |      262 | 
+ontario winter forecast 2027      #2    |  1 | 100% |    5,626 | 
+canada warm winter                #1    |  1 | 100% |   13,165 | 
+canada weather forecast           #1    |  1 | 100% |   52,171 | 
+winter 2027 canada                #1    |  1 | 100% |   13,134 | 
+edmonton weather                  #2    |  1 | 100% |      120 | 
+canada deep freeze                 no   |  1 | 100% |       33 | 
+long range forecast canada         no   |  1 | 100% |   20,355 | 
+canada hot winter                 #2    |  1 | 100% |   13,134 | 
+western canada weather forecast   #1    |  1 | 100% |   47,823 | 
+eastern canada weather            #1    |  1 | 100% |    9,285 | 
+winter in alberta                 #3    |  1 | 100% |    4,345 | 
+alberta winter                    #1    |  1 | 100% |    4,345 | 
+sask weather                      #8    |  1 | 100% |    5,946 | 
+manitoba weather forecast         #1    |  1 | 100% |    2,661 | 
+edmonton extreme cold             #3    |  1 | 100% |       47 | 
+calgary extreme cold              #4    |  1 | 100% |        7 | 
+calgary cold weather              #3    |  1 | 100% |   11,453 | 
+bc winter forecast                #1    |  1 |  95% |   18,009 | 
+canada snow forecast              #1    |  1 |  95% |   23,090 | 
+ontario winter 2027               #1    |  1 |  95% |   90,635 | 
+toronto winter forecast           #1    |  1 |  95% |   10,505 | 
+edmonton winter weather           #1    |  1 |  95% |    1,964 | 
+canada weather                    #1    |  1 |  95% |   15,587 | 
+western canada weather            #1    |  1 |  95% |   36,659 | 
+winnipeg canada weather           #4    |  1 |  95% |      110 | 
+canada weather news today         #1    |  1 |  95% |   52,241 | 
+saskatchewan winter               #1    |  1 |  90% |      356 | 
+polar vortex canada               #1    |  1 |  90% |   10,505 | 
+manitoba weather                  #1    |  1 |  90% |    1,122 | 
+calgary weather                   #1    |  1 |  90% |   37,632 | 
+what does el nino mean for canada  no   |  1 |  90% |   21,182 | 
+saskatchewan weather today        #1    |  1 |  90% |    5,946 | 
+manitoba winter                   #1    |  1 |  90% |    1,793 | 
+saskatchewen weather               no   |  1 |  90% |    5,028 | 
+alberta weather                   #1    |  1 |  89% |   78,816 | 
+ontario weather                   #1    |  1 |  89% |   17,218 | 
+el nino bc                        #1    |  1 |  85% |       36 | 
+saskatchewan canada winter        #5    |  1 |  85% |    1,223 | 
+regina canada weather             #3    |  1 |  85% |    3,839 | 
+edmonton weather forecast         #1    |  1 |  84% |       10 | 
+saskatchewan weather              #1    |  1 |  80% |    3,487 | 
+el nino effect canada              no   |  1 |  80% |   51,239 | 
+coldest place in canada           #1    |  1 |  72% |   17,790 | 
+canada el nino forecast           #3    |  1 |  70% |   36,803 | 
+coldest city in canada            #1    |  1 |  70% |   17,789 | 
+january in canada                 #1    |  1 |  70% |    7,638 | 
+el nino saskatchewan              #1    |  1 |  70% |    1,409 | 
+canada january 2027                no   |  1 |  20% |      350 | 
+january cold snap                  no   |  1 |   5% |      424 | 
+canada winter forecast            #1    |  0 | 100% |   61,642 | 
+canada winter weather forecast    #1    |  0 | 100% |   76,803 | 
+cold weather in canada            #1    |  0 | 100% |   61,642 | 
+canadian winter forecast          #1    |  0 | 100% |   91,964 | 
+winter prediction canada          #2    |  0 | 100% |   47,194 | 
+canada winter forecast 2026       #2    |  0 | 100% |   91,964 | 
+canada winter weather prediction  #3    |  0 | 100% |  116,720 | 
+canada weather winter forecast    #5    |  0 | 100% |   47,194 | 
+winter weather forecast 2026 canada#3    |  0 | 100% |  114,891 | 
+winter outlook canada             #3    |  0 | 100% |  102,577 | 
+canadian weather forecast         #1    |  0 | 100% |   51,631 | 
+canada winter 2026 2027           #2    |  0 | 100% |        0 | 
+canada long range weather forecast#1    |  0 | 100% |   49,667 | 
+canada el nino 2026               #2    |  0 | 100% |   58,276 | 
+atlantic canada weather           #1    |  0 | 100% |        0 | 
+winter forecast ontario           #1    |  0 | 100% |   87,263 | 
+winter in canada                  #1    |  0 | 100% |  113,137 | 
+winter in canada 2026             #1    |  0 | 100% |   22,186 | 
+how cold is canada in winter      #2    |  0 | 100% |        0 | 
+canadian winter 2026              #3    |  0 | 100% |   14,547 | 
+winter canada 2027                #1    |  0 | 100% |   30,916 | 
+el nino canada 2026               #1    |  0 | 100% |   51,091 | 
+el nino 2026 winter canada        #3    |  0 | 100% |   60,051 | 
+alberta weather forecast          #1    |  0 | 100% |    5,067 | 
+alberta weather in winter         #1    |  0 | 100% |   47,071 | 
+ontario winter forecast           #1    |  0 | 100% |   99,092 | 
+ontario winter forecast 2026      #3    |  0 | 100% |   91,964 | 
+southern ontario winter forecast  #5    |  0 | 100% |   19,879 | 
+quebec winter forecast            #1    |  0 | 100% |   26,756 | 
+quebec winter prediction          #2    |  0 | 100% |      479 | 
+winter forecast atlantic canada   #1    |  0 | 100% |  166,353 | 
+prairie weather                   #1    |  0 | 100% |        0 | 
+el nino atlantic canada           #7    |  0 | 100% |   13,128 | 
+how cold is canada                #1    |  0 | 100% |   25,759 | 
+edmonton winter                   #1    |  0 | 100% |      266 | 
+toronto winter predictions        #2    |  0 | 100% |   78,981 | 
+calgary winter weather            #1    |  0 | 100% |   63,867 | 
+canada winter forecast 2027       #1    |  0 |  95% |   21,849 | 
+canada weather update             #1    |  0 |  95% |   12,751 | 
+winter forecast canada            #1    |  0 |  95% |  182,639 | 
+el nino canada                    #2    |  0 |  95% |   55,426 | 
+el nino winter canada             #1    |  0 |  95% |   50,802 | 
+canada winter forecast 2026-2027  #1    |  0 |  95% |        0 | 
+canada winter outlook             #1    |  0 |  95% |  114,916 | 
+canada winter weather             #2    |  0 |  95% |   91,964 | 
+winter forecast 2026 27 canada    #4    |  0 |  95% |        0 | 
+canadian winter prediction        #3    |  0 |  95% |  182,639 | 
+canada winter 2027                #1    |  0 |  95% |      349 | 
+canada cold winter                #2    |  0 |  95% |        0 | 
+winter forecast toronto           #1    |  0 |  95% |    5,976 | 
+ontario winter prediction         #4    |  0 |  95% |   90,635 | 
+british columbia winter forecast  #1    |  0 |  95% |   12,078 | 
+vancouver winter forecast         #3    |  0 |  95% |    7,336 | 
+winnipeg winter                   #1    |  0 |  95% |      804 | 
+canada weather news               #1    |  0 |  95% |    9,952 | 
+bc weather                        #1    |  0 |  95% |    7,010 | 
+canada weather forecast today     #2    |  0 |  95% |   30,521 | 
+canada weather today              #2    |  0 |  95% |   21,920 | 
+alberta weather news              #1    |  0 |  95% |   43,296 | 
+canda weather                      no   |  0 |  94% |   21,539 | 
+el nino canada winter             #2    |  0 |  90% |   55,426 | 
+canadian prairies winter           no   |  0 |  90% |    1,409 | 
+el nino canada update              no   |  0 |  90% |   51,091 | 
+winnipeg manitoba winter          #4    |  0 |  90% |   17,718 | 
+extreme cold in canada            #1    |  0 |  90% |        0 | 
+extreme winter in canada          #3    |  0 |  90% |  160,968 | 
+extreme cold weather in canada    #2    |  0 |  89% |  114,781 | 
+extreme cold canada                no   |  0 |  85% |        0 | 
+canada cold weather               #1    |  0 |  85% |  114,777 | 
+cold in canada                    #1    |  0 |  85% |   61,642 | 
+el nino forecast canada            no   |  0 |  85% |   30,953 | 
+alberta cold                       no   |  0 |  84% |        0 | 
+polar vortex 2026 canada          #2    |  0 |  80% |   40,470 | 
+super el nino canada              #1    |  0 |  80% |   37,314 | 
+canada extreme cold               #1    |  0 |  80% |   35,220 | 
+el nino manitoba                  #1    |  0 |  80% |   36,136 | 
+winnipeg extreme cold             #5    |  0 |  80% |   17,642 | 
+nova scotia weather forecast      #1    |  0 |  78% |    3,780 | 
+el nino canada explained           no   |  0 |  75% |   55,718 | 
+the weather network               #1    |  0 |  68% |        0 | 
+el nino canada 2027               #3    |  0 |  65% |   50,802 | 
+toronto weather                   #1    |  0 |  65% |   27,978 | 
+el nino 2027 canada               #1    |  0 |  65% |   36,136 | 
+environment canada                #1    |  0 |  63% |       96 | 
+how will el nino affect canada     no   |  0 |  60% |   55,426 | 
+canada weather el nino            #1    |  0 |  60% |   31,620 | 
+el nino ontario                   #1    |  0 |  50% |   50,802 | 
+super el nino 2026 canada         #3    |  0 |  40% |   59,233 | 
+polar vortex january 2027          no   |  0 |  11% |    4,678 | 
+polar vortex 2027                 #1    |  0 |  10% |   21,182 | 
+january 2027 weather              #1    |  0 |   5% |   47,194 | 
+weather forecast january 2027     #1    |  0 |   0% |        0 | 

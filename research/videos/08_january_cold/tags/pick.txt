@@ -1,0 +1,71 @@
+57 searches pass all three tests
+
+popular first: 20 tags, 496 characters
+  el nino canada, canadian winter forecast, ontario winter forecast, alberta winter forecast, el nino alberta, canada polar vortex, bc winter forecast, canada hot winter, el nino western canada, saskatchewan winter, saskatchewan winter 2026, manitoba weather forecast, saskatchewan weather forecast, quebec winter forecast, canada winter 2027, canada weather forecast, manitoba winter forecast, alberta weather forecast, western canada weather forecast, toronto winter forecast
+
+open doors first: 21 tags, 500 characters
+  el nino canada, alberta winter forecast, saskatchewan winter 2026, canada polar vortex, el nino alberta, canadian winter forecast, ontario winter 2027, manitoba winter forecast, canada hot winter, el nino western canada, ottawa winter predictions, canada weather in january, saskatoon cold, bc winter forecast, saskatchewan weather forecast, winter 2027 canada, canada weather forecast, saskatchewan winter, montreal winter forecast, winter forecast toronto, canada cold weather
+
+audience first: 21 tags, 496 characters
+  el nino canada, canadian winter forecast, ontario winter forecast, alberta winter forecast, canada polar vortex, canada weather forecast, el nino western canada, canada cold weather, el nino alberta, bc winter forecast, canada hot winter, canada winter prediction, western canada weather forecast, saskatchewan winter 2026, quebec winter forecast, canada winter 2027, ontario winter 2027, manitoba winter forecast, saskatchewan winter, winter forecast canada, saskatoon cold
+
+chosen by all three: el nino canada, canadian winter forecast, alberta winter forecast, el nino alberta, canada polar vortex, bc winter forecast, canada hot winter, el nino western canada, saskatchewan winter, saskatchewan winter 2026, canada weather forecast, manitoba winter forecast
+by two: ontario winter forecast, saskatchewan weather forecast, quebec winter forecast, canada winter 2027, western canada weather forecast, ontario winter 2027, saskatoon cold, canada cold weather
+
+alberta winter forecast              ways 3 | letters  9 (beyond first word  1) | fits 100% | small new in first ten 3 | small channels typical  15,297
+saskatchewan winter                  ways 3 | letters 14 (beyond first word  1) | fits  90% | small new in first ten 1 | small channels typical     356
+el nino alberta                      ways 3 | letters  9 (beyond first word  1) | fits  95% | small new in first ten 2 | small channels typical   1,409
+el nino western canada               ways 3 | letters  9 (beyond first word  1) | fits  95% | small new in first ten 2 | small channels typical  21,182
+manitoba winter forecast             ways 3 | letters 11 (beyond first word  2) | fits 100% | small new in first ten 3 | small channels typical     135
+bc winter forecast                   ways 3 | letters  5 (beyond first word  2) | fits  95% | small new in first ten 1 | small channels typical  18,009
+canada weather forecast              ways 3 | letters  9 (beyond first word  2) | fits 100% | small new in first ten 1 | small channels typical  52,171
+canadian winter forecast             ways 3 | letters 11 (beyond first word  2) | fits 100% | small new in first ten 0 | small channels typical  91,964
+saskatchewan winter 2026             ways 3 | letters 15 (beyond first word  2) | fits  90% | small new in first ten 6 | small channels typical     161
+el nino canada                       ways 3 | letters 11 (beyond first word  3) | fits  95% | small new in first ten 0 | small channels typical  55,426
+canada hot winter                    ways 3 | letters 10 (beyond first word  3) | fits 100% | small new in first ten 1 | small channels typical  13,134
+canada polar vortex                  ways 3 | letters 11 (beyond first word  4) | fits  80% | small new in first ten 4 | small channels typical   7,035
+saskatchewan weather forecast        ways 2 | letters 14 (beyond first word  1) | fits  95% | small new in first ten 2 | small channels typical   1,317
+western canada weather forecast      ways 2 | letters 11 (beyond first word  1) | fits 100% | small new in first ten 1 | small channels typical  47,823
+ontario winter forecast              ways 2 | letters  9 (beyond first word  1) | fits 100% | small new in first ten 0 | small channels typical  99,092
+quebec winter forecast               ways 2 | letters  8 (beyond first word  1) | fits 100% | small new in first ten 0 | small channels typical  26,756
+ontario winter 2027                  ways 2 | letters 11 (beyond first word  3) | fits  95% | small new in first ten 1 | small channels typical  90,635
+canada cold weather                  ways 2 | letters 11 (beyond first word  4) | fits  85% | small new in first ten 0 | small channels typical 114,777
+canada winter 2027                   ways 2 | letters 15 (beyond first word  8) | fits  95% | small new in first ten 0 | small channels typical     349
+saskatoon cold                       ways 2 | letters 12 (beyond first word 12) | fits  85% | small new in first ten 3 | small channels typical     292
+alberta weather forecast             ways 1 | letters  9 (beyond first word  1) | fits 100% | small new in first ten 0 | small channels typical   5,067
+manitoba weather forecast            ways 1 | letters 10 (beyond first word  1) | fits 100% | small new in first ten 1 | small channels typical   2,661
+winter forecast canada               ways 1 | letters  9 (beyond first word  2) | fits  95% | small new in first ten 0 | small channels typical 182,639
+toronto winter forecast              ways 1 | letters 10 (beyond first word  2) | fits  95% | small new in first ten 1 | small channels typical  10,505
+montreal winter forecast             ways 1 | letters 12 (beyond first word  3) | fits  95% | small new in first ten 2 | small channels typical   1,316
+ottawa winter predictions            ways 1 | letters 10 (beyond first word  3) | fits  95% | small new in first ten 3 | small channels typical     211
+canada winter prediction             ways 1 | letters 11 (beyond first word  4) | fits 100% | small new in first ten 2 | small channels typical  99,988
+winter 2027 canada                   ways 1 | letters 11 (beyond first word  4) | fits 100% | small new in first ten 1 | small channels typical  13,134
+winter forecast toronto              ways 1 | letters 12 (beyond first word  5) | fits  95% | small new in first ten 0 | small channels typical   5,976
+canada weather in january            ways 1 | letters 16 (beyond first word  9) | fits 100% | small new in first ten 4 | small channels typical   2,536
+polar vortex canada                  ways 0 | letters  7 (beyond first word  1) | fits  90% | small new in first ten 1 | small channels typical  10,505
+polar vortex 2026 canada             ways 0 | letters  8 (beyond first word  1) | fits  80% | small new in first ten 0 | small channels typical  40,470
+el nino canada winter                ways 0 | letters  9 (beyond first word  1) | fits  90% | small new in first ten 0 | small channels typical  55,426
+el nino winter canada                ways 0 | letters  9 (beyond first word  1) | fits  95% | small new in first ten 0 | small channels typical  50,802
+super el nino canada                 ways 0 | letters  8 (beyond first word  1) | fits  80% | small new in first ten 0 | small channels typical  37,314
+el nino 2026 canada winter           ways 0 | letters  9 (beyond first word  1) | fits  95% | small new in first ten 2 | small channels typical  35,992
+el nino weather canada               ways 0 | letters  9 (beyond first word  1) | fits  75% | small new in first ten 1 | small channels typical  21,849
+el nino canada 2026                  ways 0 | letters  9 (beyond first word  1) | fits 100% | small new in first ten 0 | small channels typical  51,091
+southern ontario winter forecast     ways 0 | letters 11 (beyond first word  1) | fits 100% | small new in first ten 0 | small channels typical  19,879
+british columbia winter forecast     ways 0 | letters 18 (beyond first word  1) | fits  95% | small new in first ten 0 | small channels typical  12,078
+canada winter forecast               ways 0 | letters  9 (beyond first word  2) | fits 100% | small new in first ten 0 | small channels typical  61,642
+winter prediction canada             ways 0 | letters  9 (beyond first word  2) | fits 100% | small new in first ten 0 | small channels typical  47,194
+vancouver winter forecast            ways 0 | letters 12 (beyond first word  2) | fits  95% | small new in first ten 0 | small channels typical   7,336
+ontario winter forecast 2027         ways 0 | letters 11 (beyond first word  3) | fits 100% | small new in first ten 1 | small channels typical   5,626
+canada extreme cold                  ways 0 | letters 10 (beyond first word  3) | fits  80% | small new in first ten 0 | small channels typical  35,220
+alberta winter forecast 2026         ways 0 | letters 11 (beyond first word  3) | fits  95% | small new in first ten 2 | small channels typical  15,297
+edmonton extreme cold                ways 0 | letters 12 (beyond first word  3) | fits 100% | small new in first ten 1 | small channels typical      47
+edmonton winter weather              ways 0 | letters 12 (beyond first word  3) | fits  95% | small new in first ten 1 | small channels typical   1,964
+canada winter forecast 2027          ways 0 | letters 11 (beyond first word  4) | fits  95% | small new in first ten 0 | small channels typical  21,849
+canada winter weather forecast       ways 0 | letters 11 (beyond first word  4) | fits 100% | small new in first ten 0 | small channels typical  76,803
+canada warm winter                   ways 0 | letters 11 (beyond first word  4) | fits 100% | small new in first ten 1 | small channels typical  13,165
+canada cold winter                   ways 0 | letters 11 (beyond first word  4) | fits  95% | small new in first ten 0 | small channels typical       0
+canada winter forecast 2026-2027     ways 0 | letters 15 (beyond first word  8) | fits  95% | small new in first ten 0 | small channels typical       0
+canada winter outlook                ways 0 | letters 15 (beyond first word  8) | fits  95% | small new in first ten 0 | small channels typical 114,916
+calgary winter weather               ways 0 | letters 16 (beyond first word  8) | fits 100% | small new in first ten 0 | small channels typical  63,867
+cold weather in canada               ways 0 | letters 14 (beyond first word  9) | fits 100% | small new in first ten 0 | small channels typical  61,642
+canada weather update                ways 0 | letters 16 (beyond first word  9) | fits  95% | small new in first ten 0 | small channels typical  12,751

@@ -17,7 +17,7 @@ for k in used:
     cap, rest = m["credit"].split(" · ", 1); a, lic = rest.rsplit(", ", 1); by.setdefault((a, lic), []); by[(a, lic)] += [cap] if cap not in by[(a, lic)] else []
 MON = "January|February|March|April|May|June|July|August|September|October|November|December"; short = lambda c: re.sub(rf",? (?:{MON})(?: \d+,)? (\d{{4}})$", r" \1", c)      # the exact month is on screen and in CREDITS.md
 photos = "\n".join(f"- {a}, {lic}: {'; '.join(dict.fromkeys(short(x) for x in c))}" for (a, lic), c in by.items()); lics = sorted({l for _, l in by}); U = {"CC BY 2.0": "by/2.0", "CC BY 4.0": "by/4.0", "CC BY 3.0": "by/3.0", "CC BY-SA 2.0": "by-sa/2.0", "CC BY-SA 3.0": "by-sa/3.0", "CC BY-SA 4.0": "by-sa/4.0"}; lic = " · ".join((["creativecommons.org/licenses/" + "/".join(U[l].split("/"))] if i == 0 else ["/" + U[l]])[0] for i, l in enumerate([l for l in lics if l in U])) + (" · creativecommons.org/publicdomain/zero/1.0" if "CC0" in lics else "")
-DESC = f"""Canada's January just lost its cold start. In 10 of NOAA's 31 forecasts, none of our 13 cities gets a cold week all month. Since 1951, that has happened twice. For the rest, the odds climb from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
+DESC = f"""Canada's winter weather forecast for January 2027, city by city. The cold start is gone in this El Niño winter. Will real cold still reach Alberta, Saskatchewan, Ontario or your town? The odds of one cold week climb from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
 
 Subscribe to see your city's odds move: https://www.youtube.com/@TrueWestCanada?sub_confirmation=1
 
@@ -30,9 +30,7 @@ YOUR TOWN: how many of the 31 forecasts bring one cold week by {end} (forecast o
 Chapters
 {chap}
 
-Where is your town on the list? And do you want the cold to show up, or stay away?
-
-How we counted: a cold week = seven days in a row averaging at least 5 °C below the 1991–2020 normal, January 1–30. Forecast = NOAA's GEFS model, 31 runs, corrected with each town's own recent error. The test: the same forecast of December 27 in the last six winters, against airport thermometers.
+How we counted: a cold week = seven days in a row averaging at least 5 °C below the 1991–2020 normal, January 1–30. Forecast = NOAA's GEFS model, 31 runs, corrected with each town's own recent error. The test: the last six winters, against airport thermometers.
 
 Sources
 - NOAA: GEFS forecasts, December 2020 to 2026; GOES-18 and GOES-19 satellites; OISST; GHCN-Daily
@@ -48,9 +46,9 @@ Licences: {lic}
 
 Music and sounds: original.
 
-#CanadaWeather #CanadaWinter #Alberta"""
-TAGS = "canada winter forecast, canada winter forecast 2027, canada weather in january, january 2027 weather, weather forecast january 2027, canada winter weather forecast, canada winter prediction, alberta winter forecast, saskatchewan winter, saskatchewan weather forecast, manitoba winter forecast, ontario winter forecast 2027, bc winter forecast, polar vortex canada, polar vortex 2026 canada, el nino canada 2027, el nino canada winter, canada warm winter, cold weather in canada"
-assert len(TITLE) <= 100 and "<" not in DESC and ">" not in DESC; print("title", len(TITLE), "| description", len(DESC), "of 5000 | tags", len(TAGS), "of 500"); assert len(DESC) <= 5000 and len(TAGS) <= 500
+#CanadaWeather #CanadaWinter #AlbertaWeather"""
+TAGS = "canada weather in january, canada winter forecast 2027, canada winter weather forecast, canada winter prediction, canada warm winter, alberta winter forecast, saskatchewan winter 2026, saskatchewan weather forecast, manitoba winter forecast, ontario winter forecast 2027, quebec winter forecast, bc winter forecast, western canada weather forecast, toronto winter forecast, ottawa winter predictions, canada polar vortex, el nino canada, el nino western canada, el nino alberta"; TL = sum(len(t) + 3 for t in TAGS.split(", ")) - 1      # YouTube also counts the quotation marks around tags with spaces
+assert len(TITLE) <= 100 and "<" not in DESC and ">" not in DESC; print("title", len(TITLE), "| description", len(DESC), "of 5000 | tags", len(TAGS), "of 500"); B = len(DESC.encode("utf8")); print("bytes", B); assert max(len(DESC), B) <= 5000 and TL <= 500; print("tags with quotation marks", TL)      # Studio counts characters, YouTube's programming interface counts bytes: stay under both
 open("/home/user/Youtube-Channel-3/research/videos/08_january_cold/DESCRIPTION.md", "w").write(f"""# Video 5: YouTube title, description and tags
 
 Made by `video/build/make_description.py` from the video's own data (forecast of {run}). Run it again after every change, so odds, chapters and credits always match the video.
@@ -73,5 +71,5 @@ Made by `video/build/make_description.py` from the video's own data (forecast of
 {TAGS}
 ```
 
-Every tag is a search that YouTube itself suggests in Canada (checked 28 December 2026).
+Every tag is a search that YouTube itself suggests in Canada, and YouTube answers it with Canadian winter weather. How they were chosen: `tags/TAGS_RESEARCH.md` (28 December 2026).
 """); print(chap); print(photos)

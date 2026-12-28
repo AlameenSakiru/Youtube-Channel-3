@@ -1,0 +1,29 @@
+646 different Canadian winter-weather searches
+word           weight  title  first lines  description  tags
+canada          240.5  yes    yes          yes          yes
+winter          209.0   -     yes          yes          yes
+weather         199.0   -     yes          yes          yes
+forecast         61.8   -     yes          yes          yes
+cold             34.5  yes    yes          yes           - 
+nino             34.2   -     yes          yes          yes
+el               34.2   -     yes          yes          yes
+2026             29.0   -      -           yes          yes
+ontario          26.3   -     yes          yes          yes
+canadian         23.3   -      -            -            - 
+alberta          23.3   -     yes          yes          yes
+toronto          16.8   -      -           yes          yes
+saskatchewan     15.3   -     yes          yes          yes
+manitoba         14.4   -      -           yes          yes
+bc               14.2   -      -            -           yes
+quebec           13.9   -      -           yes          yes
+edmonton         13.2   -      -           yes           - 
+winnipeg         13.2   -      -           yes           - 
+scotia           12.7   -      -            -            - 
+nova             12.7   -      -            -            - 
+storm            11.6   -      -            -            - 
+news             11.1   -      -           yes           - 
+vancouver        10.8   -      -           yes           - 
+calgary          10.8   -      -           yes           - 
+newfoundland     10.7   -      -            -            - 
+2027             10.6   -     yes          yes          yes
+share of all typed words carried by the title + first lines: 60%
