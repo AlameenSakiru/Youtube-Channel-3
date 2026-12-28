@@ -1,0 +1,21 @@
+January 1-30: runs of 31 with at least one week 5+ / 8+ / 10+ degrees colder than normal, and the middle start date
+Vancouver      1   0   0  Jan 14
+Whitehorse     8   4   3  Jan 16
+Yellowknife    2   0   0  Jan 16
+Calgary       12   5   2  Jan 17
+Edmonton      10   4   2  Jan 17
+Saskatoon     16   6   3  Jan 17
+Regina        15   9   3  Jan 17
+Winnipeg       5   1   0  Jan 17
+Toronto        2   0   0  Jan 14
+Ottawa         4   1   0  Jan 18
+Montreal       3   1   0  Jan 16
+Halifax        0   0   0  -
+St. John's     0   0   0  -
+  Alberta + Saskatchewan     any city 5+ below: 18 of 31
+  Winnipeg                   any city 5+ below:  5 of 31
+  Ontario + Quebec           any city 5+ below:  5 of 31
+  Atlantic                   any city 5+ below:  0 of 31
+  Vancouver                  any city 5+ below:  1 of 31
+  Whitehorse, Yellowknife    any city 5+ below:  8 of 31
+January 1-10, any city with a week 5+ below: 0 of 31
