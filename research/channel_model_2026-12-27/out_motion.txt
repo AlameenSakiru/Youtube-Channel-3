@@ -1,0 +1,25 @@
+Movement in YouTube's short moving previews, 28 December 2026 (previews_fetch.py, previews_motion.py). Images were not saved here.
+channel | previews | picture change per frame | movement in pixels | cuts per preview
+True West Canada | 4 | 1.17 | 0.09 | 0.5
+Sleetly Canada | 7 | 10.48 | 4.67 | 6.4
+Northbound Geo | 8 | 4.34 | 0.90 | 2.1
+Jet Stream Canada | 8 | 4.37 | 0.63 | 0.6
+Hidden Canada | 8 | 5.64 | 2.42 | 3.1
+Kyle's Forecasts | 8 | 0.45 | 0.03 | 1.5
+True Latitude | 8 | 4.84 | 0.92 | 0.9
+Canada Weather Watch | 8 | 6.32 | 2.14 | 1.5
+Everything Ontario | 8 | 9.85 | 1.15 | 4.5
+Canada Weather Today | 8 | 7.48 | 1.72 | 3.1
+Nexa Weather Canada | 8 | 1.90 | 2.32 | 1.4
+Raz Xtra | 8 | 2.97 | 0.57 | 1.4
+Cinaika Weather | 8 | 6.65 | 2.22 | 0.8
+Weather Velocity USA | 8 | 4.51 | 1.57 | 1.5
+Windchill Weather Canada | 8 | 3.67 | 0.70 | 1.8
+Canada Weather | 6 | 10.15 | 1.00 | 5.5
+The Canadian Winter Files | 6 | 9.79 | 2.61 | 4.3
+MapleFront Weather | 6 | 4.42 | 1.84 | 7.7
+Canada Weather Forecast | 6 | 4.03 | 0.42 | 0.8
+FrostCast | 6 | 6.95 | 1.45 | 4.5
+Winners, 7 channels | 55 | 5.78 | 1.19 | 2.7
+Channels nobody watches, 11 | 78 | 5.12 | 1.20 | 2.8
+Us | 4 | 1.17 | 0.09 | 0.5
