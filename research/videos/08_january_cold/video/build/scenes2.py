@@ -178,9 +178,9 @@ class SplitDay(Photo):
 class SixRuns(Plot):
     """Six forecasts in a row: the cold start falls apart, the coin flip stays."""
     credit = "NOAA GEFS forecasts of Dec 22 to 27, 2026 (public domain), 31 versions each: a cold week in Calgary, Edmonton, Regina or Saskatoon by January 26, and in any of 13 cities in January 1–10 · analysis: True West Canada"
-    def __init__(self, ts, t_low, t_end): self.ts, self.tl, self.te = ts, t_low, t_end
+    def __init__(self, ts, t_low, rings=()): self.ts, self.tl, self.rings = ts, t_low, rings      # rings: [(time, which forecast)] to point at one number
     def shapes(self, a, t, dur):
-        self.X = lambda k: 330 + k * 236; self.Y = lambda v: 890 - v * 27; A, B = L5["six"]["any Alta/Sask city"], L5["six"]["any of 13, Jan 1-10"]; self.A, self.B = A, B; hl = ease((t - self.te) / .3)
+        self.X = lambda k: 330 + k * 236; self.Y = lambda v: 890 - v * 27; A, B = L5["six"]["any Alta/Sask city"], L5["six"]["any of 13, Jan 1-10"]; self.A, self.B = A, B
         for v in (0, 10, 20): line(a, [(230, self.Y(v)), (1620, self.Y(v))], GRID, 2)
         line(a, [(230, self.Y(15.5)), (1620, self.Y(15.5))], YEL, 6, dash=(22, 14))
         for V, col, T0 in ((B, HOT, [self.tl + k * .16 for k in range(6)]), (A, ICE, self.ts)):
@@ -189,6 +189,8 @@ class SixRuns(Plot):
                 p = ease((t - T0[k]) / .25)
                 if p > 0: line(a, [pts[k - 1], (pts[k - 1][0] + (pts[k][0] - pts[k - 1][0]) * p, pts[k - 1][1] + (pts[k][1] - pts[k - 1][1]) * p)], col, 12)
             for k, q in enumerate(pts): z = pop(t, T0[k], .3); dot(a, *q, 25 * z, col, 1, ring="#0F1C2E", rw=5) if z > 0 else None
+        for tr, k in self.rings:
+            if t > tr: m = np.zeros((H, W), np.uint8); cv2.circle(m, (int(self.X(k) * S_), int((self.Y(A[k]) - 66) * S_)), int(62 * min(1.1, pop(t, tr, .35)) * S_), 255, 9, cv2.LINE_AA, SH_); _blend(a, m, YEL, 1, (0, 0, W, H))
     def text(self, im, d, t, dur):
         head(im, t, "SIX FORECASTS IN A ROW", "versions out of 31 with a cold week, by the day the forecast was made")
         for k in range(6): put(im, T(f"Dec {22 + k}", BOLD, 40, INK2), self.X(k), 946, 1)
@@ -361,14 +363,15 @@ class Mild8(Visual):
 class NoneBars(Plot):
     """How often the forecast of 27 December said: no cold week in any of the 13 cities."""
     credit = "NOAA GEFS forecasts of December 27, 2020 to 2026 (public domain), 31 versions each: no cold week in any of 13 cities in January 1–30 · analysis: True West Canada"
-    def __init__(self, t0, t_four, t_ten): self.t0, self.t4, self.t10 = t0, t_four, t_ten
+    def __init__(self, t0, t_four, t_ten, t_23=1e9): self.t0, self.t4, self.t10, self.t23 = t0, t_four, t_ten, t_23
     def shapes(self, a, t, dur):
         V = [(y, L5["none_past"][str(y)]) for y in range(2021, 2027)] + [(2027, len(L5["none_versions"]))]; self.V = V; self.X = lambda k: 300 + k * 220
-        for k, (y, v) in enumerate(V): p = pop(t, self.t10 if k == 6 else self.t0 + k * .12, .4); rect(a, self.X(k) - 74, 860 - 49 * max(v, .12) * min(1.06, p), self.X(k) + 74, 860, HOT if k == 6 else "#7F97AB", 1, r=12) if p > 0 else None
+        for k, (y, v) in enumerate(V): p = pop(t, self.t10 if k == 6 else self.t0 + k * .12, .4); rect(a, self.X(k) - 74, 860 - 49 * max(v, .12) * min(1.06, p), self.X(k) + 74, 860, HOT if k == 6 else (YEL if k == 2 and t > self.t23 else "#7F97AB"), 1, r=12) if p > 0 else None
         line(a, [(190, 860), (1740, 860)], CREAM, 6); (line(a, [(190, 860 - 49 * 4), (190 + 1550 * ease((t - self.t4) / .5), 860 - 49 * 4)], YEL, 6, dash=(22, 14)) if t > self.t4 else None)
     def text(self, im, d, t, dur):
         head(im, t, "NO COLD WEEK IN ANY OF 13 CITIES", "versions out of 31, in the forecast of December 27", size=92)
-        for k, (y, v) in enumerate(self.V): put(im, T(f"Jan {y}", BLACK if k == 6 else BOLD, 42, YEL if k == 6 else INK2), self.X(k), 912, 1); big_text(im, str(v), self.X(k), 860 - 49 * max(v, .12) - (74 if k == 6 else 54), 170 if k == 6 else 90, YEL if k == 6 else "#FFFFFF", fade(t, self.t10 if k == 6 else self.t0 + k * .12, .2), "mm", 7)
+        for k, (y, v) in enumerate(self.V): put(im, T(f"Jan {y}", BLACK if k == 6 else BOLD, 42, YEL if k == 6 or (k == 2 and t > self.t23) else INK2), self.X(k), 912, 1); big_text(im, str(v), self.X(k), 860 - 49 * max(v, .12) - (74 if k == 6 else 54), 170 if k == 6 else 90, YEL if k == 6 else "#FFFFFF", fade(t, self.t10 if k == 6 else self.t0 + k * .12, .2), "mm", 7)
+        put(im, T("the year it really happened", BOLD, 40, YEL), self.X(2) + 40, 860 - 49 * 2 - 168, fade(t, self.t23, .2))
 
 # ---------------------------------------------------------------- variants of older scenes
 class Storm2(Storm):

@@ -29,6 +29,7 @@ def spell(w):
     q = w.strip(".,?!;:\"”“'").replace("−", "-").replace("%", "").replace("°", "")
     if not re.search(r"\d", q): return [w]
     if re.fullmatch(r"20\d\d", q): return ["twenty"] + num(int(q[2:]))
+    if re.fullmatch(r"19[1-9]\d", q): return ["nineteen"] + num(int(q[2:]))
     m = re.fullmatch(r"(\d+)(?:st|nd|rd|th)", q)
     if m: k = num(int(m[1])); return k[:-1] + [ORD.get(k[-1], k[-1][:-1] + "ieth" if k[-1].endswith("y") else k[-1] + "th")]
     m = re.fullmatch(r"(\d{1,2})[:.](\d\d)", q)

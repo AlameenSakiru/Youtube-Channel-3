@@ -12,8 +12,8 @@ def sec_words(s):
     return W
 def load(s): raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"{VOICE}{s:02d}.mp3", "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout; return np.frombuffer(raw, dtype=np.int16).astype(np.float32) * 10 ** (-1 / 20)
 # (section, phrase, seconds of silence added after it)
-PAUSES = [(1, "lost its cold start", .20), (1, "two days later none did", .35), (1, "happened twice", .35), (1, "find your city on the way up", .20), (2, "remember that month", .20), (2, "the canal never opened", .30), (3, "one in two", .25), (3, "a coin flip", .35), (3, "the coin flip barely moved", .30), (3, "here's the twist", .30), (6, "that's january", .30), (7, "everything you don't need", .30), (7, "in reserve", .15), (7, "people switched things off", .25), (7, "stayed on", .30),
-          (8, "before that night", .30), (8, "that was a loud warning", .30), (8, "this is a whisper", .50), (9, "one chance in four", .30), (9, "not once", .45), (10, "is winter over", .30), (10, "by any means", .35)]
+PAUSES = [(1, "lost its cold start", .20), (1, "it was gone", .30), (1, "happened twice", .35), (1, "find your city on the way up", .20), (2, "remember that month", .20), (2, "the canal never opened", .30), (3, "a coin flip", .35), (3, "two days later none", .30), (3, "here's the twist", .30), (6, "that's january", .30), (7, "everything you don't need", .30), (7, "in reserve", .15), (7, "people switched things off", .25), (7, "stayed on", .30),
+          (8, "nearly half", .30), (8, "that was a loud warning", .30), (8, "this is a whisper", .50), (9, "zero times", .20), (9, "not once", .45), (10, "is winter over", .30), (10, "by any means", .35)]
 def quiet(x, a, b, win=.08):
     a0, a1, w, h = int(a * SR), int(b * SR), int(win * SR), int(.01 * SR); best = None
     for q in range(a0, max(a0 + 1, a1 - w), h):
