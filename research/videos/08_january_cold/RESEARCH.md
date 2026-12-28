@@ -1,6 +1,6 @@
 # Video 5: Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip — research
 
-**Status, 28 December 2026:** the channel owner asked for a video of more than ten minutes, so the five-minute script was replaced by a longer one with new research (`SCRIPT.md`, checks in `data/check_script.py`). Waiting for the voice recording. **Target:** publish 30 December.
+**Status, 28 December 2026:** the channel owner asked for a video of more than ten minutes, so the five-minute script was replaced by a longer one with new research (`SCRIPT.md`, checks in `data/check_script.py`). The voice arrived on 28 December: 12:10 long, 99.5% of the words recognised, and every difference is only a spelling. All four "Regina" rhyme with China (checked on the sound itself against the narrator's own "nine" and "eighteen"). Loudness is even from part to part (−13.6 to −14.7 LUFS).
 
 **Full rehearsal with a robot test voice, 28 December (that voice is never used in the video):** 11:13 long, 1920×1080, 30 pictures a second, −14.5 LUFS, no black gaps, words and pictures within 0.02 to 0.04 seconds of each other. Charts that stood empty for two or three seconds were filled afterwards. Rendering takes about 14 minutes.
 
