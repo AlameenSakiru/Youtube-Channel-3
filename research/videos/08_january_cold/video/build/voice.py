@@ -22,6 +22,26 @@ for s, b in zip(cuts, cuts[1:]):
             cur = [tok.strip(), s + t, s + t + .06]
         else: cur[0] += tok; cur[2] = s + t + .06
     if cur: W.append(cur)
+ONE = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(); TEN = "x x twenty thirty forty fifty sixty seventy eighty ninety".split(); ORD = {"one": "first", "two": "second", "three": "third", "five": "fifth", "eight": "eighth", "nine": "ninth", "twelve": "twelfth"}
+def num(n): return [ONE[n]] if n < 20 else [TEN[n // 10]] + ([ONE[n % 10]] if n % 10 else []) if n < 100 else [ONE[n // 100], "hundred"] + (num(n % 100) if n % 100 else []) if n < 1000 else num(n // 1000) + ["thousand"] + (num(n % 1000) if n % 1000 else [])
+def spell(w):
+    """The transcriber writes 31, 11th, 45.9, 6:44, 12,000 or 50-50; the script writes words."""
+    q = w.strip(".,?!;:\"”“'").replace("−", "-").replace("%", "").replace("°", "")
+    if not re.search(r"\d", q): return [w]
+    if re.fullmatch(r"20\d\d", q): return ["twenty"] + num(int(q[2:]))
+    m = re.fullmatch(r"(\d+)(?:st|nd|rd|th)", q)
+    if m: k = num(int(m[1])); return k[:-1] + [ORD.get(k[-1], k[-1][:-1] + "ieth" if k[-1].endswith("y") else k[-1] + "th")]
+    m = re.fullmatch(r"(\d{1,2})[:.](\d\d)", q)
+    if m: return num(int(m[1])) + num(int(m[2]))
+    m = re.fullmatch(r"-?(\d+)\.(\d)", q)
+    if m: return (["minus"] if q[0] == "-" else []) + num(int(m[1])) + ["point"] + num(int(m[2]))
+    out = []
+    for z in re.split(r"[-–/]", q):
+        z = z.replace(",", "")
+        if z.isdigit() and int(z) < 10 ** 6: out += num(int(z))
+        elif z: out.append(z)
+    return out or [w]
+W = [[q, a0 + (b0 - a0) * i / len(k), a0 + (b0 - a0) * (i + 1) / len(k)] for j, (w, a0, b0) in enumerate(W) for k in [spell(w)] for b0 in [max(b0, min(a0 + .19 * len(k), W[j + 1][1] if j + 1 < len(W) else a0 + .6))] for i, q in enumerate(k)]
 norm = lambda w: re.sub(r"[^a-z0-9']", "", w.lower().replace("ñ", "n").replace("é", "e").replace("’", "'")); paras = [(k, p) for k in range(NSEC) for p in SECTIONS[k][2]]
 sw = [(norm(r), i, r) for i, (k, p) in enumerate(paras) for r in re.split(r"[\s\-–]+", p) if norm(r)]; aw = [(norm(q), s, b, w) for w, s, b in W for q in re.split(r"[\-–]+", w) if norm(q)]; ops = difflib.SequenceMatcher(None, [x[0] for x in sw], [x[0] for x in aw], autojunk=False).get_opcodes(); s2a = {i1 + k: j1 + k for t, i1, i2, j1, j2 in ops if t == "equal" for k in range(i2 - i1)}
 print(f"length {int(DUR // 60)}:{DUR % 60:04.1f} | script words {len(sw)}, heard {len(aw)}, matched {len(s2a)} = {len(s2a) / len(sw):.1%} | {len(sw) / DUR * 60:.0f} words a minute"); print("DIFFERENT (script -> heard):")

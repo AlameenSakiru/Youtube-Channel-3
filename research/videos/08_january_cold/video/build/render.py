@@ -19,6 +19,7 @@ def ladder_on(Tm): return S.LADDER_ON[0] - .1 <= Tm < S.LADDER_ON[1] and not any
 def shot_frame(i, Tm):
     v = SH[i]; t = max(0.0, Tm - v._start); dur = v._end - v._start; im = v.frame(t, dur)
     if im.mode != "RGB": im = im.convert("RGB")
+    if type(v).__name__ in ("Boards", "Moves", "Rank", "Flat", "CalDots", "ColdWeek", "Grid5", "Waves", "Rings", "LadderBig"): im = vis.camera(im, t, dur, 1.0, 1.045)      # charts never stand still
     if getattr(v, "credit", None): tile = credit_tile(v.credit); paste(im, tile, ((20 if type(v).__name__ in ("Rung", "Pair") else W - tile.width - 20), H - 40), 1.0)
     return im
 def frame_at(Tm):

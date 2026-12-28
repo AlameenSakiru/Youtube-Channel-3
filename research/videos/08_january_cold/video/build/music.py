@@ -1,7 +1,7 @@
 """Music and small sounds for the cold-start video: all made here from sine waves and noise, no samples, no licences needed. Mixed quietly under the voice.
-music.py            writes SP5/final_audio.wav (stereo 48 kHz, -14 LUFS, true peak under -1.5 dB)
+music.py            writes SP5/final_audio.wav (stereo 48 kHz, -14 LUFS, true peak under -2 dB)
 Sounds: a soft pulse that gets livelier as we climb the map, a tick for every city, a chime when an odd appears at the top, a coin, wind for the cold parts."""
-import subprocess, json, sys, wave, numpy as np
+import subprocess, json, re, sys, wave, numpy as np
 from scipy.signal import butter, sosfilt
 from base import *
 SR = 48000; TL = json.load(open(SP5 + "/timeline.json")); DUR = TL["total"]; N = int(DUR * SR) + SR; rng = np.random.default_rng(8)
@@ -51,8 +51,9 @@ if __name__ == "__main__":
     def wav(p, x): w = wave.open(p, "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x.T, -1, 1) * 32767).astype(np.int16).tobytes()); w.close()
     wav(SP5 + "/bed.wav", m * .5); wav(SP5 + "/fx.wav", f * .9); print("music and sounds:", round(DUR, 1), "s")
     if "mix" in sys.argv:
-        # the bed drops a little whenever the voice speaks; the whole mix is brought to YouTube's loudness
-        flt = "[1:a]volume=-13dB[b];[2:a]volume=-6dB[f];[0:a]aformat=channel_layouts=stereo,asplit=2[v][k];[b][k]sidechaincompress=threshold=0.02:ratio=3:attack=30:release=350[bd];[v][bd][f]amix=inputs=3:normalize=0,alimiter=limit=0.9[o]"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SP5 + "/narration.wav", "-i", SP5 + "/bed.wav", "-i", SP5 + "/fx.wav", "-filter_complex", flt, "-map", "[o]", "-ar", "48000", SP5 + "/mix_pre.wav"], check=True)
-        r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", SP5 + "/mix_pre.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SP5 + "/mix_pre.wav", "-af", f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true", "-ar", "48000", SP5 + "/final_audio.wav"], check=True); print("mixed, input", j["input_i"], "LUFS")
+        # the voice is first brought to one level; the bed sits about 16 dB under it and drops a little more whenever the voice speaks
+        lufs = lambda f: float(re.findall(r"I:\s+([-\d.]+) LUFS", subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr)[-1]); v, b = lufs(SP5 + "/narration.wav"), lufs(SP5 + "/bed.wav"); gv, gb = -16 - v, -32 - b
+        flt = f"[0:a]volume={gv:.2f}dB,aformat=channel_layouts=stereo,asplit=2[v][k];[1:a]volume={gb:.2f}dB[b];[2:a]volume=-9dB[f];[b][k]sidechaincompress=threshold=0.03:ratio=3:attack=30:release=350[bd];[v][bd][f]amix=inputs=3:normalize=0,alimiter=limit=0.9[o]"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SP5 + "/narration.wav", "-i", SP5 + "/bed.wav", "-i", SP5 + "/fx.wav", "-filter_complex", flt, "-map", "[o]", "-ar", "48000", SP5 + "/mix_pre.wav"], check=True); print("voice", v, "LUFS, bed", b)
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", SP5 + "/mix_pre.wav", "-af", "loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SP5 + "/mix_pre.wav", "-af", f"loudnorm=I=-14:TP=-2.0:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true", "-ar", "48000", SP5 + "/final_audio.wav"], check=True); print("mixed, input", j["input_i"], "LUFS")

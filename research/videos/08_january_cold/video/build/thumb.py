@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 sys.path.insert(0, "/home/user/Youtube-Channel-3/research/videos/07_january_outlook/video/build")
 import maps as M
 from lib import FD
-OUT = sys.argv[1]; WORDS = sys.argv[2:] or ["COIN", "FLIP"]; SIZE = 232
+OUT = sys.argv[1]; WORDS = sys.argv[2:] or ["COIN", "FLIP"]; SIZE = 232 if len(WORDS) > 1 else 300
 # zoom: the wide map is 3840x2160 with room around Canada; crop so the country fills the frame
 CROP = (330, 250, 3710, 250 + int(3380 * 9 / 16)); S = 1920 / (CROP[2] - CROP[0])
 A = json.load(open(M.NE + "ne_50m_admin_1_states_provinces_lakes.geojson"))["features"]; C = json.load(open(M.NE + "ne_50m_admin_0_countries.geojson"))["features"]; LK = [f for f in json.load(open(M.NE + "ne_50m_lakes.geojson"))["features"] if (f["properties"].get("scalerank") or 9) <= 2]
@@ -25,7 +25,7 @@ def text(x, y, t, fill):
     sh = Image.new("RGBA", I.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((x + 8, y + 12), t, font=F, fill=(0, 0, 0, 190), stroke_width=20, stroke_fill=(0, 0, 0, 190)); sh = sh.filter(ImageFilter.GaussianBlur(10)); I.paste(sh, (0, 0), sh); ImageDraw.Draw(I).text((x, y), t, font=F, fill=fill, stroke_width=17, stroke_fill=(4, 9, 20))
 top = F.getbbox(WORDS[0], anchor="ls")[1]; base = 1080 - 48; x = 48; spots = []
 for k, w in enumerate(WORDS):
-    text(x, base - F.getmetrics()[0], w, "white" if k == 0 else (255, 221, 51)); wd = ImageDraw.Draw(I).textlength(w, font=F); spots.append((x, x + wd)); x += wd + 58
+    text(x, base - F.getmetrics()[0], w, "white" if k == 0 and len(WORDS) > 1 else (255, 221, 51)); wd = ImageDraw.Draw(I).textlength(w, font=F); spots.append((x, x + wd)); x += wd + 58
 d = ImageDraw.Draw(I)
 # arrow: starts just above the words, curves up into the middle of the blue
 cx = float(np.average(X[Mc > .5])); cy = float(np.average(Y[Mc > .5])); ytext = base + top

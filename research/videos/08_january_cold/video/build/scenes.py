@@ -145,7 +145,8 @@ class Wall(Visual):
 
 # ---------------------------------------------------------------- the climb
 CH5 = json.load(open(A5 + "/charts.json")) if os.path.exists(A5 + "/charts.json") else {}
-GEFS_CR = "31 runs of NOAA’s GEFS model from Dec 27, 2026 (public domain), corrected with each city’s recent error · normal 1991–2020 · analysis: True West Canada"
+RUN_D = dt.datetime.strptime(RUN, "%Y%m%d"); RUN_TXT = f"{RUN_D:%b} {RUN_D.day}".upper()
+GEFS_CR = f"31 runs of NOAA’s GEFS model from {RUN_D:%b} {RUN_D.day}, 2026 (public domain), corrected with each city’s recent error · normal 1991–2020 · analysis: True West Canada"
 LEGEND = lambda: bar_legend(["#%02X%02X%02X" % tuple(lut(CP, 0, .7)[int(v / .7 * 1023)]) for v in np.linspace(.01, .55, 12)], ["0", "1 in 4", "1 in 2"], "Chance of a cold week, January 1–30", w=620)
 class Split(Map5):
     """The real chance map for the rest of January, with two cities at zero and two at half. Their names come later."""
@@ -184,7 +185,7 @@ def ladder(im, T_, stops, t0, t1, final=False):
         y = yb - i * g; on = i == cur; p = ease((T_ - stops[c]) / .3) if T_ >= stops[c] else 0
         if p > 0: rect(arr, x0, y - h / 2, x0 + w, y + h / 2, YEL if on else "#21405F", a0 * (p if on else .92), r=12)
         else: rect(arr, x0, y - h / 2, x0 + w, y + h / 2, "#142740", .85 * a0, r=12)
-    im.paste(Image.fromarray(arr))
+    im.paste(Image.fromarray(arr)); put(im, boxed(f"NOAA FORECAST OF {RUN_TXT}", BLACK, 27, CREAM, "#04090F", pad=(16, 6), radius=10, alpha=205), x0 + w / 2, 62, a0)
     for i, c in enumerate(order):
         y = yb - i * g; on = i == cur
         if T_ >= stops[c]: put(im, T(NICE.get(c, c), BLACK, 33, "#0F1C2E" if on else CREAM), x0 + 18, y, a0, "lm"); put(im, T(SPOKEN[c].replace("over ", ">"), BLACK, 31, "#0F1C2E" if on else ICE2), x0 + w - 16, y, a0, "rm")
@@ -236,12 +237,13 @@ class ColdWeek(Plot):
     def shapes(self, a, t, dur):
         z = 380; self.Y = lambda v: z - v * 62; line(a, [(330, z), (1700, z)], CREAM, 6)
         for i, v in enumerate(self.V):
-            p = out_back((t - self.t7 - i * .09) / .4) if t > self.t7 + i * .09 else 0; x = 480 + i * 178
+            p = out_back((t - self.t7 - i * .09) / .4) if t > self.t7 + i * .09 else 0; x = 480 + i * 178; o = fade(t, self.t0 + .35 + i * .12, .25)
+            if o > 0: rect(a, x - 68, z + 4, x + 68, self.Y(-5), "#8FB8E0", .20 * o, r=14)
             if p > 0: rect(a, x - 68, z + 4, x + 68, self.Y(v * p), ICE, 1, r=14); rect(a, x - 68, z - 2, x + 68, z + 16, ICE, 1)
         if t > self.t5: y = self.Y(-5); line(a, [(330, y), (330 + 1370 * ease((t - self.t5) / .5), y)], YEL, 9, dash=(30, 16))
     def text(self, im, d, t, dur):
         big_text(im, "ONE COLD WEEK", W / 2, 150, 150, "#FFFFFF", fade(t, self.t0, .25), "mm"); put(im, T("before the end of January", BOLD, 50, INK2), W / 2, 254, fade(t, self.t0 + .3, .25)); put(im, T("NORMAL", BLACK, 44, CREAM), 312, 380, 1, "rm")
-        for i in range(7): put(im, T(f"DAY {i + 1}", BLACK, 34, CREAM), 480 + i * 178, 336, fade(t, self.t7 + i * .09, .2))
+        for i in range(7): put(im, T(f"DAY {i + 1}", BLACK, 34, CREAM), 480 + i * 178, 336, fade(t, self.t0 + .35 + i * .12, .2))
         put(im, T("−5 °C", BLACK, 78, YEL), 312, self.Y(-5), fade(t, self.t5, .2), "rm"); put(im, T("7 days · at least 5 °C below normal", BLACK, 66, CREAM), W / 2, 960, fade(t, self.t5 + .3, .25))
 class Thermos(Visual):
     """Two or more thermometers over a soft photo: [(label, value, colour, time)]."""
@@ -257,7 +259,7 @@ class Thermos(Visual):
         for x, cur, lab, col, al, y in N: s = f"{'−' if round(cur) < 0 else ''}{abs(round(cur))}°"; (big_text(im, s, x + 92, y, 128, "#FFFFFF", al, "lm", 8) if n < 3 else big_text(im, s, x + 8, 320, 128, "#FFFFFF", al, "mm", 8)); put(im, T(lab, BLACK, 46, CREAM, halo="#04090F", hw=6), x + (40 if n < 3 else 0), 1000, al)
         if self.title: big_text(im, self.title, W / 2, 110, 104, "#FFFFFF", fade(t, .05, .25), "mm")
         if self.sub: put(im, T(self.sub, BOLD, 44, CREAM, halo="#04090F", hw=5), W / 2, 196, fade(t, .2, .25))
-        if self.note: put(im, boxed(self.note, BLACK, 70, "#0F1C2E", YEL, pad=(34, 10), radius=18, alpha=255), W / 2, 560, fade(t, self.tn, .2))
+        if self.note: put(im, boxed(self.note, BLACK, 54, "#0F1C2E", YEL, pad=(24, 8), radius=16, alpha=255), W / 2 - 60, 400, fade(t, self.tn, .2))
         return im
 class Flat(Plot):
     """Vancouver: all 31 forecasts stay in a narrow band around five degrees."""
@@ -282,7 +284,7 @@ class Moves(Plot):
     """How the odds moved, forecast by forecast."""
     credit = "Runs of NOAA’s GEFS model with a cold week by January 25, out of 31, for the forecasts of Dec 22 to 27, 2026 · analysis: True West Canada"
     C = (("Saskatoon", "#7CC7FF"), ("Calgary", "#FFB23C"), ("Whitehorse", "#B9A7FF"), ("Winnipeg", "#FF7A45"), ("Ottawa", "#6EE0C0"))
-    def __init__(self, t0=.2, d=2.6): self.t0, self.d = t0, d
+    def __init__(self, t0=.2, d=2.6, t_sub=None): self.t0, self.d, self.ts = t0, d, t_sub
     def shapes(self, a, t, dur):
         R = CH5["move_runs"]; n = len(R); self.X = lambda k: 250 + k * (1130 / (n - 1)); self.Y = lambda v: 900 - v * 38; q = ease((t - self.t0) / self.d) * (n - 1); self.q = q
         for v in (0, 5, 10, 15): line(a, [(250, self.Y(v)), (1380, self.Y(v))], GRID, 3)
@@ -296,6 +298,8 @@ class Moves(Plot):
         for v in (0, 5, 10, 15): d.text((226, self.Y(v)), str(v), font=font(BOLD, 36), fill=INK2, anchor="rm")
         big_text(im, "THE ODDS KEEP MOVING", 90, 116, 104, "#FFFFFF", fade(t, .05, .25)); put(im, T("forecasts out of 31 with a cold week, by the day they were made", BOLD, 40, INK2), 94, 202, fade(t, .3, .3), "lm"); L = sorted(((float(np.interp(self.q, range(n), CH5["moves"][c])), c, col) for c, col in self.C)); y0 = 1e9
         for v, c, col in L: y = min(self.Y(v), y0 - 58); y0 = y; put(im, T(c, BLACK, 48, col), self.X(self.q) + 34, y, fade(t, self.t0 + .3, .3), "lm")
+        if self.ts is not None and t > self.ts:
+            p = out_back((t - self.ts) / .4); z = 1 + .03 * math.sin((t - self.ts) * 7) * max(0, 1 - (t - self.ts) / 2.5); b = boxed("SUBSCRIBE", BLACK, 120, "#FFFFFF", "#E02020", pad=(56, 14), radius=30, alpha=255); b = b.resize((max(2, int(b.width * p * z)), max(2, int(b.height * p * z))), Image.BILINEAR); im.paste(Image.new("RGB", (W, H), "#07101C"), (0, 0), Image.new("L", (W, H), int(120 * min(1, (t - self.ts) / .3)))); put(im, b, W / 2, 520); big_text(im, "and watch your city climb or drop", W / 2, 660, 72, "#FFFFFF", fade(t, self.ts + .5, .25), "mm")
 class Rank(Plot):
     """New Year's week against normal, city by city."""
     credit = GEFS_CR
@@ -373,26 +377,27 @@ class Grid5(Plot):
     credit = "Alberta Electric System Operator figures reported by CBC News, January 13–14, 2024"
     def __init__(self, t_ten=.4, t_big=2.4): self.t1, self.t2 = t_ten, t_big
     def shapes(self, a, t, dur):
-        b = fade(t, self.t1, .2); w = 1600 * 10 / 12384
+        b = fade(t, self.t1, .2); w = 1600 * 10 / 12384; q = min(1, max(0, t - .1) / max(.3, self.t1 - .1)); left = 1000 * (1 - q) ** 1.6
+        if t < self.t1 + .2: rect(a, 160, 300, 160 + max(5, left), 500, YEL if q > .75 else "#E9A23B", fade(t, 0, .15)); rect(a, 160, 300, 1160, 303, "#8FA6B8", .5); rect(a, 160, 497, 1160, 500, "#8FA6B8", .5)
         if b > 0: ph = (t * .9) % 1; rect(a, 160, 300, 160 + max(5, w), 500, YEL, b); dot(a, 163, 400, 20 + 90 * ph, YEL, .4 * (1 - ph) * b)
         p = ease((t - self.t2) / 1.0); rect(a, 160, 690, 160 + 1600 * p, 890, "#5F86A8", 1, r=6) if p > 0 else None
     def text(self, im, d, t, dur):
-        big_text(im, "10 megawatts", 250, 372, 150, YEL, fade(t, self.t1, .2)); put(im, T("left in reserve, Saturday night, January 13, 2024", BOLD, 46, CREAM), 256, 478, fade(t, self.t1 + .3, .25), "lm"); put(im, T("record use, Thursday, January 11", BOLD, 46, CREAM), 160, 640, fade(t, self.t2, .25), "lm"); big_text(im, "12,384 megawatts", 200, 790, 130, "#FFFFFF", fade(t, self.t2 + .4, .25)); put(im, T("both bars drawn to the same scale", BOLD, 38, INK2), 160, 950, fade(t, self.t2 + .8, .25), "lm"); put(im, T("ALBERTA’S POWER GRID", BLACK, 64, CREAM), 160, 130, 1, "lm")
+        big_text(im, "10 megawatts", 250, 372, 150, YEL, fade(t, self.t1, .2)); put(im, T("left in reserve, Saturday night, January 13, 2024", BOLD, 46, CREAM), 256, 478, fade(t, self.t1 + .3, .25), "lm"); put(im, T("record use, Thursday, January 11", BOLD, 46, CREAM), 160, 640, fade(t, self.t2, .25), "lm"); big_text(im, "12,384 megawatts", 200, 790, 130, "#FFFFFF", fade(t, self.t2 + .4, .25)); put(im, T("both bars drawn to the same scale", BOLD, 38, INK2), 160, 950, fade(t, self.t2 + .8, .25), "lm"); big_text(im, "ALBERTA’S POWER GRID", 156, 120, 96, "#FFFFFF", fade(t, 0, .15)); put(im, T("power left in reserve", BOLD, 46, INK2), 160, 226, fade(t, .1, .2), "lm")
 VIO = "#B184FF"
 class Boards(Plot):
     """The same forecast on the same date, three years apart: how many of the 31 had a brutal Prairie week."""
     credit = "NOAA GEFS runs of Dec 27, 2026 and Dec 27, 2023 (public domain): a week 10 °C or more below normal in a Prairie city by the end of January · analysis: True West Canada"
-    def __init__(self, t_now=.4, t_then=3.0): self.t1, self.t2 = t_now, t_then
+    def __init__(self, t_now=.4, t_then=3.0, t_wait=None): self.t1, self.t2 = t_now, t_then; self.tw = {self.t1: max(0, t_now - .3), self.t2: max(0, (t_wait if t_wait is not None else t_then) - .1)}
     def shapes(self, a, t, dur):
         for i, (n, t0) in enumerate(((3, self.t1), (14, self.t2))):
-            x = 90 + i * 910; al = fade(t, max(0, t0 - .3), .25); rect(a, x, 250, x + 830, 950, "#16293F", al, r=24)
+            x = 90 + i * 910; tw = self.tw[t0]; al = fade(t, tw, .25); rect(a, x, 250, x + 830, 950, "#16293F", al, r=24)
             for k in range(31):
-                p = out_back((t - t0 - k * .012) / .25) if t > t0 + k * .012 else 0; cx, cy = x + 74 + (k % 8) * 97.5, 330 + (k // 8) * 88; on = k < n; q = out_back((t - t0 - .5 - k * .05) / .3) if on and t > t0 + .5 + k * .05 else 0
+                p = out_back((t - tw - k * .012) / .25) if t > tw + k * .012 else 0; cx, cy = x + 74 + (k % 8) * 97.5, 330 + (k // 8) * 88; on = k < n; q = out_back((t - t0 - .5 - k * .05) / .3) if on and t > t0 + .5 + k * .05 else 0
                 if p > 0: dot(a, cx, cy, 25 * min(1.1, p), "#FFFFFF", .16)
                 if q > 0: dot(a, cx, cy, 31 * q, VIO, 1, ring="#FFFFFF", rw=3)
     def text(self, im, d, t, dur):
         big_text(im, "A BRUTAL PRAIRIE WEEK", W / 2, 88, 92, "#FFFFFF", fade(t, .05, .2), "mm"); put(im, T("10 °C or more below normal, by the end of January", BOLD, 42, INK2), W / 2, 164, fade(t, .2, .25))
-        for i, (n, t0, l) in enumerate(((3, self.t1, "FORECAST OF DEC 27, 2026"), (14, self.t2, "FORECAST OF DEC 27, 2023"))): x = 90 + i * 910; al = fade(t, max(0, t0 - .3), .25); put(im, boxed(l, BLACK, 40, "#0F1C2E", CREAM if i == 0 else YEL, pad=(20, 4), radius=12, alpha=255), x + 415, 250, al); big_text(im, f"{n} of 31", x + 415, 800, 200, "#FFFFFF", fade(t, t0 + .5, .2), "mm")
+        for i, (n, t0, l) in enumerate(((3, self.t1, "FORECAST OF DEC 27, 2026"), (14, self.t2, "FORECAST OF DEC 27, 2023"))): x = 90 + i * 910; al = fade(t, self.tw[t0], .25); put(im, boxed(l, BLACK, 40, "#0F1C2E", CREAM if i == 0 else YEL, pad=(20, 4), radius=12, alpha=255), x + 415, 250, al); big_text(im, f"{n} of 31", x + 415, 790, 200, "#FFFFFF", fade(t, t0 + .5, .2), "mm"); put(im, T(("about 1 in 10", "nearly half")[i], BLACK, 56, YEL), x + 415, 904, fade(t, t0 + 1.3, .2))
 class Waves(Plot):
     """A loud warning and a whisper, as sound: the height of the bars follows 14 and 3."""
     credit = "Drawing: bar heights follow 14 and 3 forecasts out of 31"
@@ -419,12 +424,12 @@ class Rings(Plot):
 class MidMap(Geo):
     """The middle of the 31 forecasts, running forward: five-day average against normal."""
     credit = GEFS_CR
-    def __init__(self, cams, t0, t1, d0=None, d1=None, **kw): super().__init__("canada", cams, **kw); self.t0, self.t1, self.d0, self.d1 = t0, t1, d0, d1
+    def __init__(self, cams, t0, t1, d0=None, d1=None, leg=True, **kw): super().__init__("canada", cams, **kw); self.leg = leg; self.t0, self.t1, self.d0, self.d1 = t0, t1, d0, d1
     def base(self, t, dur):
         A = cached("midA", lambda: np.load(A5 + "/mid.npy").astype(np.float32)); I = cached("midI", lambda: json.load(open(A5 + "/mid.json"))); s = D.fromisoformat(I["start"]); a, b = [(d - s).days if d else e for d, e in ((self.d0, 0), (self.d1, I["n"] - 1))]; q = a + (b - a) * min(1, max(0, (t - self.t0) / (self.t1 - self.t0))); q = min(max(q, 0), I["n"] - 1.001); i = int(q); f = q - i; v = A[i] * (1 - f) + A[i + 1] * f; self._d = s + dt.timedelta(days=q); c = lut(AP, -14, 16)[np.clip((v + 14) / 30 * 1023, 0, 1023).astype(np.int32)]; bx = [z / 4 for z in self._b]; im = Image.fromarray(c).resize((W, H), Image.BICUBIC, box=bx)
         M = cached("maskI", lambda: {k: Image.fromarray(v) for k, v in masks().items() if k in ("ca", "land", "ln")}); bg = Image.new("RGB", (W, H), DARK); bg.paste(SLATE, (0, 0), M["land"].resize((W, H), Image.BILINEAR, box=self._b)); bg.paste(im, (0, 0), M["ca"].resize((W, H), Image.BILINEAR, box=self._b)); bg.paste("#FFFFFF", (0, 0), M["ln"].resize((W, H), Image.BILINEAR, box=self._b).point(lambda z: int(z * .85))); return bg
     def frame(self, t, dur):
-        im = super().frame(t, dur); e = self._d; put(im, boxed(f"{e:%b} {e.day}".upper(), BLACK, 92, "#0F1C2E", YEL, pad=(34, 8), radius=18, alpha=255), W - 60, 60, fade(t, .1, .25), "rt"); cols = ["#%02X%02X%02X" % tuple(lut(AP, -14, 16)[int((v + 14) / 30 * 1023)]) for v in np.arange(-9, 11.1, 2)]; paste(im, bar_legend(cols, ["−10", "−5", "Normal", "+5", "+10"], "Degrees from normal, middle forecast", w=620), (64, H - 210), fade(t, .2)); return im
+        im = super().frame(t, dur); e = self._d; put(im, boxed(f"{e:%b} {e.day}".upper(), BLACK, 92, "#0F1C2E", YEL, pad=(34, 8), radius=18, alpha=255), W - 60, 60, fade(t, .1, .25), "rt"); cols = ["#%02X%02X%02X" % tuple(lut(AP, -14, 16)[int((v + 14) / 30 * 1023)]) for v in np.arange(-9, 11.1, 2)]; (paste(im, bar_legend(cols, ["−10", "−5", "Normal", "+5", "+10"], "Degrees from normal, middle forecast", w=620), (64, H - 210), fade(t, .2)) if self.leg else None); return im
 REG = (("B.C.", ("Vancouver", "Victoria", "Abbotsford", "Nanaimo", "Whistler", "Kelowna", "Kamloops", "Penticton", "Cranbrook", "Prince George", "Terrace", "Dawson Creek", "Fort St. John", "Fort Nelson")),
        ("ALBERTA", ("Calgary", "Edmonton", "Red Deer", "Lethbridge", "Medicine Hat", "Grande Prairie", "Fort McMurray", "Lloydminster", "High Level", "Banff", "Jasper")),
        ("SASK. · MANITOBA", ("Saskatoon", "Regina", "Moose Jaw", "Prince Albert", "Swift Current", "Yorkton", "Estevan", "La Ronge", "Winnipeg", "Brandon", "The Pas", "Thompson", "Churchill")),
@@ -446,7 +451,7 @@ class Everyone(Plot):
             for j, c in enumerate(L):
                 p = fade(t, self.t0 + .1 + i * .1 + j * self.d / 20, .2); y = 256 + j * 48; n = O[c]; col = "#%02X%02X%02X" % tuple(lut(CP, 0, .7)[int(min(.69, n / 31) / .7 * 1023)]); rect(a, x + 229, y - 20, x + 295, y + 20, col, p, r=10)
     def text(self, im, d, t, dur):
-        O = odds_all(); big_text(im, self.ttl, 34, 84, 96, "#FFFFFF", fade(t, .05, .2)); put(im, T("forecasts out of 31 with a cold week by January 30", BOLD, 36, INK2), W - 34, 58, fade(t, .2, .3), "rm"); put(im, T("0 = none · 15 or 16 = a coin flip", BOLD, 36, INK2), W - 34, 110, fade(t, .4, .3), "rm")
+        O = odds_all(); big_text(im, self.ttl, 34, 84, 96, "#FFFFFF", fade(t, .05, .2)); put(im, T(f"NOAA, {RUN_TXT.title()}: forecasts out of 31 with a cold week by January 30", BOLD, 31, INK2), W - 34, 58, fade(t, .2, .3), "rm"); put(im, T("0 = none · 15 or 16 = a coin flip", BOLD, 36, INK2), W - 34, 110, fade(t, .4, .3), "rm")
         for i, (h, L) in enumerate(REG):
             x = self.X6 + i * self.CW6; put(im, T(h, BLACK, 29, CREAM), x + (self.CW6 - 14) / 2, 196, fade(t, self.t0 + i * .1, .2))
             for j, c in enumerate(L):
@@ -526,7 +531,7 @@ class Recap(Map5):
 class Small(Visual):
     """A very small number, shown as large as it is."""
     def __init__(self, key, t0=.3, t_note=1.2): self.key, self.t0, self.tn = key, t0, t_note; self.credit = "36 breakdowns of the polar vortex since the 1950s and Prairie airport records (NOAA, Environment Canada) · analysis: True West Canada"
-    def frame(self, t, dur): im = camera(blur_bg(self.key, .5), t, dur, 1.0, 1.1, fast=True); big_text(im, "LESS THAN 1 °C", W / 2, 440, 210, YEL, fade(t, self.t0, .2), "mm"); big_text(im, "colder on the Prairies", W / 2, 640, 96, "#FFFFFF", fade(t, self.t0 + .3, .2), "mm"); put(im, T("average of the six weeks after 36 past breakdowns, against the same dates without one", BOLD, 40, CREAM, halo="#04090F", hw=5), W / 2, 770, fade(t, self.tn, .3)); return im
+    def frame(self, t, dur): im = camera(blur_bg(self.key, .5), t, dur, 1.0, 1.1, fast=True); big_text(im, "AFTER 36 PAST BREAKDOWNS", W / 2, 230, 100, "#FFFFFF", fade(t, .05, .2), "mm"); big_text(im, "LESS THAN 1 °C", W / 2, 440, 210, YEL, fade(t, self.t0, .2), "mm"); big_text(im, "colder on the Prairies", W / 2, 640, 96, "#FFFFFF", fade(t, self.t0 + .3, .2), "mm"); put(im, T("average of the six weeks that followed, against the same dates without one", BOLD, 40, CREAM, halo="#04090F", hw=5), W / 2, 770, fade(t, self.tn, .3)); return im
 class TagMap(TempMap):
     """One of the 31 forecasts, with its label."""
     def __init__(self, tag, *a, **k): super().__init__(*a, **k); self.tag = tag
@@ -548,3 +553,23 @@ class Sky(Photo):
     """Real satellite pictures of Canada over Christmas."""
     def __init__(self, t_txt, **k): super().__init__("sky", z=(1.0, 1.05), **k); self.tt = t_txt
     def frame(self, t, dur): im = super().frame(t, dur); paste(im, shade_left(), (0, 0), .8); big_text(im, "NOAA", 80, 440, 260, "#FFFFFF", fade(t, .05, .2)); big_text(im, "the American weather agency", 88, 610, 72, YEL, fade(t, self.tt, .2)); return im
+
+class Quote5(Photo):
+    """Who says it first, then the words as they are spoken."""
+    def __init__(self, key, who, role, text, t_from, t_to, **k): super().__init__(key, dark=.5, **k); self.w, self.r_, self.x, self.a, self.b = who, role, text.split(), t_from, t_to
+    def frame(self, t, dur):
+        im = super().frame(t, dur); big_text(im, self.w, 110, 190, 120, "#FFFFFF", fade(t, .05, .2)); put(im, T(self.r_, BOLD, 46, YEL, halo="#04090F", hw=5), 114, 290, fade(t, .3, .25), "lm"); f = font(BLACK, 108); d = ImageDraw.Draw(im); x, y, n = 110, 460, len(self.x); sp = d.textlength(" ", font=f)
+        for i, w in enumerate(self.x):
+            s_ = ("“" if i == 0 else "") + w + ("”" if i == n - 1 else ""); L = d.textlength(s_, font=f)
+            if x + L > 1810: x, y = 110, y + 138
+            al = fade(t, self.a + (self.b - self.a) * i / n, .14)
+            if al > 0: put(im, T(s_, BLACK, 108, "#FFFFFF", halo="#04090F", hw=7), x - 15, y, al, "lm")
+            x += L + sp
+        return im
+class Pano(Visual):
+    """A slow pan along a very wide photo."""
+    def __init__(self, key, a, b, over=None): self.key, self.a, self.b, self.over = key, a, b, over; self.credit = PHOTO[key]["credit"]
+    def frame(self, t, dur):
+        q = cached(("pano", self.key), lambda: (lambda z: z.resize((round(z.width * 1130 / z.height), 1130), Image.LANCZOS))(Image.open(PHOTO[self.key]["path"]).convert("RGB"))); e = t / max(dur, .1); vw = 1130 * 16 / 9; x0 = (q.width - vw) * (self.a + (self.b - self.a) * e); im = q.resize((W, H), Image.BILINEAR, box=(x0, 0, x0 + vw, 1130))
+        if self.over: self.over(im, t, dur)
+        return im
