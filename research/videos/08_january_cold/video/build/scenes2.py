@@ -308,7 +308,7 @@ class Fading(Plot):
     def __init__(self, ts, t_tag): self.ts, self.tt = ts, t_tag
     def shapes(self, a, t, dur):
         V = L5["six"]["brutal Alta/Sask"]; self.X = lambda k: 330 + k * 254; self.V = V
-        for k, v in enumerate(V): p = pop(t, self.ts[k], .4); rect(a, self.X(k) - 86, 880 - 60 * v * min(1.06, p), self.X(k) + 86, 880, VIO, 1 if k in (0, 5) else .72, r=16) if p > 0 else None
+        for k, v in enumerate(V): p = pop(t, self.ts[k], .4); rect(a, self.X(k) - 86, 880 - 60 * 8, self.X(k) + 86, 880, "#FFFFFF", .07 * fade(t, .1 + k * .08, .2), r=16); (rect(a, self.X(k) - 86, 880 - 60 * v * min(1.06, p), self.X(k) + 86, 880, VIO, 1 if k in (0, 5) else .72, r=16) if p > 0 else None)
         line(a, [(200, 880), (1760, 880)], CREAM, 6)
     def text(self, im, d, t, dur):
         head(im, t, "THE BRUTAL VERSION IS FADING", "versions out of 31 with a Prairie week 10 °C or more below normal")

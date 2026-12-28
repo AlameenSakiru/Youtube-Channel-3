@@ -5,12 +5,12 @@ All photos and clips are free to use, also on a channel that earns money, as lon
 ## Photos and clips
 - Water vapour pictures from NOAA’s GOES-18 and GOES-19, December 24–25, 2026, one an hour, motion smoothed (public domain) · map: Natural Earth
 - High Level Bridge, Edmonton, February 2017 · IQRemix, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) · [Commons page](https://commons.wikimedia.org/wiki/File:Edmonton_High_Level_Bridge_%2832979070566%29.jpg)
-- Edmonton, January 2017 · IQRemix, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) · [Commons page](https://commons.wikimedia.org/wiki/File:Frozen_View_%2831651252134%29.jpg)
 - MacKay Bridge, Halifax, January 2026 · Quintin Soloviev, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) · [Commons page](https://commons.wikimedia.org/wiki/File:A._Murray_MacKay_Bridge_in_Halifax,_NS.jpg)
 - The Battery, St. John’s, October 2013 · Maciej, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) · [Commons page](https://commons.wikimedia.org/wiki/File:Battery_village_(10565407934).jpg)
 - Infrared pictures from NOAA’s GOES-19, December 25–26, 2026, every 20 minutes, motion smoothed (public domain) · Halifax records: Environment Canada
 - The Battery, St. John’s, April 2010 · Joanna Poe, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) · [Commons page](https://commons.wikimedia.org/wiki/File:NL_2010-04-22_15-42-47_(4544459133).jpg)
 - MacKay Bridge, Halifax, January 2026 · Quintin Soloviev, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) · [Commons page](https://commons.wikimedia.org/wiki/File:A._Murray_MacKay_Bridge_in_Halifax.jpg)
+- Edmonton, January 2017 · IQRemix, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) · [Commons page](https://commons.wikimedia.org/wiki/File:Frozen_View_%2831651252134%29.jpg)
 - Vancouver, February 2012 · La Citta Vita, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) · [Commons page](https://commons.wikimedia.org/wiki/File:Rainy_day_in_Vancouver_%287802512904%29.jpg)
 - Vancouver, October 2003 · Tom Harpel, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) · [Commons page](https://commons.wikimedia.org/wiki/File:Vancouver_BC_rain.jpg)
 - Queen Street East, Toronto, January 2026 · Dillan Payne, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · [Commons page](https://commons.wikimedia.org/wiki/File:501_Queen_Streetcar_at_Greenwood_Avenue%2C_January_26_2026_%2801%29.jpg)

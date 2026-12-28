@@ -8,7 +8,7 @@ Made by `video/build/make_description.py` from the video's own data (forecast of
 Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip
 ```
 
-## Description (4868 of 5,000 characters)
+## Description (4869 of 5,000 characters)
 
 ```
 Canada's January just lost its cold start. In 10 of NOAA's 31 forecasts, none of our 13 cities gets a cold week all month. Since 1951, that has happened twice. For the rest, the odds climb from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
@@ -26,15 +26,15 @@ The North: Whitehorse 8 · Dawson City 1 · Watson Lake 11 · Old Crow 2 · Yell
 
 Chapters
 0:00 The cold start is gone
-0:54 The climb: Halifax to Ottawa
-3:17 Winnipeg to Saskatoon
-5:10 78 more towns
-5:36 What flips the coin
-6:14 If it lands on cold
-6:39 Edmonton, January 2024
-7:47 Could it happen again?
-8:40 Can you trust this forecast?
-9:56 January in one breath
+0:55 The climb: Halifax to Ottawa
+3:32 Winnipeg to Saskatoon
+5:36 78 more towns
+6:06 What flips the coin
+6:44 If it lands on cold
+7:04 Edmonton, January 2024
+8:15 Could it happen again?
+9:13 Can you trust this forecast?
+10:32 January in one breath
 
 Where is your town on the list? And do you want the cold to show up, or stay away?
 
