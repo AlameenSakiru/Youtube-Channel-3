@@ -9,7 +9,7 @@ const {
 } = require("docx");
 
 const HERE = __dirname;
-const TITLE = "Canada's January Forecast Just Lost Its Cold, Except in One Place";
+const TITLE = "Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip";
 const FONT = "Arial";
 const BLUE = "1F5A7A", GREY = "5B6675", INK = "1F2933", BOX = "EEF3F7";
 
@@ -24,17 +24,11 @@ for (const p of paras) if (/[0-9…\/()\[\]]/.test(p)) throw new Error("Unspoken
 
 // Each section starts at the paragraph that begins with this text (matches SCRIPT.md sections 0-8).
 const sections = [
-  { title: "The answer", start: "The cold just dropped out", how: "Quick and confident, like big news told to a friend. Lean on \"except in Alberta and Saskatchewan\". Give each city its own beat. Lift your voice a little on \"it's a coin flip\"." },
-  { title: "New Year's week", start: "Start with New Year's week.", how: "Bright and brisk, city by city. A touch of surprise on Yellowknife." },
-  { title: "Ontario and Quebec", start: "So what does January look like", how: "Friendly. A small smile on \"That's not rink weather.\" Clear pauses between the three odds." },
-  { title: "Why come back", start: "These odds will change", how: "Warm and short. This is an invitation, not an advert." },
-  { title: "Atlantic Canada", start: "Atlantic Canada is the easiest call", how: "Certain and light. Short, firm beats on \"zero\"." },
-  { title: "The West Coast and the North", start: "On the other coast", how: "Relaxed for Vancouver. A little more weight on \"Whitehorse is closer to the edge.\"" },
-  { title: "The one place", start: "And that brings us to the Prairies", how: "This is the heart of the video. Slow down slightly and build city by city to \"Fifty-fifty\". Matter-of-fact on the cold nights. Firm on \"It is not the forecast.\"" },
-  { title: "Could it surprise us?", start: "Could it still surprise us?", how: "Lower and more serious, never scary. Pause before \"This year, it's three.\"" },
-  { title: "How our last forecast did", start: "In our last video", how: "Open and honest. Land on \"It's moved.\"" },
-  { title: "What could move it again", start: "What could move it again?", how: "Curious. Easy and calm on \"That wouldn't guarantee anything.\"" },
-  { title: "Our call", start: "So here's January in one breath", how: "Upbeat and clear, like a sign-off. Smile on the last question." },
+  { title: "The answer", start: "Canada's January just lost its cold start.", how: "Quick and confident, like big news told to a friend. A small pause before \"Two days later, none did.\" Then an invitation on \"let's climb it\", and a lower, darker voice for the last sentence." },
+  { title: "The climb", start: "What counts is one cold week", how: "Like reading results that keep getting more exciting. Start low and light at \"Zero\". Give every city and its number its own beat. A smile on \"That's not rink weather.\" Lift the energy from \"Then it gets steep\" and land hard on \"A coin flip.\"" },
+  { title: "If the coin lands on cold", start: "So what if the coin lands on cold?", how: "Matter-of-fact on the cold nights. Warm and proud on \"That's January.\" A smile on the block heater." },
+  { title: "Back to Edmonton", start: "Now, back to Edmonton.", how: "Slow down and drop your voice. Tell it like a story. Leave a real pause before \"People switched things off.\" Strong on \"That was a loud warning\", almost whispered on \"This is a whisper.\" Calm and steady on the polar vortex." },
+  { title: "Our call", start: "Nobody can tell you the exact weather", how: "Friendly and honest, then upbeat like a sign-off. Read Jennifer Smith's words as a quotation. Smile on the last question." },
 ];
 
 // Split paragraphs into sections and check every paragraph is used once, in order.
@@ -77,12 +71,7 @@ const wordsTable = [
   ["Rej-eye-na", "Regina: it rhymes with \"China\"", "Ruh-jigh-nuh"],
   ["NOAA", "NO-ah, like the name Noah", "Noah"],
   ["Montréal", "mun-tree-ALL, or the French way", "Montreal"],
-  ["Nanaimo", "nuh-NY-moe", "Nuh-nye-moe"],
-  ["Kelowna", "kuh-LOH-nuh", "Kuh-loh-na"],
-  ["Moncton", "MUNK-tun", "Munk-ton"],
   ["Saskatchewan", "sus-KATCH-uh-wun", "Suh-skatch-uh-won"],
-  ["Lethbridge", "LETH-bridge", "as written"],
-  ["Sherbrooke", "SHUR-brook", "Sher-brook"],
   ["Prairies", "PRAIR-eez", "as written"],
 ];
 const W = [2700, 3560, 3100]; // sums to 9360 (US Letter, 1 inch margins)
@@ -132,7 +121,7 @@ const body = [
   new Paragraph({ style: "Heading2", pageBreakBefore: true, keepNext: true, children: [run("What is already done for the AI")] }),
   bullet("Every number, year, temperature and date is written out in words (\"minus forty-five point nine\", \"twenty twenty-four\"), so the AI reads them the way a person would."),
   bullet("There are no brackets, three dots or stage directions inside the shaded boxes; the pauses are in the directions for each section."),
-  bullet("One word matters most: Regina. Last time the voice said \"ree-JEE-na\" and it had to be cut. This time it is typed Rej-eye-na in the boxes, so it rhymes with China. Make that one line first and listen: \"Then Rej-eye-na and Saskatoon. Fifty-fifty.\""),
+  bullet("One word matters most: Regina. Last time the voice said \"ree-JEE-na\" and it had to be cut. This time it is typed Rej-eye-na in the boxes, so it rhymes with China. Make that one line first and listen: \"And at the top, Rej-eye-na and Saskatoon. One in two.\""),
   bullet(`Save each section as its own file, named 01.mp3 to ${pad(n - 1)}.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections.`),
 
   h2("Words to listen for"),

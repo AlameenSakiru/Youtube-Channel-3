@@ -15,6 +15,15 @@ python3 scripts/opening_check.py path/to/NARRATION.txt "words the thumbnail prom
 7. **One spoken reason to subscribe before 40% of the video**, right after giving something useful. Not at the end, and never missing.
 8. **Stop within about 10 seconds of the last useful point.** No long goodbye.
 
+9. **Say what a term means the first time it is used**, in half a sentence ("a cold week: seven days, at least five degrees below normal").
+10. **Give every viewer a reason to wait.** Go from the lowest to the highest, with the headline place at the top, or put the headline place right after the opening. Never a flat tour of the country.
+11. **Lists of towns go on the screen**, not in the voice. Name three at most.
+12. **Promise one good story early and tell it later**, so people who already have their answer have a reason to stay.
+13. **Test the title's claim over the whole period it names.** "January forecast lost its cold" was true for ten days, not for the month.
+14. **Say odds as "one in fifteen".** A bare number next to a city sounds like a temperature.
+15. **Name what was measured.** "One of our thirteen cities", not "somewhere in Canada".
+16. **Get one blind read before recording:** a reader who knows nothing about the video marks where each viewer would leave.
+
 **How we judge each new video:** the share still watching at 1:15, compared with our earlier videos. YouTube's mark for a better-than-typical start is 50% at 0:30.
 
 Limits: rules 1 and 2 come from only two of our own videos. Rule 4 rests on chapter names, because other channels' videos could not be watched. Rules 7 and 8 are our own targets, not proven numbers.
