@@ -26,7 +26,7 @@ The most typed words in 646 Canadian winter-weather searches are *Canada, winter
 | Tags where small, new videos get onto the first ten results | 10 of 19 | 15 of 19 |
 | Tags that bring up the wrong videos | 2 | 0 |
 
-Wrong ones: `january 2027 weather` and `weather forecast january 2027` bring up American weather, astrology and prophecies (0 to 1 of 20 Canadian).
+Wrong ones: `january 2027 weather` and `weather forecast january 2027` bring up weather videos about the United States, Britain and Pakistan (0 and 1 of 20 are Canadian).
 
 ## Where the doors are open
 Number of recent videos under 5,000 views from small channels in the first ten results:
