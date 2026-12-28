@@ -4,6 +4,10 @@
 
 **Full rehearsal with a robot test voice, 28 December (that voice is never used in the video):** 11:13 long, 1920×1080, 30 pictures a second, −14.5 LUFS, no black gaps, words and pictures within 0.02 to 0.04 seconds of each other. Charts that stood empty for two or three seconds were filled afterwards. Rendering takes about 14 minutes.
 
+**Finished file, 28 December:** `video/cold_start_1080p.mp4` (not in the repository, it is too large), 12:32, 1920×1080, −14.0 LUFS, peak −1.8 dBFS, no black gaps, words and pictures within 0.02 seconds. Sending limit in the chat: 400 MiB, so long videos need `-crf 19.6` or so.
+
+**Newest data before publishing:** the 28 December forecast, which reaches 12 January so far, agrees with the title. The first ten days are milder than normal in all 13 cities (from +1.6 in Vancouver to +12.5 in Winnipeg); 1 of 31 versions has a cold week, in Whitehorse. Title checked again on YouTube: 245 results, none with "cold start", closest 0.54.
+
 ## The story in one paragraph
 On 24 December, 6 of NOAA's 31 forecasts still brought a cold week to at least one of our 13 cities between 1 and 10 January. By 26 December none did: January lost its cold start. In 10 of the 31, no city gets a cold week all month, which has happened twice since 1951. The rest is a ladder, from zero in Halifax and St. John's to about half in Regina and Saskatoon. A brutal week shows up in only 3 of 31, so a deep freeze is **not** the forecast.
 
