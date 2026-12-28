@@ -50,7 +50,7 @@ The cold just dropped out of Canada's January forecast, except in Alberta and Sa
 **VISUAL:** The camera dives into Ontario and Quebec. The forecast runs forward from January 4 to 30. Then the odds: 31 dots per city, a few turning blue.
 **ON-SCREEN:** `CHANCE OF A COLD WEEK IN JANUARY · OTTAWA 4 OF 31 · MONTRÉAL 3 OF 31 · TORONTO 2 OF 31`
 
-⏱ So what does January look like in Ontario and Quebec? / The first full week is the mildest. Toronto averages about one degree above freezing, day and night together. That's not rink weather. / Ottawa and Montréal sit near minus three. For all three, that's about five degrees warmer than normal.
+⏱ So what does January look like in Ontario and Quebec? / The first full week is the mildest. Toronto should average about one degree above freezing, day and night together. That's not rink weather. / Ottawa and Montréal should sit near minus three. For all three, that's about five degrees warmer than normal.
 
 ⏱ After the tenth it cools off, but only part of the way. / Right through to the thirtieth, the middle forecast keeps all three of them two to four degrees warmer than normal.
 
