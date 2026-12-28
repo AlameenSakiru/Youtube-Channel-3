@@ -1,0 +1,27 @@
+// Channel_Page_Update.docx: the new channel texts, each on its own page, ready to copy, and where to click. Run: node build_channel_page_doc.js
+const fs = require("fs"), path = require("path"); const { Document, Packer, Paragraph, TextRun, HeadingLevel, LevelFormat, AlignmentType } = require("docx");
+const ABOUT = `Will real cold reach your city this winter? We turn NOAA's 31 forecasts into plain odds for 91 Canadian cities and towns, from Halifax to Vancouver and north to Inuvik. One number for your city, and how it moves.
+
+Then we check the forecast against what the thermometers really did, so you know when to trust it.
+
+Subscribe, and see your city's odds move when the forecast does.
+
+What you won't find here: made-up maps, or a deep freeze that nobody forecast. Every number has a source in the description.
+
+We also tell the stories behind Canada's northern roads and its coldest places.
+
+For warnings and your daily forecast, use Environment Canada: weather.gc.ca
+
+Narration is AI-generated from our own researched scripts. Photos are used under public-domain or open licences, with credits in each description.`;
+const KEYS = `"canada weather" "canada winter forecast" "canada january forecast" "winter forecast 2027" "alberta weather" "saskatchewan weather" "manitoba weather" "ontario weather" "bc weather" "quebec weather" "polar vortex canada" "el nino canada" "canada cold weather" "weather odds"`;
+const PIN = `Which town should I add to the board? If the odds move, I'll climb this map again. Subscribe so you don't miss your city: https://www.youtube.com/@TrueWestCanada?sub_confirmation=1`;
+const LINE = `Subscribe to see your city's odds move: https://www.youtube.com/@TrueWestCanada?sub_confirmation=1`;
+if (ABOUT.length > 1000) throw new Error("channel description too long: " + ABOUT.length); if (KEYS.length > 500) throw new Error("keywords too long: " + KEYS.length);
+fs.writeFileSync(path.join(__dirname, "CHANNEL_PAGE_2026-12-28.md"), `# Channel page, new texts of 28 December 2026\n\nWhy: the page promised "stories behind Western Canada's towns", but the videos are about winter across the whole country. 3,182 views had brought 2 subscribers (0.6 per 1,000). In 79 small channels whose full list of videos we have, the middle is 3.9 per 1,000 (a quarter are under 2.0, a quarter over 6.2).\n\n## Description (${ABOUT.length} of 1,000 characters)\n\n\`\`\`\n${ABOUT}\n\`\`\`\n\n## Keywords (${KEYS.length} of 500)\n\n\`\`\`\n${KEYS}\n\`\`\`\n\n## Pinned comment\n\n\`\`\`\n${PIN}\n\`\`\`\n\n## Line near the top of every winter video's description\n\n\`\`\`\n${LINE}\n\`\`\`\n\n## Pictures\n\n\`branding/2026-12-28/banner_2560x1440.png\` and \`branding/2026-12-28/watermark_subscribe_150x150.png\`, made by \`branding/src/make_banner_2026-12-28.py\`.\n`);
+const run = (t, o = {}) => new TextRun({ text: t, font: "Arial", size: 22, ...o }), H = (t, brk) => new Paragraph({ heading: HeadingLevel.HEADING_1, pageBreakBefore: brk, children: [new TextRun({ text: t, font: "Arial", size: 32, bold: true, color: "1F5A7A" })] }), note = t => new Paragraph({ spacing: { after: 200 }, children: [run(t, { italics: true, color: "5B6675", size: 20 })] });
+const lines = t => t.split("\n").map(l => new Paragraph({ spacing: { before: 0, after: 0, line: 276 }, children: l ? [run(l)] : [] })), step = t => new Paragraph({ numbering: { reference: "n", level: 0 }, spacing: { after: 120, line: 276 }, children: [run(t)] });
+const kids = [H("Where to click", false), note("On a computer, at studio.youtube.com. It takes about five minutes."),
+  step("Customization, then Profile. Banner image: upload banner_2560x1440.png."), step("On the same page, Description: delete the old text and paste the one from page 2."), step("On the same page, Video watermark: upload watermark_subscribe_150x150.png and choose \"Entire video\". It shows a subscribe button on all your videos."), step("Settings, Channel, Basic info: replace the keywords with those from page 3."), step("When the new video is live, post the comment from page 4 and pin it."), step("Add the line from page 5 near the top of the description of your two El Niño videos."),
+  H("1. Channel description", true), note("Copy everything below this line."), ...lines(ABOUT), H("2. Channel keywords", true), note("Copy everything below, with the quotation marks."), ...lines(KEYS), H("3. Pinned comment for the new video", true), note("Copy everything below this line."), ...lines(PIN), H("4. Line for the descriptions of your two El Niño videos", true), note("The new video already has it. On a computer, the link opens YouTube's subscribe box."), ...lines(LINE)];
+const doc = new Document({ numbering: { config: [{ reference: "n", levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 560, hanging: 360 } } } }] }] }, styles: { default: { document: { run: { font: "Arial", size: 22 } }, heading1: { run: { font: "Arial", size: 32, bold: true }, paragraph: { spacing: { before: 0, after: 120 }, keepNext: true } } } }, sections: [{ properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 1200, right: 1200, bottom: 1200, left: 1200 } } }, children: kids }] });
+Packer.toBuffer(doc).then(b => { fs.writeFileSync(path.join(__dirname, "Channel_Page_Update.docx"), b); console.log("description", ABOUT.length, "of 1000 | keywords", KEYS.length, "of 500 | comment", PIN.length); });

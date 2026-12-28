@@ -1,5 +1,7 @@
 # True West Canada — channel setup
 
+> **Changed on 28 December 2026:** the channel is now about winter across Canada, so the banner, watermark, description and keywords below are out of date. Use `CHANNEL_PAGE_2026-12-28.md` and `branding/2026-12-28/`.
+
 **Niche:** the real stories behind Western Canada's towns, mountains and prairies. Each video covers one specific place in Alberta, British Columbia, Saskatchewan, Manitoba or the Yukon, and occasionally elsewhere in Canada.
 
 **Format:** 20–30 minute documentaries, AI narration from our own researched scripts, archive photos, maps and free stock footage.

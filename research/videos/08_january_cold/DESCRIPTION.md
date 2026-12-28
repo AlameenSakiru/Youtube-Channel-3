@@ -8,10 +8,12 @@ Made by `video/build/make_description.py` from the video's own data (forecast of
 Canada's January Just Lost Its Cold Start. One Place Is a Coin Flip
 ```
 
-## Description (4870 of 5,000 characters)
+## Description (4970 of 5,000 characters)
 
 ```
 Canada's January just lost its cold start. In 10 of NOAA's 31 forecasts, none of our 13 cities gets a cold week all month. Since 1951, that has happened twice. For the rest, the odds climb from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
+
+Subscribe to see your city's odds move: https://www.youtube.com/@TrueWestCanada?sub_confirmation=1
 
 A deep freeze is not the forecast. These are odds, not promises. For today's forecast and warnings: weather.gc.ca
 

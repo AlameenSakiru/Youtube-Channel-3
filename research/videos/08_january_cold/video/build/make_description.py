@@ -19,6 +19,8 @@ MON = "January|February|March|April|May|June|July|August|September|October|Novem
 photos = "\n".join(f"- {a}, {lic}: {'; '.join(dict.fromkeys(short(x) for x in c))}" for (a, lic), c in by.items()); lics = sorted({l for _, l in by}); U = {"CC BY 2.0": "by/2.0", "CC BY 4.0": "by/4.0", "CC BY 3.0": "by/3.0", "CC BY-SA 2.0": "by-sa/2.0", "CC BY-SA 3.0": "by-sa/3.0", "CC BY-SA 4.0": "by-sa/4.0"}; lic = " · ".join((["creativecommons.org/licenses/" + "/".join(U[l].split("/"))] if i == 0 else ["/" + U[l]])[0] for i, l in enumerate([l for l in lics if l in U])) + (" · creativecommons.org/publicdomain/zero/1.0" if "CC0" in lics else "")
 DESC = f"""Canada's January just lost its cold start. In 10 of NOAA's 31 forecasts, none of our 13 cities gets a cold week all month. Since 1951, that has happened twice. For the rest, the odds climb from zero in Halifax to a coin flip in Saskatchewan. Find your city on the way up.
 
+Subscribe to see your city's odds move: https://www.youtube.com/@TrueWestCanada?sub_confirmation=1
+
 A deep freeze is not the forecast. These are odds, not promises. For today's forecast and warnings: weather.gc.ca
 
 YOUR TOWN: how many of the 31 forecasts bring one cold week by {end} (forecast of {run})

@@ -1,0 +1,15 @@
+"""New channel banner (2560x1440, all words inside the 1546x423 area that every phone shows) and a video watermark that looks like what it is: a subscribe button.
+The map is the real one from the January 2027 video: chance of a cold week, NOAA GEFS forecast of 27 December 2026. Run: python3 make_banner_2026-12-28.py"""
+import sys, os; sys.path.insert(0, "/home/user/Youtube-Channel-3/research/videos/08_january_cold/video/build")
+from scenes import *
+OUT = "/home/user/Youtube-Channel-3/channel/branding/2026-12-28/"; BW, BH = 2560, 1440; SX0, SY0, SX1, SY1 = 507, 508, 2053, 931
+g = np.linspace(0, 1, BH)[:, None, None]; bg = Image.fromarray((rgb("#12263F") * (1 - g) + rgb("#0A1422") * g).repeat(BW, 1).astype(np.uint8)); P = chance_plate("month"); M = masks()
+box = (430, 0, 3560, 2130); w = 1750; h = int(w * (box[3] - box[1]) / (box[2] - box[0])); m = P.crop(box).resize((w, h), Image.LANCZOS); ca = Image.fromarray(np.maximum(M["ca"], M["ln"])).crop(box).resize((w, h), Image.LANCZOS)
+x0, y0 = 1130, 68; glow = Image.new("L", (BW, BH), 0); glow.paste(ca, (x0, y0)); glow = glow.resize((BW // 8, BH // 8)).filter(ImageFilter.GaussianBlur(9)).resize((BW, BH), Image.BILINEAR); bg.paste("#2C5C8C", (0, 0), glow.point(lambda v: int(v * .45))); bg.paste(m, (x0, y0), ca)
+a = np.asarray(bg).astype(np.float32); X = np.arange(BW)[None, :, None]; k = np.clip((1960 - X) / 640, 0, 1) ** .8 * .93; a = a * (1 - k) + rgb("#0C1A2D") * k; im = Image.fromarray(a.astype(np.uint8))
+t1 = T("WILL REAL COLD", BLACK, 138, "#FFFFFF", halo="#04090F", hw=8); t2 = T("REACH YOUR CITY?", BLACK, 138, "#FFDD33", halo="#04090F", hw=8); x = SX0 + 34; put(im, t1, x, 596, 1, "lm"); put(im, t2, x, 734, 1, "lm"); put(im, T("Canada’s winter odds, city by city", BOLD, 60, "#F3EFE6", halo="#04090F", hw=6), x + 8, 848, 1, "lm")
+im.save(OUT + "banner_2560x1440.png", optimize=True); pv = im.copy(); d = ImageDraw.Draw(pv); d.rectangle((SX0, SY0, SX1, SY1), outline="#FF4040", width=4); pv.save(OUT + "preview_red_box_is_what_phones_show.png"); im.crop((SX0, SY0, SX1, SY1)).save("/tmp/claude-0/s/796822948610/scratchpad/vid5/banner_phone.png"); im.crop((0, SY0, BW, SY1)).save("/tmp/claude-0/s/796822948610/scratchpad/vid5/banner_desktop.png")
+n = 600; wm = Image.new("RGBA", (n, n), (0, 0, 0, 0)); d = ImageDraw.Draw(wm); d.rounded_rectangle((6, 6, n - 6, n - 6), radius=110, fill="#E02020"); c = n / 2      # bell and word, drawn large and shrunk
+d.pieslice((c - 118, 88, c + 118, 324), 180, 360, fill="#FFFFFF"); d.rectangle((c - 118, 204, c + 118, 318), fill="#FFFFFF"); d.polygon([(c - 118, 300), (c + 118, 300), (c + 162, 356), (c - 162, 356)], fill="#FFFFFF"); d.ellipse((c - 34, 342, c + 34, 410), fill="#FFFFFF"); d.ellipse((c - 20, 60, c + 20, 108), fill="#FFFFFF")
+f = font(BLACK, 92); d.text((c, 486), "SUBSCRIBE", font=f, fill="#FFFFFF", anchor="mm"); print("word width", round(d.textlength("SUBSCRIBE", font=f)), "of", n); wm.resize((150, 150), Image.LANCZOS).save(OUT + "watermark_subscribe_150x150.png", optimize=True)
+for q in sorted(os.listdir(OUT)): print(q, Image.open(OUT + q).size, os.path.getsize(OUT + q) // 1024, "kB")
