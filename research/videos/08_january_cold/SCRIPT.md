@@ -47,7 +47,7 @@ What counts is one cold week before the end of January. Seven days, at least fiv
 
 ⏱ Yellowknife, the same. It should be averaging minus twenty-four right now. It's closer to minus eleven.
 
-⏱ Montréal, one in ten. Ottawa, one in eight. Both should sit near minus three in that first full week. Normal is minus eight or nine. / And if a cold week does reach Ontario or Quebec, it comes later. None of those forecasts starts one before January eleventh.
+⏱ Montréal, one in ten. Ottawa, one in eight. Both should sit near minus three in that first full week. Normal is minus eight or nine. / And if a cold week does reach Toronto, Ottawa or Montréal, it comes later. None of those forecasts starts one before January eleventh.
 
 Seven cities down, six to go. / These odds move every time the forecast does, so subscribe if you want to see your city climb or drop.
 

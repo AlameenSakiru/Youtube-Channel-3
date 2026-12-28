@@ -5,8 +5,7 @@ M = json.load(open(SP5 + "/cm/meta.json")); C = json.load(open(SP5 + "/clips.jso
 # key: (download, Commons file, start second, seconds, filter, caption, author, extra)
 K = {"tostreet": ("tostreet", "TTC 509 Harbourfront Streetcar on Queen's Quay (March 2025) 001.webm", 0, 8, "scale=1920:1080", "Queen’s Quay, Toronto, March 2025", "Sky’s Trains", {}),
      "montreal": ("montreal", "Montreal snow removal 2022.webm", 1, 9, "scale=1080:1920,crop=1080:1576:0:200", "Snow removal, Montréal, January 2022", "Siliconred", {}),
-     "mtltraffic": ("mtltraffic", "Freezy Traffic.webm", 2, 9, "scale=1920:1080", "Winter traffic, Montréal, March 2017", "LIFEOFVIDS", {}),
-     "deice": ("deice", "De-icing.ogv", 4, 9, "scale=1920:1080", "De-icing, Calgary airport, March 2017", "Pierre5018", {})}
+     "mtltraffic": ("mtltraffic", "Freezy Traffic.webm", 2, 9, "scale=1920:1080", "Winter traffic, Montréal, March 2017", "LIFEOFVIDS", {})}      # the de-icing clip from Calgary airport was left out: a bank advert fills the picture
 for k, (d, t, a, n, vf, cap, by, ex) in K.items():
     f = f"{SP5}/photos_dl/{d}.vid"; C.pop(k, None)
     if not os.path.exists(f) or os.path.getsize(f) < 2e5: print(k, "not here, the photo stays"); continue
