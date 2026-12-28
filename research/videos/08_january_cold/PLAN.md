@@ -1,4 +1,4 @@
-# Video 5: Canada's January Just Lost Its Cold, Except in One Place
+# Video 5: Canada's January Forecast Just Lost Its Cold, Except in One Place
 
 **Status:** title proposed 28 December 2026, waiting for the channel owner's yes. **Target:** publish 30 December. Being first matters (see `research/channel_model_2026-12-27/out_copies.txt`).
 
@@ -14,4 +14,13 @@
 
 **Before publishing:** run the newest NOAA forecast again. If Alberta and Saskatchewan no longer stand out, change the title.
 
-**Title check, 28 December:** 8,668 titles, closest similarity 0.36 ("Canada's Winter Forecast Just Reached January. The Cold Has One Way Back").
+**Why this wording (28 December, `research/channel_model_2026-12-27/out_title_words.txt`; 574 weather videos from 34 channels, each against its own channel's normal)**
+- "Canada" + "just/about to/finally": 1.84x, 25% over 20,000 views (all weather titles: 10%).
+- The same with "forecast": 3.60x, 30% (37 videos). With "January": 6.53x, 33% (only 9 videos).
+- Teasing one part of the country: 2.93x, 57% over 20,000 (only 7 videos from 4 channels).
+- "Forecast" also makes the title more accurate: it is the forecast that lost its cold, not the month itself.
+- Search: people type "canada winter forecast"; "canada january" brings up immigration intakes. Put the search phrase in the first line of the description and in the tags.
+- Not chosen: "Canada's Winter Forecast Just Lost Its Cold..." The data covers January only, and it is closer to a used title (0.50).
+- "Polar vortex" is the strongest topic word (13x, 50%, 12 videos). Keep it for a later video, and only if the vortex really breaks.
+
+**Title check:** 8,658 stored titles, closest similarity 0.43 ("Canada's Winter Forecast Just Reached January. The Cold Has One Way Back"). YouTube's live search was not answering, so repeat the check before publishing.

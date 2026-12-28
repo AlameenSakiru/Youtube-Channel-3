@@ -1,0 +1,112 @@
+ALL WEATHER TITLES
+everything                                                 574 videos, 34 channels | typical    463 | 20K+  10% | against own channel 1.00x
+
+Canada + just/about to/finally
+all of them                                                108 videos, 25 channels | typical  3,450 | 20K+  25% | against own channel 1.84x
+  with 'winter'                                             42 videos, 18 channels | typical  4,150 | 20K+  29% | against own channel 1.84x
+  with 'january'                                             9 videos,  7 channels | typical  2,600 | 20K+  33% | against own channel 6.53x
+  with 'forecast'                                           37 videos, 14 channels | typical  2,800 | 20K+  30% | against own channel 3.60x
+  with 'cold'                                               10 videos,  7 channels | typical  4,400 | 20K+  20% | against own channel 1.38x
+  with 'polar vortex'                                       12 videos, 10 channels | typical 29,500 | 20K+  50% | against own channel 12.99x
+  with 'el ni'                                               9 videos,  8 channels | typical  2,100 | 20K+  11% | against own channel 0.70x
+  with 'christmas'                                          26 videos, 16 channels | typical  3,500 | 20K+  23% | against own channel 2.81x
+  with 'storm'                                              15 videos,  9 channels | typical  9,300 | 20K+  33% | against own channel 3.47x
+  'winter', no 'forecast'                                   25 videos, 14 channels | typical  4,500 | 20K+  24% | against own channel 1.24x
+  'forecast', no 'winter'                                   20 videos, 12 channels | typical  4,600 | 20K+  25% | against own channel 4.84x
+  'winter' + 'forecast'                                     17 videos,  9 channels | typical  2,600 | 20K+  35% | against own channel 2.22x
+
+How the second half works (all weather titles)
+teases one part of the country (one, half, where it, only)   7 videos,  4 channels | typical 21,000 | 20K+  57% | against own channel 2.93x
+promises an explanation (how, why, here's what)             25 videos, 14 channels | typical  1,100 | 20K+  12% | against own channel 1.80x
+ends with three dots                                        37 videos, 13 channels | typical    750 | 20K+  27% | against own channel 1.13x
+two sentences                                              132 videos, 22 channels | typical  1,850 | 20K+  17% | against own channel 1.09x
+
+Length of title
+0-45 characters                                             42 videos, 12 channels | typical  2,400 | 20K+  19% | against own channel 1.12x
+46-60 characters                                           161 videos, 28 channels | typical    420 | 20K+  11% | against own channel 1.00x
+61-75 characters                                           204 videos, 33 channels | typical    492 | 20K+  11% | against own channel 1.02x
+76-120 characters                                          167 videos, 26 channels | typical    404 | 20K+   7% | against own channel 1.00x
+
+January titles, best and worst:
+    50,000 | Boreal Weather       | Canada's Winter Just Got Pushed Into January. Here's Where It Hits First
+    47,000 | Canada Weather Watch | Canada's January Winter Forecast Just Got STRANGE
+    22,000 | Jet Stream Canada    | Canada's Winter Forecast Just Got Updated... And January Looks Different
+    20,000 | Boreal Weather       | El Niño Peaks in January... Then the Polar Vortex Could Flip Canada's Winter
+     6,800 | Jet Stream Canada    | The Polar Vortex Could Weaken in January... Will Arctic Air Return to Canada?
+     6,400 | Canada Weather Today | Canada's January 2027 Forecast Just Took a Shocking Turn?
+     2,600 | Canada Weather Watch | Canada's Winter Forecast Just Reached January. The Cold Has One Way Back
+     2,500 | Isobar Report        | Canada's January Forecast Starts Mild… Then the Polar Vortex Could Break Around January 20
+     1,000 | Canada Weather Today | SUPER EL NIÑO vs POLAR VORTEX | Canada's January 2027 Forecast Just Took a Turn?
+       290 | Nexa Weather Canada  | Canada's Winter Forecast Just Got Updated... And January Looks Different
+       175 | Raz Xtra             | El Niño Just Locked In A Wild January Pattern Across Canada!
+         5 | Canada Climate Brief | El Niño’s January Peak: Could Canada’s Winter Turn Cold?
+         3 | Nexa Weather Canada  | What a Mild December Really Means for January in Canada
+         1 | Canada Storm Watch   | Canada's Winter Finally Has a Date — But the East Is Locked Out Until January
+
+Words inside 'Canada + just' titles, 4+ videos from 3+ channels (against own channel, share over 20,000):
+   mild          5 videos  3 channels |  21.60x | 20K+  60% | typical  45,000
+   vortex       12 videos 10 channels |  12.99x | 20K+  50% | typical  29,500
+   polar        12 videos 10 channels |  12.99x | 20K+  50% | typical  29,500
+   white         5 videos  5 channels |  12.14x | 20K+   0% | typical   1,000
+   here's       11 videos  7 channels |   9.11x | 20K+   9% | typical   5,700
+   first         5 videos  4 channels |   9.11x | 20K+  20% | typical   5,700
+   finally       6 videos  6 channels |   8.01x | 20K+  67% | typical  37,000
+   hits          4 videos  4 channels |   7.06x | 20K+  25% | typical   6,741
+   next          4 videos  4 channels |   6.60x | 20K+  50% | typical  34,050
+   january       9 videos  7 channels |   6.53x | 20K+  33% | typical   2,600
+   but           5 videos  5 channels |   5.98x | 20K+  60% | typical  29,000
+   will          7 videos  6 channels |   5.67x | 20K+  43% | typical     173
+   not           9 videos  4 channels |   5.67x | 20K+  56% | typical  21,000
+   pushed        5 videos  4 channels |   5.61x | 20K+  40% | typical   7,200
+   who           4 videos  4 channels |   4.85x | 20K+   0% | typical   2,992
+   updated       4 videos  4 channels |   4.17x | 20K+  50% | typical  11,306
+   took         10 videos  4 channels |   3.85x | 20K+  10% | typical   6,700
+   like          6 videos  4 channels |   3.84x | 20K+  33% | typical  10,900
+   shows         4 videos  4 channels |   3.74x | 20K+  25% | typical     924
+   that          5 videos  3 channels |   3.72x | 20K+  20% | typical   4,500
+   could         5 videos  3 channels |   3.72x | 20K+  40% | typical   9,300
+   forecast     37 videos 14 channels |   3.60x | 20K+  30% | typical   2,800
+   changed       8 videos  7 channels |   3.56x | 20K+  38% | typical   4,031
+   up            4 videos  4 channels |   2.95x | 20K+   0% | typical   2,021
+   winds         4 videos  3 channels |   2.92x | 20K+  25% | typical   1,998
+   christmas    26 videos 16 channels |   2.81x | 20K+  23% | typical   3,500
+   date          4 videos  4 channels |   2.58x | 20K+  25% | typical  14,500
+   storm        12 videos  6 channels |   2.32x | 20K+  33% | typical  10,150
+   your          7 videos  5 channels |   2.22x | 20K+   0% | typical   7,600
+   turn         14 videos  6 channels |   2.12x | 20K+  14% | typical   3,700
+   back          9 videos  6 channels |   1.87x | 20K+  33% | typical   2,600
+   winter       42 videos 18 channels |   1.84x | 20K+  29% | typical   4,150
+   complicated   7 videos  5 channels |   1.80x | 20K+  29% | typical     352
+   about        21 videos 12 channels |   1.67x | 20K+  19% | typical     691
+   another       4 videos  3 channels |   1.43x | 20K+   0% | typical   4,445
+   cold          8 videos  5 channels |   1.38x | 20K+  25% | typical   4,150
+   december      9 videos  6 channels |   1.15x | 20K+  33% | typical     463
+   locked        4 videos  4 channels |   1.14x | 20K+   0% | typical   2,937
+   what          9 videos  8 channels |   1.13x | 20K+  22% | typical   2,100
+   coming        4 videos  3 channels |   1.13x | 20K+   0% | typical  11,000
+   snow         11 videos  6 channels |   1.10x | 20K+   9% | typical   7,900
+   split         6 videos  5 channels |   0.90x | 20K+   0% | typical     319
+   hit           4 videos  4 channels |   0.86x | 20K+   0% | typical   1,425
+   weather      18 videos  9 channels |   0.85x | 20K+  28% | typical   3,800
+   el            9 videos  8 channels |   0.70x | 20K+  11% | typical   2,100
+   ni            9 videos  8 channels |   0.70x | 20K+  11% | typical   2,100
+   o             9 videos  8 channels |   0.70x | 20K+  11% | typical   2,100
+   two           4 videos  4 channels |   0.59x | 20K+   0% | typical     866
+   rain          6 videos  5 channels |   0.52x | 20K+   0% | typical     263
+   record        6 videos  5 channels |   0.48x | 20K+   0% | typical   1,363
+   pattern       5 videos  3 channels |   0.47x | 20K+  20% | typical   2,700
+   east          5 videos  5 channels |   0.45x | 20K+   0% | typical     355
+
+'polar vortex' ones, by age:
+   217,000 | Jet Stream Canada    | The Polar Vortex Just Came Back... And It's Not What Canada Expected
+   129,000 | Canada on Alert      | The Polar Vortex Just COLLAPSED — And Canada Could Be Next
+   125,000 | IsobarWeatherCanada  | The Polar Vortex Flipped… So When Does Canada Finally Freeze?
+    91,000 | Isobar Report        | Canada's Winter Forecast Is Finally Out… Mild Everywhere, but the Polar Vortex Isn't
+    54,000 | Isobar Report        | Canada's December Forecast Just Got Complicated… Mild Start, Cold West Risk, Polar V
+    49,000 | Canada Weaport       | Canada's Christmas Forecast Just Changed — The Polar Vortex Is Back in Play
+    10,000 | Canada Weather Watch | Canada's Winter Just Got Locked Behind Polar Vortex | Latest Forecast
+     1,000 | Canada Weather Today | SUPER EL NIÑO vs POLAR VORTEX | Canada's January 2027 Forecast Just Took a Turn?
+       433 | Weather Velocity USA | The Polar Vortex Broke EARLY — Canada's December Forecast Just Split in Two
+        38 | Canada Weaport       | Canada's December Forecast Just Got Complicated… Mild Start, Cold West Alert, Polar 
+        10 | Winter Alert Canada  | Canada's Christmas Forecast Just Changed — The Polar Vortex Is Back in Play
+        10 | Canada Storm Watch   | Canada's Polar Vortex Is About To WEAKEN...
